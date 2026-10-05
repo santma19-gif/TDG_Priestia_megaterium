@@ -22,3 +22,6 @@ env/
 
 # Archivos de sistema/editor
 .vscode/
+
+# Raw and derived research data
+data/

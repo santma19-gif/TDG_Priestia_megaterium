@@ -25,3 +25,11 @@ env/
 
 # Raw and derived research data
 data/
+# MMseqs2 intermediate databases and temporary files
+results/genome_comparison/mmseqs/*_db
+results/genome_comparison/mmseqs/*_db.*
+results/genome_comparison/mmseqs/*_db_h
+results/genome_comparison/mmseqs/*_db_h.*
+results/genome_comparison/mmseqs/tmp_*/
+results/genome_comparison/mmseqs/NBRC_vs_DSM.[0-9]*
+results/genome_comparison/mmseqs/DSM_vs_NBRC.[0-9]*

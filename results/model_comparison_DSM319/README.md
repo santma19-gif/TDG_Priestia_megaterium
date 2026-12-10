@@ -718,3 +718,66 @@ Autorizado por el usuario («Sí, documenta la revisión de Fürch en los cuatro
 
 **Pendiente:** los flujos ¹³C numéricos de Fürch (Tabla 3 y siguientes) para V1 no se han revisado.
 
+## V1 · Verificación con Fürch et al. 2007 y flujo 17 (2026-12-10)
+
+Autorizado por el usuario («Sí, haz los puntos 1 y 2»). Fuente: Fürch et al. 2007, *Bioprocess Biosyst Eng* 30:47–59 (copia en Zotero, registrada como 2006). Ver también la sección P2, «Revisión de Fürch et al. 2007».
+
+### Fuente de los 16 flujos de V1
+
+Los 16 valores de la Fig. 10 / Tabla 3 del artículo de iJA1121 son los flujos netos de DSM319 de la **Tabla 4 de Fürch** (quimiostato limitado por carbono, D = 0.106 h⁻¹), normalizados al consumo de glucosa. Coinciden todos:
+
+| n | Reacción (Tabla 3 de iJA1121) | Fig. 10 | Fürch, Tabla 4 (DSM319) |
+|---|---|---:|---|
+| 2 | Glucosa → G6P | 100 | mGluc 100 |
+| 1 | G6P ↔ F6P | 31 | m1 − m1r = 31 − 0 |
+| 8 | F6P → triosas | 75 | m2 75 |
+| 7 | GAP → 3PG/2PG | 157 | m3 − m3r = 168 − 11 |
+| 3 | 2PG ↔ PEP | 159 | m4 − m4r = 189 − 30 |
+| 4 | PEP → piruvato | 155 | m5 155 |
+| 5 | E4P + X5P → GAP + F6P | 21 | m7 − m7r = 68 − 47 |
+| 6 | GAP + S7P → E4P + F6P | 21 | m8 − m8r = 21 − 0 |
+| 9 | X5P + R5P → GAP + S7P | 22 | m9 − m9r = 23 − 1 |
+| 10 | piruvato → acetil-CoA | 114 | m10 114 |
+| 11 | acetil-CoA → acetato | 10 | m11 10 |
+| 12 | piruvato carboxilasa | 57 | m12 57 |
+| 13 | citrato sintasa | 90 | m13 90 |
+| 14 | fumarato ↔ malato | 82 | m14 82 |
+| 15 | enzima málica | 38 | m15 38 |
+| 16 | PEPCK | 0 | m16 0 |
+
+Así queda verificada la transcripción de la Fig. 10 contra la fuente primaria. También queda confirmada la condición que el usuario eligió para V1 (glucosa 1.52 mmol/gDW/h, la de DSM319 en la Tabla 2 de Fürch).
+
+### Signo de las reacciones 5, 6 y 9
+
+Actualiza la discrepancia registrada arriba (Control frente a la Fig. 10 y Enmienda de la reacción 10).
+
+- **Experimento.** Fürch escribe m7, m8 y m9 en el mismo sentido que la Tabla 3 de iJA1121, y en las tres el flujo directo es mayor que el inverso. Por tanto, **el dato experimental es positivo en el sentido escrito en la Tabla 3**: las pentosas sobrantes de la rama oxidativa vuelven a hexosas y triosas.
+- **Modelos.** Las reacciones de iJA1121 (`bm00301`, `bm00302`, `bm00303`) están escritas en ese mismo sentido (orientación +1), así que el signo negativo que da el SBML es real: −1.7, −0.1 y −0.1 % en pFBA.
+- **Qué sigue sin explicar.** El intervalo de FVA publicado (0.69; −19 a 41 al 90 %) tiene el signo opuesto al que da el SBML publicado. No se sabe por qué.
+- Hipótesis, sin verificar: la causa del signo del modelo está en el flujo 17 (abajo). Si no hay flujo por la rama oxidativa, no sobran pentosas, y el modelo usa la parte no oxidativa en sentido contrario, para fabricarlas.
+
+### Flujo 17: rama oxidativa de las pentosas fosfato
+
+- **Dato.** m6 de Fürch (G6P → P5P + CO₂) = **65 %** en DSM319. La Tabla 3 de iJA1121 no lo incluye.
+- **Traducción** (constantes `M6` y `M6_TERMS` del script): suma de las 6-fosfogluconato deshidrogenasas descarboxilantes, que es el paso que libera el CO₂ de m6.
+  - iJA1121: `bm00298` (NADP⁺) + `bm01167` (NAD⁺);
+  - gapseq: `rxn01115_c0` (NADP⁺) + `rxn11040_c0` (NAD⁺).
+- La tabla de traducción aprobada (`v0_13C_reaction_mapping_proposal.tsv`) no se modificó.
+- Al volver a ejecutar el script, las 16 filas originales y las métricas del resumen sin sufijo no cambiaron; se comprobó con `diff`.
+
+| | Experimento | FVA 100 % | FVA 90 % | pFBA |
+|---|---:|---|---|---:|
+| iJA1121 | 65 | 0 a 0 | 0 a 60 (fuera) | 0 |
+| gapseq DSM 319 | 65 | 0 a 0 | 0 a 244 (dentro) | 0 |
+
+Resumen con el flujo 17 (métricas con sufijo `_17` en `v1_13C_summary.tsv`):
+
+| | Dentro FVA 100 % | Dentro FVA 90 % | Error absoluto medio de pFBA |
+|---|---|---|---|
+| iJA1121 | 6/17 | 12/17 | 30.5 % |
+| gapseq | 7/17 | 17/17 | 29.4 % |
+
+Interpretación, hipótesis sin verificar:
+- Con crecimiento máximo, ninguno de los dos modelos usa la rama oxidativa, aunque la cepa envía por ella dos tercios de la glucosa. Fürch (Tabla 5) señala que en *B. megaterium* esa fracción es mucho mayor que en *B. subtilis*: 49–58 % frente a 21 %.
+- Para la optimización de crecimiento, la rama oxidativa pierde carbono como CO₂. Los modelos obtienen el NADPH por otras vías.
+

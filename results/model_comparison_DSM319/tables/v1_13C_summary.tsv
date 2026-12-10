@@ -5,9 +5,15 @@ iJA1121	dentro_FVA90	12
 iJA1121	intervalos_FVA90_no_acotados	2
 iJA1121	dentro_FVA90_y_acotado	10
 iJA1121	error_absoluto_medio_pFBA_pct	28.31
+iJA1121	dentro_FVA100_17	6
+iJA1121	dentro_FVA90_17	12
+iJA1121	error_absoluto_medio_pFBA_pct_17	30.47
 gapseq_DSM319	crecimiento_max_h-1	0.151486
 gapseq_DSM319	dentro_FVA100	7
 gapseq_DSM319	dentro_FVA90	16
 gapseq_DSM319	intervalos_FVA90_no_acotados	2
 gapseq_DSM319	dentro_FVA90_y_acotado	14
 gapseq_DSM319	error_absoluto_medio_pFBA_pct	27.14
+gapseq_DSM319	dentro_FVA100_17	7
+gapseq_DSM319	dentro_FVA90_17	17
+gapseq_DSM319	error_absoluto_medio_pFBA_pct_17	29.37

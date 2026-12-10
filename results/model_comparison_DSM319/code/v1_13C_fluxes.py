@@ -16,6 +16,12 @@ sobre las reacciones incluidas, expresada en % del consumo de glucosa. Se calcul
   - un valor puntual con pFBA.
 Valores con |v| >= 999 mmol/gDW/h se marcan como no acotados.
 
+Flujo 17 (añadido el 2026-12-10, autorizado: «Sí, haz los puntos 1 y 2»): rama oxidativa de las pentosas fosfato,
+m6 (G6P -> P5P + CO2) = 65 % en DSM319, Tabla 4 de Fürch et al. 2007 (Bioprocess Biosyst Eng 30:47-59), la fuente
+primaria de los 16 flujos de la Fig. 10. No está en la Tabla 3 de iJA1121. Se traduce como la suma de las
+6-fosfogluconato deshidrogenasas descarboxilantes de cada modelo (paso que libera el CO2 de m6). Las métricas del
+resumen sin sufijo siguen contando los 16 flujos originales; las de sufijo _17 incluyen el flujo 17.
+
 Uso (desde la raíz del repositorio):
     /Volumes/TDG_SSD/conda_envs/memote/bin/python results/model_comparison_DSM319/code/v1_13C_fluxes.py
 """
@@ -31,7 +37,11 @@ from validation_common import (BIOMASS, EXPDIR, MEDIA, UNBOUNDED, read_tsv,
 GLC = 1.52
 MAPPING = TABLES / "v0_13C_reaction_mapping_proposal.tsv"
 EXP = EXPDIR / "fig10_13C_fluxes_fva.tsv"
-FRACTIONS = {"100": 0.999999, "90": 0.9}  # 0.999999 evita infactibilidad numérica en el óptimo
+FRACTIONS = {"100": 0.999999, "90": 0.9}
+# Flujo 17: Fürch et al. 2007, Tabla 4, DSM319 C-limitado D = 0.106 h-1, m6
+M6 = {"n_tabla3": "17", "reaccion": "G6P -> P5P + CO2 (rama oxidativa de las pentosas fosfato; m6 de Fürch 2007)",
+      "exp_13C_pct": "65", "FVA_pct": "", "FVA_subopt90_pct": ""}
+M6_TERMS = {"iJA1121": [("bm00298", 1), ("bm01167", 1)], "gapseq_DSM319": [("rxn01115_c0", 1), ("rxn11040_c0", 1)]}  # 0.999999 evita infactibilidad numérica en el óptimo
 
 
 def pct(v):
@@ -71,6 +81,10 @@ def main():
         key = (r["modelo"], int(r["n_tabla3"]))
         terms[key].append((r["reaccion"], int(r["orientacion"])))
         sentido[key] = int(r["sentido_exp"])
+    exp[17] = M6
+    for name, t in M6_TERMS.items():
+        terms[(name, 17)] = t
+        sentido[(name, 17)] = 1
 
     rows = []
     summary = []
@@ -81,7 +95,7 @@ def main():
             mu = m.slim_optimize()
             sol = pfba(m)
             log(f"== {name}: glucosa fijada en {GLC} | crecimiento máximo {mu:.6f} h-1")
-            for n in range(1, 17):
+            for n in range(1, 18):
                 t = terms[(name, n)]
                 s = sentido[(name, n)]
                 vals = {}
@@ -107,7 +121,8 @@ def main():
                 })
                 log(f"   {n:2d} exp {e:6.1f} | FVA100 {fmt_range(*vals['100']):>20s} | FVA90 {fmt_range(*vals['90']):>20s} "
                     f"| dentro90 {'si' if in90 else 'no'} | pFBA {vp:8.1f} (error {vp - e:+.1f})")
-        sel = [r for r in rows if r["modelo"] == name]
+        sel17 = [r for r in rows if r["modelo"] == name]
+        sel = [r for r in sel17 if r["n_tabla3"] <= 16]
         fin = [r for r in sel if r["ancho_fva90"] != "inf"]
         mae = sum(abs(r["error_pfba_pct"]) for r in sel) / len(sel)
         summary += [
@@ -118,8 +133,17 @@ def main():
             {"modelo": name, "metrica": "dentro_FVA90_y_acotado", "valor": sum(r["dentro_fva90"] == "si" for r in fin)},
             {"modelo": name, "metrica": "error_absoluto_medio_pFBA_pct", "valor": round(mae, 2)},
         ]
+        extra = [
+            {"modelo": name, "metrica": "dentro_FVA100_17", "valor": sum(r["dentro_fva100"] == "si" for r in sel17)},
+            {"modelo": name, "metrica": "dentro_FVA90_17", "valor": sum(r["dentro_fva90"] == "si" for r in sel17)},
+            {"modelo": name, "metrica": "error_absoluto_medio_pFBA_pct_17",
+             "valor": round(sum(abs(r["error_pfba_pct"]) for r in sel17) / len(sel17), 2)},
+        ]
         log(f"   resumen: dentro FVA100 {summary[-5]['valor']}/16 | dentro FVA90 {summary[-4]['valor']}/16 "
             f"| FVA90 no acotados {summary[-3]['valor']} | dentro y acotado {summary[-2]['valor']} | MAE pFBA {mae:.1f} %")
+        log(f"   con el flujo 17 (m6 de Fürch): dentro FVA100 {extra[0]['valor']}/17 | dentro FVA90 {extra[1]['valor']}/17 "
+            f"| MAE pFBA {extra[2]['valor']} %")
+        summary += extra
     write_tsv(TABLES / "v1_13C_fluxes.tsv", rows, list(rows[0].keys()))
     write_tsv(TABLES / "v1_13C_summary.tsv", summary, ["modelo", "metrica", "valor"])
     log.save()

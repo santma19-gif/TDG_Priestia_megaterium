@@ -15,6 +15,7 @@ iJA1121	13	OAA + acetil-CoA <-> citrato	90.0	-562.62	136.11	-698.35	182.5	880.85
 iJA1121	14	fumarato <-> malato	82.0	140.67	inf	66.6	inf	inf	no	si	140.67	58.67	151 a inf	75 a inf	1
 iJA1121	15	malato -> piruvato (enzima málica)	38.0	0.0	694.25	0.0	852.83	852.83	si	si	0.0	-38.0	0 a 727	0 a 888	1
 iJA1121	16	OAA -> PEP (PEPCK)	0.0	0.0	694.25	0.0	852.83	852.83	si	si	0.0	0.0	0 a 727	0 a 888	1
+iJA1121	17	G6P -> P5P + CO2 (rama oxidativa de las pentosas fosfato; m6 de Fürch 2007)	65.0	0.0	0.0	0.0	60.0	60.0	no	no	0.0	-65.0			2
 gapseq_DSM319	1	G6P <-> F6P	31.0	-3.23	96.78	-237.8	179.71	417.51	si	si	90.67	59.67			3
 gapseq_DSM319	2	Glucosa -> G6P	100.0	0.0	100.0	0.0	182.62	182.62	si	si	93.89	-6.11			12
 gapseq_DSM319	3	2PG <-> PEP	159.0	153.58	161.05	20.24	275.07	254.83	si	si	153.68	-5.32			1
@@ -31,3 +32,4 @@ gapseq_DSM319	13	OAA + acetil-CoA <-> citrato	90.0	0.0	67.26	0.0	190.53	190.53	n
 gapseq_DSM319	14	fumarato <-> malato	82.0	50.28	inf	-56.33	inf	inf	si	si	50.38	-31.62			1
 gapseq_DSM319	15	malato -> piruvato (enzima málica)	38.0	0.0	17.52	0.0	268.49	268.49	no	si	0.0	-38.0			2
 gapseq_DSM319	16	OAA -> PEP (PEPCK)	0.0	-52.69	-35.16	-297.48	136.01	433.49	no	si	-35.17	-35.17			1
+gapseq_DSM319	17	G6P -> P5P + CO2 (rama oxidativa de las pentosas fosfato; m6 de Fürch 2007)	65.0	0.0	0.0	0.0	244.16	244.16	no	si	0.0	-65.0			2

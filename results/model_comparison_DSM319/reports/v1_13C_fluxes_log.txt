@@ -1,5 +1,5 @@
 script: v1_13C_fluxes
-inicio (UTC): 2026-12-10T03:54:16+00:00
+inicio (UTC): 2026-12-10T23:39:32+00:00
 python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
 entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
 entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
@@ -24,7 +24,9 @@ entrada: data/experimental/iJA1121_Aminian-Dehkordi_2019/fig10_13C_fluxes_fva.ts
    14 exp   82.0 | FVA100          140.7 a inf | FVA90           66.6 a inf | dentro90 si | pFBA    140.7 (error +58.7)
    15 exp   38.0 | FVA100          0.0 a 694.3 | FVA90          0.0 a 852.8 | dentro90 si | pFBA      0.0 (error -38.0)
    16 exp    0.0 | FVA100          0.0 a 694.3 | FVA90          0.0 a 852.8 | dentro90 si | pFBA      0.0 (error +0.0)
+   17 exp   65.0 | FVA100            0.0 a 0.0 | FVA90           0.0 a 60.0 | dentro90 no | pFBA      0.0 (error -65.0)
    resumen: dentro FVA100 6/16 | dentro FVA90 12/16 | FVA90 no acotados 2 | dentro y acotado 10 | MAE pFBA 28.3 %
+   con el flujo 17 (m6 de Fürch): dentro FVA100 6/17 | dentro FVA90 12/17 | MAE pFBA 30.47 %
 == gapseq_DSM319: glucosa fijada en 1.52 | crecimiento máximo 0.151486 h-1
     1 exp   31.0 | FVA100          -3.2 a 96.8 | FVA90       -237.8 a 179.7 | dentro90 si | pFBA     90.7 (error +59.7)
     2 exp  100.0 | FVA100          0.0 a 100.0 | FVA90          0.0 a 182.6 | dentro90 si | pFBA     93.9 (error -6.1)
@@ -42,5 +44,7 @@ entrada: data/experimental/iJA1121_Aminian-Dehkordi_2019/fig10_13C_fluxes_fva.ts
    14 exp   82.0 | FVA100           50.3 a inf | FVA90          -56.3 a inf | dentro90 si | pFBA     50.4 (error -31.6)
    15 exp   38.0 | FVA100           0.0 a 17.5 | FVA90          0.0 a 268.5 | dentro90 si | pFBA      0.0 (error -38.0)
    16 exp    0.0 | FVA100        -52.7 a -35.2 | FVA90       -297.5 a 136.0 | dentro90 si | pFBA    -35.2 (error -35.2)
+   17 exp   65.0 | FVA100            0.0 a 0.0 | FVA90          0.0 a 244.2 | dentro90 si | pFBA      0.0 (error -65.0)
    resumen: dentro FVA100 7/16 | dentro FVA90 16/16 | FVA90 no acotados 2 | dentro y acotado 14 | MAE pFBA 27.1 %
-fin (UTC): 2026-12-10T03:54:22+00:00
+   con el flujo 17 (m6 de Fürch): dentro FVA100 7/17 | dentro FVA90 17/17 | MAE pFBA 29.37 %
+fin (UTC): 2026-12-10T23:39:37+00:00

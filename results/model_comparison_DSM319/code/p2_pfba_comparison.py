@@ -128,6 +128,37 @@ def atp_diagnostic(models, flux, add, log):
     return rows
 
 
+# Fürch et al. (2007) Bioprocess Biosyst Eng 30:47-59, Tabla 2: DSM319, quimiostato limitado por C, D = 0.106 h-1.
+FURCH = {"D": 0.106, "qglc": 1.52, "qCO2": 4.60, "qAc": 0.15, "YXS": 0.39}
+FURCH_NGAM = 3.96  # me de la Ec. 14 (MS941), mmol ATP/gBM/h; GAM 56.82 = 1000/17.6 (Ymax_ATP, Tabla 6)
+NGAM_RXN = {"iJA1121": "bm01114", "gapseq_DSM319": "rxn00062_c0"}
+CO2_EX = {"iJA1121": "Re_bm01300", "gapseq_DSM319": "EX_cpd00011_e0"}
+O2_EX = {"iJA1121": "Re_bm01302", "gapseq_DSM319": "EX_cpd00007_e0"}
+
+
+def furch_chemostat(models, log):
+    """Contraste con el quimiostato de DSM319 de Fürch et al. 2007 (añadido 2026-12-10, autorizado: «Sí, documenta la
+    revisión de Fürch en los cuatro sitios»). Glucosa fijada en 1.52 mmol/gBM/h, FBA de crecimiento, sin NGAM (como en
+    los SBML) y con NGAM = 3.96 en la reacción de mantenimiento de cada modelo. No modifica los modelos."""
+    rows = [{"modelo": "experimento_Furch2007", "ngam": "", "crecimiento": FURCH["D"], "qCO2": FURCH["qCO2"], "qO2": "",
+             "YXS_g_g": FURCH["YXS"]}]
+    for name, m in models.items():
+        for ngam in (0.0, FURCH_NGAM):
+            with m:
+                set_conditions(m, name, FURCH["qglc"], fixed=True)
+                rx = m.reactions.get_by_id(NGAM_RXN[name])
+                rx.lower_bound = max(rx.lower_bound, ngam)
+                sol = m.optimize()
+                mu = sol.objective_value if sol.status == "optimal" else 0.0
+                row = {"modelo": name, "ngam": ngam, "crecimiento": round(mu, 4),
+                       "qCO2": round(sol.fluxes[CO2_EX[name]], 3) if mu else "", "qO2": round(-sol.fluxes[O2_EX[name]], 3) if mu else "",
+                       "YXS_g_g": round(mu / (FURCH["qglc"] * 0.18016), 3)}
+                rows.append(row)
+                log(f"Fürch quimiostato | {name} NGAM={ngam}: crecimiento {row['crecimiento']} | qCO2 {row['qCO2']} | "
+                    f"qO2 {row['qO2']} | YX/S {row['YXS_g_g']} (experimento: {FURCH['D']}, {FURCH['qCO2']}, —, {FURCH['YXS']})")
+    return rows
+
+
 def main():
     log = Logger("p2_pfba_comparison", [GAPSEQ_SBML, IJA_SBML, MEDIA, P6_PAIRS, P6_METS])
     g, i = load_models()
@@ -241,12 +272,14 @@ def main():
         log(f"{name} secreta: " + "; ".join(f"{r['metabolito']} {r['pct_glucosa']}" for r in sec[:10]))
 
     atp_rows = atp_diagnostic(models, flux, add, log)
+    furch_rows = furch_chemostat(models, log)
 
     fields = ["iJA1121", "gapseq", "capa", "categoria", "central", "orientacion_ok", "subsistema_iJA1121", "nombre",
               "pfba_iJA1121_pct", "pfba_gapseq_pct", "dif_pct", "activa", "fva_iJA1121_pct", "fva_gapseq_pct", "diferencia_forzada"]
     write_tsv(TABLES / "p2_pfba_shared_fluxes.tsv", rows, fields)
     write_tsv(TABLES / "p2_exchanges.tsv", ex_rows, ["modelo", "intercambio", "metabolito", "flujo", "pct_glucosa", "sentido"])
     write_tsv(TABLES / "p2_atp_balance.tsv", atp_rows, ["modelo", "reaccion", "nombre", "atp_producido", "atp_por_glucosa", "tipo"])
+    write_tsv(TABLES / "p2_furch_chemostat.tsv", furch_rows, ["modelo", "ngam", "crecimiento", "qCO2", "qO2", "YXS_g_g"])
     write_tsv(TABLES / "p2_summary.tsv", summary, ["metrica", "valor"])
     log.save()
 

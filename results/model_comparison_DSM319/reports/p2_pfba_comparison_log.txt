@@ -1,5 +1,5 @@
 script: p2_pfba_comparison
-inicio (UTC): 2026-12-10T21:23:18+00:00
+inicio (UTC): 2026-12-10T22:23:56+00:00
 python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
 entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
 entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
@@ -44,4 +44,8 @@ crecimiento_iJA1121_con_ATPS_4H_con_entrada_H: 9.578
   iJA1121_con_ATPS_4H_con_entrada_H: ATPS 1000.0; principales fuentes de H+[e]: Rt_bm01076 (homoserine/threonine resistance tra) 1000.0; Rt_bm01075 (L-threonine transport in via proton) 1000.0; Re_bm01309 (Exrxn66) 1000.0; Rt_bm01010 (potassium ion uptake (ktr)) 996.3
 crecimiento_iJA1121_con_ATPS_4H_sin_entrada_H: 9.1503
   iJA1121_con_ATPS_4H_sin_entrada_H: ATPS 1000.0; principales fuentes de H+[e]: Rt_bm01076 (homoserine/threonine resistance tra) 1000.0; Rt_bm01075 (L-threonine transport in via proton) 1000.0; Rt_bm01010 (potassium ion uptake (ktr)) 996.4; bm00452 (cytochrome-c oxidase (H+/e- = 2)) 675.0
-fin (UTC): 2026-12-10T21:23:25+00:00
+Fürch quimiostato | iJA1121 NGAM=0.0: crecimiento 0.0705 | qCO2 6.564 | qO2 6.418 | YX/S 0.258 (experimento: 0.106, 4.6, —, 0.39)
+Fürch quimiostato | iJA1121 NGAM=3.96: crecimiento 0.0246 | qCO2 8.229 | qO2 8.178 | YX/S 0.09 (experimento: 0.106, 4.6, —, 0.39)
+Fürch quimiostato | gapseq_DSM319 NGAM=0.0: crecimiento 0.1515 | qCO2 3.045 | qO2 2.524 | YX/S 0.553 (experimento: 0.106, 4.6, —, 0.39)
+Fürch quimiostato | gapseq_DSM319 NGAM=3.96: crecimiento 0.1276 | qCO2 4.005 | qO2 3.566 | YX/S 0.466 (experimento: 0.106, 4.6, —, 0.39)
+fin (UTC): 2026-12-10T22:24:03+00:00

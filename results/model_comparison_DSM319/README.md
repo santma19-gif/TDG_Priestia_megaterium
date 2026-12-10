@@ -278,7 +278,7 @@ Lista completa de lo que hay en esta carpeta. Cada script escribe su registro en
 | `p6b_untranslated_candidates.py` (añadido el 2026-12-10) | `p6b_untranslated_candidates.tsv` | `p6b_untranslated_candidates_log.txt` |
 | `p4_blocked_reactions.py` (añadido el 2026-12-10) | `p4_blocked_reactions.tsv`, `p4_summary.tsv`, `p4_by_subsystem.tsv`, `p4_shared_discordant.tsv` | `p4_blocked_reactions_log.txt` |
 | `p3_gene_essentiality.py` (añadido el 2026-12-10) | `p3_gene_essentiality.tsv`, `p3_summary.tsv`, `p3_discordant.tsv` | `p3_gene_essentiality_log.txt` |
-| `p2_pfba_comparison.py` (añadido el 2026-12-10) | `p2_pfba_shared_fluxes.tsv`, `p2_exchanges.tsv`, `p2_atp_balance.tsv`, `p2_summary.tsv` | `p2_pfba_comparison_log.txt` |
+| `p2_pfba_comparison.py` (añadido el 2026-12-10) | `p2_pfba_shared_fluxes.tsv`, `p2_exchanges.tsv`, `p2_atp_balance.tsv`, `p2_furch_chemostat.tsv` (2026-12-10, posterior), `p2_summary.tsv` | `p2_pfba_comparison_log.txt` |
 
 Los módulos compartidos son `common.py` y `validation_common.py`.
 
@@ -679,3 +679,42 @@ Pedida por el usuario («Verifica en el artículo lo de la ATP sintasa»). Respo
 **Pendiente:** conseguir el SBML de iMZ1055 para saber si la reacción ya faltaba allí (hubo una búsqueda previa en BioModels y NCBI, en `results/iJA1121_imbalance_classification_234/acyl_coa_acp/external/raw_round2/`); revisar GAM y NGAM en Fürch et al. 2007.
 
 **Decisión del usuario (2026-12-10):** no se revisa iMZ1055 («No vamos a buscar en iMZ1055 eso siento ya no es nuestro objeto de estudio»). El origen de la falta de ATP sintasa queda sin resolver y se anota como limitación. Se mantiene pendiente revisar GAM y NGAM en Fürch et al. 2007.
+
+### Revisión de Fürch et al. 2007 y contraste con su quimiostato (2026-12-10)
+
+Autorizado por el usuario («Sí, documenta la revisión de Fürch en los cuatro sitios»). Fuente: Fürch T, Hollmann R, Wittmann C, Wang W, Deckwer W-D (2007). *Comparative study on central metabolic fluxes of Bacillus megaterium strains in continuous culture using ¹³C labelled substrates*. Bioprocess Biosyst Eng 30:47–59. DOI 10.1007/s00449-006-0095-7. Copia en Zotero (registrada allí como 2006, año de la versión en línea).
+
+**Qué dice el artículo:**
+- **NGAM.** El 3.96 mmol ATP/gBM/h que usa iMZ1055 es el término de mantenimiento `me` de la Ec. 14, estimado con las dos velocidades de crecimiento de MS941 en quimiostato limitado por carbono.
+- **GAM.** El 56.82 de iMZ1055 (y el 56.9 de la biomasa de iJA1121) equivale a 1000/17.6. El 17.6 gBM/mol es el `Ymax_ATP` de MS941 en la Tabla 6. Por tanto, sus unidades son mmol ATP/gBM, no mmol ATP/gDW/h como escribe Zou et al.
+- **Supuesto de ese cálculo.** El flujo de ATP se calculó suponiendo que *"the catabolically produced NADH2 is oxidized in the respiratory chain with an P-to-O ratio of 1.33"*. Los autores advierten que ese valor no tiene por qué estar justificado.
+- **Datos de DSM319** (Tabla 2), en quimiostato limitado por carbono:
+  - D = 0.106 h⁻¹;
+  - qglc = 1.52 mmol/gBM/h;
+  - qCO2 = 4.60 mmol/gBM/h (50.4 % del carbono);
+  - qAc = 0.15 mmol/gBM/h;
+  - YX/S = 0.39 g/g;
+  - no se publica el consumo de O₂.
+
+**Contraste** (función `furch_chemostat`, tabla `p2_furch_chemostat.tsv`). Glucosa fijada en 1.52 mmol/gBM/h y FBA de crecimiento. El NGAM se aplica como límite inferior de `bm01114` (iJA1121) o de `rxn00062_c0` (gapseq). No se modifica ningún modelo.
+
+| | Crecimiento (h⁻¹) | CO₂ (mmol/gBM/h) | O₂ (mmol/gBM/h) | YX/S (g/g) |
+|---|---:|---:|---:|---:|
+| **Experimento (Fürch, DSM319)** | **0.106** | **4.60** | no medido | **0.39** |
+| iJA1121 tal como se publicó (NGAM 0) | 0.071 | 6.56 | 6.42 | 0.26 |
+| iJA1121 con NGAM = 3.96 | 0.025 | 8.23 | 8.18 | 0.09 |
+| gapseq tal como se generó (NGAM 0) | 0.152 | 3.05 | 2.52 | 0.55 |
+| gapseq con NGAM = 3.96 | 0.128 | 4.01 | 3.57 | 0.47 |
+
+**Interpretación** (hipótesis, sin verificar):
+- **Dónde queda el experimento.** El experimento queda entre los dos modelos tal como se publicaron: iJA1121 crece de menos y oxida de más, y gapseq crece de más y oxida de menos.
+- **iJA1121 es incoherente por dentro.** Su GAM se calculó suponiendo fosforilación oxidativa, pero el modelo no tiene ATP sintasa. Con el NGAM medido en el mismo trabajo, su crecimiento cae a la cuarta parte del observado. Esto podría explicar por qué el NGAM quedó en 0 en el SBML publicado.
+- **gapseq con NGAM.** Con el NGAM se acerca al experimento (crecimiento 0.128 frente a 0.106 y CO₂ 4.01 frente a 4.60), aunque su biomasa no usa el GAM de Fürch (coeficiente de ATP 41.3).
+
+**Límites:**
+- `Ymax_ATP` y `me` son de MS941, no de DSM319. El artículo informa de que las cepas se comportan de forma muy parecida.
+- El contraste usa un solo punto experimental.
+- El acetato observado (0.15) no se impuso en las simulaciones.
+
+**Pendiente:** los flujos ¹³C numéricos de Fürch (Tabla 3 y siguientes) para V1 no se han revisado.
+

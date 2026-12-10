@@ -1,0 +1,20 @@
+categoria	nombre	NBRC_principal	NBRC_pct_principal	NBRC_principal_alta_media	NBRC_cualquier_asignacion	NBRC_cromosoma_principal	NBRC_plasmidos_principal	DSM_principal	DSM_pct_principal	DSM_principal_alta_media	DSM_cualquier_asignacion
+CARB	Metabolismo de carbohidratos	10	1.4	6	28	10	0	9	2.5	9	21
+AA	Metabolismo de aminoácidos	14	1.9	12	30	7	7	7	1.9	6	15
+NUC	Metabolismo de nucleótidos	6	0.8	5	7	3	3	2	0.6	1	3
+LIP	Metabolismo de lípidos	8	1.1	5	9	7	1	0	0.0	0	1
+COF	Metabolismo de cofactores y vitaminas	2	0.3	2	6	1	1	5	1.4	5	8
+OMET	Metabolismo energético, redox y de otros compuestos (C, N, P, S)	14	1.9	6	22	5	9	18	5.0	14	25
+PARED	Pared celular y envoltura	33	4.5	21	36	31	2	15	4.1	10	15
+TRANS	Transporte de nutrientes, metabolitos e iones	32	4.4	31	46	24	8	25	6.9	24	35
+REG	Regulación y señalización	65	8.9	62	75	30	35	20	5.5	18	20
+ESTRES	Estrés y respuesta ambiental	12	1.6	9	15	5	7	6	1.7	6	6
+ESPOR	Esporulación y germinación	22	3.0	22	22	15	7	7	1.9	7	7
+MOTIL	Motilidad, quimiotaxis y estructuras celulares	4	0.5	3	6	3	1	3	0.8	3	3
+COMP	Competencia y comunicación celular	1	0.1	0	1	1	0	2	0.6	2	2
+DEFENSA	Defensa, antagonismo y resistencia	26	3.5	10	28	18	8	9	2.5	5	11
+INFO	Replicación, reparación, expresión génica y división	20	2.7	18	32	7	13	0	0.0	0	1
+MOVIL	Elementos móviles, fagos y transferencia genética	91	12.4	83	94	42	49	3	0.8	3	5
+OTRAS	Otras funciones (actividad general sin sustrato o proceso definido)	55	7.5	0	109	34	21	9	2.5	0	37
+DESC	Función desconocida o insuficientemente caracterizada	318	43.4	0	318	212	106	222	61.3	0	222
+TOTAL	proteínas	733		295		455	278	362		113	

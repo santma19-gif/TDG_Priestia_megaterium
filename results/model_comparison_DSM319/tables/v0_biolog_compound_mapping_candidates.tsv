@@ -1,0 +1,70 @@
+fuente_carbono	in_vivo	iJA1121_fig3	iJA1121_met_e	iJA1121_nombre	iJA1121_kegg	iJA1121_con_intercambio	gapseq_met_e0	gapseq_nombre	gapseq_kegg	gapseq_con_intercambio	modelseed_db	estado_automatico	intercambio_iJA1121_propuesto	intercambio_gapseq_propuesto	nota_curacion
+Dextrin	1	1	DEX[e]	Dextrin_e		DEX[e]					cpd11594:Dextrin	polimero	DEX[e]		polímero: iJA1121 lo representa con una fórmula fija (DEX[e]); gapseq no lo tiene
+D-Maltose	1	1	MLT[e]	Maltose_e	C00208	MLT[e]	cpd00179_e0	Maltose-e0	C00208;C00897	cpd00179_e0	cpd00179:Maltose	intercambio_en_ambos	MLT[e]	cpd00179_e0	
+D-Trehalose	1	1	TRE[e]	alpha,alpha-Trehalose_e	C01083	TRE[e]	cpd00794_e0	TRHL-e0	C01083	cpd00794_e0	cpd00794:Trehalose	intercambio_en_ambos	TRE[e]	cpd00794_e0	
+D-Cellobiose	1	1	CELLOB[e]	cellobiose	C00185	CELLOB[e]	cpd00158_e0	CELB-e0		cpd00158_e0	cpd00158:D-Cellobiose	intercambio_en_ambos	CELLOB[e]	cpd00158_e0	en gapseq el metabolito extracelular se llama 'CELB' (cpd00158, D-Cellobiose)
+Gentiobiose	1	1	GENTB[e]	gentiobiose	C08240	GENTB[e]					cpd05158:Gentiobiose	intercambio_solo_iJA1121	GENTB[e]		
+Sucrose	1	1	SUC[e]	Sucrose_e 	C00089	SUC[e]	cpd00076_e0	Sucrose-e0	C00089	cpd00076_e0	cpd00076:Sucrose	intercambio_en_ambos	SUC[e]	cpd00076_e0	
+D-Turanose	1	1	TUR[e]	turanose		TUR[e]					cpd20885:Turanose	intercambio_solo_iJA1121	TUR[e]		
+Stachyose	1	1	STAC[e]	Stachyose		STAC[e]	cpd01133_e0	Stachyose-e0	C01613	cpd01133_e0	cpd01133:Stachyose	intercambio_en_ambos	STAC[e]	cpd01133_e0	
+D-Raffinose	1	1	RAF[e]	Raffinose	C00492	RAF[e]	cpd00382_e0	Melitose-e0	C00492	cpd00382_e0	cpd00382:Melitose	intercambio_en_ambos	RAF[e]	cpd00382_e0	ModelSEED llama 'Melitose' a la rafinosa (cpd00382, KEGG C00492)
+alpha-D-Lactose	1	1	LACTOSE[e]	Lactose_e	C00243	LACTOSE[e]	cpd00208_e0	LACT-e0	C00243;C01970	cpd00208_e0	cpd00208:Lactose	intercambio_en_ambos	LACTOSE[e]	cpd00208_e0	
+D-Melibiose	1	1	MELI[e]	Melibiose_e	C05402	MELI[e]	cpd03198_e0	Melibiose-e0	C05402	cpd03198_e0	cpd03198:Melibiose;cpd29840:Melibiose	intercambio_en_ambos	MELI[e]	cpd03198_e0	
+beta-Methyl-D-Glucoside	1	1										sin_intercambio_en_ninguno			
+D-Salicin	1	1	SALI[e]	Salicin_e	C01451	SALI[e]	cpd01030_e0	Salicin-e0	C01451	cpd01030_e0	cpd01030:Salicin	intercambio_en_ambos	SALI[e]	cpd01030_e0	
+N-Acetyl-D-Glucosamine	1	1	NAG[e]	N-Acetyl-D-glucosamine_e	C00140	NAG[e]	cpd00122_e0	N-Acetyl-D-glucosamine-e0	C00140	cpd00122_e0	cpd00122:N-Acetyl-D-glucosamine;cpd27608:N-acetyl-D-glucosamine	intercambio_en_ambos	NAG[e]	cpd00122_e0	
+N-Acetyl-beta-D-Mannosamine	1	1	NAMA[e]	N-Acetyl-D-mannosamine		NAMA[e]					cpd00492:N-Acetyl-D-mannosamine;cpd27563:N-acetyl-beta-D-mannosamine	intercambio_solo_iJA1121	NAMA[e]		
+N-Acetyl-D-Galactosamine	0	0					cpd00832_e0	N-Acetyl-D-chondrosamine-e0	C01132	cpd00832_e0	cpd27607:N-acetyl-D-galactosamine;cpd00832:N-Acetyl-D-chondrosamine	intercambio_solo_gapseq		cpd00832_e0	
+N-Acetyl Neuraminic Acid	0	0					cpd00232_e0	Neu5Ac-e0	C00270;C19910	cpd00232_e0	cpd00232:N-acetylneuraminate;cpd27569:N-ACETYLNEURAMINATE	intercambio_solo_gapseq		cpd00232_e0	
+alpha-D-Glucose	1	1	GLC[e]	D-Glucose_e	C00031	GLC[e]	cpd00027_e0	D-Glucose-e0	C00031	cpd00027_e0	cpd00027:D-Glucose;cpd26821:D-Glucose;cpd27165:Glucose;cpd19001:alpha-D-Glucose	intercambio_en_ambos	GLC[e]	cpd00027_e0	
+D-Mannose	0	0	MAN[e]	D-Mannose_e	C00159	MAN[e]	cpd00138_e0	D-Mannose-e0	C00159	cpd00138_e0	cpd00138:D-Mannose	intercambio_en_ambos	MAN[e]	cpd00138_e0	
+D-Fructose	1	1	FRU[e]	D-Fructose_e	C00095	FRU[e]	cpd00082_e0	D-Fructose-e0	C00095;C01496;C05003;C10906	cpd00082_e0	cpd00082:D-Fructose	intercambio_en_ambos	FRU[e]	cpd00082_e0	
+D-Galactose	1	1	GAL[e]	D-Galactose_e	C00124	GAL[e]	cpd00108_e0	Galactose-e0	C00124;C00984	cpd00108_e0	cpd26818:D-Galactose;cpd00108:Galactose;cpd01112:Galactose	intercambio_en_ambos	GAL[e]	cpd00108_e0	
+3-Methyl Glucose	0	0									cpd26351:3-O-methyl-d-glucose	sin_intercambio_en_ninguno			
+D-Fucose	0	0									cpd00750:D-Fucose	sin_intercambio_en_ninguno			
+L-Fucose	0	0					cpd00751_e0	L-Fucose-e0	C01019	cpd00751_e0	cpd00751:L-Fucose;cpd27358:L-FUCOSE	intercambio_solo_gapseq		cpd00751_e0	
+L-Rhamnose	0	0									cpd00396:L-Rhamnose;cpd27379:L-rhamnose	sin_intercambio_en_ninguno			
+Inosine	1	1	INS[e]	Inosine_e	C00294	INS[e]	cpd00246_e0	Inosine-e0	C00294	cpd00246_e0	cpd00246:Inosine	intercambio_en_ambos	INS[e]	cpd00246_e0	
+D-Sorbitol	1	1	SOT[e]	D-Sorbitol		SOT[e]	cpd00588_e0	Sorbitol-e0	C00794	cpd00588_e0	cpd00588:Sorbitol	intercambio_en_ambos	SOT[e]	cpd00588_e0	
+D-Mannitol	1	1	MNT[e]	Mannitol_e	C00392	MNT[e]	cpd00314_e0	D-Mannitol-e0	C00392	cpd00314_e0	cpd00314:D-Mannitol	intercambio_en_ambos	MNT[e]	cpd00314_e0	
+D-Arabitol	0	0										sin_intercambio_en_ninguno			la única coincidencia en ModelSEED, cpd00417 'L-Arabinol' (KEGG C00532), es L-arabitol: no es el mismo compuesto
+myo-Inositol	1	1	MYOI[e]	myo-Inositol	C00137	MYOI[e]	cpd00121_e0	L-Inositol-e0	C00137;C19891	cpd00121_e0	cpd00121:L-Inositol;cpd19049:L-Inositol	intercambio_en_ambos	MYOI[e]	cpd00121_e0	ModelSEED llama 'L-Inositol' a cpd00121, cuyo KEGG es C00137 (myo-inositol)
+Glycerol	1	1	GL[e]	Glycerol_e	C00116	GL[e]	cpd00100_e0	Glycerol-e0	C00116	cpd00100_e0	cpd00100:Glycerol	intercambio_en_ambos	GL[e]	cpd00100_e0	
+D-Glucose-6-PO4	0	0									cpd00079:D-glucose-6-phosphate;cpd26836:D-glucose-6-phosphate	sin_intercambio_en_ninguno			
+D-Fructose-6-PO4	1	1	F6P[e]	D-Fructose6-phosphate		F6P[e]					cpd00072:D-fructose-6-phosphate	intercambio_solo_iJA1121	F6P[e]		
+D-Aspartic Acid	0	0									cpd00320:D-Aspartate	sin_intercambio_en_ninguno			
+D-Serine	0	1	DSER[e]	D-Serine_e	C00740	DSER[e]	cpd00550_e0	D-Serine-e0	C00740	cpd00550_e0	cpd00550:D-Serine	intercambio_en_ambos	DSER[e]	cpd00550_e0	
+Gelatin	0	0									cpd11879:Gelatin	polimero			
+Glycyl-L-Proline	0	0	GLYPRO[e]	gly-pro-L_e		GLYPRO[e]					cpd22832:gly-pro	intercambio_solo_iJA1121	GLYPRO[e]		
+L-Alanine	1	1	ALA[e]	L-Alanine_e	C00041	ALA[e]	cpd00035_e0	L-Alanine-e0	C00041;C01401	cpd00035_e0	cpd00035:L-Alanine	intercambio_en_ambos	ALA[e]	cpd00035_e0	
+L-Arginine	1	1	ARG[e]	L-Arginine_e	C00062	ARG[e]	cpd00051_e0	L-Arginine-e0	C00062;C02385	cpd00051_e0	cpd00051:L-Arginine	intercambio_en_ambos	ARG[e]	cpd00051_e0	
+L-Aspartic Acid	1	1	ASP[e]	L-Aspartate_e	C00049	ASP[e]	cpd00041_e0	L-Aspartate-e0	C00049;C16433	cpd00041_e0	cpd00041:L-Aspartate	intercambio_en_ambos	ASP[e]	cpd00041_e0	
+L-Glutamic Acid	1	1	GLU[e]	L-Glutamate_e	C00025	GLU[e]	cpd00023_e0	L-Glutamate-e0	C00025;C00302	cpd00023_e0	cpd00023:L-Glutamate	intercambio_en_ambos	GLU[e]	cpd00023_e0	
+L-Histidine	1	1	HIS[e]	L-Histidine	C00135	HIS[e]	cpd00119_e0	L-Histidine-e0	C00135;C00768	cpd00119_e0	cpd00119:L-Histidine	intercambio_en_ambos	HIS[e]	cpd00119_e0	
+L-Pyroglutamic Acid	1	1	C01879[e]	5-Oxoproline_e	C01879	C01879[e]					cpd01293:5-Oxoproline	intercambio_solo_iJA1121	C01879[e]		iJA1121 nombra al metabolito por su KEGG (C01879[e], 5-oxoprolina)
+L-Serine	1	1	SER[e]	L-Serine_e	C00065	SER[e]	cpd00054_e0	L-Serine-e0	C00065;C00716	cpd00054_e0	cpd00054:L-Serine	intercambio_en_ambos	SER[e]	cpd00054_e0	
+Pectin	0	0									cpd11601:Pectin;cpd27835:Pectin	polimero			
+D-Galacturonic Acid	1	1	GALUNT[e]	D-Galacturonate_e	C00333	GALUNT[e]					cpd00280:D-Galacturonate;cpd05262:galacturonate	intercambio_solo_iJA1121	GALUNT[e]		
+L-Galactonic Acid Lactone	1	1									cpd00820:L-Galactono-1,4-lactone	sin_intercambio_en_ninguno			
+D-Gluconic Acid	1	1	GLCNT[e]	D-Gluconicacid	C00257	GLCNT[e]	cpd00222_e0	GLCN-e0	C00257	cpd00222_e0	cpd00222:D-Gluconate	intercambio_en_ambos	GLCNT[e]	cpd00222_e0	
+D-Glucuronic Acid	1	1	GLCUNT[e]	D-Glucuronate	C00191	GLCUNT[e]					cpd00164:Glucuronate;cpd27109:GLUCURONATE	intercambio_solo_iJA1121	GLCUNT[e]		
+Mucic Acid	0	0									cpd01246:Mucic acid	sin_intercambio_en_ninguno			ver exclusión: ModelSEED asigna a cpd01246 el KEGG del glucarato
+Quinic Acid	1	1	C00296[e]	Quinate_e	C00296	C00296[e]					cpd00248:Quinate	intercambio_solo_iJA1121	C00296[e]		iJA1121 nombra al metabolito por su KEGG (C00296[e], quinato)
+D-Saccharic Acid	0	0	GLUCARATE[e]	D-glucaricacid	C00818	GLUCARATE[e]	cpd00609_e0	D-Glucarate-e0	C00818	cpd00609_e0	cpd00609:D-Glucarate;cpd00571:Glucarate	intercambio_en_ambos	GLUCARATE[e]	cpd00609_e0	ácido D-sacárico = D-glucarato (KEGG C00818)
+p-Hydroxy-Phenylacetic Acid	0	0					cpd00489_e0	4-Hydroxyphenylacetate-e0	C00642	cpd00489_e0	cpd00489:4-Hydroxyphenylacetate;cpd19151:4-Hydroxyphenyl acetate	intercambio_solo_gapseq		cpd00489_e0	
+Methyl Pyruvate	1	1									cpd24420:methyl pyruvate	sin_intercambio_en_ninguno			
+D-Lactic Acid Methyl Ester	0	0										sin_intercambio_en_ninguno			
+L-Lactic Acid	1	1	LAC[e]	L-Lactate_e	C00256	LAC[e]	cpd00159_e0	L-Lactate-e0	C00186	cpd00159_e0	cpd00159:L-Lactate	intercambio_en_ambos	LAC[e]	cpd00159_e0	
+Citric Acid	1	1	CIT[e]	Citrate_e	C00158	CIT[e]	cpd00137_e0	Citrate-e0	C00158	cpd00137_e0	cpd00137:Citrate	intercambio_en_ambos	CIT[e]	cpd00137_e0	
+alpha-Keto-Glutaric Acid	0	0	AKG[e]	2-Oxoglutarate_e	C00026	AKG[e]	cpd00024_e0	2-Oxoglutarate-e0	C00026	cpd00024_e0	cpd00024:2-Oxoglutarate	intercambio_en_ambos	AKG[e]	cpd00024_e0	
+D-Malic Acid	0	0	C00497[e]	(R)-Malate_e 	C00497	C00497[e]					cpd00386:D-Malate	intercambio_solo_iJA1121	C00497[e]		iJA1121 nombra al metabolito por su KEGG (C00497[e], (R)-malato)
+L-Malic Acid	1	1	MAL[e]	(S)-Malate_e	C00149	MAL[e]	cpd00130_e0	L-Malate-e0	C00149	cpd00130_e0	cpd00130:L-Malate	intercambio_en_ambos	MAL[e]	cpd00130_e0	
+Bromo-Succinic Acid	1	1										sin_intercambio_en_ninguno			
+gamma-Amino-Butyric Acid	1	1	GABA[e]	4-Aminobutanoate	C00334	GABA[e]	cpd00281_e0	GABA-e0	C00334	cpd00281_e0	cpd00281:GABA	intercambio_en_ambos	GABA[e]	cpd00281_e0	
+alpha-Hydroxy-Butyric Acid	1	1	HBUT[e]	2-Hydroxybutyrate_e		HBUT[e]	cpd03561_e0	2-Hydroxybutyrate-e0	C05984	cpd03561_e0	cpd03561:2-Hydroxybutyrate	intercambio_en_ambos	HBUT[e]	cpd03561_e0	
+beta-Hydroxy-D,L-Butyric Acid	1	1	HDBUT[e]	(R)-3-Hydroxybutanoate_e	C01089	HDBUT[e]					cpd00797:(R)-3-Hydroxybutanoate;cpd02042:(S)-3-Hydroxybutanoate	intercambio_solo_iJA1121	HDBUT[e]		
+alpha-Keto-Butyric Acid	1	1	OBUT[e]	2-Oxobutanoate_e		OBUT[e]					cpd00094:2-Oxobutyrate	intercambio_solo_iJA1121	OBUT[e]		
+Acetoacetic Acid	1	1	ACTAC[e]	Acetoacetate_e	C00164	ACTAC[e]					cpd00142:Acetoacetate	intercambio_solo_iJA1121	ACTAC[e]		
+Propionic Acid	1	0	PROP[e]	Propanoate_e		PROP[e]	cpd00141_e0	Propionate-e0	C00163	cpd00141_e0	cpd00141:Propionate	intercambio_en_ambos	PROP[e]	cpd00141_e0	
+Acetic Acid	1	1	AC[e]	Acetate	C00033	AC[e]	cpd00029_e0	Acetate-e0	C00033	cpd00029_e0	cpd00029:Acetate	intercambio_en_ambos	AC[e]	cpd00029_e0	
+Formic Acid	1	1	FOR[e]	Formate_e	C00058	FOR[e]	cpd00047_e0	Formate-e0	C00058	cpd00047_e0	cpd00047:Formate	intercambio_en_ambos	FOR[e]	cpd00047_e0	

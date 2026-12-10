@@ -1,0 +1,18 @@
+reaction_id	name	equation	delta_elements	delta_charge	contains_UDP	delta_charge_UDP_minus3	delta_charge_UDP_minus3_UMP_minus2	delta_elements_if_UDP_H12
+bm00321	UTP-glucose-1-phosphate uridylyltransferase (galU)	H[c] + G1P[c] + UTP[c] --> PPI[c] + UDPG[c]	0	0	False	0	0	0
+bm00322	UDPglucose 6-dehydrogenase	2 NAD[c] + H2O[c] + UDPG[c] --> 2 NADH[c] + 3 H[c] + UDPGTE[c]	0	0	False	0	0	0
+bm00338	glucokinase	UDPG[c] + GAL1P[c] <=> G1P[c] + UDPGAL[c]	0	0	False	0	0	0
+bm00339	UDP-glucose 4-epimerase (galE)	UDPG[c] <=> UDPGAL[c]	0	0	False	0	0	0
+bm00362	bifunctional UDP-N-acetylglucosamine pyrophosphorylase / Glucosamine-1-phosphate N-acetyltransferase	H[c] + UTP[c] + NAGA1P[c] <=> PPI[c] + UDPNAG[c]	0	0	False	0	0	0
+bm00363	UDP-N-acetylglucosamine 2-epimerase (wecB)	UDPNAG[c] --> UACMAM[c]	0	0	False	0	0	0
+bm00366	UDP-N-acetylglucosamine 1-carboxyvinyltransferase (murA)	PEP[c] + UDPNAG[c] --> PI[c] + UACCG[c]	0	-1	False	-1	-1	0
+bm00419	uridine 5'-diphospho-N-acetylglucosamine-4-epimerase	UDPNAG[c] --> UDPNAGA[c]	0	0	False	0	0	0
+bm00880	cytidylate kinase/uridylate kinase	ATP[c] + UMP[c] <=> ADP[c] + UDP[c]	0	0	True	-1	0	H+1
+bm00889	nucleoside-diphosphate kinase	ATP[c] + UDP[c] <=> ADP[c] + UTP[c]	0	-1	True	0	0	H-1
+bm00902	ribonucleoside-diphosphate reductase	TRDRD[c] + UDP[c] --> H2O[c] + TRDOX[c] + DUDP[c]	0	-1	True	0	0	H-1
+bm00923	uridine kinase	UTP[c] + CYTD[c] --> H[c] + CMP[c] + UDP[c]	0	+2	True	+1	+1	H+1
+bm00929	uridine kinase	UTP[c] + URI[c] --> H[c] + UDP[c] + UMP[c]	0	+2	True	+1	0	H+1
+bm01549	UDP-N-acetyl-D-glucosamine 2-epimerase|UDP-N-acetyl-D-glucosamine 2-epimerase (Hydrolysis)	H2O[c] + UDPNAG[c] <=> H[c] + UDP[c] + NAMA[c]	0	+1	True	0	0	H+1
+bm01550	UTP:N-acetyl-alpha-D-glucosamine-1-phosphate uridylyltransferase|UDP-N-acetylglucosamine diphosphorylase|UTP:N-acetyl-alpha-D-glucosamine-1-phosphate uridylyltransferase|UAGDP|UDP-N-acetylglucosamine pyrophosphorylase|UDP-N-acetylglucosaminediphosphorylase|udp-n-acetylglucosamine pyrophosphorylase	UTP[c] + C04256[c] <=> PPI[c] + UDPNAG[c]	H-1	+1	False	+1	+1	H-1
+bm01556	UDP-N-acetyl-D-mannosamine:N-acetyl-beta-D-|glucosaminyldiphosphoundecaprenol|beta-1,4-N-acetylmannosaminyltransferase	UACMAM[c] + C01289[c] <=> UDP[c] + C04881[c]	H-1	0	True	-1	-1	0
+bm01561	UDP-N-acetylglucosamine:undecaprenylphosphate N-acetylglucosamine -1-phosphate transferase	UDPNAG[c] + C00348[c] <=> UMP[c] + C01289[c]	0	0	False	0	-1	0

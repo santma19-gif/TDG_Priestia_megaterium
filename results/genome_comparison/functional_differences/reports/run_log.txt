@@ -1,0 +1,28 @@
+python 3.11.14; pandas 2.3.3
+input results/genome_comparison/functional_presence_absence/tables/integrated_proteins.tsv md5=7c72e2dc3d3b5e4e9821921573bfe940
+input results/genome_comparison/eggnog/NBRC_15308.emapper.annotations md5=f55e6670ca322f2eb53ae795771471cb
+input results/genome_comparison/eggnog/DSM_319.emapper.annotations md5=f427e1981ae818709a1728fd2ca83c83
+input results/genome_comparison/eggnog/kegg_br08901.json md5=4ed3c0c3b6ec110c399b26adf92cdaba
+input data/genomes/gbff_synteny/NBRC_15308.gbff md5=4652b885fc5b85ba1f86506f8179fa34
+input data/genomes/gbff_synteny/DSM_319.gbff md5=cf74003de3231d4b51dc472836e5a474
+
+                                                                                              control resultado                                                   detalle
+                                                   integrated_proteins.tsv: 1095 filas sin duplicados        OK                                  1095 filas; 0 duplicados
+                                                  Clases presentes = 0,1a,1b,1c,1_indeterminado,2,3,4        OK ['0', '1_indeterminado', '1a', '1b', '1c', '2', '3', '4']
+                                                           Description: integrated_proteins = emapper        OK                                             0 diferencias
+                                                        Preferred_name: integrated_proteins = emapper        OK                                             0 diferencias
+                                                          COG_category: integrated_proteins = emapper        OK                                             0 diferencias
+                                                               KEGG_ko: integrated_proteins = emapper        OK                                             0 diferencias
+                                                                 PFAMs: integrated_proteins = emapper        OK                                             0 diferencias
+                                                               KEGG_TC: integrated_proteins = emapper        OK                                             0 diferencias
+                                            Todas las candidatas tienen CDS con protein_id en el GBFF        OK                                                 0 sin CDS
+                                                             locus_tag del GBFF = integrated_proteins        OK                                             0 diferencias
+                                              Cada proteína tiene exactamente una categoría principal        OK                                           0 sin categoría
+                                                      Suma de categorías principales = 1095 proteínas        OK                                                          
+                                                       Las DESC no llevan confianza; las asignadas sí        OK                                                          
+md5 sin cambios: results/genome_comparison/functional_presence_absence/tables/integrated_proteins.tsv        OK                          7c72e2dc3d3b5e4e9821921573bfe940
+                     md5 sin cambios: results/genome_comparison/eggnog/NBRC_15308.emapper.annotations        OK                          f55e6670ca322f2eb53ae795771471cb
+                        md5 sin cambios: results/genome_comparison/eggnog/DSM_319.emapper.annotations        OK                          f427e1981ae818709a1728fd2ca83c83
+                                  md5 sin cambios: results/genome_comparison/eggnog/kegg_br08901.json        OK                          4ed3c0c3b6ec110c399b26adf92cdaba
+                                           md5 sin cambios: data/genomes/gbff_synteny/NBRC_15308.gbff        OK                          4652b885fc5b85ba1f86506f8179fa34
+                                              md5 sin cambios: data/genomes/gbff_synteny/DSM_319.gbff        OK                          cf74003de3231d4b51dc472836e5a474

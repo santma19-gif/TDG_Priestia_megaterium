@@ -1,0 +1,21 @@
+COG	descripcion	cand_DSM|1_indeterminado	cand_DSM|1a	cand_DSM|1b	cand_DSM|1c	cand_DSM|2	cand_DSM|3	cand_DSM|4	cand_NBRC_cromosoma|1a	cand_NBRC_cromosoma|1b	cand_NBRC_cromosoma|1c	cand_NBRC_cromosoma|2	cand_NBRC_cromosoma|3	cand_NBRC_cromosoma|4	cand_NBRC_plasmido|0
+-	Sin categoría COG	5	2	128	20	30	0	15	2	42	6	94	0	51	104
+C	Producción y conversión de energía	0	0	0	0	5	0	0	0	0	0	1	0	0	7
+D	Ciclo celular y división	0	0	0	0	0	0	0	0	0	0	2	0	3	4
+E	Transporte y metabolismo de aminoácidos	0	0	0	7	16	1	1	0	1	4	11	1	1	15
+F	Transporte y metabolismo de nucleótidos	0	0	0	1	1	0	0	0	0	2	0	0	1	3
+G	Transporte y metabolismo de carbohidratos	0	0	0	1	15	0	3	0	1	0	19	0	1	1
+H	Transporte y metabolismo de coenzimas	0	0	0	0	1	0	0	0	0	1	1	0	0	3
+I	Transporte y metabolismo de lípidos	0	0	0	1	1	0	0	1	0	0	2	0	1	1
+J	Traducción y ribosomas	0	0	0	1	0	0	0	0	1	0	1	0	0	2
+K	Transcripción	0	1	0	6	7	0	1	0	2	1	13	2	2	24
+L	Replicación, recombinación y reparación	0	0	1	1	2	0	2	0	1	0	19	1	5	40
+M	Pared, membrana y envoltura	0	1	0	2	6	1	0	1	2	0	24	2	2	8
+N	Motilidad	0	1	0	2	0	0	0	1	0	0	2	0	0	1
+O	Modificación postraduccional y chaperonas	0	1	0	0	0	0	0	0	0	0	1	0	2	3
+P	Transporte y metabolismo de iones inorgánicos	0	0	0	1	6	2	2	0	0	2	4	0	1	5
+Q	Metabolitos secundarios	0	0	0	0	6	0	1	1	0	1	1	0	2	3
+S	Función desconocida	0	3	2	10	26	2	8	3	15	8	62	3	19	48
+T	Transducción de señales	0	0	0	6	7	0	0	0	1	0	6	0	0	6
+U	Tráfico intracelular y secreción	0	1	0	2	0	0	0	0	0	0	3	0	1	3
+V	Mecanismos de defensa	0	0	0	1	3	0	0	0	0	0	3	1	2	8

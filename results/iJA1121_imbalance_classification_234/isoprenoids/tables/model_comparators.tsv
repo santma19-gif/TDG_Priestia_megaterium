@@ -1,0 +1,3 @@
+reaction_id	comparator	comparator_name	shared_non_currency	comparator_equation	comparator_balanced	comparator_delta_elements	comparator_delta_charge	comparator_in_234
+bm01629	bm01131	geranylgeranyl diphosphate synthase, type II	GERGDP[c];IPP[c]	FRDP[c] + IPP[c] --> PPI[c] + GERGDP[c]	False	0	1	False
+bm01629	bm01622	FACOAL140(ISO)|fatty-acid--CoA ligase (Iso-C14:0)	C04217[c];IPP[c]	IPP[c] + C04217[c] --> PPI[c] + C01230[c]	False	0	1	False

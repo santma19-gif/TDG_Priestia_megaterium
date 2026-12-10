@@ -1,0 +1,43 @@
+group	question_id	priority	n_reactions	reactions	question	evidence_type	potential_sources
+G3	Q01	1	4	bm00391;bm00392;bm00393;bm00394	¿Qué fórmula y carga tienen acetil-adenilato y propionil-adenilato en las fuentes curadas?	Fórmula química; carga formal	ChEBI; KEGG (C05993, C05983); Rhea (acetil-CoA sintetasa)
+G3	Q02	1	2	bm01618;bm01249	¿Qué formas usan las reacciones curadas para palmitato y lipoato, y cómo difieren de C00249 y C16241?	Estado de protonación; reacción curada	Rhea (EC 6.2.1.3, EC 6.3.1.20); ChEBI
+G3	Q03	2	1	bm01251	¿Qué fórmula y carga tiene el biotinil-5'-AMP?	Fórmula química; carga formal	ChEBI; Rhea (EC 6.3.4.15)
+G3	Q04	1	1	bm00223	¿Qué especie representa HPCOA y qué fórmula le corresponde?	Identidad del metabolito	KEGG C05668; ChEBI; BiGG
+G3	Q05	1	1	bm01635	¿Es AONA un identificador erróneo de octanoil-CoA en bm01635?	Identidad del metabolito; reacción curada	Rhea (EC 1.3.8.7); KEGG C01092
+G3	Q06	2	2	bm01647;bm01648	¿Cómo representan las fuentes curadas la oxidación del 2-metilbutanoil-CoA y su aceptor?	Reacción curada; arquitectura de la ruta	Rhea; KEGG; BiGG (ACOAD)
+G4	Q01	1	8	bm00597;bm00598;bm00599;bm00600;bm00601;bm00602;bm00603;bm00604	¿Qué libera la cardiolipina sintasa según las reacciones curadas, y por qué el modelo tiene una versión con sulfito y otra con glicerol?	Reacción curada; procedencia de la representación	Rhea (cardiolipina sintasa); BiGG (CLPNS); KEGG
+G4	Q02	1	1	bm01551	¿Qué fórmula y carga tiene CDP-glicerol, y cómo escribe RHEA:13361 la reacción?	Fórmula química; carga formal; reacción curada	ChEBI; Rhea (RHEA:13361)
+G4	Q03	2	2	bm01228;bm01229	¿Qué convención de R usan las fuentes para acil-glicerofosfocolina y para el ácido graso?	Fórmula química (convención de R)	KEGG (C04230, C04233, C00162); ChEBI
+G5	Q01	1	5	bm01565;bm01566;bm01567;bm01557;bm01558	¿Qué fórmula y carga corresponden al undecaprenil fosfato, y son C00348 y UDCPP la misma especie?	Fórmula química; carga formal; identidad	ChEBI; KEGG (C00348, C17556); BiGG (udcpp)
+G5	Q02	2	4	bm01565;bm01566;bm01567;bm01570	¿Cómo representan las fuentes la unidad repetitiva del peptidoglicano y el teicoico unido a ella?	Fórmula química; procedencia de la representación	Modelo plantilla; ModelSEED; BiGG
+G5	Q03	2	1	bm01556	¿Se aplica a bm01556 la representación de UDP estudiada en el bloque UDP?	Reacción curada; carga formal	Rhea (TagA, EC 2.4.1.187); ChEBI
+G5	Q04	1	1	bm01550	¿Qué especie de N-acetilglucosamina 1-fosfato usa la reacción curada de GlmU, y por qué el modelo tiene dos versiones (bm01550 y bm00362)?	Identidad; estado de protonación; procedencia	Rhea (EC 2.7.7.23); ChEBI
+G5	Q05	2	2	bm01552;bm01553	¿Qué fórmula y carga tiene la dTDP-glucosa en las fuentes curadas?	Fórmula química; carga formal	ChEBI; KEGG C00842; Rhea (EC 2.7.7.24)
+G5	Q06	1	1	bm01553	¿Qué producto y qué gen corresponden a la dTDP-glucosa 4,6-deshidratasa en las fuentes y en el genoma?	Reacción curada; identidad del metabolito; presencia de genes	Rhea (EC 4.2.1.46); KEGG; UniProt
+G6	Q01	1	4	bm01224;bm01206;bm01142;bm01225	¿Con qué carga registran las fuentes curadas la molibdopterina, la molibdopterina adenilada, el MoCo, el MCD y el MGD?	Carga formal; estado de protonación	ChEBI; Rhea (EC 2.7.7.75, 2.10.1.1, 2.7.7.76, 2.7.7.77)
+G6	Q02	2	1	bm01240	¿Cómo escriben las fuentes curadas la formación del precursor Z (cPMP) y con qué formas?	Reacción curada; fórmula y carga	Rhea (EC 4.6.1.17); ChEBI
+G6	Q03	1	2	bm01239;bm01252	¿Liberan QueE y QueC amoníaco o amonio en las reacciones curadas, y con qué forma de los carboxilos?	Reacción curada; estado de protonación	Rhea (EC 4.3.99.3, 6.3.4.20); ChEBI
+G6	Q04	2	1	bm01175	¿Qué productos y qué H+ incluye la reacción curada de la dihidroneopterina oxigenasa?	Reacción curada	Rhea (EC 1.13.11.81)
+G7	Q01	1	4	bm00258;bm00260;bm00296;bm01243	¿Qué fórmula y carga tiene la β-D-glucosa 6-fosfato en las fuentes curadas, y es la misma que la de G6P?	Fórmula química; identidad	ChEBI; KEGG C01172; BiGG (g6p-B)
+G7	Q02	2	1	bm00268	¿Qué fórmula y carga tiene la celobiosa 6-fosfato?	Fórmula química	ChEBI; KEGG C04534
+G7	Q03	2	1	bm01141	¿Cómo representan las fuentes la transferencia del fosforilo desde la fosfohistidina del PTS?	Estado de protonación; reacción curada	Rhea (EC 2.7.1.211); KEGG
+G7	Q04	2	1	bm01148	¿Qué longitud de cadena representa DEX[c] en el modelo plantilla?	Procedencia de la representación	Modelo plantilla; BiGG
+G7	Q05	2	2	bm00411;bm01166	¿Qué formas registran las fuentes para el 5-desoxiglucuronato y para C04349?	Estado de protonación; fórmula química	ChEBI; KEGG (C16737, C04349)
+G7	Q06	1	2	bm00286;bm00285	¿Qué forma tiene el oxalosuccinato, y cómo representan las fuentes la isocitrato deshidrogenasa en dos pasos?	Fórmula y carga; arquitectura de la ruta	ChEBI; Rhea (EC 1.1.1.42); BiGG (ICDHyr)
+G7	Q07	2	1	bm01169	¿Qué forma tiene el D-malato y qué escribe la reacción curada de EC 1.1.1.83?	Estado de protonación; reacción curada	ChEBI; Rhea
+G8	Q01	1	3	bm01158;bm00014;bm00015	¿Qué forma tiene HTPA, y cómo escriben DapA y DapB las fuentes curadas (HTPA o DHDP)?	Fórmula y carga; reacción curada; arquitectura de la ruta	ChEBI; Rhea (EC 4.3.3.7, 1.17.1.8); KEGG
+G8	Q02	1	6	bm01221;bm01177;bm01237;bm01152;bm01151;bm01150	¿Con qué carga registra ChEBI C04462, C01028, C00986, C00940 y C02362 a pH fisiológico?	Carga formal; estado de protonación	ChEBI
+G8	Q03	2	1	bm01680	¿Cómo escribe Rhea la reacción de la 5-oxoprolinasa, con qué forma de la 5-oxoprolina y con qué H+?	Reacción curada	Rhea (EC 3.5.2.9); ChEBI
+G9	Q01	1	2	bm00804;bm00803	¿Qué forma tiene N5-CAIR y cómo escriben PurK y PurE las fuentes curadas, incluido el H+?	Carga formal; reacción curada	ChEBI; Rhea (EC 6.3.4.18, 5.4.99.18)
+G9	Q02	2	1	bm00868	¿Qué carga tiene el oxalureato en ChEBI?	Carga formal	ChEBI; KEGG C00802
+G9	Q03	1	2	bm00857;bm00858	¿Qué formas tienen 3'-UMP y 3'-CMP en ChEBI?	Carga formal; estado de protonación	ChEBI; KEGG (C01368, C05822)
+G10	Q01	1	3	bm01201;bm01202;bm01629	¿Qué forma tienen el prefitoeno difosfato y el pentaprenil difosfato en las fuentes curadas?	Carga formal; estado de protonación	ChEBI; KEGG (C03427, C04217); Rhea (EC 2.5.1.32)
+G10	Q02	2	1	bm01629	¿Qué reacción y qué gen corresponden a bm01629, dado que su nombre y su GPR describen otras actividades?	Reacción curada; presencia de genes; procedencia	KEGG; UniProt; modelo plantilla
+G11	Q01	1	9	bm01248;bm01140;bm01147;bm01144;bm00639;bm01156;bm01662;bm01200;bm01163	¿Con qué carga registra ChEBI C02798, C03557, C03167, C05172, C20247, C01278, C00296, C05770 y C03589?	Carga formal; estado de protonación	ChEBI
+G11	Q02	1	3	bm01178;bm01179;bm01180	¿Qué fórmulas tienen en KEGG la flavoproteína oxidada y la reducida (C03161, C03024)?	Fórmula química	KEGG; Rhea (EC 1.14.14.1)
+G11	Q03	2	2	bm01154;bm01174	¿Incluyen un H+ producto las reacciones curadas de la arilformamidasa y de la acirreductona dioxigenasa?	Reacción curada	Rhea (EC 3.5.1.9, 1.13.11.53)
+G11	Q04	2	1	bm01226	¿Qué formas tienen el cianuro y el tiocianato en ChEBI, y cómo escribe Rhea la rodanasa?	Fórmula y carga; reacción curada	ChEBI; Rhea (EC 2.8.1.1)
+G11	Q05	2	1	bm01205	¿Cómo representa el modelo plantilla los aminoacil-tRNA?	Procedencia de la representación	Modelo plantilla; BiGG
+G11	Q06	2	1	bm01406	¿Cómo se construyeron las reacciones de composición de lípidos (bm01405, bm01406) y por qué bm01406 lleva el nombre de otra enzima?	Procedencia de la representación	Modelo plantilla; publicación de iJA1121
+G11	Q07	2	1	bm00458	¿Qué estequiometría tiene la nitrogenasa dependiente de flavodoxina en las fuentes curadas?	Reacción curada	Rhea; KEGG; BiGG
+G11	Q08	2	1	bm00656	¿Cómo escriben las fuentes la dimetilbencimidazol sintasa (BluB)?	Reacción curada	Rhea (EC 1.13.11.79); KEGG

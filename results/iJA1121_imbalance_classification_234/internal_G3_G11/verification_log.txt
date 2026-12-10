@@ -1,0 +1,33 @@
+OK	G3_verificacion_sin_fallos	32 comprobaciones
+OK	G3_cobertura_declarada	11 de 11
+OK	G3_cada_reaccion_con_hipotesis_o_sin_hipotesis	
+OK	G4_verificacion_sin_fallos	32 comprobaciones
+OK	G4_cobertura_declarada	11 de 11
+OK	G4_cada_reaccion_con_hipotesis_o_sin_hipotesis	
+OK	G5_verificacion_sin_fallos	32 comprobaciones
+OK	G5_cobertura_declarada	11 de 11
+OK	G5_cada_reaccion_con_hipotesis_o_sin_hipotesis	
+OK	G6_verificacion_sin_fallos	32 comprobaciones
+OK	G6_cobertura_declarada	8 de 8
+OK	G6_cada_reaccion_con_hipotesis_o_sin_hipotesis	
+OK	G7_verificacion_sin_fallos	32 comprobaciones
+OK	G7_cobertura_declarada	12 de 12
+OK	G7_cada_reaccion_con_hipotesis_o_sin_hipotesis	
+OK	G8_verificacion_sin_fallos	32 comprobaciones
+OK	G8_cobertura_declarada	10 de 10
+OK	G8_cada_reaccion_con_hipotesis_o_sin_hipotesis	
+OK	G9_verificacion_sin_fallos	32 comprobaciones
+OK	G9_cobertura_declarada	5 de 5
+OK	G9_cada_reaccion_con_hipotesis_o_sin_hipotesis	
+OK	G10_verificacion_sin_fallos	32 comprobaciones
+OK	G10_cobertura_declarada	3 de 3
+OK	G10_cada_reaccion_con_hipotesis_o_sin_hipotesis	
+OK	G11_verificacion_sin_fallos	32 comprobaciones
+OK	G11_cobertura_declarada	20 de 20
+OK	G11_cada_reaccion_con_hipotesis_o_sin_hipotesis	
+OK	nueve_grupos	G3,G4,G5,G6,G7,G8,G9,G10,G11
+OK	91_reacciones	91
+OK	sin_identificadores_repetidos	
+OK	ninguna_omitida	[]
+OK	ninguna_ajena	[]
+OK	asignacion_igual_a_tablas	

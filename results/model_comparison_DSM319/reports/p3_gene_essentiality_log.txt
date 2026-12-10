@@ -1,0 +1,28 @@
+script: p3_gene_essentiality
+inicio (UTC): 2026-12-10T21:14:35+00:00
+python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
+entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
+entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+entrada: results/model_comparison_DSM319/tables/p1_media.tsv | sha256 f58d96684e5ca6f33fbc847ac7da5d33c4cda099d650683ba892998b2d040276
+entrada: results/model_comparison_DSM319/tables/p01_gene_mapping.tsv | sha256 5bf83aaa32f8da4cf839e8fe0b0237e1970e02c6941820cc51446a022c7978dd
+entrada: results/model_comparison_DSM319/tables/p6_reaction_pairs.tsv | sha256 00c50221b1a1bb245fa6df53873e8f3e2dd46aa3c01d750ac6beb6c9172e0f58
+entrada: results/model_comparison_DSM319/tables/p6_reaction_classification.tsv | sha256 ca22bd5342f1f739d1e192ec9e2abe8eae6cc594cdd995ae287d347ee68e36c2
+
+iJA1121: crecimiento sin eliminar 0.232006; genes 1121
+   esenciales: 125 (umbral absoluto), 125 (umbral relativo 1 %)
+gapseq_DSM319: crecimiento sin eliminar 0.498308; genes 1057
+   esenciales: 135 (umbral absoluto), 135 (umbral relativo 1 %)
+genes sin locus tag válido (no comparados): Counter({'iJA1121': 13, 'gapseq_DSM319': 2}); esenciales entre ellos: []
+umbral=abs | grupo=compartidos | n=754 | esencial_ambos=78 | esencial_solo_iJA1121=35 | esencial_solo_gapseq=54 | no_esencial_ambos=587 | concordancia=0.882 | jaccard_esenciales=0.467
+umbral=abs | grupo=genes_solo_iJA1121 | n=354 | esencial_ambos= | esencial_solo_iJA1121=12 | esencial_solo_gapseq= | no_esencial_ambos= | concordancia= | jaccard_esenciales=
+umbral=abs | grupo=genes_solo_gapseq | n=301 | esencial_ambos= | esencial_solo_iJA1121= | esencial_solo_gapseq=3 | no_esencial_ambos= | concordancia= | jaccard_esenciales=
+umbral=rel | grupo=compartidos | n=754 | esencial_ambos=78 | esencial_solo_iJA1121=35 | esencial_solo_gapseq=54 | no_esencial_ambos=587 | concordancia=0.882 | jaccard_esenciales=0.467
+umbral=rel | grupo=genes_solo_iJA1121 | n=354 | esencial_ambos= | esencial_solo_iJA1121=12 | esencial_solo_gapseq= | no_esencial_ambos= | concordancia= | jaccard_esenciales=
+umbral=rel | grupo=genes_solo_gapseq | n=301 | esencial_ambos= | esencial_solo_iJA1121= | esencial_solo_gapseq=3 | no_esencial_ambos= | concordancia= | jaccard_esenciales=
+   esencial solo en gapseq: isoenzima_o_GPR_en_otro: 13
+   esencial solo en gapseq: ruta_alternativa_en_otro: 39
+   esencial solo en gapseq: sin_pareja: 2
+   esencial solo en iJA1121: isoenzima_o_GPR_en_otro: 20
+   esencial solo en iJA1121: ruta_alternativa_en_otro: 14
+   esencial solo en iJA1121: sin_pareja: 1
+fin (UTC): 2026-12-10T21:14:48+00:00

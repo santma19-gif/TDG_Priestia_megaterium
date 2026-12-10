@@ -1,0 +1,4 @@
+question_id	reactions	question	internal_motivation	evidence_type	potential_sources	priority	would_allow	would_not_allow
+Q01	bm00804;bm00803	¿Qué forma tiene N5-CAIR y cómo escriben PurK y PurE las fuentes curadas, incluido el H+?	Especie neutra entre aniones; la pareja deja un protón	Carga formal; reacción curada	ChEBI; Rhea (EC 6.3.4.18, 5.4.99.18)	1	Explicaría las dos reacciones y el protón restante	No responderá a la pregunta de MEMOTE sobre la creación neta de CAIR
+Q02	bm00868	¿Qué carga tiene el oxalureato en ChEBI?	Especie con carga 0 frente a glioxilato aniónico	Carga formal	ChEBI; KEGG C00802	2	Permitiría evaluar H2	No dirá cómo se introdujo la forma
+Q03	bm00857;bm00858	¿Qué formas tienen 3'-UMP y 3'-CMP en ChEBI?	2 H más y carga 0 frente a UMP y CMP	Carga formal; estado de protonación	ChEBI; KEGG (C01368, C05822)	1	Una consulta por especie resolvería las dos reacciones	No resolverá la carga -1 de las gemelas

@@ -1,0 +1,16 @@
+grupo	estado	n	pct	total_grupo
+NBRC_cromosoma	ruta_metabolica	24	5.3	455
+NBRC_cromosoma	solo_ruta_no_metabolica	8	1.8	455
+NBRC_cromosoma	KO_sin_ruta	41	9.0	455
+NBRC_cromosoma	sin_KO	165	36.3	455
+NBRC_cromosoma	hipotetica_no_asociada	217	47.7	455
+NBRC_plasmidos	ruta_metabolica	12	4.3	278
+NBRC_plasmidos	solo_ruta_no_metabolica	7	2.5	278
+NBRC_plasmidos	KO_sin_ruta	35	12.6	278
+NBRC_plasmidos	sin_KO	116	41.7	278
+NBRC_plasmidos	hipotetica_no_asociada	108	38.8	278
+DSM_cromosoma	ruta_metabolica	21	5.8	362
+DSM_cromosoma	solo_ruta_no_metabolica	9	2.5	362
+DSM_cromosoma	KO_sin_ruta	35	9.7	362
+DSM_cromosoma	sin_KO	47	13.0	362
+DSM_cromosoma	hipotetica_no_asociada	250	69.1	362

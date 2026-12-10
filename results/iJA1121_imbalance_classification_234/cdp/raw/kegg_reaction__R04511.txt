@@ -1,0 +1,14 @@
+ENTRY       R04511                      Reaction
+NAME        phosphatidylglycerol:membrane-derived-oligosaccharide-D-glucose glycerophosphotransferase
+DEFINITION  Phosphatidylglycerol + Membrane-derived-oligosaccharide D-glucose <=> 1,2-Diacyl-sn-glycerol + Membrane-derived-oligosaccharide 6-(glycerophospho)-D-glucose
+EQUATION    C00344 + C04566 <=> C00641 + C04809
+COMMENT     general reaction (see R05081)
+RCLASS      RC00017  C00344_C00641
+ENZYME      2.7.8.20
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.20
+                 R04511  Phosphatidylglycerol + Membrane-derived-oligosaccharide D-glucose <=> 1,2-Diacyl-sn-glycerol + Membrane-derived-oligosaccharide 6-(glycerophospho)-D-glucose
+///

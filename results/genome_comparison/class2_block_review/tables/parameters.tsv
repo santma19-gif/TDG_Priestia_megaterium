@@ -1,0 +1,8 @@
+parametro	valor
+P3_bits_sobre_ruido	10.0
+mmseqs_evalue_max	1e-05
+mmseqs_qcov_min	50.0
+max_CDS_intervalo_colineal	150
+frac_nucleo_respaldada	0.75
+frac_nucleo_parcial	0.25
+KO_EC_familia_amplia	2.7.13.3, K03406

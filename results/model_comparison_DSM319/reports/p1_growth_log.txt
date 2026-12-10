@@ -1,0 +1,59 @@
+script: p1_growth
+inicio (UTC): 2026-12-09T22:40:14+00:00
+python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
+entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
+entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+entrada: results/model_comparison_DSM319/tables/p02_medium_mapping.tsv | sha256 40441a27cbd03e0ed0254f3b197faeb223ba9292795cc612ec7d2d3b02b48f39
+entrada: results/model_comparison_DSM319/tables/p02_gapseq_only_medium.tsv | sha256 d8b7f9f57d35d331447154e9e0492441e8cd9439e9568f647496af96933bb3aa
+
+== escenarios
+   C   iJA1121        entradas  15 | crecimiento 0.238116 (optimal) medio propio publicado
+   C   gapseq_DSM319  entradas  21 | crecimiento 0.607724 (optimal) medio propio de gapseq (gap-filling)
+   A   iJA1121        entradas  15 | crecimiento 0.238116 (optimal) idéntico a C
+   A   gapseq_DSM319  entradas  13 | crecimiento 0.000000 (optimal) sin equivalente: FORMIE[e], SME3P[e]
+   A1  iJA1121        entradas  13 | crecimiento 0.232006 (optimal) cerradas: FORMIE[e], SME3P[e]
+   A1  gapseq_DSM319  entradas  13 | crecimiento 0.000000 (optimal) idéntico a A
+
+== gapseq no crece en A1: componentes de biomasa no producibles
+   87 componentes evaluados | no producibles 12
+      cpd10516_c0    fe3-c0
+      cpd00149_c0    Co2+-c0
+      cpd00030_c0    Mn2+-c0
+      cpd00034_c0    Zn2+-c0
+      cpd11493_c0    ACP-c0
+      cpd00058_c0    Cu2+-c0
+      cpd00166_c0    Calomide-c0
+      cpd00099_c0    Cl-
+      cpd15665_c0    Peptidoglycan polymer (n subunits)
+      cpd15667_c0    glycerol teichoic acid (n=45), linked, unsubstituted
+      cpd15668_c0    glycerol teichoic acid (n=45), linked, D-ala substituted
+      cpd15669_c0    glycerol teichoic acid (n=45), linked, glucose substituted
+   A2  iJA1121        entradas  12 | crecimiento 0.232006 (optimal) A1 sin metanol
+   A2  gapseq_DSM319  entradas  12 | crecimiento 0.000000 (optimal) A1 sin metanol
+
+== escenario B1 (gapseq): eliminación uno a uno desde A1 + candidatos
+   base + los 9 compuestos: crecimiento 20.567558 (optimal)
+   sin Acetate    (EX_cpd00029_e0): crecimiento 19.453708 | requerido: no
+   sin Mn2+       (EX_cpd00030_e0): crecimiento 0.000000 | requerido: si
+   sin Zn2+       (EX_cpd00034_e0): crecimiento 0.000000 | requerido: si
+   sin Cu2+       (EX_cpd00058_e0): crecimiento 0.000000 | requerido: si
+   sin Cl-        (EX_cpd00099_e0): crecimiento 0.000000 | requerido: si
+   sin Cobalt     (EX_cpd00149_e0): crecimiento 0.000000 | requerido: si
+   sin H2S        (EX_cpd00239_e0): crecimiento 20.428099 | requerido: no
+   sin Nickel     (EX_cpd00244_e0): crecimiento 20.567558 | requerido: no
+   sin Fe3+       (EX_cpd10516_e0): crecimiento 0.000000 | requerido: si
+   B1  gapseq_DSM319  entradas  19 | crecimiento 19.291477 (optimal) A1 + Mn2+, Zn2+, Cu2+, Cl-, Cobalt, Fe3+
+
+== escenario B2 (gapseq): eliminación uno a uno desde A2 + candidatos
+   base + los 9 compuestos: crecimiento 18.547395 (optimal)
+   sin Acetate    (EX_cpd00029_e0): crecimiento 0.501976 | requerido: no
+   sin Mn2+       (EX_cpd00030_e0): crecimiento 0.000000 | requerido: si
+   sin Zn2+       (EX_cpd00034_e0): crecimiento 0.000000 | requerido: si
+   sin Cu2+       (EX_cpd00058_e0): crecimiento 0.000000 | requerido: si
+   sin Cl-        (EX_cpd00099_e0): crecimiento 0.000000 | requerido: si
+   sin Cobalt     (EX_cpd00149_e0): crecimiento 0.000000 | requerido: si
+   sin H2S        (EX_cpd00239_e0): crecimiento 18.430984 | requerido: no
+   sin Nickel     (EX_cpd00244_e0): crecimiento 18.547395 | requerido: no
+   sin Fe3+       (EX_cpd10516_e0): crecimiento 0.000000 | requerido: si
+   B2  gapseq_DSM319  entradas  18 | crecimiento 0.498308 (optimal) A2 + Mn2+, Zn2+, Cu2+, Cl-, Cobalt, Fe3+
+fin (UTC): 2026-12-09T22:40:27+00:00

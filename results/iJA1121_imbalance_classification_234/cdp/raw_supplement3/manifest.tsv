@@ -1,0 +1,4 @@
+source	identifier	url	retrieved_utc	http_status	sha256	file
+rhea	ec_4.1.1.65	https://www.rhea-db.org/rhea?query=ec%3A4.1.1.65&columns=rhea-id%2Cequation%2Cchebi-id%2Cec%2Cuniprot%2Cpubmed&format=tsv&limit=50	2026-11-10T02:10:39+00:00	200	7c5c9b60296aaa4f9273eb17e6aa185e3fa026ab4e8604e62b7d4887bb6ed074	rhea__ec_4.1.1.65.tsv
+chebi	16526	https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:16526/	2026-11-10T02:10:41+00:00	200	cb554abb3d181cc310f7fa2f943f540f6586d82d9c1f3b063ad976777a82fb9b	chebi__16526.json
+chebi	64612	https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:64612/	2026-11-10T02:10:42+00:00	200	017c546b1807c7d2adef5252aa313dcee78604e31a61b21c6c41d700f0ce3810	chebi__64612.json

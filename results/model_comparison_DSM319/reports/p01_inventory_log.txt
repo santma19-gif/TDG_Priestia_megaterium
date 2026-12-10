@@ -1,0 +1,44 @@
+script: p01_inventory
+inicio (UTC): 2026-12-09T22:36:36+00:00
+python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
+entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
+entrada: results/gapseq/DSM_319/GCA_000025805.1_ASM2580v1_genomic-draft.xml | sha256 c496af4d4e67dec11abc347ab8896299abdbdd80153272a11f423ca78f634a66
+entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+entrada: data/genomes/DSM_319/download/ncbi_dataset/data/GCA_000025805.1/genomic.gff | sha256 9b960253d276136fd9c61d8bae826dc3d1035ea14e3a568a1da7a639b71f06d5
+entrada: results/gapseq/DSM_319/GCA_000025805.1_ASM2580v1_genomic.gff | sha256 67b5378d170797d26b92195c7e49b76ff2f1c9586a08e0e05e519732900f0bac
+
+== gapseq_DSM319: 2771 reacciones
+   interna       2249  sin GPR   195 (gap-filling: 87)
+   transporte     326  sin GPR    71 (gap-filling: 11)
+   intercambio    194  sin GPR   194 (gap-filling: 10)
+   demanda          1  sin GPR     1 (gap-filling: 0)
+   sumidero         0  sin GPR     0 (gap-filling: 0)
+   biomasa          1  sin GPR     1 (gap-filling: 0)
+   metabolitos 2249 | por compartimento {'c0': 2036, 'e0': 194, 'p0': 19} | únicos sin compartimento 2047
+   genes declarados 1057 | compartimentos {'c0': 'Cytosol', 'e0': 'Extracellular space', 'p0': 'Periplasm'}
+== iJA1121: 1709 reacciones
+   interna       1321  sin GPR   104
+   transporte     204  sin GPR    42
+   intercambio    182  sin GPR   182
+   demanda          1  sin GPR     1
+   sumidero         0  sin GPR     0
+   biomasa          1  sin GPR     1
+   metabolitos 1349 | por compartimento {'c': 1162, 'e': 187} | únicos sin compartimento 1171
+   genes declarados 1121 | compartimentos {'c': 'cytosol', 'e': 'extracellular'}
+
+== iJA1121: categoría propia vs subsistema del autor (intercambio/transporte)
+   demanda      | Exchange reaction         | 1
+   intercambio  | Carbohydrate metabolism   | 1
+   intercambio  | Exchange reaction         | 180
+   intercambio  | Nucleotide metabolism     | 1
+   transporte   | Amino acid metabolism     | 1
+   transporte   | Carbohydrate metabolism   | 4
+   transporte   | Energy metabolism         | 6
+   transporte   | Exchange reaction         | 3
+   transporte   | Transporting system       | 190
+
+== genes iJA1121: declarados 1121 | con locus tag NCBI válido 1108 | identificadores no válidos 13: ['18', '1992', '2483', '4426', '46', '4998', 'BMD_', 'BMD_32', 'and/or', 'ir', 'or', 'or/and', 'orBMD_0557']
+== genes gapseq: 1057 | traducción a locus tag: {'exacta': 992, 'mismo_stop': 63, 'sin_cds_ncbi': 2}
+   locus tags distintos en gapseq 1055 | iJA1121 válidos 1108
+   en ambos 754 | solo gapseq 301 | solo iJA1121 354
+fin (UTC): 2026-12-09T22:37:29+00:00

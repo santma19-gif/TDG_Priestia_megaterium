@@ -1,0 +1,7 @@
+priority	reaction_id	reason	questions
+1	bm01557	Conecta las dos representaciones del undecaprenil fosfato (H1) y forma parte del recorrido del ciclo del transportador	Q01
+1	bm01565	Representa a SG1, donde compiten H1 y H2	Q01;Q02
+1	bm01550	Tiene gemela balanceada y repite la relación C04256/NAGA1P del bloque Acil-CoA y ACP	Q04
+1	bm01553	Producto aparentemente erróneo y GPR incoherente	Q06
+2	bm01556	Puede confirmar si la representación de UDP del bloque UDP alcanza a esta reacción	Q03
+2	bm01552	Forma de dTDP-glucosa (H5)	Q05

@@ -1,0 +1,5 @@
+subgroup	name	reactions	transformation
+SG1	Diaminopimelato	bm01158;bm00014;bm00015;bm01221	HTPA sintasa; HTPA reductasa (NADH y NADPH); succinildiaminopimelato transaminasa
+SG2	Derivados de lisina y diaminobutirato	bm01177;bm01237	Lisina N6-monooxigenasa; diaminobutirato descarboxilasa
+SG3	Glutamina transaminasa y ω-amidasa	bm01152;bm01151;bm01150	Glutamina + piruvato → 2-oxoglutaramato; ω-amidasa sobre 2-oxoglutaramato y 2-oxosuccinamato
+SG4	5-oxoprolinasa	bm01680	5-oxoprolina + ATP + 2 H2O ⇌ glutamato + ADP + Pi

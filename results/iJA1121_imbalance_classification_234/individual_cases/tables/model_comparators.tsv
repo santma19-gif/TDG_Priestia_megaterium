@@ -1,0 +1,2 @@
+reaction_id	comparator	comparator_name	shared_non_currency	comparator_equation	comparator_balanced	comparator_delta_elements	comparator_delta_charge	comparator_in_234
+bm00639	bm00638	thiamine-phosphate pyrophosphorylase	2MAHMP[c];THMP[c]	H[c] + 2MAHMP[c] + THZP[c] --> PPI[c] + THMP[c]	False	0	1	False

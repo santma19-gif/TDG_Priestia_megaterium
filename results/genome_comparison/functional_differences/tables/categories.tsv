@@ -1,0 +1,19 @@
+codigo	categoria	nueva_respecto_a_estructura_inicial
+CARB	Metabolismo de carbohidratos	False
+AA	Metabolismo de aminoácidos	False
+NUC	Metabolismo de nucleótidos	False
+LIP	Metabolismo de lípidos	False
+COF	Metabolismo de cofactores y vitaminas	False
+OMET	Metabolismo energético, redox y de otros compuestos (C, N, P, S)	True
+PARED	Pared celular y envoltura	False
+TRANS	Transporte de nutrientes, metabolitos e iones	False
+REG	Regulación y señalización	False
+ESTRES	Estrés y respuesta ambiental	False
+ESPOR	Esporulación y germinación	False
+MOTIL	Motilidad, quimiotaxis y estructuras celulares	False
+COMP	Competencia y comunicación celular	False
+DEFENSA	Defensa, antagonismo y resistencia	True
+INFO	Replicación, reparación, expresión génica y división	True
+MOVIL	Elementos móviles, fagos y transferencia genética	False
+OTRAS	Otras funciones (actividad general sin sustrato o proceso definido)	False
+DESC	Función desconocida o insuficientemente caracterizada	False

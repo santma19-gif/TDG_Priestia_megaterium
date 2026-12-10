@@ -1,0 +1,34 @@
+nivel_B	grupo	n_proteinas	n_loci
+Carbohydrate metabolism	NBRC_cromosoma	14	9
+Amino acid metabolism	NBRC_cromosoma	5	5
+Energy metabolism	NBRC_cromosoma	2	2
+Glycan biosynthesis and metabolism	NBRC_cromosoma	6	3
+Metabolism of other amino acids	NBRC_cromosoma	1	1
+Nucleotide metabolism	NBRC_cromosoma	3	2
+Xenobiotics biodegradation and metabolism	NBRC_cromosoma	2	2
+Metabolism of cofactors and vitamins	NBRC_cromosoma	1	1
+Lipid metabolism	NBRC_cromosoma	2	2
+Biosynthesis of other secondary metabolites	NBRC_cromosoma	0	0
+Metabolism of terpenoids and polyketides	NBRC_cromosoma	1	1
+Carbohydrate metabolism	NBRC_plasmidos	2	2
+Amino acid metabolism	NBRC_plasmidos	8	7
+Energy metabolism	NBRC_plasmidos	1	1
+Glycan biosynthesis and metabolism	NBRC_plasmidos	0	0
+Metabolism of other amino acids	NBRC_plasmidos	1	1
+Nucleotide metabolism	NBRC_plasmidos	2	2
+Xenobiotics biodegradation and metabolism	NBRC_plasmidos	1	1
+Metabolism of cofactors and vitamins	NBRC_plasmidos	2	2
+Lipid metabolism	NBRC_plasmidos	0	0
+Biosynthesis of other secondary metabolites	NBRC_plasmidos	1	1
+Metabolism of terpenoids and polyketides	NBRC_plasmidos	0	0
+Carbohydrate metabolism	DSM_cromosoma	10	9
+Amino acid metabolism	DSM_cromosoma	2	2
+Energy metabolism	DSM_cromosoma	5	4
+Glycan biosynthesis and metabolism	DSM_cromosoma	1	1
+Metabolism of other amino acids	DSM_cromosoma	4	3
+Nucleotide metabolism	DSM_cromosoma	1	1
+Xenobiotics biodegradation and metabolism	DSM_cromosoma	2	2
+Metabolism of cofactors and vitamins	DSM_cromosoma	2	2
+Lipid metabolism	DSM_cromosoma	1	1
+Biosynthesis of other secondary metabolites	DSM_cromosoma	1	1
+Metabolism of terpenoids and polyketides	DSM_cromosoma	0	0

@@ -1,0 +1,112 @@
+cepa	locus_tag	product	mejor_hit	pident	qcov	tcov	n_hits
+NBRC	EQG57_01340	four-carbon acid sugar kinase family protein	sin hit				0
+NBRC	EQG57_01355	4-hydroxythreonine-4-phosphate dehydrogenase PdxA	sin hit				0
+NBRC	EQG57_05530	glycosyltransferase family 2 protein	ADF40657.1	20.5	42.8	51.0	1
+NBRC	EQG57_05630	acyltransferase	sin hit				0
+NBRC	EQG57_05640	polysaccharide biosynthesis tyrosine autokinase	ADF37985.1	33.3	88.1	78.8	1
+NBRC	EQG57_05665	glycosyltransferase family 2 protein	ADF37979.1	43.9	41.0	34.7	5
+NBRC	EQG57_05670	glycosyltransferase family 1 protein	ADF38229.1	22.7	74.9	74.1	4
+NBRC	EQG57_05695	glycosyltransferase family 1 protein	sin hit				0
+NBRC	EQG57_05715	ABC transporter permease	sin hit				0
+NBRC	EQG57_05720	teichoic acids export ABC transporter ATP-binding subunit TagH	ADF37322.1	26.9	73.4	73.9	64
+NBRC	EQG57_05750	GDP-L-fucose synthase	ADF37907.1	20.6	94.9	96.9	1
+NBRC	EQG57_05760	glycosyltransferase WbuB	sin hit				0
+NBRC	EQG57_05765	acyltransferase	ADF38171.1	31.6	62.2	43.5	5
+NBRC	EQG57_05770	acyltransferase	sin hit				0
+NBRC	EQG57_05775	glycosyltransferase family 2 protein	sin hit				0
+NBRC	EQG57_05780	glycosyltransferase	sin hit				0
+NBRC	EQG57_05785	glycosyltransferase	ADF37979.1	25.8	71.0	65.7	3
+NBRC	EQG57_05790	acyltransferase	ADF38171.1	48.3	29.7	24.3	4
+NBRC	EQG57_05800	glycosyltransferase family 1 protein	ADF38229.1	23.8	58.7	62.9	1
+NBRC	EQG57_05825	mannose-6-phosphate isomerase, class I	sin hit				0
+NBRC	EQG57_05855	glycosyltransferase WbuB	sin hit				0
+NBRC	EQG57_05860	glycosyltransferase	sin hit				0
+NBRC	EQG57_06875	BCCT family transporter	ADF38192.1	91.6	56.9	100.0	1
+NBRC	EQG57_08345	GNAT family N-acetyltransferase	sin hit				0
+NBRC	EQG57_08635	DMT family transporter	ADF38551.1	89.8	40.9	99.1	2
+NBRC	EQG57_08735	PLP-dependent aminotransferase family protein	ADF39000.1	21.3	97.6	99.8	12
+NBRC	EQG57_08920	GNAT family N-acetyltransferase	sin hit				0
+NBRC	EQG57_09230	aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme	ADF38239.1	20.4	60.0	61.9	3
+NBRC	EQG57_09700	glycosyltransferase	ADF38785.1	42.0	18.0	77.8	20
+NBRC	EQG57_10675	HAMP domain-containing histidine kinase	ADF38999.1	27.1	58.8	79.3	19
+NBRC	EQG57_10685	permease	sin hit				0
+NBRC	EQG57_10795	Gfo/Idh/MocA family oxidoreductase	ADF38957.1	92.0	78.0	94.5	9
+NBRC	EQG57_11040	nucleotidyltransferase domain-containing protein	ADF39007.1	92.4	47.9	100.0	2
+NBRC	EQG57_11385	GNAT family N-acetyltransferase	sin hit				0
+NBRC	EQG57_11625	glycosyltransferase family 2 protein	ADF37979.1	36.0	52.1	38.9	6
+NBRC	EQG57_11630	glycosyltransferase family 1 protein	ADF38229.1	19.2	75.5	79.7	2
+NBRC	EQG57_12540	FtsX-like permease family protein	sin hit				0
+NBRC	EQG57_12855	SDR family oxidoreductase	ADF38719.1	28.5	97.6	85.7	25
+NBRC	EQG57_12870	SDR family oxidoreductase	ADF39279.1	22.5	48.1	70.6	1
+NBRC	EQG57_13015	EamA family transporter	ADF39644.1	78.9	21.5	100.0	5
+NBRC	EQG57_13330	ethanolamine permease	ADF38390.1	21.2	87.8	84.7	29
+NBRC	EQG57_13350	energy-coupled thiamine transporter ThiT	ADF39368.1	75.5	61.9	100.0	2
+NBRC	EQG57_14760	NAAT family transporter	sin hit				0
+NBRC	EQG57_14960	MFS transporter	ADF39651.1	86.2	48.2	100.0	4
+NBRC	EQG57_15615	AbgT family transporter	sin hit				0
+NBRC	EQG57_16905	PTS galactitol transporter subunit IIC	sin hit				0
+NBRC	EQG57_16910	PTS galactitol transporter subunit IIB	sin hit				0
+NBRC	EQG57_16915	PTS galactitol transporter subunit IIB	sin hit				0
+NBRC	EQG57_16920	PTS sugar transporter subunit IIA	sin hit				0
+NBRC	EQG57_17130	GNAT family N-acetyltransferase	ADF37609.1	29.8	53.6	66.0	2
+NBRC	EQG57_17175	shikimate kinase	sin hit				0
+NBRC	EQG57_17595	PTS beta-glucoside transporter subunit EIIBCA	ADF40529.1	27.3	97.8	97.4	8
+NBRC	EQG57_18695	DMT family transporter	ADF39920.1	23.3	83.4	83.9	6
+NBRC	EQG57_18710	MFS transporter	sin hit				0
+NBRC	EQG57_19180	ABC transporter permease	sin hit				0
+NBRC	EQG57_19235	lysine transporter LysE	sin hit				0
+NBRC	EQG57_19245	terpene synthase	ADF40477.1	93.3	65.7	100.0	2
+NBRC	EQG57_20425	ABC transporter substrate-binding protein	ADF38287.1	24.2	77.5	79.0	6
+NBRC	EQG57_22490	glycosyltransferase	ADF41164.1	90.4	62.9	100.0	1
+NBRC	EQG57_23145	vitamin B12-dependent ribonucleotide reductase	ADF41695.1	19.8	87.2	62.1	1
+NBRC	EQG57_23150	ribonucleotide reductase	sin hit				0
+NBRC	EQG57_23275	PTS mannose transporter subunit IID	sin hit				0
+NBRC	EQG57_23830	diacylglycerol kinase family protein	ADF41360.1	84.2	74.0	100.0	1
+NBRC	EQG57_26015	methionine/alanine import family NSS transporter small subunit	sin hit				0
+NBRC	EQG57_27205	glycosyltransferase family 2 protein	ADF40911.1	24.1	72.2	52.0	5
+DSM	BMD_1109	putative asparagine synthetase	QCY23652.1	25.3	91.1	36.7	1
+DSM	BMD_1111	serine acetyltransferase (SAT)	QCY25254.1	32.9	48.4	55.9	3
+DSM	BMD_1117	glycosyl transferase, family 2	QCY24849.1	32.6	28.8	8.4	3
+DSM	BMD_1118	glycosyl transferase, family 2	QCY24094.1	43.5	34.7	41.0	5
+DSM	BMD_1119	glycosyl transferase, group 1	QCY24361.1	20.4	89.6	67.7	2
+DSM	BMD_1120	glycosyl transferase, group 1	QCY27775.1	31.9	36.2	35.4	4
+DSM	BMD_1331	glycine/betaine transporter	QCY24325.1	91.3	100.0	56.9	2
+DSM	BMD_1526	pyruvate kinase	QCY27691.1	46.6	93.7	57.0	1
+DSM	BMD_1581	amino acid permease	QCY25343.1	19.1	86.5	86.3	14
+DSM	BMD_1610	acetyltransferase, GNAT family	QCY24571.1	27.4	66.4	60.9	1
+DSM	BMD_1774	major facilitator family transporter	QCY26579.1	24.5	94.4	92.9	8
+DSM	BMD_1810	permease family protein	sin hit				0
+DSM	BMD_1813	permease family protein	sin hit				0
+DSM	BMD_1831	putative glutamine amidotransferase	sin hit				0
+DSM	BMD_1832	oligopeptide ABC transporter, oligopeptide-binding protein	QCY25853.1	23.8	80.3	78.3	6
+DSM	BMD_2104	NADH-dependent dehydrogenase	QCY25059.1	92.0	94.5	78.0	8
+DSM	BMD_2359	threonyl-tRNA synthetase	QCY25341.1	98.9	99.3	72.6	3
+DSM	BMD_2360	threonyl-tRNA synthetase 2 (Threonine--tRNA ligase)(ThrRS)	QCY25341.1	87.0	99.1	27.7	2
+DSM	BMD_2473	acetyltransferase, GNAT family	sin hit				0
+DSM	BMD_2477	3-demethylubiquinone-9 3-methyltransferase	QCY26533.1	27.2	95.5	92.3	1
+DSM	BMD_2523	thiamine transporter protein (Thia_YuaJ) family protein	QCY25521.1	76.0	100.0	61.9	1
+DSM	BMD_2721	isoleucyl-tRNA synthetase (Isoleucine--tRNA ligase)(IleRS)	QCY25712.1	92.0	100.0	7.7	2
+DSM	BMD_2762	iron permease, FTR1 family	sin hit				0
+DSM	BMD_2789	methyltransferase	sin hit				0
+DSM	BMD_2810	permease	QCY25800.1	86.3	100.0	48.2	1
+DSM	BMD_2940	putative branched-chain amino acid ABC transporter, permease protein	sin hit				0
+DSM	BMD_2941	putative branched-chain amino acid ABC transporter, permease protein	sin hit				0
+DSM	BMD_2942	putative branched-chain amino acid ABC transporter, branched-chain amino acid-binding protein	sin hit				0
+DSM	BMD_3323	putative taurine ABC transporter, taurine-binding protein	QCY27632.1	28.9	80.2	81.1	1
+DSM	BMD_3425	glucuronate isomerase	sin hit				0
+DSM	BMD_3430	ABC transporter, ATP-binding protein, C-terminal end	QCY25884.1	34.2	79.8	47.0	32
+DSM	BMD_3461	myo-inositol 2-dehydrogenase	QCY23517.1	24.7	93.7	97.1	8
+DSM	BMD_3462	putative transporter, major facilitator family	QCY25067.1	19.5	83.0	82.7	3
+DSM	BMD_3465	5-deoxy-glucuronate isomerase	QCY23523.1	25.0	87.5	84.0	1
+DSM	BMD_3505	transporter, major facilitator family	QCY26082.1	25.6	88.7	73.6	27
+DSM	BMD_3610	shikimate 5-dehydrogenase	QCY23959.1	60.2	100.0	74.5	2
+DSM	BMD_3627	arsenate reductase	QCY24702.1	69.1	100.0	46.4	1
+DSM	BMD_3662	acetaldehyde dehydrogenase (acetylating)	QCY25237.1	27.3	32.6	39.3	1
+DSM	BMD_3671	ethanolamine two-component sensor histidine kinase	QCY28655.1	19.2	62.7	56.6	1
+DSM	BMD_3681	S-adenosylmethionine:2-demethylmenaquinone methyltransferase	QCY25239.1	45.1	77.0	86.6	1
+DSM	BMD_3824	glycosyl transferase, family 2	QCY24849.1	34.0	63.2	22.9	10
+DSM	BMD_4040	two-component sensor histidine kinase	QCY26819.1	45.6	40.9	51.9	37
+DSM	BMD_4536	diacylglycerol kinase	QCY27473.1	84.0	100.0	74.0	1
+DSM	BMD_4798	acetyl-coenzyme A synthetase	QCY27727.1	98.8	92.0	64.8	9
+DSM	BMD_5207	glycosyl transferase, family 2	QCY28308.1	21.7	63.8	87.0	1
+DSM	BMD_5234	two-component sensor histidine kinase	QCY25787.1	27.9	74.4	80.7	40

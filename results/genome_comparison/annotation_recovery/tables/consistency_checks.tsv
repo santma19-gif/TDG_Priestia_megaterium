@@ -1,0 +1,49 @@
+control	resultado	detalle
+proteins.tsv: 1095 filas sin duplicados	OK	1095 filas; 1095 únicas
+Conjunto = sin_correspondencia_detectable de gene_categories_v3.tsv	OK	solo PA: 0; solo v3: 0
+categoria_v3 = sin_correspondencia_detectable en las 1095	OK	
+Prefijo de protein_id coherente con la cepa	OK	0 incoherentes
+NBRC: protein_id sin duplicados en GBFF (CDS)	OK	0 con varias CDS
+NBRC: eggNOG sin query duplicadas	OK	0
+NBRC: mismos protein_id en v3, FAA, GBFF y GFF	OK	v3=5596; FAA=5596; GBFF=5596; GFF=5596
+NBRC: query de eggNOG ⊂ protein_id de v3	OK	0 fuera de v3
+NBRC: calificadores GBFF del lector propio = Biopython (candidatas)	OK	733 CDS comparadas; 0 diferencias
+DSM: protein_id sin duplicados en GBFF (CDS)	OK	0 con varias CDS
+DSM: eggNOG sin query duplicadas	OK	0
+DSM: mismos protein_id en v3, FAA, GBFF y GFF	OK	v3=5100; FAA=5100; GBFF=5100; GFF=5100
+DSM: query de eggNOG ⊂ protein_id de v3	OK	0 fuera de v3
+DSM: calificadores GBFF del lector propio = Biopython (candidatas)	OK	362 CDS comparadas; 0 diferencias
+NBRC: chk_product_GBFF_GFF	OK	igual=733
+DSM: chk_product_GBFF_GFF	DISCREPANCIA	diferente=1; igual=361
+NBRC: chk_product_GBFF_FAA	OK	igual=238; igual_con_locus_tag_añadido_en_FAA=217; igual_con_locus_tag_y_sufijo_plasmid_en_FAA=108; igual_con_sufijo_plasmid_en_FAA=170
+DSM: chk_product_GBFF_FAA	OK	igual=165; igual_con_locus_tag_añadido_en_FAA=197
+NBRC: chk_product_GBFF_PA	OK	igual=733
+DSM: chk_product_GBFF_PA	OK	igual=362
+NBRC: chk_locus_tag	OK	igual=733
+DSM: chk_locus_tag	OK	igual=362
+NBRC: chk_longitud_FAA_GBFF_PA	OK	igual=733
+DSM: chk_longitud_FAA_GBFF_PA	OK	igual=362
+NBRC: chk_secuencia_FAA_GBFF	OK	igual=733
+DSM: chk_secuencia_FAA_GBFF	OK	igual=362
+NBRC: chk_gene_GBFF_GFF	OK	ambos_ausentes=712; igual=21
+DSM: chk_gene_GBFF_GFF	OK	ambos_ausentes=335; igual=27
+NBRC: chk_inference_GBFF_GFF	OK	GFF_conserva_solo_parte_de_los_valores_GBFF=4; igual=729
+DSM: chk_inference_GBFF_GFF	OK	ambos_ausentes=362
+NBRC: chk_EC_GBFF_en_GFF	DISCREPANCIA	EC_ausente_en_GFF=9; sin_EC_en_GBFF=724
+DSM: chk_EC_GBFF_en_GFF	DISCREPANCIA	EC_ausente_en_GFF=34; sin_EC_en_GBFF=328
+NBRC: dif_gene_NCBI_vs_eggNOG_Preferred_name	OK	diferente=6; igual=7; no_comparable=720
+DSM: dif_gene_NCBI_vs_eggNOG_Preferred_name	OK	diferente=1; igual=15; no_comparable=346
+NBRC: dif_EC_NCBI_vs_eggNOG	OK	diferente=1; igual=7; no_comparable=725
+DSM: dif_EC_NCBI_vs_eggNOG	OK	diferente=6; igual=12; no_comparable=343; solapan=1
+eggNOG: tabla maestra vs integrated_proteins.tsv (2026-11-07)	OK	guion_original_vacio_en_previo=9919; igual=7041; sin_fila_y_previo_vacio=4940
+md5 sin cambios: results/genome_comparison/presence_absence_full/tables/proteins.tsv	OK	30020d56ddb315d4542fae43292abd3d
+md5 sin cambios: results/genome_comparison/mmseqs/gene_categories_v3.tsv	OK	be5f8681b269e9be1828d2bfee2555ff
+md5 sin cambios: data/genomes/NBRC_15308/genomic.gbff	OK	4652b885fc5b85ba1f86506f8179fa34
+md5 sin cambios: data/genomes/NBRC_15308/genomic.gff	OK	502d4fd4b75ac93ae8f35199bb537579
+md5 sin cambios: data/genomes/NBRC_15308/protein.faa	OK	63825dbd2df7f46002002c2b3161a777
+md5 sin cambios: data/genomes/DSM_319/download/ncbi_dataset/data/GCA_000025805.1/genomic.gbff	OK	cf74003de3231d4b51dc472836e5a474
+md5 sin cambios: data/genomes/DSM_319/download/ncbi_dataset/data/GCA_000025805.1/genomic.gff	OK	1020ab37ba832b86899566ea5272473f
+md5 sin cambios: data/genomes/DSM_319/download/ncbi_dataset/data/GCA_000025805.1/protein.faa	OK	0a25caf91484f137fee5f071a2e65e93
+md5 sin cambios: results/genome_comparison/eggnog/NBRC_15308.emapper.annotations	OK	f55e6670ca322f2eb53ae795771471cb
+md5 sin cambios: results/genome_comparison/eggnog/DSM_319.emapper.annotations	OK	f427e1981ae818709a1728fd2ca83c83
+md5 sin cambios: results/genome_comparison/functional_presence_absence/tables/integrated_proteins.tsv	OK	7c72e2dc3d3b5e4e9821921573bfe940

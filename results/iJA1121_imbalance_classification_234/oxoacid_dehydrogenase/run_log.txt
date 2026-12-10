@@ -1,0 +1,7 @@
+Reproducción de la fase 1 de G2, desde la raíz del repositorio:
+python3 -I -B results/iJA1121_imbalance_classification_234/oxoacid_dehydrogenase/code/characterize_oxoacid_dehydrogenase.py [--outdir <carpeta_vacia>]
+python3 -I -B results/iJA1121_imbalance_classification_234/oxoacid_dehydrogenase/code/selection_tables.py [--tables <carpeta>]
+python3 -I -B results/iJA1121_imbalance_classification_234/oxoacid_dehydrogenase/code/verify_preliminary.py <rerun1> <rerun2>
+Parámetros: E2 identificada como reacción con el acil-dihidrolipoilo, CoA y dihidrolipoil-lisina; E3 como reacción con lipoil-lisina, dihidrolipoil-lisina y NAD; los recorridos se trazan aunque el sentido de E2 no esté permitido, y se marca.
+Entorno: Python 3.11.14 (/Users/mattew/miniconda3/envs/bioprocesos/bin/python3); sin consultas de red.
+Entradas: ver hashes en tables/characterization_log.txt.

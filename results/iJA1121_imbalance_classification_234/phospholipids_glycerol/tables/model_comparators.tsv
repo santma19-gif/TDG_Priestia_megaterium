@@ -1,0 +1,9 @@
+reaction_id	comparator	comparator_name	shared_non_currency	comparator_equation	comparator_balanced	comparator_delta_elements	comparator_delta_charge	comparator_in_234
+bm00597	bm01639	palmitoyl-cardiolipin synthase	cpd15538[c];cpd15791[c]	2 cpd15538[c] <=> GL[c] + cpd15791[c]	True	0	0	False
+bm00598	bm01640	myristoyl-cardiolipin synthase	cpd15536[c];cpd15792[c]	2 cpd15536[c] <=> GL[c] + cpd15792[c]	True	0	0	False
+bm00599	bm01641	stearoyl-cardiolipin synthase	cpd15540[c];cpd15793[c]	2 cpd15540[c] <=> GL[c] + cpd15793[c]	True	0	0	False
+bm00600	bm01642	isoheptadecanoyl-cardiolipin synthase	cpd15722[c];cpd15794[c]	2 cpd15722[c] <=> GL[c] + cpd15794[c]	True	0	0	False
+bm00601	bm01643	anteisoheptadecanoyl-cardiolipin synthase	cpd15723[c];cpd15795[c]	2 cpd15723[c] <=> GL[c] + cpd15795[c]	True	0	0	False
+bm00602	bm01644	isopentadecanoyl-cardiolipin synthase	cpd15725[c];cpd15797[c]	2 cpd15725[c] <=> GL[c] + cpd15797[c]	True	0	0	False
+bm00603	bm01645	anteisopentadecanoyl-cardiolipin synthase	cpd15726[c];cpd15798[c]	2 cpd15726[c] <=> GL[c] + cpd15798[c]	True	0	0	False
+bm00604	bm01646	isohexadecanoyl-cardiolipin synthase	cpd15727[c];cpd15799[c]	2 cpd15727[c] <=> GL[c] + cpd15799[c]	True	0	0	False

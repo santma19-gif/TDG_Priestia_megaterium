@@ -1,0 +1,13 @@
+ENTRY       R12807                      Reaction
+DEFINITION  n UDP-glucose + 4-O-{Poly[(2R)-glycerophospho]-(2R)-glycerophospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol <=> n UDP + 4-O-{Poly[(2R)-2-alpha-D-glucosyl-1-glycerophospho]-(2R)-glycerophospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol
+EQUATION    n C00029 + C22411 <=> n C00015 + C22412
+REMARK      Same as: R12862
+ENZYME      2.4.1.52
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.52
+                 R12807  n UDP-glucose + 4-O-{Poly[(2R)-glycerophospho]-(2R)-glycerophospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol <=> n UDP + 4-O-{Poly[(2R)-2-alpha-D-glucosyl-1-glycerophospho]-(2R)-glycerophospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol
+ORTHOLOGY   K00712  poly(glycerol-phosphate) alpha-glucosyltransferase [EC:2.4.1.52]
+///

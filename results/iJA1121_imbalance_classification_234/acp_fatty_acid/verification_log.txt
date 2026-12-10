@@ -1,0 +1,30 @@
+OK	20_reacciones_sin_duplicados	
+OK	coinciden_con_ACP_fragmento	
+OK	ecuaciones_reproducibles	
+OK	balances_reproducibles	
+OK	subgrupos_particion	
+OK	subgrupo_tabla_coincide	
+OK	representativas_validas	8
+OK	sin_niveles_de_evidencia	
+OK	informe_17_residuo_cero	
+OK	informe_ciclos	
+OK	informe_19_en_ciclos	
+OK	informe_mixtas_son_G1	
+OK	informe_encuesta	
+OK	informe_nombres	
+OK	informe_sustituciones	
+OK	informe_KEGG_14	
+OK	informe_cita_representativas	
+OK	rerun_iguales	el log solo difiere en la ruta de salida del comando
+OK	rerun_igual_a_tablas_salvo_comando	12 archivos
+OK	log_igual_salvo_ruta	
+OK	sha256_41598_2019_55041_MOESM2_ESM.xml	
+OK	sha256_iJA1121.xml	
+OK	memote_reporte_DSM_319_bactabolize.html	
+OK	memote_reporte_DSM_319_gapseq.html	
+OK	memote_reporte_NBRC_15308_bactabolize.html	
+OK	memote_reporte_NBRC_15308_gapseq.html	
+OK	memote_reporte_iJA1121.html	
+OK	sin_cambios_fuera_de_G1	
+OK	sin_pycache	
+RESULTADO SIN FALLOS

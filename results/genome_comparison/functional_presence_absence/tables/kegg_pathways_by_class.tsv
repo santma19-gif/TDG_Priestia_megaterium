@@ -1,0 +1,95 @@
+grupo	clase_pa	nivel_A	nivel_B	ruta_id	ruta	n_proteinas	proteinas	nombres
+cand_DSM	1a	Cellular Processes	Cell motility	02040	Flagellar assembly	1	ADF37959.1	flaA
+cand_DSM	1a	Environmental Information Processing	Signal transduction	02020	Two-component system	1	ADF37959.1	flaA
+cand_DSM	1c	Cellular Processes	Cellular community - prokaryotes	02026	Biofilm formation - Escherichia coli	1	ADF40657.1	icaA
+cand_DSM	1c	Metabolism	Amino acid metabolism	00400	Phenylalanine, tyrosine and tryptophan biosynthesis	1	ADF40443.1	aroE
+cand_DSM	2	Cellular Processes	Cellular community - prokaryotes	02024	Quorum sensing	4	ADF39781.1, ADF39782.1, ADF39783.1, ADF40663.1	livM
+cand_DSM	2	Environmental Information Processing	Membrane transport	02010	ABC transporters	4	ADF39781.1, ADF39782.1, ADF39783.1, ADF40163.1	livM
+cand_DSM	2	Metabolism	Carbohydrate metabolism	00620	Pyruvate metabolism	4	ADF38385.1, ADF40346.1, ADF40347.1, ADF40493.1	yvkC
+cand_DSM	2	Metabolism	Carbohydrate metabolism	00562	Inositol phosphate metabolism	3	ADF40301.1, ADF40305.1, ADF40309.1	iolB, iolG, iolI
+cand_DSM	2	Metabolism	Energy metabolism	00720	Other carbon fixation pathways	3	ADF40346.1, ADF40347.1, ADF40493.1	yvkC
+cand_DSM	2	Metabolism	Energy metabolism	00680	Methane metabolism	2	ADF40346.1, ADF40347.1	yvkC
+cand_DSM	2	Metabolism	Energy metabolism	00920	Sulfur metabolism	2	ADF40163.1, ADF40165.1	
+cand_DSM	2	Metabolism	Metabolism of other amino acids	00430	Taurine and hypotaurine metabolism	2	ADF40165.1, ADF40493.1	
+cand_DSM	2	Metabolism	Metabolism of other amino acids	00440	Phosphonate and phosphinate metabolism	2	ADF40070.1, ADF40071.1	phnW, phnX
+cand_DSM	2	Metabolism	Xenobiotics biodegradation and metabolism	00362	Benzoate degradation	2	ADF40472.1, ADF40514.1	
+cand_DSM	2	Metabolism	Amino acid metabolism	00250	Alanine, aspartate and glutamate metabolism	1	ADF37970.1	asnB
+cand_DSM	2	Metabolism	Biosynthesis of other secondary metabolites	00521	Streptomycin biosynthesis	1	ADF40301.1	iolG
+cand_DSM	2	Metabolism	Carbohydrate metabolism	00010	Glycolysis / Gluconeogenesis	1	ADF38385.1	
+cand_DSM	2	Metabolism	Carbohydrate metabolism	00040	Pentose and glucuronate interconversions	1	ADF40265.1	uxaC
+cand_DSM	2	Metabolism	Carbohydrate metabolism	00052	Galactose metabolism	1	ADF40257.1	
+cand_DSM	2	Metabolism	Carbohydrate metabolism	00500	Starch and sucrose metabolism	1	ADF40257.1	
+cand_DSM	2	Metabolism	Carbohydrate metabolism	00640	Propanoate metabolism	1	ADF40493.1	
+cand_DSM	2	Metabolism	Carbohydrate metabolism	00660	C5-Branched dibasic acid metabolism	1	ADF40514.1	
+cand_DSM	2	Metabolism	Lipid metabolism	00564	Glycerophospholipid metabolism	1	ADF40497.1	eutC
+cand_DSM	2	Metabolism	Metabolism of cofactors and vitamins	00130	Ubiquinone and other terpenoid-quinone biosynthesis	1	ADF39324.1	
+cand_DSM	2	Metabolism	Nucleotide metabolism	00230	Purine metabolism	1	ADF38385.1	
+cand_DSM	3	Cellular Processes	Cellular community - prokaryotes	02024	Quorum sensing	1	ADF38685.1	
+cand_DSM	3	Metabolism	Glycan biosynthesis and metabolism	00550	Peptidoglycan biosynthesis	1	ADF39596.1	pbpF
+cand_DSM	3	Metabolism	Metabolism of cofactors and vitamins	00130	Ubiquinone and other terpenoid-quinone biosynthesis	1	ADF39607.1	
+cand_NBRC_cromosoma	1a	Cellular Processes	Cell motility	02040	Flagellar assembly	1	QCY24071.1	fliC
+cand_NBRC_cromosoma	1a	Environmental Information Processing	Signal transduction	02020	Two-component system	1	QCY24071.1	fliC
+cand_NBRC_cromosoma	1a	Metabolism	Glycan biosynthesis and metabolism	00540	Lipopolysaccharide biosynthesis	1	QCY24119.1	
+cand_NBRC_cromosoma	1b	Environmental Information Processing	Membrane transport	02060	Phosphotransferase system (PTS)	1	QCY26305.1	bglP
+cand_NBRC_cromosoma	1b	Genetic Information Processing	Translation	03010	Ribosome	1	QCY23232.1	rpmJ
+cand_NBRC_cromosoma	1c	Metabolism	Nucleotide metabolism	00230	Purine metabolism	2	QCY27346.1, QCY27347.1	nrdA
+cand_NBRC_cromosoma	1c	Metabolism	Nucleotide metabolism	00240	Pyrimidine metabolism	2	QCY27346.1, QCY27347.1	nrdA
+cand_NBRC_cromosoma	1c	Cellular Processes	Transport and catabolism	04146	Peroxisome	1	QCY26824.1	katE
+cand_NBRC_cromosoma	1c	Environmental Information Processing	Signal transduction	04011	MAPK signaling pathway - yeast	1	QCY26824.1	katE
+cand_NBRC_cromosoma	1c	Environmental Information Processing	Signal transduction	04016	MAPK signaling pathway - plant	1	QCY26824.1	katE
+cand_NBRC_cromosoma	1c	Environmental Information Processing	Signal transduction	04068	FoxO signaling pathway	1	QCY26824.1	katE
+cand_NBRC_cromosoma	1c	Metabolism	Amino acid metabolism	00380	Tryptophan metabolism	1	QCY26824.1	katE
+cand_NBRC_cromosoma	1c	Metabolism	Carbohydrate metabolism	00630	Glyoxylate and dicarboxylate metabolism	1	QCY26824.1	katE
+cand_NBRC_cromosoma	2	Metabolism	Carbohydrate metabolism	00052	Galactose metabolism	5	QCY24091.1, QCY26171.1, QCY26172.1, QCY26173.1, QCY26174.1	gatC
+cand_NBRC_cromosoma	2	Metabolism	Glycan biosynthesis and metabolism	00520	Amino sugar and nucleotide sugar metabolism	5	QCY24091.1, QCY24109.1, QCY24110.1, QCY24122.1, QCY24124.1	fcl, gmd, manA
+cand_NBRC_cromosoma	2	Environmental Information Processing	Membrane transport	02010	ABC transporters	4	QCY24104.1, QCY24105.1, QCY25037.1, QCY25038.1	bcrB1, mrsE1, tagG, tagH
+cand_NBRC_cromosoma	2	Environmental Information Processing	Membrane transport	02060	Phosphotransferase system (PTS)	4	QCY26171.1, QCY26172.1, QCY26173.1, QCY26174.1	gatC
+cand_NBRC_cromosoma	2	Metabolism	Carbohydrate metabolism	00051	Fructose and mannose metabolism	4	QCY24109.1, QCY24110.1, QCY24122.1, QCY24124.1	fcl, gmd, manA
+cand_NBRC_cromosoma	2	Cellular Processes	Cell motility	02030	Bacterial chemotaxis	2	QCY24097.1, QCY26396.1	
+cand_NBRC_cromosoma	2	Cellular Processes	Cellular community - prokaryotes	02024	Quorum sensing	2	QCY25736.1, QCY25756.1	
+cand_NBRC_cromosoma	2	Environmental Information Processing	Signal transduction	02020	Two-component system	2	QCY24097.1, QCY26396.1	
+cand_NBRC_cromosoma	2	Metabolism	Carbohydrate metabolism	00040	Pentose and glucuronate interconversions	2	QCY24679.1, QCY24683.1	
+cand_NBRC_cromosoma	2	Metabolism	Amino acid metabolism	00250	Alanine, aspartate and glutamate metabolism	1	QCY26504.1	racD
+cand_NBRC_cromosoma	2	Metabolism	Amino acid metabolism	00260	Glycine, serine and threonine metabolism	1	QCY26716.1	gpmA1
+cand_NBRC_cromosoma	2	Metabolism	Amino acid metabolism	00310	Lysine degradation	1	QCY24660.1	
+cand_NBRC_cromosoma	2	Metabolism	Carbohydrate metabolism	00010	Glycolysis / Gluconeogenesis	1	QCY26716.1	gpmA1
+cand_NBRC_cromosoma	2	Metabolism	Energy metabolism	00680	Methane metabolism	1	QCY26716.1	gpmA1
+cand_NBRC_cromosoma	2	Metabolism	Lipid metabolism	00564	Glycerophospholipid metabolism	1	QCY26214.1	
+cand_NBRC_cromosoma	2	Metabolism	Lipid metabolism	01040	Biosynthesis of unsaturated fatty acids	1	QCY27374.1	
+cand_NBRC_cromosoma	2	Metabolism	Metabolism of terpenoids and polyketides	01054	Nonribosomal peptide structures	1	QCY26504.1	racD
+cand_NBRC_cromosoma	3	Metabolism	Amino acid metabolism	00380	Tryptophan metabolism	1	QCY24763.1	
+cand_NBRC_cromosoma	3	Metabolism	Carbohydrate metabolism	00052	Galactose metabolism	1	QCY26580.1	dgoD
+cand_NBRC_cromosoma	3	Metabolism	Energy metabolism	00910	Nitrogen metabolism	1	QCY24763.1	
+cand_NBRC_cromosoma	3	Metabolism	Metabolism of other amino acids	00460	Cyanoamino acid metabolism	1	QCY24763.1	
+cand_NBRC_cromosoma	3	Metabolism	Xenobiotics biodegradation and metabolism	00627	Aminobenzoate degradation	1	QCY24763.1	
+cand_NBRC_cromosoma	3	Metabolism	Xenobiotics biodegradation and metabolism	00643	Styrene degradation	1	QCY24763.1	
+cand_NBRC_cromosoma	4	Cellular Processes	Cell growth and death	04112	Cell cycle - Caulobacter	1	QCY25140.1	clpP
+cand_NBRC_cromosoma	4	Metabolism	Metabolism of cofactors and vitamins	00130	Ubiquinone and other terpenoid-quinone biosynthesis	1	QCY25438.1	
+cand_NBRC_cromosoma	4	Metabolism	Nucleotide metabolism	00240	Pyrimidine metabolism	1	QCY25449.1	
+cand_NBRC_cromosoma	4	Metabolism	Xenobiotics biodegradation and metabolism	00983	Drug metabolism - other enzymes	1	QCY25449.1	
+cand_NBRC_plasmido	0	Metabolism	Amino acid metabolism	00260	Glycine, serine and threonine metabolism	4	QCY28583.1, QCY28584.1, QCY28629.1, QCY28635.1	eutB
+cand_NBRC_plasmido	0	Environmental Information Processing	Membrane transport	03070	Bacterial secretion system	3	QCY28352.1, QCY28354.1, QCY28402.1	
+cand_NBRC_plasmido	0	Metabolism	Nucleotide metabolism	00230	Purine metabolism	3	QCY28379.1, QCY28415.1, QCY28416.1	polC, ppx
+cand_NBRC_plasmido	0	Environmental Information Processing	Membrane transport	02010	ABC transporters	2	QCY28402.1, QCY28625.1	fhuD9
+cand_NBRC_plasmido	0	Genetic Information Processing	Folding, sorting and degradation	04141	Protein processing in endoplasmic reticulum	2	QCY28317.1, QCY28455.1	hsp
+cand_NBRC_plasmido	0	Genetic Information Processing	Replication and repair	03430	Mismatch repair	2	QCY28379.1, QCY28381.1	polC
+cand_NBRC_plasmido	0	Metabolism	Amino acid metabolism	00290	Valine, leucine and isoleucine biosynthesis	2	QCY28629.1, QCY28656.1	eutB
+cand_NBRC_plasmido	0	Metabolism	Amino acid metabolism	00300	Lysine biosynthesis	2	QCY28489.1, QCY28635.1	
+cand_NBRC_plasmido	0	Metabolism	Amino acid metabolism	00330	Arginine and proline metabolism	2	QCY28579.1, QCY28632.1	
+cand_NBRC_plasmido	0	Metabolism	Metabolism of cofactors and vitamins	00770	Pantothenate and CoA biosynthesis	2	QCY28388.1, QCY28656.1	coaB
+cand_NBRC_plasmido	0	Metabolism	Nucleotide metabolism	00240	Pyrimidine metabolism	2	QCY28379.1, QCY28425.1	polC
+cand_NBRC_plasmido	0	Cellular Processes	Cell motility	02030	Bacterial chemotaxis	1	QCY28500.1	
+cand_NBRC_plasmido	0	Cellular Processes	Cellular community - prokaryotes	02024	Quorum sensing	1	QCY28401.1	salB
+cand_NBRC_plasmido	0	Environmental Information Processing	Signal transduction	02020	Two-component system	1	QCY28500.1	
+cand_NBRC_plasmido	0	Genetic Information Processing	Replication and repair	03030	DNA replication	1	QCY28379.1	polC
+cand_NBRC_plasmido	0	Genetic Information Processing	Replication and repair	03420	Nucleotide excision repair	1	QCY28381.1	
+cand_NBRC_plasmido	0	Genetic Information Processing	Replication and repair	03440	Homologous recombination	1	QCY28379.1	polC
+cand_NBRC_plasmido	0	Metabolism	Amino acid metabolism	00270	Cysteine and methionine metabolism	1	QCY28635.1	
+cand_NBRC_plasmido	0	Metabolism	Biosynthesis of other secondary metabolites	00261	Monobactam biosynthesis	1	QCY28489.1	
+cand_NBRC_plasmido	0	Metabolism	Carbohydrate metabolism	00630	Glyoxylate and dicarboxylate metabolism	1	QCY28431.1	amiF
+cand_NBRC_plasmido	0	Metabolism	Carbohydrate metabolism	00650	Butanoate metabolism	1	QCY28656.1	
+cand_NBRC_plasmido	0	Metabolism	Carbohydrate metabolism	00660	C5-Branched dibasic acid metabolism	1	QCY28656.1	
+cand_NBRC_plasmido	0	Metabolism	Energy metabolism	00910	Nitrogen metabolism	1	QCY28431.1	amiF
+cand_NBRC_plasmido	0	Metabolism	Metabolism of cofactors and vitamins	00790	Folate biosynthesis	1	QCY28517.1	
+cand_NBRC_plasmido	0	Metabolism	Metabolism of other amino acids	00460	Cyanoamino acid metabolism	1	QCY28431.1	amiF
+cand_NBRC_plasmido	0	Metabolism	Xenobiotics biodegradation and metabolism	00983	Drug metabolism - other enzymes	1	QCY28425.1	

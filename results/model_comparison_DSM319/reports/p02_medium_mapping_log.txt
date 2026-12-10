@@ -1,0 +1,44 @@
+script: p02_medium_mapping
+inicio (UTC): 2026-12-09T22:38:14+00:00
+python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
+entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
+entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+entrada: results/gapseq/DSM_319/GCA_000025805.1_ASM2580v1_genomic-medium.csv | sha256 eac731354bec810449b1f255f91357acec70904d3c9e0df053eaf28646a08fdc
+
+candidatos automáticos: 12 (tables/p02_medium_candidates.tsv)
+
+== mapeo curado
+   Re_bm01273  GLC[e]     -> cpd00027_e0  mapeado         fórmula igual: si
+   Re_bm01276  SLF[e]     -> cpd00048_e0  mapeado         fórmula igual: si
+   Re_bm01286  NA[e]      -> cpd00971_e0  mapeado         fórmula igual: si
+   Re_bm01294  CA[e]      -> cpd00063_e0  mapeado         fórmula igual: si
+   Re_bm01301  H2O[e]     -> cpd00001_e0  mapeado         fórmula igual: si
+   Re_bm01302  O2[e]      -> cpd00007_e0  mapeado         fórmula igual: si
+   Re_bm01304  NH3[e]     -> cpd00013_e0  mapeado         fórmula igual: si
+   Re_bm01306  K[e]       -> cpd00205_e0  mapeado         fórmula igual: si
+   Re_bm01307  MG[e]      -> cpd00254_e0  mapeado         fórmula igual: si
+   Re_bm01308  FE2[e]     -> cpd10515_e0  mapeado         fórmula igual: si
+   Re_bm01309  H[e]       -> cpd00067_e0  mapeado         fórmula igual: si
+   Re_bm01313  PI[e]      -> cpd00009_e0  mapeado         fórmula igual: si
+   Re_bm01675  METHOL[e]  -> cpd00116_e0  mapeado         fórmula igual: si
+   Re_bm01683  FORMIE[e]  -> —            sin_equivalente fórmula igual: —
+   Re_bm01686  SME3P[e]   -> —            sin_equivalente fórmula igual: —
+
+== iJA1121: metanol, formamida y shikimato-3-fosfato
+   crecimiento en su medio: 0.238116
+   METHOL  FVA en el óptimo [0, 0] | crecimiento sin entrada 0.238116 | [('bm01677', 'C03619[c] + H2O[c] <=> BGAL[c] + METHOL[e]')]
+   FORMIE  FVA en el óptimo [0, 1.715e-14] | crecimiento sin entrada 0.238116 | [('bm01682', 'FORGLU[c] + H2O[c] --> FORMIE[e] + GLU[c]')]
+   SME3P   FVA en el óptimo [-0.07901, -0.07901] | crecimiento sin entrada 0.232006 | [('Rt_bm01687', 'H[c] + SME3P[c] <=> H[e] + SME3P[e]')]
+   crecimiento con las tres entradas cerradas: 0.232006
+
+== medio de gapseq: medium.csv coincide con model.medium del SBML: True
+   solo en medio gapseq: cpd00029_e0  Acetate    toma     20 | en biomasa: no
+   solo en medio gapseq: cpd00030_e0  Mn2+       toma     10 | en biomasa: si
+   solo en medio gapseq: cpd00034_e0  Zn2+       toma     10 | en biomasa: si
+   solo en medio gapseq: cpd00058_e0  Cu2+       toma     10 | en biomasa: si
+   solo en medio gapseq: cpd00099_e0  Cl-        toma     10 | en biomasa: si
+   solo en medio gapseq: cpd00149_e0  Cobalt     toma     10 | en biomasa: si
+   solo en medio gapseq: cpd00239_e0  H2S        toma      1 | en biomasa: no
+   solo en medio gapseq: cpd00244_e0  Nickel     toma      1 | en biomasa: no
+   solo en medio gapseq: cpd10516_e0  Fe3+       toma    0.1 | en biomasa: si
+fin (UTC): 2026-12-09T22:38:21+00:00

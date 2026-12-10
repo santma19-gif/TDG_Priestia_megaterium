@@ -1,0 +1,15 @@
+DSM_locus_tag	DSM_protein	DSM_start	DSM_end	DSM_strand	NBRC_locus_tag	NBRC_protein	NBRC_replicon	NBRC_start	NBRC_end	NBRC_strand	misma_hebra	identidad_pct	DSM_product	NBRC_product
+BMD_1699	ADF38555.1	1686022	1687248	+	EQG57_18915	QCY26539.1	CP035094.1	3674254	3675441	-	False	31.0	major facilitator superfamily transporter	MFS transporter
+BMD_1760	ADF38613.1	1753539	1753814	-	EQG57_19060	QCY26563.1	CP035094.1	3701423	3701698	+	False	90.7	conserved hypothetical protein	hypothetical protein
+BMD_1761	ADF38614.1	1754109	1755005	+	EQG57_19055	QCY26562.1	CP035094.1	3700232	3701128	-	False	84.8	conserved hypothetical protein	YsnF/AvaK domain-containing protein
+BMD_1820	ADF38673.1	1817127	1817711	-	EQG57_12885	QCY25440.1	CP035094.1	2583436	2584020	+	False	93.6	conserved hypothetical protein	hypothetical protein
+BMD_2475	ADF39321.1	2463070	2463573	+	EQG57_12985	QCY25455.1	CP035094.1	2601486	2602007	-	False	75.5	DinB family protein	DUF664 domain-containing protein
+BMD_2754	ADF39595.1	2740320	2740784	-	EQG57_05455	QCY24055.1	CP035094.1	1075037	1075501	+	False	80.1	hypothetical protein	hypothetical protein
+BMD_2765	ADF39606.1	2750469	2751095	+	EQG57_08585	QCY24648.1	CP035094.1	1724384	1725028	-	False	82.8	hypothetical protein	glycosyltransferase
+BMD_2767	ADF39608.1	2752398	2752766	+	EQG57_18885	QCY26534.1	CP035094.1	3669553	3669921	-	False	87.2	hypothetical protein	hypothetical protein
+BMD_2785	ADF39626.1	2769496	2770707	-	EQG57_11420	QCY25171.1	CP035094.1	2290389	2291600	+	False	82.8	germination protein, Ger(x)C family	Ger(x)C family spore germination protein
+BMD_2790	ADF39631.1	2776451	2777467	+	EQG57_13035	QCY25463.1	CP035094.1	2611781	2612788	-	False	44.0	hypothetical protein	DUF3231 family protein
+BMD_2792	ADF39633.1	2778988	2780388	-	EQG57_09010	QCY24728.1	CP035094.1	1809947	1811347	+	False	90.2	ATP-dependent RNA helicase	DEAD/DEAH box helicase
+BMD_2793	ADF39634.1	2780674	2780877	+	EQG57_09005	QCY24727.1	CP035094.1	1809459	1809662	-	False	100.0	conserved hypothetical protein	cold-shock protein
+BMD_3408	ADF40248.1	3315917	3316048	+	EQG57_08985	QCY24723.1	CP035094.1	1806444	1806575	-	False	64.3	hypothetical protein	FbpB family small basic protein
+BMD_3411	ADF40251.1	3318727	3319017	-	EQG57_08235	QCY24584.1	CP035094.1	1660862	1661152	+	False	73.2	hypothetical protein	hypothetical protein

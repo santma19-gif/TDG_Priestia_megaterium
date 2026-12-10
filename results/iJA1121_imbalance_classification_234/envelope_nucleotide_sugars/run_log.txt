@@ -1,0 +1,7 @@
+Caracterización interna de G5 (fase 1), 2026-11-13. Comandos ejecutados desde la raíz del repositorio:
+python3 -I -B results/iJA1121_imbalance_classification_234/internal_G3_G11/code/characterize_group.py --group G5
+python3 -I -B results/iJA1121_imbalance_classification_234/internal_G3_G11/code/selection_tables.py --group G5
+python3 -I -B results/iJA1121_imbalance_classification_234/internal_G3_G11/code/verify_group.py --group G5 --rerun1 <vacía> --rerun2 <vacía>
+Las carpetas de reejecución se crearon vacías en un directorio temporal fuera del repositorio y no se conservan.
+Entorno: Python 3.11.14 (/Users/mattew/miniconda3/envs/bioprocesos/bin/python3); sin consultas de red.
+Entradas y sus hashes: tables/characterization_log.txt.

@@ -1,0 +1,2 @@
+reactions	orientation	uses_disallowed_direction	net_equation	net_delta_elements	net_delta_charge	cancelled_intermediates
+bm01224;bm01206;bm01142;bm01225	bm01224:directa;bm01206:directa;bm01142:directa;bm01225:directa	False	1 ATP[c] + 1 C05924[c] + 1 C06232[c] + 1 C18237[c] + 1 CTP[c] + 1 GTP[c] => 3 PPI[c] + 1 H2O[c] + 1 AMP[c] + 1 C21485[c] + 1 C19871[c]	H+1	1	C19848[c]

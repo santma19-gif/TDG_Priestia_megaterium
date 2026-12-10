@@ -1,0 +1,8 @@
+source	identifier	url	retrieved_utc	http_status	sha256	file
+bigg_universal_met	tcam	http://bigg.ucsd.edu/api/v2/universal/metabolites/tcam	2026-11-10T01:37:55+00:00	200	4b4789fb3588dbba71ec7440de73a655cb07b69949796176843288f91e0b924a	bigg_universal_met__tcam.json
+bigg_universal_rxn	UGT_BS	http://bigg.ucsd.edu/api/v2/universal/reactions/UGT_BS	2026-11-10T01:37:56+00:00	200	f6e4de2e6543558826a0c39fc467fcfd18b9573e44526ee710fd01e693e0be8f	bigg_universal_rxn__UGT_BS.json
+bigg_universal_rxn	UGT1_BS	http://bigg.ucsd.edu/api/v2/universal/reactions/UGT1_BS	2026-11-10T01:37:58+00:00	200	bc821a6d7b60b17e936c47227d3639610483c26bd653f07db857e0e41478c908	bigg_universal_rxn__UGT1_BS.json
+bigg_universal_rxn	UGT2_BS	http://bigg.ucsd.edu/api/v2/universal/reactions/UGT2_BS	2026-11-10T01:37:59+00:00	200	fe96916cf4edb9aaf748e4548772d5980b22ab9f0df1439e68baddc5e191204a	bigg_universal_rxn__UGT2_BS.json
+bigg_universal_rxn	TEICH45	http://bigg.ucsd.edu/api/v2/universal/reactions/TEICH45	2026-11-10T01:38:00+00:00	200	48da8bdbf3ee08265af11b84bcae98d0f941fb68fefc069e63283026a6128dd0	bigg_universal_rxn__TEICH45.json
+bigg_search	lipoteichoic	http://bigg.ucsd.edu/api/v2/search?query=lipoteichoic&search_type=reactions	2026-11-10T01:38:02+00:00	200	6c861fcdaa3618000c4b94d19495dcf64662959d1053da8b4d0d7e2ae6e85d53	bigg_search__lipoteichoic.json
+bigg_search	Teichoic acid	http://bigg.ucsd.edu/api/v2/search?query=Teichoic+acid&search_type=reactions	2026-11-10T01:38:04+00:00	200	582f2de0c23149f98fd2ac9de7bdd91c1cdd58eef2275bf69910636e84df2646	bigg_search__Teichoic_acid.json

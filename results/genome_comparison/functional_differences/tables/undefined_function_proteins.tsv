@@ -1,0 +1,688 @@
+protein_id	cepa_origen	grupo	locus_tag	clase_pa	motivo	categoria_principal	categoria_sugerida_por_contexto	product	Preferred_name	Description	COG_category	PFAMs	estado_eggnog	longitud_aa	marcas
+ADF37006.1	DSM	cand_DSM	BMD_0060	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	37	proteína_corta
+ADF37368.1	DSM	cand_DSM	BMD_0482	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	57	homólogos_en_otros_loci,proteína_corta
+ADF37385.1	DSM	cand_DSM	BMD_0499	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	39	proteína_corta
+ADF37395.1	DSM	cand_DSM	BMD_0509	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	52	proteína_corta
+ADF37425.1	DSM	cand_DSM	BMD_0539	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	54	proteína_corta
+ADF37458.1	DSM	cand_DSM	BMD_0572	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	52	homólogos_en_otros_loci,proteína_corta
+ADF37538.1	DSM	cand_DSM	BMD_0674	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	49	proteína_corta
+ADF37737.1	DSM	cand_DSM	BMD_0875	1c	DESC:hipotetica_o_DUF	DESC		hypothetical protein		Protein of unknown function (DUF3231)	S	DUF3231	fila_con_anotacion	97	homólogos_en_otros_loci,proteína_corta
+ADF37738.1	DSM	cand_DSM	BMD_0876	1c	DESC:hipotetica_o_DUF	DESC		hypothetical protein		Protein of unknown function (DUF3231)	S	DUF3231	fila_con_anotacion	66	homólogos_en_otros_loci,proteína_corta
+ADF37775.1	DSM	cand_DSM	BMD_0914	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	45	varias_cadenas_en_locus,solo_CDS_hebra_opuesta,proteína_corta
+ADF37790.1	DSM	cand_DSM	BMD_0929	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	41	proteína_corta
+ADF37811.1	DSM	cand_DSM	BMD_0950	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	52	proteína_corta
+ADF37826.1	DSM	cand_DSM	BMD_0965	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	50	proteína_corta
+ADF37827.1	DSM	cand_DSM	BMD_0966	1c	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	37	proteína_corta
+ADF37871.1	DSM	cand_DSM	BMD_1010	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	55	proteína_corta
+ADF37901.1	DSM	cand_DSM	BMD_1040	1a	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	120	homólogos_en_otros_loci
+ADF37920.1	DSM	cand_DSM	BMD_1059	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	51	homólogos_en_otros_loci,proteína_corta
+ADF37924.1	DSM	cand_DSM	BMD_1063	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	60	homólogos_en_otros_loci,proteína_corta
+ADF37940.1	DSM	cand_DSM	BMD_1079	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	37	proteína_corta
+ADF37946.1	DSM	cand_DSM	BMD_1085	1a	DESC:hipotetica_o_DUF	DESC		hypothetical protein		Protein of unknown function (DUF3231)	S	DUF3231	fila_con_anotacion	93	homólogos_en_otros_loci,varias_cadenas_en_locus,proteína_corta
+ADF37963.1	DSM	cand_DSM	BMD_1102	2	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	303	
+ADF37978.1	DSM	cand_DSM	BMD_1117	1a	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyl transferase, family 2		Glycosyltransferase like family 2	M	Glycos_transf_2	fila_con_anotacion	333	homólogos_en_otros_loci,patrón_multicopia,mejor_cadena_global_fuera_del_locus,cobertura_parcial
+ADF37979.1	DSM	cand_DSM	BMD_1118	1a	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyl transferase, family 2		Glycosyltransferase like family 2	S	Glycos_transf_2	fila_con_anotacion	303	homólogos_en_otros_loci,mejor_cadena_global_fuera_del_locus
+ADF37980.1	DSM	cand_DSM	BMD_1119	2	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyl transferase, group 1		Glycosyl transferase 4-like domain	M	Glyco_trans_4_4,Glyco_transf_4,Glycos_transf_1	fila_con_anotacion	280	homólogos_en_otros_loci
+ADF37981.1	DSM	cand_DSM	BMD_1120	2	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyl transferase, group 1		Glycosyl transferases group 1	M	Glycos_transf_1	fila_con_anotacion	378	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado
+ADF38047.1	DSM	cand_DSM	BMD_1186	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	44	proteína_corta
+ADF38074.1	DSM	cand_DSM	BMD_1213	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	39	proteína_corta
+ADF38080.1	DSM	cand_DSM	BMD_1219	1b	DESC:sin_fila_eggnog	DESC		conserved hypothetical protein					sin_fila_eggnog	57	proteína_corta
+ADF38090.1	DSM	cand_DSM	BMD_1229	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	54	proteína_corta
+ADF38113.1	DSM	cand_DSM	BMD_1252	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	41	proteína_corta
+ADF38249.1	DSM	cand_DSM	BMD_1388	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	56	proteína_corta
+ADF38250.1	DSM	cand_DSM	BMD_1389	1c	DESC:hipotetica_o_DUF	DESC		conserved hypothetical protein		YppF-like protein	S	YppF	fila_con_anotacion	64	proteína_corta
+ADF38252.1	DSM	cand_DSM	BMD_1391	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	48	proteína_corta
+ADF38263.1	DSM	cand_DSM	BMD_1403	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	55	proteína_corta
+ADF38265.1	DSM	cand_DSM	BMD_1405	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	58	proteína_corta
+ADF38273.1	DSM	cand_DSM	BMD_1413	1c	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	46	proteína_corta
+ADF38282.1	DSM	cand_DSM	BMD_1422	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	42	proteína_corta
+ADF38296.1	DSM	cand_DSM	BMD_1436	1c	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	49	proteína_corta
+ADF38315.1	DSM	cand_DSM	BMD_1455	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	42	proteína_corta
+ADF38328.1	DSM	cand_DSM	BMD_1469	1c	DESC:COG_S_o_R	DESC		conserved hypothetical protein	yqeD	SNARE associated Golgi protein	S	SNARE_assoc	fila_con_anotacion	183	homólogos_en_otros_loci
+ADF38394.1	DSM	cand_DSM	BMD_1535	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	45	proteína_corta
+ADF38406.1	DSM	cand_DSM	BMD_1548	1_indeterminado	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	44	proteína_corta
+ADF38410.1	DSM	cand_DSM	BMD_1552	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	46	proteína_corta
+ADF38413.1	DSM	cand_DSM	BMD_1555	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	46	proteína_corta
+ADF38445.1	DSM	cand_DSM	BMD_1587	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	38	proteína_corta
+ADF38450.1	DSM	cand_DSM	BMD_1592	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	49	proteína_corta
+ADF38467.1	DSM	cand_DSM	BMD_1610	1c	confianza baja (Transferasas (sustrato no definido))	OTRAS		acetyltransferase, GNAT family		Acetyltransferase (GNAT) domain	K	Acetyltransf_1,Acetyltransf_10,Acetyltransf_7	fila_con_anotacion	149	homólogos_en_otros_loci
+ADF38489.1	DSM	cand_DSM	BMD_1633	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	39	homólogos_en_otros_loci,proteína_corta
+ADF38492.1	DSM	cand_DSM	BMD_1636	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	76	proteína_corta
+ADF38502.1	DSM	cand_DSM	BMD_1646	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	60	proteína_corta
+ADF38503.1	DSM	cand_DSM	BMD_1647	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	147	
+ADF38530.1	DSM	cand_DSM	BMD_1674	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	131	
+ADF38531.1	DSM	cand_DSM	BMD_1675	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	194	
+ADF38533.1	DSM	cand_DSM	BMD_1677	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	136	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+ADF38544.1	DSM	cand_DSM	BMD_1688	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	40	proteína_corta
+ADF38546.1	DSM	cand_DSM	BMD_1690	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	56	proteína_corta
+ADF38585.1	DSM	cand_DSM	BMD_1731	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	53	homólogos_en_otros_loci,solo_CDS_hebra_opuesta,proteína_corta
+ADF38586.1	DSM	cand_DSM	BMD_1732	1c	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	96	proteína_corta
+ADF38588.1	DSM	cand_DSM	BMD_1734	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	54	homólogos_en_otros_loci,patrón_multicopia,proteína_corta
+ADF38606.1	DSM	cand_DSM	BMD_1753	4	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	109	homólogos_en_otros_loci
+ADF38639.1	DSM	cand_DSM	BMD_1786	4	DESC:sin_fila_eggnog	DESC	ESTRES (2 de 3 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	80	proteína_corta
+ADF38640.1	DSM	cand_DSM	BMD_1787	4	DESC:dominio_generico	DESC	ESTRES (2 de 3 vecinas en la racha)	putative membrane protein					sin_fila_eggnog	103	homólogos_en_otros_loci
+ADF38642.1	DSM	cand_DSM	BMD_1789	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	114	
+ADF38651.1	DSM	cand_DSM	BMD_1798	4	confianza baja (Transferencia de electrones y redox (genérico))	OMET		conserved hypothetical protein		NADPH-dependent FMN reductase	S	FMN_red	fila_con_anotacion	209	
+ADF38661.1	DSM	cand_DSM	BMD_1808	2	DESC:hipotetica_o_DUF	DESC	TRANS (3 de 12 vecinas en la racha)	conserved hypothetical protein	ycnI	protein conserved in bacteria	S	DUF1775	fila_con_anotacion	168	
+ADF38662.1	DSM	cand_DSM	BMD_1809	2	DESC:hipotetica_o_DUF	DESC	TRANS (3 de 12 vecinas en la racha)	conserved hypothetical protein	ycgQ	membrane	S	DUF1980	fila_con_anotacion	283	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+ADF38664.1	DSM	cand_DSM	BMD_1811	2	DESC:sin_fila_eggnog	DESC	TRANS (3 de 12 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	55	proteína_corta
+ADF38665.1	DSM	cand_DSM	BMD_1812	2	DESC:hipotetica_o_DUF	DESC	TRANS (3 de 12 vecinas en la racha)	conserved hypothetical protein		membrane	S	DUF1980	fila_con_anotacion	321	
+ADF38667.1	DSM	cand_DSM	BMD_1814	2	DESC:dominio_generico	DESC	TRANS (3 de 12 vecinas en la racha)	putative membrane protein					fila_solo_ortologo	111	
+ADF38668.1	DSM	cand_DSM	BMD_1815	2	DESC:solo_ortologo_eggnog	DESC	TRANS (3 de 12 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	102	
+ADF38669.1	DSM	cand_DSM	BMD_1816	2	DESC:solo_ortologo_eggnog	DESC	TRANS (3 de 12 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	177	
+ADF38671.1	DSM	cand_DSM	BMD_1818	2	DESC:solo_ortologo_eggnog	DESC	TRANS (3 de 12 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	196	
+ADF38672.1	DSM	cand_DSM	BMD_1819	2	DESC:solo_ortologo_eggnog	DESC	TRANS (3 de 12 vecinas en la racha)	conserved hypothetical protein					fila_solo_ortologo	107	
+ADF38674.1	DSM	cand_DSM	BMD_1821	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	223	
+ADF38675.1	DSM	cand_DSM	BMD_1822	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	119	
+ADF38676.1	DSM	cand_DSM	BMD_1823	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	186	
+ADF38680.1	DSM	cand_DSM	BMD_1827	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		conserved hypothetical protein		SMI1 / KNR4 family	G	SMI1_KNR4	fila_con_anotacion	171	
+ADF38681.1	DSM	cand_DSM	BMD_1828	2	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	125	
+ADF38682.1	DSM	cand_DSM	BMD_1829	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	110	
+ADF38696.1	DSM	cand_DSM	BMD_1843	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	46	proteína_corta
+ADF38704.1	DSM	cand_DSM	BMD_1851	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	41	proteína_corta
+ADF38774.1	DSM	cand_DSM	BMD_1921	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	39	proteína_corta
+ADF38775.1	DSM	cand_DSM	BMD_1922	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	48	proteína_corta
+ADF38784.1	DSM	cand_DSM	BMD_1931	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	54	homólogos_en_otros_loci,proteína_corta
+ADF38813.1	DSM	cand_DSM	BMD_1960	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	52	proteína_corta
+ADF38839.1	DSM	cand_DSM	BMD_1986	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	47	proteína_corta
+ADF38897.1	DSM	cand_DSM	BMD_2044	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	58	proteína_corta
+ADF38899.1	DSM	cand_DSM	BMD_2046	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	45	proteína_corta
+ADF38938.1	DSM	cand_DSM	BMD_2085	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	46	proteína_corta
+ADF38971.1	DSM	cand_DSM	BMD_2118	1c	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	206	
+ADF38982.1	DSM	cand_DSM	BMD_2129	1_indeterminado	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	47	proteína_corta
+ADF39033.1	DSM	cand_DSM	BMD_2181	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	42	proteína_corta
+ADF39057.1	DSM	cand_DSM	BMD_2209	1c	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	129	solo_CDS_hebra_opuesta
+ADF39082.1	DSM	cand_DSM	BMD_2234	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	42	homólogos_en_otros_loci,proteína_corta
+ADF39106.1	DSM	cand_DSM	BMD_2258	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	163	
+ADF39107.1	DSM	cand_DSM	BMD_2259	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	96	proteína_corta
+ADF39108.1	DSM	cand_DSM	BMD_2260	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	81	proteína_corta
+ADF39122.1	DSM	cand_DSM	BMD_2274	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	91	solo_CDS_hebra_opuesta,proteína_corta
+ADF39124.1	DSM	cand_DSM	BMD_2276	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	52	proteína_corta
+ADF39154.1	DSM	cand_DSM	BMD_2306	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	44	proteína_corta
+ADF39158.1	DSM	cand_DSM	BMD_2310	1c	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	108	
+ADF39205.1	DSM	cand_DSM	BMD_2357	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	54	proteína_corta
+ADF39214.1	DSM	cand_DSM	BMD_2366	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	54	proteína_corta
+ADF39236.1	DSM	cand_DSM	BMD_2389	4	DESC:hipotetica_o_DUF	DESC		conserved hypothetical protein		Protein of unknown function (DUF1524)	L	DUF1524,Excalibur	fila_con_anotacion	308	
+ADF39237.1	DSM	cand_DSM	BMD_2390	4	DESC:dominio_generico	DESC		hypothetical protein		Bacterial PH domain	S	bPH_3	fila_con_anotacion	81	proteína_corta
+ADF39246.1	DSM	cand_DSM	BMD_2399	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	42	proteína_corta
+ADF39247.1	DSM	cand_DSM	BMD_2400	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	49	proteína_corta
+ADF39253.1	DSM	cand_DSM	BMD_2407	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	37	proteína_corta
+ADF39258.1	DSM	cand_DSM	BMD_2412	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	51	proteína_corta
+ADF39261.1	DSM	cand_DSM	BMD_2415	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	394	
+ADF39264.1	DSM	cand_DSM	BMD_2418	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	50	proteína_corta
+ADF39265.1	DSM	cand_DSM	BMD_2419	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	96	proteína_corta
+ADF39267.1	DSM	cand_DSM	BMD_2421	1c	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	137	
+ADF39268.1	DSM	cand_DSM	BMD_2422	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	63	homólogos_en_otros_loci,proteína_corta
+ADF39285.1	DSM	cand_DSM	BMD_2439	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	38	proteína_corta
+ADF39319.1	DSM	cand_DSM	BMD_2473	2	confianza baja (Transferasas (sustrato no definido))	OTRAS		acetyltransferase, GNAT family		Acetyltransferase (GNAT) domain	K	Acetyltransf_1,Acetyltransf_10,Acetyltransf_7	fila_con_anotacion	158	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+ADF39320.1	DSM	cand_DSM	BMD_2474	2	confianza baja (Asignada solo por COG)	OMET		isochorismatase family protein	entB	Isochorismatase family	Q	Isochorismatase	fila_con_anotacion	163	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+ADF39324.1	DSM	cand_DSM	BMD_2478	2	confianza baja (Transferencia de electrones y redox (genérico))	OMET		flavodoxin-like fold family protein		Flavodoxin-like fold	S	Flavodoxin_2	fila_con_anotacion	194	homólogos_en_otros_loci
+ADF39326.1	DSM	cand_DSM	BMD_2480	2	DESC:dominio_generico	DESC		putative membrane protein					fila_solo_ortologo	203	
+ADF39382.1	DSM	cand_DSM	BMD_2537	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	38	proteína_corta
+ADF39399.1	DSM	cand_DSM	BMD_2554	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	39	proteína_corta
+ADF39411.1	DSM	cand_DSM	BMD_2566	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	43	proteína_corta
+ADF39453.1	DSM	cand_DSM	BMD_2608	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	52	homólogos_en_otros_loci,proteína_corta
+ADF39466.1	DSM	cand_DSM	BMD_2621	1c	confianza baja (Hidrolasas (sustrato no definido))	OTRAS		amidohydrolase		amidohydrolase	S	M20_dimer,Peptidase_M20	fila_con_anotacion	483	homólogos_en_otros_loci
+ADF39491.1	DSM	cand_DSM	BMD_2647	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	40	proteína_corta
+ADF39517.1	DSM	cand_DSM	BMD_2673	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	50	proteína_corta
+ADF39565.1	DSM	cand_DSM	BMD_2722	2	DESC:hipotetica_o_DUF	DESC		conserved hypothetical protein		Domain of unknown function (DUF4357)	L	DUF4357	fila_con_anotacion	328	
+ADF39566.1	DSM	cand_DSM	BMD_2723	2	confianza baja (Nucleasas (función no definida))	OTRAS		conserved hypothetical protein		HNH endonuclease	V	HNH_2	fila_con_anotacion	293	
+ADF39570.1	DSM	cand_DSM	BMD_2728	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	172	
+ADF39572.1	DSM	cand_DSM	BMD_2730	1c	DESC:sin_descripcion_informativa	DESC		conserved hypothetical protein				SAP	fila_solo_PFAM	149	varias_cadenas_en_locus
+ADF39574.1	DSM	cand_DSM	BMD_2732	1a	confianza baja (Toxinas, bacteriocinas y sistemas polimórficos)	DEFENSA		hypothetical protein		The  BURPS668_1122 family of deaminases	U	PT-TG,Toxin-deaminase,WXG100	fila_con_anotacion	234	cobertura_parcial
+ADF39602.1	DSM	cand_DSM	BMD_2761	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	140	
+ADF39605.1	DSM	cand_DSM	BMD_2764	3	DESC:hipotetica_o_DUF	DESC		conserved hypothetical protein	M1-671	Domain of unknown function (DUF2935)	S	DUF2935	fila_con_anotacion	264	homólogos_en_otros_loci
+ADF39607.1	DSM	cand_DSM	BMD_2766	3	confianza baja (Transferencia de electrones y redox (genérico))	OMET		flavodoxin-like fold family protein		Flavodoxin-like fold	S	Flavodoxin_2	fila_con_anotacion	121	homólogos_en_otros_loci
+ADF39629.1	DSM	cand_DSM	BMD_2788	4	DESC:dominio_generico	DESC		putative membrane protein					sin_fila_eggnog	98	proteína_corta
+ADF39630.1	DSM	cand_DSM	BMD_2789	4	confianza baja (Transferasas (sustrato no definido))	OTRAS		methyltransferase		Methyltransferase domain	Q	Methyltransf_31	fila_con_anotacion	210	
+ADF39636.1	DSM	cand_DSM	BMD_2795	1c	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	189	homólogos_en_otros_loci,varias_cadenas_en_locus,cobertura_parcial,señal_1c_en_HSP_débil
+ADF39684.1	DSM	cand_DSM	BMD_2843	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	48	homólogos_en_otros_loci,proteína_corta
+ADF39702.1	DSM	cand_DSM	BMD_2861	1c	DESC:hipotetica_o_DUF	DESC		hypothetical protein		Predicted membrane protein (DUF2254)	S	DUF2254	fila_con_anotacion	68	proteína_corta
+ADF39721.1	DSM	cand_DSM	BMD_2880	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	47	proteína_corta
+ADF39727.1	DSM	cand_DSM	BMD_2886	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	44	proteína_corta
+ADF39738.1	DSM	cand_DSM	BMD_2897	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	44	proteína_corta
+ADF39746.1	DSM	cand_DSM	BMD_2905	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	37	proteína_corta
+ADF39786.1	DSM	cand_DSM	BMD_2945	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	53	proteína_corta
+ADF39793.1	DSM	cand_DSM	BMD_2953	1_indeterminado	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	38	proteína_corta
+ADF39817.1	DSM	cand_DSM	BMD_2977	1c	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	242	
+ADF39824.1	DSM	cand_DSM	BMD_2984	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	39	homólogos_en_otros_loci,proteína_corta
+ADF39853.1	DSM	cand_DSM	BMD_3013	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	39	homólogos_en_otros_loci,proteína_corta
+ADF39854.1	DSM	cand_DSM	BMD_3014	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	57	proteína_corta
+ADF39863.1	DSM	cand_DSM	BMD_3023	1_indeterminado	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	47	proteína_corta
+ADF39893.1	DSM	cand_DSM	BMD_3053	1c	DESC:COG_S_o_R	DESC		hypothetical protein		Domain in cystathionine beta-synthase and other proteins.	S	CBS	fila_con_anotacion	52	homólogos_en_otros_loci,proteína_corta
+ADF39908.1	DSM	cand_DSM	BMD_3068	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	44	proteína_corta
+ADF39918.1	DSM	cand_DSM	BMD_3078	1c	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	53	proteína_corta
+ADF39935.1	DSM	cand_DSM	BMD_3095	1c	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	54	proteína_corta
+ADF39938.1	DSM	cand_DSM	BMD_3098	2	confianza baja (Asignada solo por COG)	NUC		HIT domain protein		Scavenger mRNA decapping enzyme C-term binding	FG	HIT	fila_con_anotacion	147	homólogos_en_otros_loci
+ADF39943.1	DSM	cand_DSM	BMD_3103	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	56	proteína_corta
+ADF39954.1	DSM	cand_DSM	BMD_3114	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	40	proteína_corta
+ADF39964.1	DSM	cand_DSM	BMD_3124	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	50	homólogos_en_otros_loci,proteína_corta
+ADF40000.1	DSM	cand_DSM	BMD_3160	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	50	proteína_corta
+ADF40011.1	DSM	cand_DSM	BMD_3171	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	38	varias_cadenas_en_locus,proteína_corta
+ADF40013.1	DSM	cand_DSM	BMD_3173	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	43	proteína_corta
+ADF40024.1	DSM	cand_DSM	BMD_3184	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	41	proteína_corta
+ADF40028.1	DSM	cand_DSM	BMD_3188	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	38	patrón_multicopia,proteína_corta
+ADF40037.1	DSM	cand_DSM	BMD_3197	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	48	proteína_corta
+ADF40046.1	DSM	cand_DSM	BMD_3206	1c	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	82	homólogos_en_otros_loci,patrón_multicopia,proteína_corta
+ADF40051.1	DSM	cand_DSM	BMD_3211	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	46	homólogos_en_otros_loci,proteína_corta
+ADF40062.1	DSM	cand_DSM	BMD_3222	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	54	proteína_corta
+ADF40066.1	DSM	cand_DSM	BMD_3226	4	DESC:dominio_generico	DESC		putative membrane protein					sin_fila_eggnog	109	homólogos_en_otros_loci
+ADF40082.1	DSM	cand_DSM	BMD_3242	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	39	homólogos_en_otros_loci,proteína_corta
+ADF40083.1	DSM	cand_DSM	BMD_3243	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	42	proteína_corta
+ADF40099.1	DSM	cand_DSM	BMD_3259	1c	DESC:dominio_generico	DESC		putative membrane protein		PepSY-associated TM region	S	PepSY,PepSY_TM	fila_con_anotacion	460	cobertura_parcial
+ADF40100.1	DSM	cand_DSM	BMD_3260	2	DESC:hipotetica_o_DUF	DESC		conserved hypothetical protein		YtkA-like	S	YtkA	fila_con_anotacion	96	homólogos_en_otros_loci,proteína_corta
+ADF40102.1	DSM	cand_DSM	BMD_3262	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	114	
+ADF40111.1	DSM	cand_DSM	BMD_3271	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	104	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+ADF40127.1	DSM	cand_DSM	BMD_3287	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	37	proteína_corta
+ADF40129.1	DSM	cand_DSM	BMD_3289	1_indeterminado	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	37	proteína_corta
+ADF40181.1	DSM	cand_DSM	BMD_3341	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	58	proteína_corta
+ADF40200.1	DSM	cand_DSM	BMD_3360	1b	DESC:sin_fila_eggnog	DESC		conserved hypothetical protein					sin_fila_eggnog	49	proteína_corta
+ADF40243.1	DSM	cand_DSM	BMD_3403	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	56	homólogos_en_otros_loci,patrón_multicopia,proteína_corta
+ADF40252.1	DSM	cand_DSM	BMD_3412	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	55	proteína_corta
+ADF40259.1	DSM	cand_DSM	BMD_3419	2	DESC:hipotetica_o_DUF	DESC	COF (3 de 3 vecinas en la racha)	hypothetical protein		Protein of unknown function DUF111	S	DUF111	fila_con_anotacion	159	
+ADF40264.1	DSM	cand_DSM	BMD_3424	2	DESC:hipotetica_o_DUF	DESC		conserved hypothetical protein		Domain of unknown function (DUF2088)	C	DUF2088	fila_con_anotacion	432	
+ADF40267.1	DSM	cand_DSM	BMD_3427	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	69	proteína_corta
+ADF40275.1	DSM	cand_DSM	BMD_3435	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	56	proteína_corta
+ADF40298.1	DSM	cand_DSM	BMD_3458	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	101	
+ADF40323.1	DSM	cand_DSM	BMD_3483	2	DESC:hipotetica_o_DUF	DESC		conserved hypothetical protein		Protein of unknown function (DUF2690)	S	DUF2690	fila_con_anotacion	163	
+ADF40326.1	DSM	cand_DSM	BMD_3486	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	47	proteína_corta
+ADF40336.1	DSM	cand_DSM	BMD_3496	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	56	cobertura_parcial,proteína_corta
+ADF40361.1	DSM	cand_DSM	BMD_3521	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	46	proteína_corta
+ADF40363.1	DSM	cand_DSM	BMD_3523	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	54	proteína_corta
+ADF40380.1	DSM	cand_DSM	BMD_3540	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	55	proteína_corta
+ADF40381.1	DSM	cand_DSM	BMD_3541	2	confianza baja (Asignada solo por COG)	AA		hypothetical protein		COG0346 Lactoylglutathione lyase and related lyases	E	Glyoxalase,NUDIX	fila_con_anotacion	57	proteína_corta
+ADF40395.1	DSM	cand_DSM	BMD_3562	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	51	homólogos_en_otros_loci,proteína_corta
+ADF40432.1	DSM	cand_DSM	BMD_3599	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		conserved hypothetical protein		Immunity protein 22	S	DUF4284	fila_con_anotacion	125	
+ADF40433.1	DSM	cand_DSM	BMD_3600	2	DESC:COG_S_o_R	DESC		MepB family protein		MepB protein	S	MepB	fila_con_anotacion	167	
+ADF40437.1	DSM	cand_DSM	BMD_3604	1c	confianza baja (Proteólisis)	OTRAS		neutral protease B					fila_solo_ortologo	39	homólogos_en_otros_loci,proteína_corta
+ADF40451.1	DSM	cand_DSM	BMD_3618	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	43	proteína_corta
+ADF40467.1	DSM	cand_DSM	BMD_3634	1c	confianza baja (Asignada solo por COG)	REG		modulator protein RsbR		STAS domain	T	STAS	fila_con_anotacion	73	homólogos_en_otros_loci,proteína_corta
+ADF40468.1	DSM	cand_DSM	BMD_3635	1c	confianza baja (Asignada solo por COG)	REG		hypothetical protein		STAS domain	T	STAS	fila_con_anotacion	138	homólogos_en_otros_loci,patrón_multicopia
+ADF40475.1	DSM	cand_DSM	BMD_3642	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	208	
+ADF40476.1	DSM	cand_DSM	BMD_3643	2	DESC:dominio_generico	DESC		hypothetical protein	M1-1036	Psort location Cytoplasmic, score	S		fila_con_anotacion	178	
+ADF40478.1	DSM	cand_DSM	BMD_3645	1c	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	55	proteína_corta
+ADF40488.1	DSM	cand_DSM	BMD_3655	2	confianza baja (Bomba de eflujo FUSC (genérico))	TRANS		hypothetical protein		Fusaric acid resistance protein-like	S	ArAE_1,FUSC_2	fila_con_anotacion	123	
+ADF40492.1	DSM	cand_DSM	BMD_3659	2	DESC:solo_ortologo_eggnog	DESC	OMET (6 de 7 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	221	
+ADF40495.1	DSM	cand_DSM	BMD_3662	2	confianza baja (Otras enzimas o dominios con actividad general)	OTRAS		acetaldehyde dehydrogenase (acetylating)		Aldehyde dehydrogenase family	C	Aldedh	fila_con_anotacion	509	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado
+ADF40505.1	DSM	cand_DSM	BMD_3672	2	DESC:sin_fila_eggnog	DESC	OMET (3 de 5 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	41	proteína_corta
+ADF40513.1	DSM	cand_DSM	BMD_3680	2	DESC:hipotetica_o_DUF	DESC		conserved hypothetical protein		Domain of unknown function (DUF1932)	I	DUF1932,NAD_binding_2	fila_con_anotacion	296	
+ADF40525.1	DSM	cand_DSM	BMD_3692	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	45	proteína_corta
+ADF40557.1	DSM	cand_DSM	BMD_3724	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	55	homólogos_en_otros_loci,proteína_corta
+ADF40562.1	DSM	cand_DSM	BMD_3729	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	52	proteína_corta
+ADF40564.1	DSM	cand_DSM	BMD_3731	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		conserved hypothetical protein		SMI1 / KNR4 family	S	SUKH_6	fila_con_anotacion	186	
+ADF40565.1	DSM	cand_DSM	BMD_3732	2	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	87	proteína_corta
+ADF40571.1	DSM	cand_DSM	BMD_3738	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	74	varias_cadenas_en_locus,proteína_corta
+ADF40573.1	DSM	cand_DSM	BMD_3740	1c	DESC:dominio_generico	DESC		putative lipoprotein		sulfurtransferase activity	I	Cyclophil_like	fila_con_anotacion	172	
+ADF40586.1	DSM	cand_DSM	BMD_3753	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	54	proteína_corta
+ADF40589.1	DSM	cand_DSM	BMD_3756	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	52	proteína_corta
+ADF40603.1	DSM	cand_DSM	BMD_3770	1c	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	106	homólogos_en_otros_loci
+ADF40607.1	DSM	cand_DSM	BMD_3774	1c	DESC:sin_descripcion_informativa	DESC		hypothetical protein	yoaF				fila_con_anotacion	93	cobertura_parcial,proteína_corta
+ADF40626.1	DSM	cand_DSM	BMD_3793	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	39	homólogos_en_otros_loci,proteína_corta
+ADF40628.1	DSM	cand_DSM	BMD_3795	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	150	
+ADF40643.1	DSM	cand_DSM	BMD_3810	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	44	proteína_corta
+ADF40651.1	DSM	cand_DSM	BMD_3818	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	50	proteína_corta
+ADF40653.1	DSM	cand_DSM	BMD_3820	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	49	proteína_corta
+ADF40659.1	DSM	cand_DSM	BMD_3826	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	51	proteína_corta
+ADF40670.1	DSM	cand_DSM	BMD_3837	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	55	proteína_corta
+ADF40675.1	DSM	cand_DSM	BMD_3842	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	56	homólogos_en_otros_loci,proteína_corta
+ADF40746.1	DSM	cand_DSM	BMD_3913	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	56	homólogos_en_otros_loci,proteína_corta
+ADF40790.1	DSM	cand_DSM	BMD_3959	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	45	proteína_corta
+ADF40807.1	DSM	cand_DSM	BMD_3976	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	47	proteína_corta
+ADF40811.1	DSM	cand_DSM	BMD_3980	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	41	proteína_corta
+ADF40812.1	DSM	cand_DSM	BMD_3981	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	37	proteína_corta
+ADF40842.1	DSM	cand_DSM	BMD_4011	1b	DESC:solo_ortologo_eggnog	DESC		conserved hypothetical protein					fila_solo_ortologo	50	proteína_corta
+ADF40845.1	DSM	cand_DSM	BMD_4014	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	39	proteína_corta
+ADF40848.1	DSM	cand_DSM	BMD_4017	1a	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	54	proteína_corta
+ADF40866.1	DSM	cand_DSM	BMD_4035	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	53	proteína_corta
+ADF40878.1	DSM	cand_DSM	BMD_4047	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	52	proteína_corta
+ADF40890.1	DSM	cand_DSM	BMD_4060	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	55	proteína_corta
+ADF40915.1	DSM	cand_DSM	BMD_4085	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	40	proteína_corta
+ADF41163.1	DSM	cand_DSM	BMD_4333	1b	DESC:hipotetica_o_DUF	DESC		conserved hypothetical protein		Family of unknown function (DUF5359)	S	DUF5359	fila_con_anotacion	58	proteína_corta
+ADF41265.1	DSM	cand_DSM	BMD_4435	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	39	proteína_corta
+ADF41319.1	DSM	cand_DSM	BMD_4490	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	58	proteína_corta
+ADF41328.1	DSM	cand_DSM	BMD_4499	1c	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	44	homólogos_en_otros_loci,proteína_corta
+ADF41333.1	DSM	cand_DSM	BMD_4509	1c	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	44	proteína_corta
+ADF41422.1	DSM	cand_DSM	BMD_4598	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	45	proteína_corta
+ADF41597.1	DSM	cand_DSM	BMD_4774	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	55	proteína_corta
+ADF41618.1	DSM	cand_DSM	BMD_4795	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	58	proteína_corta
+ADF42006.1	DSM	cand_DSM	BMD_5207	2	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyl transferase, family 2		Glycosyltransferase like family 2	M	Glycos_transf_2	fila_con_anotacion	312	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+ADF42031.1	DSM	cand_DSM	BMD_5232	2	confianza baja (Proteólisis)	OTRAS		conserved hypothetical protein		Peptidase propeptide and YPEB domain	S	PepSY	fila_con_anotacion	345	homólogos_en_otros_loci
+ADF42034.1	DSM	cand_DSM	BMD_5235	2	confianza baja (Proteólisis)	OTRAS		putative peptidase		Peptidase propeptide and YPEB domain	S	PepSY	fila_con_anotacion	280	homólogos_en_otros_loci
+QCY23250.1	NBRC	cand_NBRC_cromosoma	EQG57_00880	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	66	proteína_corta
+QCY23279.1	NBRC	cand_NBRC_cromosoma	EQG57_01085	1a	DESC:COG_S_o_R	DESC		FMN-binding protein		FMN_bind	S	FMN_bind	fila_con_anotacion	170	
+QCY23316.1	NBRC	cand_NBRC_cromosoma	EQG57_01360	2	confianza baja (Asignada solo por COG)	CARB		exo-alpha-sialidase		neuraminidase (sialidase)	G	BNR_2	fila_con_anotacion	388	
+QCY23318.1	NBRC	cand_NBRC_cromosoma	EQG57_01370	2	confianza baja (Hidrolasas (sustrato no definido))	OTRAS		alpha/beta hydrolase		Carboxylesterase family	I	Abhydrolase_3,COesterase	fila_con_anotacion	325	homólogos_en_otros_loci
+QCY28168.1	NBRC	cand_NBRC_cromosoma	EQG57_01985	1b	DESC:hipotetica_o_DUF	DESC		DUF3237 family protein					sin_fila_eggnog	56	proteína_corta
+QCY23480.1	NBRC	cand_NBRC_cromosoma	EQG57_02330	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	62	proteína_corta
+QCY23682.1	NBRC	cand_NBRC_cromosoma	EQG57_03510	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	83	proteína_corta
+QCY23691.1	NBRC	cand_NBRC_cromosoma	EQG57_03555	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	66	proteína_corta
+QCY23735.1	NBRC	cand_NBRC_cromosoma	EQG57_03780	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	59	proteína_corta
+QCY28176.1	NBRC	cand_NBRC_cromosoma	EQG57_03980	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	128	
+QCY23843.1	NBRC	cand_NBRC_cromosoma	EQG57_04350	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	76	homólogos_en_otros_loci,solo_CDS_hebra_opuesta,proteína_corta
+QCY23931.1	NBRC	cand_NBRC_cromosoma	EQG57_04810	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	79	homólogos_en_otros_loci,solo_CDS_hebra_opuesta,proteína_corta
+QCY24027.1	NBRC	cand_NBRC_cromosoma	EQG57_05300	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	226	homólogos_en_otros_loci
+QCY24028.1	NBRC	cand_NBRC_cromosoma	EQG57_05305	2	DESC:hipotetica_o_DUF	DESC		hypothetical protein				DUF2974	fila_solo_PFAM	537	
+QCY24029.1	NBRC	cand_NBRC_cromosoma	EQG57_05310	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	118	
+QCY24030.1	NBRC	cand_NBRC_cromosoma	EQG57_05315	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	225	homólogos_en_otros_loci
+QCY24063.1	NBRC	cand_NBRC_cromosoma	EQG57_05495	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	72	proteína_corta
+QCY24069.1	NBRC	cand_NBRC_cromosoma	EQG57_05530	2	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyltransferase family 2 protein		Glycosyl transferase family group 2	M	Glyco_tranf_2_3,Glyco_trans_2_3,Glycos_transf_2	fila_con_anotacion	500	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+QCY24070.1	NBRC	cand_NBRC_cromosoma	EQG57_05535	2	confianza baja (Polisacárido liasas (genérico))	CARB		alginate lyase family protein		Heparinase II/III N-terminus	S	Hepar_II_III,Hepar_II_III_N,Y_Y_Y	fila_con_anotacion	617	
+QCY24072.1	NBRC	cand_NBRC_cromosoma	EQG57_05550	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	76	proteína_corta
+QCY24073.1	NBRC	cand_NBRC_cromosoma	EQG57_05555	2	confianza baja (Motilidad (genérico))	MOTIL		putative motility protein		Putative motility protein	S	YjfB_motility	fila_con_anotacion	66	proteína_corta
+QCY24077.1	NBRC	cand_NBRC_cromosoma	EQG57_05575	2	confianza baja (Proteólisis)	OTRAS		DUF2974 domain-containing protein	wprA	Belongs to the peptidase S8 family	O	Peptidase_S8	fila_con_anotacion	733	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado
+QCY24078.1	NBRC	cand_NBRC_cromosoma	EQG57_05580	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	71	proteína_corta
+QCY24079.1	NBRC	cand_NBRC_cromosoma	EQG57_05585	2	DESC:dominio_generico	DESC		zinc ribbon domain-containing protein					fila_solo_ortologo	285	
+QCY24081.1	NBRC	cand_NBRC_cromosoma	EQG57_05595	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	424	
+QCY24083.1	NBRC	cand_NBRC_cromosoma	EQG57_05610	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	274	
+QCY24087.1	NBRC	cand_NBRC_cromosoma	EQG57_05630	2	confianza baja (Asignada solo por COG)	LIP		acyltransferase		Acyltransferase family	I	Acyl_transf_3	fila_con_anotacion	386	
+QCY24095.1	NBRC	cand_NBRC_cromosoma	EQG57_05670	2	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyltransferase family 1 protein		Glycosyl transferases group 1	M	Glyco_transf_4,Glycos_transf_1	fila_con_anotacion	355	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+QCY24098.1	NBRC	cand_NBRC_cromosoma	EQG57_05685	2	DESC:sin_fila_eggnog	DESC	PARED (4 de 11 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	136	
+QCY24099.1	NBRC	cand_NBRC_cromosoma	EQG57_05690	2	DESC:hipotetica_o_DUF	DESC	PARED (4 de 11 vecinas en la racha)	hypothetical protein		DUF based on E. rectale Gene description (DUF3880)	M	DUF3880,Glyco_trans_1_2	fila_con_anotacion	718	
+QCY24100.1	NBRC	cand_NBRC_cromosoma	EQG57_05695	2	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyltransferase family 1 protein		transferase activity, transferring glycosyl groups	M	Glyco_trans_1_4,Glyco_transf_4,Glycos_transf_1	fila_con_anotacion	710	
+QCY24102.1	NBRC	cand_NBRC_cromosoma	EQG57_05705	2	confianza baja (Polisacárido liasas (genérico))	CARB		hypothetical protein		Heparinase II/III N-terminus	S	Hepar_II_III,Hepar_II_III_N,Y_Y_Y	fila_con_anotacion	337	
+QCY24106.1	NBRC	cand_NBRC_cromosoma	EQG57_05725	2	DESC:sin_descripcion_informativa	DESC	TRANS (2 de 3 vecinas en la racha)	hypothetical protein				Y_Y_Y	fila_solo_PFAM	128	
+QCY24111.1	NBRC	cand_NBRC_cromosoma	EQG57_05760	2	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyltransferase WbuB		Glycosyl transferases group 1	M	Glyco_transf_4,Glycos_transf_1	fila_con_anotacion	421	
+QCY24112.1	NBRC	cand_NBRC_cromosoma	EQG57_05765	2	confianza baja (Transferasas (sustrato no definido))	OTRAS		acyltransferase		Hexapeptide repeat of succinyl-transferase	S	Hexapep,Hexapep_2	fila_con_anotacion	185	homólogos_en_otros_loci
+QCY24113.1	NBRC	cand_NBRC_cromosoma	EQG57_05770	2	confianza baja (Asignada solo por COG)	CARB		acyltransferase		Acyltransferase family	G	Acyl_transf_3	fila_con_anotacion	368	
+QCY24114.1	NBRC	cand_NBRC_cromosoma	EQG57_05775	2	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyltransferase family 2 protein		Glycosyl transferase family 2	M	Glycos_transf_2	fila_con_anotacion	302	
+QCY24115.1	NBRC	cand_NBRC_cromosoma	EQG57_05780	2	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyltransferase		Glycosyltransferase, group 1 family protein	M	Glycos_transf_1	fila_con_anotacion	380	
+QCY24116.1	NBRC	cand_NBRC_cromosoma	EQG57_05785	1a	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyltransferase		Glycosyl transferase family 2	S	Glycos_transf_2	fila_con_anotacion	262	homólogos_en_otros_loci
+QCY24117.1	NBRC	cand_NBRC_cromosoma	EQG57_05790	2	confianza baja (Transferasas (sustrato no definido))	OTRAS		acyltransferase		Hexapeptide repeat of succinyl-transferase	S	Hexapep,Hexapep_2	fila_con_anotacion	195	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado
+QCY24119.1	NBRC	cand_NBRC_cromosoma	EQG57_05800	1a	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyltransferase family 1 protein		transferase activity, transferring glycosyl groups	M	Glyco_tran_WbsX,Glyco_trans_1_4,Glyco_transf_4,Glycos_transf_1,Glycos_transf_2	fila_con_anotacion	387	homólogos_en_otros_loci,mejor_cadena_global_fuera_del_locus
+QCY24130.1	NBRC	cand_NBRC_cromosoma	EQG57_05855	2	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyltransferase WbuB		Glycosyl transferase group 1 protein	M	Glyco_trans_4_4,Glyco_transf_4,Glycos_transf_1	fila_con_anotacion	417	
+QCY24131.1	NBRC	cand_NBRC_cromosoma	EQG57_05860	2	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyltransferase		Glycosyl Transferase	M	Glyco_trans_1_4,Glyco_trans_4_4,Glyco_transf_4,Glycos_transf_1	fila_con_anotacion	427	
+QCY28190.1	NBRC	cand_NBRC_cromosoma	EQG57_06315	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	62	homólogos_en_otros_loci,proteína_corta
+QCY24448.1	NBRC	cand_NBRC_cromosoma	EQG57_07530	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	60	proteína_corta
+QCY24565.1	NBRC	cand_NBRC_cromosoma	EQG57_08125	1c	confianza baja (Proteólisis)	OTRAS		peptidase		Belongs to the peptidase S51 family	PQ	Peptidase_S51	fila_con_anotacion	358	homólogos_en_otros_loci,cobertura_parcial
+QCY24577.1	NBRC	cand_NBRC_cromosoma	EQG57_08200	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	64	proteína_corta
+QCY24578.1	NBRC	cand_NBRC_cromosoma	EQG57_08205	2	confianza baja (Asignada solo por COG)	AA		VOC family protein		cog cog0346	E	Glyoxalase	fila_con_anotacion	130	
+QCY24579.1	NBRC	cand_NBRC_cromosoma	EQG57_08210	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	174	cobertura_parcial
+QCY24580.1	NBRC	cand_NBRC_cromosoma	EQG57_08215	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	104	
+QCY24582.1	NBRC	cand_NBRC_cromosoma	EQG57_08225	1c	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	78	proteína_corta
+QCY24585.1	NBRC	cand_NBRC_cromosoma	EQG57_08240	1b	DESC:hipotetica_o_DUF	DESC		hypothetical protein		YesK-like protein	S	YesK	fila_con_anotacion	93	homólogos_en_otros_loci,proteína_corta
+QCY24596.1	NBRC	cand_NBRC_cromosoma	EQG57_08295	2	DESC:hipotetica_o_DUF	DESC		DUF3923 family protein		Protein of unknown function (DUF3923)	S	DUF3923	fila_con_anotacion	76	proteína_corta
+QCY24597.1	NBRC	cand_NBRC_cromosoma	EQG57_08300	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	116	
+QCY24598.1	NBRC	cand_NBRC_cromosoma	EQG57_08305	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	110	
+QCY24603.1	NBRC	cand_NBRC_cromosoma	EQG57_08345	1b	confianza baja (Transferasas (sustrato no definido))	OTRAS		GNAT family N-acetyltransferase		acetyltransferase	E	Acetyltransf_1,Acetyltransf_9,DUF2441	fila_con_anotacion	153	cobertura_parcial
+QCY24604.1	NBRC	cand_NBRC_cromosoma	EQG57_08350	1c	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	77	proteína_corta
+QCY24611.1	NBRC	cand_NBRC_cromosoma	EQG57_08395	2	DESC:dominio_generico	DESC		NDxxF motif lipoprotein					fila_solo_ortologo	195	
+QCY28200.1	NBRC	cand_NBRC_cromosoma	EQG57_08400	2	DESC:dominio_generico	DESC		hypothetical protein		Psort location CytoplasmicMembrane, score	S		fila_con_anotacion	162	
+QCY24612.1	NBRC	cand_NBRC_cromosoma	EQG57_08405	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	60	proteína_corta
+QCY24613.1	NBRC	cand_NBRC_cromosoma	EQG57_08410	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	133	homólogos_en_otros_loci
+QCY24614.1	NBRC	cand_NBRC_cromosoma	EQG57_08415	2	confianza baja (Transferasas (sustrato no definido))	OTRAS		hypothetical protein		Arylsulfotransferase (ASST)	S	Arylsulfotran_2	fila_con_anotacion	504	
+QCY24637.1	NBRC	cand_NBRC_cromosoma	EQG57_08530	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	264	
+QCY24638.1	NBRC	cand_NBRC_cromosoma	EQG57_08535	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	170	
+QCY24642.1	NBRC	cand_NBRC_cromosoma	EQG57_08555	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	158	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+QCY24643.1	NBRC	cand_NBRC_cromosoma	EQG57_08560	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	161	
+QCY24644.1	NBRC	cand_NBRC_cromosoma	EQG57_08565	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	100	varias_cadenas_en_locus
+QCY24646.1	NBRC	cand_NBRC_cromosoma	EQG57_08575	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	63	proteína_corta
+QCY24663.1	NBRC	cand_NBRC_cromosoma	EQG57_08665	1b	DESC:hipotetica_o_DUF	DESC		hypothetical protein		YesK-like protein	S	YesK	fila_con_anotacion	93	homólogos_en_otros_loci,proteína_corta
+QCY24673.1	NBRC	cand_NBRC_cromosoma	EQG57_08720	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	71	homólogos_en_otros_loci,proteína_corta
+QCY24683.1	NBRC	cand_NBRC_cromosoma	EQG57_08770	2	confianza baja (Otras enzimas o dominios con actividad general)	OTRAS		YjhG/YagF family D-xylonate dehydratase		Dehydratase family	EG	ILVD_EDD	fila_con_anotacion	662	homólogos_en_otros_loci
+QCY24705.1	NBRC	cand_NBRC_cromosoma	EQG57_08885	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	65	proteína_corta
+QCY24708.1	NBRC	cand_NBRC_cromosoma	EQG57_08900	1a	DESC:hipotetica_o_DUF	DESC		DinB family protein		Protein of unknown function (DUF664)	S	DinB_2	fila_con_anotacion	163	
+QCY24710.1	NBRC	cand_NBRC_cromosoma	EQG57_08910	2	confianza baja (Hidrolasas (sustrato no definido))	OTRAS		serine hydrolase family protein		Serine hydrolase	S	Ser_hydrolase	fila_con_anotacion	188	
+QCY24712.1	NBRC	cand_NBRC_cromosoma	EQG57_08920	2	confianza baja (Transferasas (sustrato no definido))	OTRAS		GNAT family N-acetyltransferase	ttr	GCN5 family acetyltransferase	K	Acetyltransf_1,Acetyltransf_10	fila_con_anotacion	174	homólogos_en_otros_loci
+QCY24713.1	NBRC	cand_NBRC_cromosoma	EQG57_08925	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	133	
+QCY24716.1	NBRC	cand_NBRC_cromosoma	EQG57_08940	4	confianza baja (Lípidos (genérico))	LIP		PLDc_N domain-containing protein					fila_solo_ortologo	280	
+QCY24717.1	NBRC	cand_NBRC_cromosoma	EQG57_08945	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	132	
+QCY24720.1	NBRC	cand_NBRC_cromosoma	EQG57_08970	4	confianza baja (Nucleasas (función no definida))	OTRAS		hypothetical protein		Deoxyribonuclease NucA/NucB	S	DNase_NucA_NucB	fila_con_anotacion	561	
+QCY24725.1	NBRC	cand_NBRC_cromosoma	EQG57_08995	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	61	homólogos_en_otros_loci,proteína_corta
+QCY24732.1	NBRC	cand_NBRC_cromosoma	EQG57_09030	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	74	homólogos_en_otros_loci,proteína_corta
+QCY24737.1	NBRC	cand_NBRC_cromosoma	EQG57_09055	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	79	homólogos_en_otros_loci,duplicado_en_origen,proteína_corta
+QCY24740.1	NBRC	cand_NBRC_cromosoma	EQG57_09070	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	60	proteína_corta
+QCY24755.1	NBRC	cand_NBRC_cromosoma	EQG57_09150	4	DESC:sin_fila_eggnog	DESC	MOVIL (3 de 4 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	87	proteína_corta
+QCY24756.1	NBRC	cand_NBRC_cromosoma	EQG57_09155	4	DESC:hipotetica_o_DUF	DESC	MOVIL (3 de 4 vecinas en la racha)	DUF4386 domain-containing protein		Domain of unknown function (DUF4386)	S	DUF4386	fila_con_anotacion	237	
+QCY24771.1	NBRC	cand_NBRC_cromosoma	EQG57_09250	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	139	homólogos_en_otros_loci
+QCY24773.1	NBRC	cand_NBRC_cromosoma	EQG57_09265	4	DESC:hipotetica_o_DUF	DESC		DUF1450 domain-containing protein					sin_fila_eggnog	74	proteína_corta
+QCY24774.1	NBRC	cand_NBRC_cromosoma	EQG57_09270	4	confianza baja (Otras enzimas o dominios con actividad general)	OTRAS		cupin		Cupin domain	Q	Cupin_2	fila_con_anotacion	320	
+QCY24781.1	NBRC	cand_NBRC_cromosoma	EQG57_09310	1c	confianza baja (Inhibidor de lisozima)	DEFENSA		DUF1311 domain-containing protein		Lysozyme inhibitor LprI	S	LprI	fila_con_anotacion	370	homólogos_en_otros_loci
+QCY28204.1	NBRC	cand_NBRC_cromosoma	EQG57_09365	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	185	
+QCY24791.1	NBRC	cand_NBRC_cromosoma	EQG57_09385	1b	DESC:hipotetica_o_DUF	DESC		YolD-like family protein		YolD-like protein	S	YolD	fila_con_anotacion	110	homólogos_en_otros_loci,mejor_cadena_global_fuera_del_locus,cobertura_parcial
+QCY24792.1	NBRC	cand_NBRC_cromosoma	EQG57_09395	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	150	
+QCY24794.1	NBRC	cand_NBRC_cromosoma	EQG57_09405	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	127	
+QCY24817.1	NBRC	cand_NBRC_cromosoma	EQG57_09530	2	DESC:hipotetica_o_DUF	DESC		DUF1446 domain-containing protein		Pfam:DUF1446	E	AtuA	fila_con_anotacion	444	
+QCY24818.1	NBRC	cand_NBRC_cromosoma	EQG57_09535	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	103	
+QCY24819.1	NBRC	cand_NBRC_cromosoma	EQG57_09540	1c	confianza baja (Hidrolasas (sustrato no definido))	OTRAS		peptidase		Putative esterase	S	Abhydrolase_2,CHB_HEX_C_1,Esterase,Esterase_phd,Peptidase_S9,SLH	fila_con_anotacion	368	homólogos_en_otros_loci,mejor_cadena_global_fuera_del_locus,cobertura_parcial
+QCY24863.1	NBRC	cand_NBRC_cromosoma	EQG57_09770	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	233	
+QCY28208.1	NBRC	cand_NBRC_cromosoma	EQG57_09775	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	169	
+QCY24890.1	NBRC	cand_NBRC_cromosoma	EQG57_09920	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	80	proteína_corta
+QCY24891.1	NBRC	cand_NBRC_cromosoma	EQG57_09925	1a	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	65	proteína_corta
+QCY24993.1	NBRC	cand_NBRC_cromosoma	EQG57_10455	1b	DESC:dominio_generico	DESC		hypothetical protein		Cysteine-rich CWC	S	Cys_rich_CWC	fila_con_anotacion	69	proteína_corta
+QCY25105.1	NBRC	cand_NBRC_cromosoma	EQG57_11045	2	DESC:COG_S_o_R	DESC		DinB family protein		DinB superfamily	S	DinB,DinB_2	fila_con_anotacion	156	
+QCY25122.1	NBRC	cand_NBRC_cromosoma	EQG57_11135	4	DESC:hipotetica_o_DUF	DESC	MOVIL (2 de 6 vecinas en la racha)	DUF1827 family protein	XK27_09445	Domain of unknown function (DUF1827)	S	DUF1827	fila_con_anotacion	96	proteína_corta
+QCY28218.1	NBRC	cand_NBRC_cromosoma	EQG57_11140	4	confianza baja (Proteólisis)	OTRAS		hypothetical protein		Zn peptidase	E	Peptidase_M78	fila_con_anotacion	141	
+QCY25125.1	NBRC	cand_NBRC_cromosoma	EQG57_11155	4	DESC:hipotetica_o_DUF	DESC	MOVIL (2 de 6 vecinas en la racha)	group-specific protein				HTH_17	fila_solo_PFAM	89	proteína_corta
+QCY25128.1	NBRC	cand_NBRC_cromosoma	EQG57_11175	4	DESC:hipotetica_o_DUF	DESC		DUF4177 domain-containing protein		Domain of unknown function (DUF4177)	S	DUF4177	fila_con_anotacion	62	proteína_corta
+QCY25132.1	NBRC	cand_NBRC_cromosoma	EQG57_11200	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	121	
+QCY25133.1	NBRC	cand_NBRC_cromosoma	EQG57_11205	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	62	proteína_corta
+QCY25134.1	NBRC	cand_NBRC_cromosoma	EQG57_11210	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	176	
+QCY28221.1	NBRC	cand_NBRC_cromosoma	EQG57_11215	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	144	homólogos_en_otros_loci
+QCY25136.1	NBRC	cand_NBRC_cromosoma	EQG57_11230	4	DESC:sin_fila_eggnog	DESC	MOVIL (12 de 24 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	75	proteína_corta
+QCY25137.1	NBRC	cand_NBRC_cromosoma	EQG57_11235	4	confianza baja (Nucleasas (función no definida))	OTRAS		HNH endonuclease		HNH nucleases	V	HNH	fila_con_anotacion	106	
+QCY25138.1	NBRC	cand_NBRC_cromosoma	EQG57_11240	4	confianza baja (Proteínas de fago)	MOVIL		hypothetical protein				Terminase_4	fila_solo_PFAM	111	
+QCY25140.1	NBRC	cand_NBRC_cromosoma	EQG57_11255	4	confianza baja (Proteólisis)	OTRAS		Clp protease ClpP	clpP	Serine dehydrogenase proteinase	OU	CLP_protease	fila_con_anotacion	260	homólogos_en_otros_loci,patrón_multicopia
+QCY25144.1	NBRC	cand_NBRC_cromosoma	EQG57_11275	4	confianza baja (Proteínas de fago)	MOVIL		hypothetical protein				HK97-gp10_like	fila_solo_PFAM	130	
+QCY25145.1	NBRC	cand_NBRC_cromosoma	EQG57_11280	4	DESC:solo_ortologo_eggnog	DESC	MOVIL (12 de 24 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	124	
+QCY25147.1	NBRC	cand_NBRC_cromosoma	EQG57_11290	4	DESC:solo_ortologo_eggnog	DESC	MOVIL (12 de 24 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	63	proteína_corta
+QCY25148.1	NBRC	cand_NBRC_cromosoma	EQG57_11295	4	DESC:solo_ortologo_eggnog	DESC	MOVIL (12 de 24 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	118	
+QCY25149.1	NBRC	cand_NBRC_cromosoma	EQG57_11300	4	DESC:solo_ortologo_eggnog	DESC	MOVIL (12 de 24 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	62	proteína_corta
+QCY25154.1	NBRC	cand_NBRC_cromosoma	EQG57_11325	4	DESC:solo_ortologo_eggnog	DESC	MOVIL (12 de 24 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	358	
+QCY25156.1	NBRC	cand_NBRC_cromosoma	EQG57_11335	4	DESC:solo_ortologo_eggnog	DESC	MOVIL (12 de 24 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	193	
+QCY25159.1	NBRC	cand_NBRC_cromosoma	EQG57_11350	4	DESC:dominio_generico	DESC	MOVIL (12 de 24 vecinas en la racha)	toll/interleukin-1 receptor domain-containing protein		TIR domain	S	Mrr_cat,SIR2_2,TIR_2	fila_con_anotacion	272	
+QCY25161.1	NBRC	cand_NBRC_cromosoma	EQG57_11360	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	267	
+QCY25162.1	NBRC	cand_NBRC_cromosoma	EQG57_11365	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	311	
+QCY25164.1	NBRC	cand_NBRC_cromosoma	EQG57_11385	4	confianza baja (Transferasas (sustrato no definido))	OTRAS		GNAT family N-acetyltransferase		Acetyltransferase (GNAT) domain	S	Acetyltransf_9	fila_con_anotacion	293	
+QCY25187.1	NBRC	cand_NBRC_cromosoma	EQG57_11510	1c	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	94	homólogos_en_otros_loci,proteína_corta
+QCY25196.1	NBRC	cand_NBRC_cromosoma	EQG57_11585	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	85	proteína_corta
+QCY25198.1	NBRC	cand_NBRC_cromosoma	EQG57_11595	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	86	solo_CDS_hebra_opuesta,proteína_corta
+QCY25200.1	NBRC	cand_NBRC_cromosoma	EQG57_11605	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	184	
+QCY25201.1	NBRC	cand_NBRC_cromosoma	EQG57_11610	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	252	
+QCY25202.1	NBRC	cand_NBRC_cromosoma	EQG57_11615	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	70	proteína_corta
+QCY25203.1	NBRC	cand_NBRC_cromosoma	EQG57_11620	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	82	proteína_corta
+QCY25205.1	NBRC	cand_NBRC_cromosoma	EQG57_11630	1b	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyltransferase family 1 protein		Glycosyl transferase 4-like	M	Glyco_trans_1_4,Glyco_transf_4,Glycos_transf_1,PS_pyruv_trans	fila_con_anotacion	379	homólogos_en_otros_loci,cobertura_parcial
+QCY25378.1	NBRC	cand_NBRC_cromosoma	EQG57_12525	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	133	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+QCY25415.1	NBRC	cand_NBRC_cromosoma	EQG57_12730	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	74	proteína_corta
+QCY25438.1	NBRC	cand_NBRC_cromosoma	EQG57_12870	4	confianza baja (Otras enzimas o dominios con actividad general)	OTRAS		SDR family oxidoreductase		NmrA-like family	GM	NAD_binding_10,NmrA	fila_con_anotacion	287	
+QCY25442.1	NBRC	cand_NBRC_cromosoma	EQG57_12895	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	259	
+QCY25448.1	NBRC	cand_NBRC_cromosoma	EQG57_12940	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	64	proteína_corta
+QCY25449.1	NBRC	cand_NBRC_cromosoma	EQG57_12945	4	confianza baja (Nucleótidos (genérico))	NUC		PRK06696 family protein		Phosphoribulokinase / Uridine kinase family	F	PRK	fila_con_anotacion	218	
+QCY25450.1	NBRC	cand_NBRC_cromosoma	EQG57_12950	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	72	proteína_corta
+QCY25452.1	NBRC	cand_NBRC_cromosoma	EQG57_12960	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	84	proteína_corta
+QCY28233.1	NBRC	cand_NBRC_cromosoma	EQG57_13050	4	confianza baja (Transferasas (sustrato no definido))	OTRAS		hypothetical protein		peptidyl-tyrosine sulfation	S		fila_con_anotacion	95	proteína_corta
+QCY25466.1	NBRC	cand_NBRC_cromosoma	EQG57_13055	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	79	homólogos_en_otros_loci,proteína_corta
+QCY25468.1	NBRC	cand_NBRC_cromosoma	EQG57_13065	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	237	
+QCY25472.1	NBRC	cand_NBRC_cromosoma	EQG57_13085	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	78	proteína_corta
+QCY25474.1	NBRC	cand_NBRC_cromosoma	EQG57_13100	4	DESC:dominio_generico	DESC		hypothetical protein		Right handed beta helix region	P	Beta_helix	fila_con_anotacion	221	
+QCY25499.1	NBRC	cand_NBRC_cromosoma	EQG57_13235	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	75	proteína_corta
+QCY25567.1	NBRC	cand_NBRC_cromosoma	EQG57_13585	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	75	proteína_corta
+QCY25577.1	NBRC	cand_NBRC_cromosoma	EQG57_13640	1b	confianza baja (Pilina / peptidasa de prepilina (competencia o secreción))	COMP		hypothetical protein		COG1989 Type II secretory pathway, prepilin signal peptidase PulO and related peptidases	S		fila_con_anotacion	99	proteína_corta
+QCY25657.1	NBRC	cand_NBRC_cromosoma	EQG57_14055	2	confianza baja (Estrés (dominio genérico))	ESTRES		tetratricopeptide repeat protein		chaperone-mediated protein folding	L	TPR_1,TPR_14,TPR_16,TPR_19,TPR_2,TPR_8	fila_con_anotacion	138	
+QCY25658.1	NBRC	cand_NBRC_cromosoma	EQG57_14060	2	confianza baja (Estrés (dominio genérico))	ESTRES		hypothetical protein		chaperone-mediated protein folding	L	TPR_14,TPR_16,TPR_19	fila_con_anotacion	139	
+QCY25660.1	NBRC	cand_NBRC_cromosoma	EQG57_14070	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		hypothetical protein		Immunity protein 47	S	Imm47	fila_con_anotacion	264	
+QCY25662.1	NBRC	cand_NBRC_cromosoma	EQG57_14080	1c	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	125	
+QCY28236.1	NBRC	cand_NBRC_cromosoma	EQG57_14090	2	DESC:hipotetica_o_DUF	DESC		DUF600 family protein		Protein of unknown function, DUF600	S	DUF600	fila_con_anotacion	162	homólogos_en_otros_loci
+QCY25664.1	NBRC	cand_NBRC_cromosoma	EQG57_14105	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		SMI1/KNR4 family protein					fila_solo_ortologo	238	
+QCY28237.1	NBRC	cand_NBRC_cromosoma	EQG57_14120	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		SMI1/KNR4 family protein		SMI1 / KNR4 family	S	Colicin-DNase,SMI1_KNR4,SUKH_6	fila_con_anotacion	162	
+QCY25665.1	NBRC	cand_NBRC_cromosoma	EQG57_14125	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		hypothetical protein		SMI1-KNR4 cell-wall	S	Colicin-DNase,SUKH_6	fila_con_anotacion	92	proteína_corta
+QCY25666.1	NBRC	cand_NBRC_cromosoma	EQG57_14130	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	154	
+QCY28238.1	NBRC	cand_NBRC_cromosoma	EQG57_14135	2	confianza baja (Nucleasas (función no definida))	OTRAS		hypothetical protein		nuclease activity	U		fila_con_anotacion	161	
+QCY25710.1	NBRC	cand_NBRC_cromosoma	EQG57_14365	1c	confianza baja (Proteólisis)	OTRAS		peptidase E	ygaJ	Belongs to the peptidase S51 family	E	Peptidase_S51	fila_con_anotacion	235	
+QCY25716.1	NBRC	cand_NBRC_cromosoma	EQG57_14400	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		SecY-interacting protein Syd		Syd protein (SUKH-2)	S	Syd	fila_con_anotacion	180	
+QCY25717.1	NBRC	cand_NBRC_cromosoma	EQG57_14405	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		SMI1/KNR4 family protein		SMI1-KNR4 cell-wall	S	SUKH_5	fila_con_anotacion	148	
+QCY25718.1	NBRC	cand_NBRC_cromosoma	EQG57_14410	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		hypothetical protein		Immunity protein 48	S	Imm48	fila_con_anotacion	134	
+QCY25719.1	NBRC	cand_NBRC_cromosoma	EQG57_14415	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	163	
+QCY25728.1	NBRC	cand_NBRC_cromosoma	EQG57_14475	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	160	
+QCY25730.1	NBRC	cand_NBRC_cromosoma	EQG57_14485	2	DESC:COG_S_o_R	DESC		damage-inducible protein DinB	yizA	DinB family	S	DinB	fila_con_anotacion	162	
+QCY25732.1	NBRC	cand_NBRC_cromosoma	EQG57_14505	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		SMI1/KNR4 family protein		SMI1-KNR4 cell-wall	S	SUKH_5	fila_con_anotacion	147	
+QCY28241.1	NBRC	cand_NBRC_cromosoma	EQG57_14515	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		SMI1/KNR4 family protein		SMI1 / KNR4 family	S	SUKH_6	fila_con_anotacion	147	
+QCY25733.1	NBRC	cand_NBRC_cromosoma	EQG57_14520	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		SMI1/KNR4 family protein	yokK	SMI1 / KNR4 family	S	SUKH_6	fila_con_anotacion	142	
+QCY25734.1	NBRC	cand_NBRC_cromosoma	EQG57_14525	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		SMI1/KNR4 family protein		SMI1-KNR4 cell-wall	S	SMI1_KNR4,SUKH_5	fila_con_anotacion	151	
+QCY25735.1	NBRC	cand_NBRC_cromosoma	EQG57_14530	2	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		SMI1/KNR4 family protein					fila_solo_ortologo	143	
+QCY25736.1	NBRC	cand_NBRC_cromosoma	EQG57_14535	2	confianza baja (Proteólisis)	OTRAS		hypothetical protein		self proteolysis	M	PT-HINT,RHS_repeat	fila_con_anotacion	93	proteína_corta
+QCY25737.1	NBRC	cand_NBRC_cromosoma	EQG57_14540	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	95	proteína_corta
+QCY25738.1	NBRC	cand_NBRC_cromosoma	EQG57_14545	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	112	
+QCY28242.1	NBRC	cand_NBRC_cromosoma	EQG57_14555	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	68	proteína_corta
+QCY25741.1	NBRC	cand_NBRC_cromosoma	EQG57_14570	2	DESC:hipotetica_o_DUF	DESC		hypothetical protein		Family of unknown function (DUF5344)	S	DUF5344	fila_con_anotacion	90	proteína_corta
+QCY25756.1	NBRC	cand_NBRC_cromosoma	EQG57_14655	2	confianza baja (Hidrolasas (sustrato no definido))	OTRAS		N-acyl homoserine lactonase family protein		Metallo-beta-lactamase superfamily	S	Lactamase_B	fila_con_anotacion	282	
+QCY25761.1	NBRC	cand_NBRC_cromosoma	EQG57_14680	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	33	homólogos_en_otros_loci,patrón_multicopia,proteína_corta
+QCY25762.1	NBRC	cand_NBRC_cromosoma	EQG57_14685	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	68	proteína_corta
+QCY25763.1	NBRC	cand_NBRC_cromosoma	EQG57_14690	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	115	
+QCY25769.1	NBRC	cand_NBRC_cromosoma	EQG57_14770	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	227	
+QCY25790.1	NBRC	cand_NBRC_cromosoma	EQG57_14900	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	70	proteína_corta
+QCY25791.1	NBRC	cand_NBRC_cromosoma	EQG57_14905	4	DESC:hipotetica_o_DUF	DESC		DUF3888 domain-containing protein		Protein of unknown function (DUF3888)	S	DUF3888	fila_con_anotacion	130	
+QCY25792.1	NBRC	cand_NBRC_cromosoma	EQG57_14910	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	156	
+QCY25798.1	NBRC	cand_NBRC_cromosoma	EQG57_14950	1c	DESC:hipotetica_o_DUF	DESC		DUF805 domain-containing protein	yhaH	Protein of unknown function (DUF805)	S	DUF805	fila_con_anotacion	115	homólogos_en_otros_loci,mejor_cadena_global_fuera_del_locus
+QCY28250.1	NBRC	cand_NBRC_cromosoma	EQG57_15345	1c	DESC:hipotetica_o_DUF	DESC		DUF4183 domain-containing protein		Domain of unknown function (DUF4183)	S	DUF4183	fila_con_anotacion	97	proteína_corta
+QCY25871.1	NBRC	cand_NBRC_cromosoma	EQG57_15350	1b	DESC:hipotetica_o_DUF	DESC		DUF4183 domain-containing protein		Domain of unknown function (DUF4183)	S	DUF4183	fila_con_anotacion	84	cobertura_parcial,proteína_corta
+QCY25991.1	NBRC	cand_NBRC_cromosoma	EQG57_15980	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	174	cobertura_parcial
+QCY26158.1	NBRC	cand_NBRC_cromosoma	EQG57_16840	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	84	homólogos_en_otros_loci,proteína_corta
+QCY26168.1	NBRC	cand_NBRC_cromosoma	EQG57_16890	2	DESC:hipotetica_o_DUF	DESC		bh protein					fila_solo_ortologo	114	
+QCY26215.1	NBRC	cand_NBRC_cromosoma	EQG57_17130	2	confianza baja (Transferasas (sustrato no definido))	OTRAS		GNAT family N-acetyltransferase		Acetyltransferase (GNAT) domain	K	Acetyltransf_1	fila_con_anotacion	181	homólogos_en_otros_loci,patrón_multicopia
+QCY26225.1	NBRC	cand_NBRC_cromosoma	EQG57_17180	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	151	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+QCY28257.1	NBRC	cand_NBRC_cromosoma	EQG57_17550	1c	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	72	proteína_corta
+QCY26297.1	NBRC	cand_NBRC_cromosoma	EQG57_17555	2	DESC:sin_descripcion_informativa	DESC		hypothetical protein				C1q	fila_solo_PFAM	175	
+QCY26301.1	NBRC	cand_NBRC_cromosoma	EQG57_17575	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	139	homólogos_en_otros_loci
+QCY26345.1	NBRC	cand_NBRC_cromosoma	EQG57_17810	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	69	proteína_corta
+QCY26354.1	NBRC	cand_NBRC_cromosoma	EQG57_17855	2	confianza baja (Proteólisis)	OTRAS		hypothetical protein		CAAX protease self-immunity	S	Abi	fila_con_anotacion	67	proteína_corta
+QCY26355.1	NBRC	cand_NBRC_cromosoma	EQG57_17860	2	confianza baja (Proteólisis)	OTRAS		CPBP family intramembrane metalloprotease		infection protein	S	Abi	fila_con_anotacion	152	
+QCY26362.1	NBRC	cand_NBRC_cromosoma	EQG57_17905	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	85	proteína_corta
+QCY28260.1	NBRC	cand_NBRC_cromosoma	EQG57_17920	2	confianza baja (Otras enzimas o dominios con actividad general)	OTRAS		carbonate dehydratase		Bacterial transferase hexapeptide (six repeats)	S	Hexapep	fila_con_anotacion	232	
+QCY26376.1	NBRC	cand_NBRC_cromosoma	EQG57_17990	2	DESC:hipotetica_o_DUF	DESC		DUF4030 domain-containing protein		Protein of unknown function (DUF4030)	S	DUF4030	fila_con_anotacion	358	
+QCY28263.1	NBRC	cand_NBRC_cromosoma	EQG57_18095	2	DESC:sin_descripcion_informativa	DESC		hypothetical protein				C1q	fila_solo_PFAM	243	
+QCY26412.1	NBRC	cand_NBRC_cromosoma	EQG57_18190	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	81	proteína_corta
+QCY26424.1	NBRC	cand_NBRC_cromosoma	EQG57_18250	1c	DESC:hipotetica_o_DUF	DESC		DUF2500 domain-containing protein	yhhM	Protein of unknown function (DUF2500)	S	DUF2500	fila_con_anotacion	162	
+QCY26425.1	NBRC	cand_NBRC_cromosoma	EQG57_18255	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	65	homólogos_en_otros_loci,proteína_corta
+QCY26427.1	NBRC	cand_NBRC_cromosoma	EQG57_18265	2	confianza baja (Asignada solo por COG)	AA		transglutaminase domain-containing protein		Transglutaminase-like superfamily	E	Transglut_core	fila_con_anotacion	203	
+QCY26431.1	NBRC	cand_NBRC_cromosoma	EQG57_18285	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	79	homólogos_en_otros_loci,proteína_corta
+QCY28264.1	NBRC	cand_NBRC_cromosoma	EQG57_18315	2	confianza baja (Hidrolasas (sustrato no definido))	OTRAS		metallophosphoesterase		Calcineurin-like phosphoesterase	S	Metallophos	fila_con_anotacion	261	
+QCY26448.1	NBRC	cand_NBRC_cromosoma	EQG57_18375	2	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	401	
+QCY26498.1	NBRC	cand_NBRC_cromosoma	EQG57_18690	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	66	homólogos_en_otros_loci,proteína_corta
+QCY26500.1	NBRC	cand_NBRC_cromosoma	EQG57_18700	2	confianza baja (Hidrolasas (sustrato no definido))	OTRAS		amidohydrolase		Amidohydrolase	S	Amidohydro_2	fila_con_anotacion	263	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+QCY26505.1	NBRC	cand_NBRC_cromosoma	EQG57_18725	2	confianza baja (Sistema de dos componentes)	REG		PAS domain S-box protein		Motif C-terminal to PAS motifs (likely to contribute to PAS structural domain)	T	HATPase_c,HisKA,PAS_9	fila_con_anotacion	347	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+QCY26511.1	NBRC	cand_NBRC_cromosoma	EQG57_18755	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (4 de 5 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	79	homólogos_en_otros_loci,homólogo_fuera_no_ocupado,duplicado_en_origen,proteína_corta
+QCY28266.1	NBRC	cand_NBRC_cromosoma	EQG57_18760	2	confianza baja (Transferasas (sustrato no definido))	OTRAS		hypothetical protein		peptidyl-tyrosine sulfation	S		fila_con_anotacion	99	proteína_corta
+QCY26515.1	NBRC	cand_NBRC_cromosoma	EQG57_18780	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	70	homólogos_en_otros_loci,homólogo_fuera_no_ocupado,proteína_corta
+QCY26516.1	NBRC	cand_NBRC_cromosoma	EQG57_18785	2	confianza baja (Hidrolasas (sustrato no definido))	OTRAS		alpha/beta hydrolase	yqjL	hydrolases or acyltransferases (alpha beta hydrolase superfamily)	S	Abhydrolase_1,Abhydrolase_6,Hydrolase_4	fila_con_anotacion	246	homólogos_en_otros_loci
+QCY26519.1	NBRC	cand_NBRC_cromosoma	EQG57_18805	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	102	
+QCY26520.1	NBRC	cand_NBRC_cromosoma	EQG57_18810	2	DESC:hipotetica_o_DUF	DESC		DinB family protein		Protein of unknown function (DUF664)	S	DinB_2	fila_con_anotacion	163	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+QCY26521.1	NBRC	cand_NBRC_cromosoma	EQG57_18815	2	confianza baja (Asignada solo por COG)	OMET		isochorismatase family protein		Isochorismatase family	Q	Isochorismatase	fila_con_anotacion	185	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+QCY26523.1	NBRC	cand_NBRC_cromosoma	EQG57_18825	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	85	proteína_corta
+QCY26542.1	NBRC	cand_NBRC_cromosoma	EQG57_18930	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	96	proteína_corta
+QCY26543.1	NBRC	cand_NBRC_cromosoma	EQG57_18940	4	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	55	proteína_corta
+QCY26565.1	NBRC	cand_NBRC_cromosoma	EQG57_19070	2	confianza baja (Asignada solo por COG)	TRANS		hypothetical protein		PFAM TrkA-C domain protein	P	TrkA_C	fila_con_anotacion	228	
+QCY28269.1	NBRC	cand_NBRC_cromosoma	EQG57_19140	4	DESC:hipotetica_o_DUF	DESC		hypothetical protein	ywlA	Uncharacterised protein family (UPF0715)	S	UPF0715	fila_con_anotacion	127	
+QCY26578.1	NBRC	cand_NBRC_cromosoma	EQG57_19145	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	106	
+QCY26586.1	NBRC	cand_NBRC_cromosoma	EQG57_19190	4	DESC:hipotetica_o_DUF	DESC		DUF1048 domain-containing protein		Protein of unknown function (DUF1048)	S	DUF1048	fila_con_anotacion	117	
+QCY26587.1	NBRC	cand_NBRC_cromosoma	EQG57_19200	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	99	proteína_corta
+QCY26588.1	NBRC	cand_NBRC_cromosoma	EQG57_19205	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	99	homólogos_en_otros_loci,proteína_corta
+QCY26589.1	NBRC	cand_NBRC_cromosoma	EQG57_19210	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	223	
+QCY26590.1	NBRC	cand_NBRC_cromosoma	EQG57_19215	4	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	70	proteína_corta
+QCY28272.1	NBRC	cand_NBRC_cromosoma	EQG57_19310	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	24	proteína_corta
+QCY26630.1	NBRC	cand_NBRC_cromosoma	EQG57_19430	3	confianza baja (Proteólisis)	OTRAS		alpha/beta hydrolase	yvaM	Serine aminopeptidase, S33	S	Abhydrolase_1,Hydrolase_4	fila_con_anotacion	257	homólogos_en_otros_loci,patrón_multicopia
+QCY26673.1	NBRC	cand_NBRC_cromosoma	EQG57_19655	2	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	77	proteína_corta
+QCY26683.1	NBRC	cand_NBRC_cromosoma	EQG57_19710	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	65	proteína_corta
+QCY26688.1	NBRC	cand_NBRC_cromosoma	EQG57_19745	1c	DESC:hipotetica_o_DUF	DESC		DUF3973 domain-containing protein		Domain of unknown function (DUF3973)	S	DUF3973	fila_con_anotacion	90	homólogos_en_otros_loci,proteína_corta
+QCY26731.1	NBRC	cand_NBRC_cromosoma	EQG57_19970	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	66	homólogos_en_otros_loci,proteína_corta
+QCY26911.1	NBRC	cand_NBRC_cromosoma	EQG57_20910	1a	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	84	proteína_corta
+QCY28280.1	NBRC	cand_NBRC_cromosoma	EQG57_20935	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	72	proteína_corta
+QCY26936.1	NBRC	cand_NBRC_cromosoma	EQG57_21050	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	72	proteína_corta
+QCY26953.1	NBRC	cand_NBRC_cromosoma	EQG57_21135	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	80	proteína_corta
+QCY27174.1	NBRC	cand_NBRC_cromosoma	EQG57_22275	1b	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	104	
+QCY27362.1	NBRC	cand_NBRC_cromosoma	EQG57_23230	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	117	homólogos_en_otros_loci,homólogo_fuera_no_ocupado
+QCY27363.1	NBRC	cand_NBRC_cromosoma	EQG57_23235	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	141	
+QCY27367.1	NBRC	cand_NBRC_cromosoma	EQG57_23255	2	DESC:hipotetica_o_DUF	DESC	MOVIL (6 de 61 vecinas en la racha)	TIGR04255 family protein					fila_solo_ortologo	239	
+QCY27368.1	NBRC	cand_NBRC_cromosoma	EQG57_23260	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	169	
+QCY27369.1	NBRC	cand_NBRC_cromosoma	EQG57_23265	2	DESC:sin_descripcion_informativa	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein				HEPN	fila_solo_PFAM	120	
+QCY27370.1	NBRC	cand_NBRC_cromosoma	EQG57_23275	2	confianza baja (Proteínas de fago)	MOVIL		PTS mannose transporter subunit IID				Holin_SPP1	fila_solo_PFAM	79	proteína_corta
+QCY27371.1	NBRC	cand_NBRC_cromosoma	EQG57_23280	2	confianza baja (Hemolisinas)	DEFENSA		protein xhlA	xhlA	Haemolysin XhlA	S	XhlA	fila_con_anotacion	92	proteína_corta
+QCY27372.1	NBRC	cand_NBRC_cromosoma	EQG57_23285	2	DESC:sin_fila_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	65	proteína_corta
+QCY27373.1	NBRC	cand_NBRC_cromosoma	EQG57_23290	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	326	
+QCY27374.1	NBRC	cand_NBRC_cromosoma	EQG57_23295	2	confianza baja (Lípidos (genérico))	LIP		SGNH/GDSL hydrolase family protein		lipolytic protein G-D-S-L family	E	DUF2341,GGACT,Laminin_G_3,Lipase_GDSL_2,SASA	fila_con_anotacion	731	
+QCY27375.1	NBRC	cand_NBRC_cromosoma	EQG57_23300	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	205	
+QCY27377.1	NBRC	cand_NBRC_cromosoma	EQG57_23310	2	DESC:hipotetica_o_DUF	DESC	MOVIL (6 de 61 vecinas en la racha)	DUF2634 domain-containing protein		Protein of unknown function (DUF2634)	S	DUF2634	fila_con_anotacion	117	
+QCY27378.1	NBRC	cand_NBRC_cromosoma	EQG57_23315	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	110	
+QCY27379.1	NBRC	cand_NBRC_cromosoma	EQG57_23320	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	275	
+QCY27380.1	NBRC	cand_NBRC_cromosoma	EQG57_23325	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	115	
+QCY27383.1	NBRC	cand_NBRC_cromosoma	EQG57_23340	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	94	proteína_corta
+QCY27384.1	NBRC	cand_NBRC_cromosoma	EQG57_23345	2	DESC:hipotetica_o_DUF	DESC	MOVIL (6 de 61 vecinas en la racha)	DUF3277 domain-containing protein					fila_solo_ortologo	132	
+QCY27385.1	NBRC	cand_NBRC_cromosoma	EQG57_23350	2	DESC:hipotetica_o_DUF	DESC	MOVIL (6 de 61 vecinas en la racha)	DUF3383 family protein		Protein of unknown function (DUF3383)	S	DUF3383	fila_con_anotacion	337	
+QCY27386.1	NBRC	cand_NBRC_cromosoma	EQG57_23355	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	161	
+QCY27387.1	NBRC	cand_NBRC_cromosoma	EQG57_23360	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	121	
+QCY28291.1	NBRC	cand_NBRC_cromosoma	EQG57_23365	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	197	
+QCY27388.1	NBRC	cand_NBRC_cromosoma	EQG57_23370	2	DESC:hipotetica_o_DUF	DESC	MOVIL (6 de 61 vecinas en la racha)	DUF4054 domain-containing protein		Protein of unknown function (DUF4054)	S	DUF4054	fila_con_anotacion	111	
+QCY27389.1	NBRC	cand_NBRC_cromosoma	EQG57_23375	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	110	
+QCY27390.1	NBRC	cand_NBRC_cromosoma	EQG57_23380	2	DESC:hipotetica_o_DUF	DESC	MOVIL (6 de 61 vecinas en la racha)	DUF2184 domain-containing protein		Uncharacterized protein conserved in bacteria (DUF2184)	S	DUF2184	fila_con_anotacion	299	
+QCY27391.1	NBRC	cand_NBRC_cromosoma	EQG57_23385	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	153	
+QCY27392.1	NBRC	cand_NBRC_cromosoma	EQG57_23390	2	DESC:hipotetica_o_DUF	DESC	MOVIL (6 de 61 vecinas en la racha)	DUF2213 domain-containing protein		Uncharacterized protein conserved in bacteria (DUF2213)	S	DUF2213	fila_con_anotacion	360	
+QCY27394.1	NBRC	cand_NBRC_cromosoma	EQG57_23400	2	DESC:hipotetica_o_DUF	DESC	MOVIL (6 de 61 vecinas en la racha)	DUF1073 domain-containing protein		Protein of unknown function (DUF1073)	S	DUF1073	fila_con_anotacion	444	
+QCY27397.1	NBRC	cand_NBRC_cromosoma	EQG57_23415	2	DESC:hipotetica_o_DUF	DESC	MOVIL (6 de 61 vecinas en la racha)	DUF2642 domain-containing protein					sin_fila_eggnog	58	proteína_corta
+QCY27398.1	NBRC	cand_NBRC_cromosoma	EQG57_23420	2	DESC:sin_fila_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	81	proteína_corta
+QCY27399.1	NBRC	cand_NBRC_cromosoma	EQG57_23425	2	DESC:sin_fila_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	107	
+QCY27401.1	NBRC	cand_NBRC_cromosoma	EQG57_23435	2	confianza baja (Nucleasas (función no definida))	OTRAS		HNH endonuclease					fila_solo_ortologo	236	
+QCY27402.1	NBRC	cand_NBRC_cromosoma	EQG57_23440	2	DESC:hipotetica_o_DUF	DESC	MOVIL (6 de 61 vecinas en la racha)	DUF3954 domain-containing protein					sin_fila_eggnog	64	proteína_corta
+QCY27403.1	NBRC	cand_NBRC_cromosoma	EQG57_23445	2	DESC:sin_fila_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	69	proteína_corta
+QCY27404.1	NBRC	cand_NBRC_cromosoma	EQG57_23450	2	DESC:sin_fila_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	126	
+QCY27405.1	NBRC	cand_NBRC_cromosoma	EQG57_23455	2	confianza baja (Proteínas de profago SPβ (genérico))	MOVIL		hypothetical protein		YopX protein	S	YopX	fila_con_anotacion	145	
+QCY27407.1	NBRC	cand_NBRC_cromosoma	EQG57_23465	2	DESC:sin_fila_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	210	
+QCY27408.1	NBRC	cand_NBRC_cromosoma	EQG57_23470	2	DESC:sin_fila_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	201	
+QCY27409.1	NBRC	cand_NBRC_cromosoma	EQG57_23475	2	DESC:COG_S_o_R	DESC	MOVIL (6 de 61 vecinas en la racha)	Fur-regulated basic protein FbpA		Fur-regulated basic protein A	S	Fur_reg_FbpA	fila_con_anotacion	47	homólogos_en_otros_loci,proteína_corta
+QCY27410.1	NBRC	cand_NBRC_cromosoma	EQG57_23480	2	DESC:sin_fila_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	64	proteína_corta
+QCY27412.1	NBRC	cand_NBRC_cromosoma	EQG57_23490	2	confianza baja (Asignada solo por COG)	INFO		DnaD domain protein	yqaL	DnaD domain protein	L	DnaB_2	fila_con_anotacion	251	homólogos_en_otros_loci
+QCY28292.1	NBRC	cand_NBRC_cromosoma	EQG57_23495	2	DESC:hipotetica_o_DUF	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein	pi112	PDDEXK-like domain of unknown function (DUF3799)	L	DUF3799	fila_con_anotacion	245	
+QCY27413.1	NBRC	cand_NBRC_cromosoma	EQG57_23500	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	311	
+QCY27414.1	NBRC	cand_NBRC_cromosoma	EQG57_23505	2	DESC:hipotetica_o_DUF	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein		Hypothetical protein Yqai	S	Yqai	fila_con_anotacion	72	proteína_corta
+QCY27415.1	NBRC	cand_NBRC_cromosoma	EQG57_23510	2	DESC:sin_fila_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	87	proteína_corta
+QCY27417.1	NBRC	cand_NBRC_cromosoma	EQG57_23520	2	DESC:sin_fila_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	60	proteína_corta
+QCY27418.1	NBRC	cand_NBRC_cromosoma	EQG57_23525	2	DESC:solo_ortologo_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	155	
+QCY27419.1	NBRC	cand_NBRC_cromosoma	EQG57_23530	2	DESC:sin_fila_eggnog	DESC	MOVIL (6 de 61 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	72	proteína_corta
+QCY27422.1	NBRC	cand_NBRC_cromosoma	EQG57_23545	2	confianza baja (Proteólisis)	OTRAS		ImmA/IrrE family metallo-endopeptidase	xkdA	IrrE N-terminal-like domain	E	Peptidase_M78	fila_con_anotacion	163	
+QCY27423.1	NBRC	cand_NBRC_cromosoma	EQG57_23550	2	DESC:hipotetica_o_DUF	DESC		DUF4352 domain-containing protein		Domain of unknown function (DUF4352)	S	DUF4352	fila_con_anotacion	189	
+QCY27470.1	NBRC	cand_NBRC_cromosoma	EQG57_23815	1b	DESC:hipotetica_o_DUF	DESC		YqzL family protein		YqzL-like protein	S	YqzL	fila_con_anotacion	47	proteína_corta
+QCY27646.1	NBRC	cand_NBRC_cromosoma	EQG57_24725	1c	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	80	homólogos_en_otros_loci,patrón_multicopia,señal_1c_en_HSP_débil,proteína_corta
+QCY27827.1	NBRC	cand_NBRC_cromosoma	EQG57_25765	1b	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	82	proteína_corta
+QCY28308.1	NBRC	cand_NBRC_cromosoma	EQG57_27205	2	confianza baja (Glicosiltransferasa (sustrato no definido))	PARED		glycosyltransferase family 2 protein	ycbB	Glycosyl transferase family 2	S	Glycos_transf_2	fila_con_anotacion	230	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado
+QCY28309.1	NBRC	cand_NBRC_plasmido	EQG57_27520	0	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	198	
+QCY28314.1	NBRC	cand_NBRC_plasmido	EQG57_27550	0	confianza baja (Otras enzimas o dominios con actividad general)	OTRAS		pirin		Belongs to the pirin family	S	Pirin	fila_con_anotacion	253	duplicado_en_origen
+QCY28319.1	NBRC	cand_NBRC_plasmido	EQG57_27575	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	68	duplicado_en_origen,proteína_corta
+QCY28320.1	NBRC	cand_NBRC_plasmido	EQG57_27580	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	80	duplicado_en_origen,proteína_corta
+QCY28321.1	NBRC	cand_NBRC_plasmido	EQG57_27585	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	600	
+QCY28322.1	NBRC	cand_NBRC_plasmido	EQG57_27590	0	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	103	
+QCY28325.1	NBRC	cand_NBRC_plasmido	EQG57_27605	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	131	
+QCY28326.1	NBRC	cand_NBRC_plasmido	EQG57_27610	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	143	
+QCY28327.1	NBRC	cand_NBRC_plasmido	EQG57_27615	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	65	proteína_corta
+QCY28330.1	NBRC	cand_NBRC_plasmido	EQG57_27630	0	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	107	
+QCY28596.1	NBRC	cand_NBRC_plasmido	EQG57_27635	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	73	proteína_corta
+QCY28336.1	NBRC	cand_NBRC_plasmido	EQG57_27670	0	DESC:hipotetica_o_DUF	DESC	MOVIL (9 de 40 vecinas en la racha)	DUF3991 domain-containing protein		Protein of unknown function (DUF3991)	L	DUF3991,Toprim_2	fila_con_anotacion	331	
+QCY28337.1	NBRC	cand_NBRC_plasmido	EQG57_27675	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	344	
+QCY28338.1	NBRC	cand_NBRC_plasmido	EQG57_27680	0	confianza baja (Proteólisis)	OTRAS		ImmA/IrrE family metallo-endopeptidase		Pfam:DUF955	E	Peptidase_M78	fila_con_anotacion	447	
+QCY28339.1	NBRC	cand_NBRC_plasmido	EQG57_27685	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	91	proteína_corta
+QCY28340.1	NBRC	cand_NBRC_plasmido	EQG57_27690	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	146	
+QCY28341.1	NBRC	cand_NBRC_plasmido	EQG57_27695	0	DESC:dominio_generico	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein		COG0790 FOG TPR repeat, SEL1 subfamily	S		fila_con_anotacion	398	
+QCY28342.1	NBRC	cand_NBRC_plasmido	EQG57_27700	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	125	
+QCY28343.1	NBRC	cand_NBRC_plasmido	EQG57_27705	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	85	proteína_corta
+QCY28344.1	NBRC	cand_NBRC_plasmido	EQG57_27710	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	295	
+QCY28597.1	NBRC	cand_NBRC_plasmido	EQG57_27730	0	DESC:hipotetica_o_DUF	DESC	MOVIL (9 de 40 vecinas en la racha)	type IV secretion system protein VirB4		COG0433 Predicted ATPase	S	DUF87	fila_con_anotacion	643	homólogos_en_otros_loci
+QCY28348.1	NBRC	cand_NBRC_plasmido	EQG57_27735	0	confianza baja (Transferasas (sustrato no definido))	OTRAS		hypothetical protein		nucleotidyltransferase activity	JM		fila_con_anotacion	214	
+QCY28349.1	NBRC	cand_NBRC_plasmido	EQG57_27740	0	DESC:hipotetica_o_DUF	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein		Uncharacterized protein pXO2-11	S	pXO2-11	fila_con_anotacion	96	proteína_corta
+QCY28351.1	NBRC	cand_NBRC_plasmido	EQG57_27750	0	DESC:sin_fila_eggnog	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	68	proteína_corta
+QCY28355.1	NBRC	cand_NBRC_plasmido	EQG57_27770	0	DESC:sin_fila_eggnog	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	168	
+QCY28357.1	NBRC	cand_NBRC_plasmido	EQG57_27780	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	371	
+QCY28358.1	NBRC	cand_NBRC_plasmido	EQG57_27785	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	101	
+QCY28359.1	NBRC	cand_NBRC_plasmido	EQG57_27790	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	82	proteína_corta
+QCY28360.1	NBRC	cand_NBRC_plasmido	EQG57_27795	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	154	
+QCY28362.1	NBRC	cand_NBRC_plasmido	EQG57_27805	0	DESC:hipotetica_o_DUF	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein		Family of unknown function	S	pXO2-34	fila_con_anotacion	82	proteína_corta
+QCY28364.1	NBRC	cand_NBRC_plasmido	EQG57_27830	0	confianza baja (Hidrolasas (sustrato no definido))	OTRAS		abhydrolase domain-containing 18	ydjC	Abhydrolase domain containing 18	S	DUF2048	fila_con_anotacion	326	
+QCY28365.1	NBRC	cand_NBRC_plasmido	EQG57_27835	0	DESC:sin_fila_eggnog	DESC	MOVIL (9 de 40 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	77	proteína_corta
+QCY28371.1	NBRC	cand_NBRC_plasmido	EQG57_27865	0	confianza baja (Replicación y mantenimiento de plásmidos)	MOVIL		hypothetical protein				Replic_Relax	fila_solo_PFAM	231	
+QCY28373.1	NBRC	cand_NBRC_plasmido	EQG57_27875	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	99	proteína_corta
+QCY28376.1	NBRC	cand_NBRC_plasmido	EQG57_27890	0	DESC:hipotetica_o_DUF	DESC	INFO (4 de 9 vecinas en la racha)	YolD-like family protein		YolD-like protein	S	YolD	fila_con_anotacion	111	homólogos_en_otros_loci
+QCY28378.1	NBRC	cand_NBRC_plasmido	EQG57_27900	0	DESC:dominio_generico	DESC	INFO (4 de 9 vecinas en la racha)	RES domain-containing protein		RES domain	S	RES	fila_con_anotacion	415	
+QCY28380.1	NBRC	cand_NBRC_plasmido	EQG57_27910	0	DESC:hipotetica_o_DUF	DESC	INFO (4 de 9 vecinas en la racha)	DUF4263 domain-containing protein		Domain of unknown function (DUF4263)	S	DUF4263	fila_con_anotacion	291	
+QCY28382.1	NBRC	cand_NBRC_plasmido	EQG57_27920	0	DESC:hipotetica_o_DUF	DESC	INFO (4 de 9 vecinas en la racha)	DUF2813 domain-containing protein		AAA ATPase domain	L	AAA_15	fila_con_anotacion	708	homólogos_en_otros_loci
+QCY28383.1	NBRC	cand_NBRC_plasmido	EQG57_27925	0	DESC:solo_ortologo_eggnog	DESC	INFO (4 de 9 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	272	
+QCY28394.1	NBRC	cand_NBRC_plasmido	EQG57_27985	0	confianza baja (Regulador transcripcional)	REG		ATP-binding cassette domain-containing protein		LytTr DNA-binding domain	KTV	ABC_tran,LytTR	fila_con_anotacion	368	homólogos_en_otros_loci,patrón_multicopia
+QCY28395.1	NBRC	cand_NBRC_plasmido	EQG57_27990	0	confianza baja (Proteólisis)	OTRAS		hypothetical protein		Peptidase M50	S		fila_con_anotacion	366	
+QCY28396.1	NBRC	cand_NBRC_plasmido	EQG57_27995	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	96	proteína_corta
+QCY28400.1	NBRC	cand_NBRC_plasmido	EQG57_28015	0	confianza baja (Transferencia de electrones y redox (genérico))	OMET		flavodoxin family protein		NADPH-dependent FMN reductase	S	FMN_red	fila_con_anotacion	236	
+QCY28401.1	NBRC	cand_NBRC_plasmido	EQG57_28020	0	confianza baja (Otras enzimas o dominios con actividad general)	OTRAS		type 2 lantipeptide synthetase LanM	salB	Domain of unknown function (DUF4135)	V	DUF4135,LANC_like	fila_con_anotacion	1016	
+QCY28403.1	NBRC	cand_NBRC_plasmido	EQG57_28030	0	confianza baja (Proteólisis)	OTRAS		peptidase S8		Belongs to the peptidase S8 family	M	Peptidase_S8	fila_con_anotacion	451	homólogos_en_otros_loci,patrón_multicopia
+QCY28404.1	NBRC	cand_NBRC_plasmido	EQG57_28035	0	DESC:solo_ortologo_eggnog	DESC	DEFENSA (2 de 6 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	77	homólogos_en_otros_loci,proteína_corta
+QCY28406.1	NBRC	cand_NBRC_plasmido	EQG57_28045	0	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		SMI1/KNR4 family protein		SMI1-KNR4 cell-wall	S	SUKH_6	fila_con_anotacion	205	
+QCY28407.1	NBRC	cand_NBRC_plasmido	EQG57_28050	0	DESC:hipotetica_o_DUF	DESC	MOVIL (2 de 7 vecinas en la racha)	DUF2711 family protein	ywbB	Protein of unknown function (DUF2711)	S	DUF2711	fila_con_anotacion	221	
+QCY28409.1	NBRC	cand_NBRC_plasmido	EQG57_28060	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (2 de 7 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	160	homólogos_en_otros_loci
+QCY28410.1	NBRC	cand_NBRC_plasmido	EQG57_28065	0	DESC:hipotetica_o_DUF	DESC	MOVIL (2 de 7 vecinas en la racha)	DUF2812 domain-containing protein		Protein of unknown function (DUF2812)	S	DUF2812	fila_con_anotacion	179	
+QCY28413.1	NBRC	cand_NBRC_plasmido	EQG57_28080	0	DESC:sin_fila_eggnog	DESC	MOVIL (2 de 7 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	72	proteína_corta
+QCY28602.1	NBRC	cand_NBRC_plasmido	EQG57_28090	0	confianza baja (Hidrolasas (sustrato no definido))	OTRAS		esterase-like activity of phytase family protein		Esterase-like activity of phytase	S	Phytase-like	fila_con_anotacion	391	
+QCY28603.1	NBRC	cand_NBRC_plasmido	EQG57_28115	0	DESC:hipotetica_o_DUF	DESC	MOVIL (2 de 5 vecinas en la racha)	DUF1697 domain-containing protein		Protein of unknown function (DUF1697)	S	DUF1697	fila_con_anotacion	179	
+QCY28419.1	NBRC	cand_NBRC_plasmido	EQG57_28120	0	DESC:hipotetica_o_DUF	DESC	MOVIL (2 de 5 vecinas en la racha)	DinB family protein		Protein of unknown function (DUF664)	S	DinB_2	fila_con_anotacion	172	
+QCY28604.1	NBRC	cand_NBRC_plasmido	EQG57_28135	0	DESC:sin_fila_eggnog	DESC	MOVIL (2 de 5 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	67	proteína_corta
+QCY28422.1	NBRC	cand_NBRC_plasmido	EQG57_28140	0	confianza baja (Transferasas (sustrato no definido))	OTRAS		GNAT family N-acetyltransferase	yqjY	acetyltransferase	K	Acetyltransf_1	fila_con_anotacion	144	homólogos_en_otros_loci
+QCY28424.1	NBRC	cand_NBRC_plasmido	EQG57_28155	0	confianza baja (Hidrolasas (sustrato no definido))	OTRAS		serine hydrolase		Domain of unknown function (DUF3471)	V	Beta-lactamase,DUF3471	fila_con_anotacion	488	
+QCY28426.1	NBRC	cand_NBRC_plasmido	EQG57_28165	0	confianza baja (Hidrolasas (sustrato no definido))	OTRAS		alpha/beta hydrolase		Alpha/beta hydrolase family	S	Abhydrolase_1,Abhydrolase_6	fila_con_anotacion	289	homólogos_en_otros_loci
+QCY28430.1	NBRC	cand_NBRC_plasmido	EQG57_28185	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	60	homólogos_en_otros_loci,proteína_corta
+QCY28432.1	NBRC	cand_NBRC_plasmido	EQG57_28200	0	DESC:hipotetica_o_DUF	DESC		hypothetical protein				DUF3888	fila_solo_PFAM	138	
+QCY28440.1	NBRC	cand_NBRC_plasmido	EQG57_28240	0	confianza baja (Transferasas (sustrato no definido))	OTRAS		GNAT family N-acetyltransferase		Acetyltransferase (GNAT) domain	K	Acetyltransf_1,Acetyltransf_10	fila_con_anotacion	143	
+QCY28441.1	NBRC	cand_NBRC_plasmido	EQG57_28245	0	confianza baja (Transferasas (sustrato no definido))	OTRAS		class I SAM-dependent methyltransferase		Methyltransferase domain	Q	Methyltransf_25	fila_con_anotacion	248	homólogos_en_otros_loci
+QCY28442.1	NBRC	cand_NBRC_plasmido	EQG57_28250	0	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	150	
+QCY28445.1	NBRC	cand_NBRC_plasmido	EQG57_28265	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	87	proteína_corta
+QCY28452.1	NBRC	cand_NBRC_plasmido	EQG57_28305	0	confianza baja (Otras enzimas o dominios con actividad general)	OTRAS		pirin		Belongs to the pirin family	S	Pirin	fila_con_anotacion	253	duplicado_en_origen
+QCY28458.1	NBRC	cand_NBRC_plasmido	EQG57_28350	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (2 de 3 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	70	proteína_corta
+QCY28460.1	NBRC	cand_NBRC_plasmido	EQG57_28360	0	DESC:hipotetica_o_DUF	DESC		DUF1657 domain-containing protein		Protein of unknown function (DUF1657)	S	DUF1657	fila_con_anotacion	67	proteína_corta
+QCY28465.1	NBRC	cand_NBRC_plasmido	EQG57_28385	0	DESC:hipotetica_o_DUF	DESC		DUF1657 domain-containing protein		Protein of unknown function (DUF1657)	S	DUF1657	fila_con_anotacion	68	proteína_corta
+QCY28468.1	NBRC	cand_NBRC_plasmido	EQG57_28405	0	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	154	
+QCY28479.1	NBRC	cand_NBRC_plasmido	EQG57_28480	0	confianza baja (Estrés (dominio genérico))	ESTRES		DJ-1 family protein		DJ-1/PfpI family	S	DJ-1_PfpI	fila_con_anotacion	172	homólogos_en_otros_loci
+QCY28482.1	NBRC	cand_NBRC_plasmido	EQG57_28495	0	confianza baja (Unión a ADN (genérica))	REG		DNA-binding protein				HTH_17	fila_solo_PFAM	323	
+QCY28492.1	NBRC	cand_NBRC_plasmido	EQG57_28565	0	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	80	proteína_corta
+QCY28493.1	NBRC	cand_NBRC_plasmido	EQG57_28570	0	DESC:hipotetica_o_DUF	DESC		DUF3888 domain-containing protein		Protein of unknown function (DUF3888)	S	DUF3888	fila_con_anotacion	121	
+QCY28495.1	NBRC	cand_NBRC_plasmido	EQG57_28580	0	confianza baja (Replicación y mantenimiento de plásmidos)	MOVIL		hypothetical protein				Replic_Relax	fila_solo_PFAM	231	
+QCY28497.1	NBRC	cand_NBRC_plasmido	EQG57_28590	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	99	proteína_corta
+QCY28506.1	NBRC	cand_NBRC_plasmido	EQG57_28635	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	80	duplicado_en_origen,proteína_corta
+QCY28507.1	NBRC	cand_NBRC_plasmido	EQG57_28640	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	68	duplicado_en_origen,proteína_corta
+QCY28511.1	NBRC	cand_NBRC_plasmido	EQG57_28665	0	confianza baja (Transferencia de electrones y redox (genérico))	OMET		alcohol dehydrogenase	qor	COG0604 NADPH quinone reductase and related Zn-dependent oxidoreductases	C	ADH_N,ADH_zinc_N	fila_con_anotacion	324	homólogos_en_otros_loci
+QCY28512.1	NBRC	cand_NBRC_plasmido	EQG57_28670	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	87	proteína_corta
+QCY28517.1	NBRC	cand_NBRC_plasmido	EQG57_28710	0	confianza baja (Hidrolasas (sustrato no definido))	OTRAS		MBL fold metallo-hydrolase		Metallo-beta-lactamase superfamily	S	Lactamase_B	fila_con_anotacion	279	
+QCY28519.1	NBRC	cand_NBRC_plasmido	EQG57_28720	0	DESC:solo_ortologo_eggnog	DESC	ESPOR (2 de 16 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	198	
+QCY28521.1	NBRC	cand_NBRC_plasmido	EQG57_28735	0	DESC:sin_fila_eggnog	DESC	ESPOR (2 de 16 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	138	
+QCY28522.1	NBRC	cand_NBRC_plasmido	EQG57_28740	0	DESC:solo_ortologo_eggnog	DESC	ESPOR (2 de 16 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	88	proteína_corta
+QCY28523.1	NBRC	cand_NBRC_plasmido	EQG57_28745	0	DESC:solo_ortologo_eggnog	DESC	ESPOR (2 de 16 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	143	
+QCY28524.1	NBRC	cand_NBRC_plasmido	EQG57_28750	0	DESC:hipotetica_o_DUF	DESC	ESPOR (2 de 16 vecinas en la racha)	hypothetical protein	ywlA	Uncharacterised protein family (UPF0715)	S	UPF0715	fila_con_anotacion	130	
+QCY28525.1	NBRC	cand_NBRC_plasmido	EQG57_28755	0	DESC:solo_ortologo_eggnog	DESC	ESPOR (2 de 16 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	62	proteína_corta
+QCY28526.1	NBRC	cand_NBRC_plasmido	EQG57_28760	0	DESC:sin_fila_eggnog	DESC	ESPOR (2 de 16 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	89	proteína_corta
+QCY28527.1	NBRC	cand_NBRC_plasmido	EQG57_28765	0	DESC:solo_ortologo_eggnog	DESC	ESPOR (2 de 16 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	167	
+QCY28529.1	NBRC	cand_NBRC_plasmido	EQG57_28775	0	DESC:solo_ortologo_eggnog	DESC	ESPOR (2 de 16 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	252	
+QCY28530.1	NBRC	cand_NBRC_plasmido	EQG57_28780	0	DESC:hipotetica_o_DUF	DESC	ESPOR (2 de 16 vecinas en la racha)	DUF3888 domain-containing protein		Protein of unknown function (DUF3888)	S	DUF3888	fila_con_anotacion	142	
+QCY28531.1	NBRC	cand_NBRC_plasmido	EQG57_28785	0	DESC:solo_ortologo_eggnog	DESC	ESPOR (2 de 16 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	178	
+QCY28532.1	NBRC	cand_NBRC_plasmido	EQG57_28790	0	DESC:solo_ortologo_eggnog	DESC	ESPOR (2 de 16 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	157	
+QCY28534.1	NBRC	cand_NBRC_plasmido	EQG57_28800	0	confianza baja (Otras enzimas o dominios con actividad general)	OTRAS		HAD-IIIA family hydrolase		Polynucleotide kinase 3 phosphatase	E	PNK3P	fila_con_anotacion	170	homólogos_en_otros_loci
+QCY28535.1	NBRC	cand_NBRC_plasmido	EQG57_28805	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	83	proteína_corta
+QCY28537.1	NBRC	cand_NBRC_plasmido	EQG57_28815	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	124	
+QCY28538.1	NBRC	cand_NBRC_plasmido	EQG57_28820	0	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	214	
+QCY28540.1	NBRC	cand_NBRC_plasmido	EQG57_28830	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	70	proteína_corta
+QCY28541.1	NBRC	cand_NBRC_plasmido	EQG57_28835	0	DESC:hipotetica_o_DUF	DESC		DUF3006 domain-containing protein		Protein of unknown function (DUF3006)	S	DUF3006	fila_con_anotacion	73	proteína_corta
+QCY28542.1	NBRC	cand_NBRC_plasmido	EQG57_28840	0	confianza baja (Hidrolasas (sustrato no definido))	OTRAS		MBL fold metallo-hydrolase		Metallo-beta-lactamase superfamily	L	HHH_3,Lactamase_B,SLH	fila_con_anotacion	282	homólogos_en_otros_loci
+QCY28543.1	NBRC	cand_NBRC_plasmido	EQG57_28845	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	114	
+QCY28545.1	NBRC	cand_NBRC_plasmido	EQG57_28855	0	DESC:hipotetica_o_DUF	DESC		hypothetical protein		Protein of unknown function (DUF421)	S	DUF421	fila_con_anotacion	78	homólogos_en_otros_loci,proteína_corta
+QCY28549.1	NBRC	cand_NBRC_plasmido	EQG57_28875	0	DESC:sin_fila_eggnog	DESC	MOVIL (5 de 19 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	88	proteína_corta
+QCY28550.1	NBRC	cand_NBRC_plasmido	EQG57_28880	0	DESC:COG_S_o_R	DESC	MOVIL (5 de 19 vecinas en la racha)	RDD family protein	yckC	membrane	S	RDD	fila_con_anotacion	148	
+QCY28551.1	NBRC	cand_NBRC_plasmido	EQG57_28885	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (5 de 19 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	115	
+QCY28552.1	NBRC	cand_NBRC_plasmido	EQG57_28890	0	DESC:sin_fila_eggnog	DESC	MOVIL (5 de 19 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	139	
+QCY28553.1	NBRC	cand_NBRC_plasmido	EQG57_28895	0	confianza baja (Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH))	DEFENSA		SMI1/KNR4 family protein		SMI1 / KNR4 family	S	SUKH_6	fila_con_anotacion	128	
+QCY28557.1	NBRC	cand_NBRC_plasmido	EQG57_28920	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (5 de 19 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	85	proteína_corta
+QCY28558.1	NBRC	cand_NBRC_plasmido	EQG57_28925	0	DESC:dominio_generico	DESC	MOVIL (5 de 19 vecinas en la racha)	hypothetical protein		COG0790 FOG TPR repeat, SEL1 subfamily	S		fila_con_anotacion	406	
+QCY28559.1	NBRC	cand_NBRC_plasmido	EQG57_28930	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (5 de 19 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	159	
+QCY28560.1	NBRC	cand_NBRC_plasmido	EQG57_28935	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (5 de 19 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	91	proteína_corta
+QCY28561.1	NBRC	cand_NBRC_plasmido	EQG57_28940	0	confianza baja (Proteólisis)	OTRAS		ImmA/IrrE family metallo-endopeptidase		Pfam:DUF955	E	Peptidase_M78	fila_con_anotacion	450	
+QCY28562.1	NBRC	cand_NBRC_plasmido	EQG57_28945	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (5 de 19 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	343	
+QCY28611.1	NBRC	cand_NBRC_plasmido	EQG57_28950	0	DESC:hipotetica_o_DUF	DESC	MOVIL (5 de 19 vecinas en la racha)	DUF3991 domain-containing protein		Protein of unknown function (DUF3991)	L	DUF3991,Toprim_2	fila_con_anotacion	317	
+QCY28568.1	NBRC	cand_NBRC_plasmido	EQG57_28980	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	72	proteína_corta
+QCY28569.1	NBRC	cand_NBRC_plasmido	EQG57_28985	0	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	103	
+QCY28580.1	NBRC	cand_NBRC_plasmido	EQG57_29045	0	confianza baja (Transferencia de electrones y redox (genérico))	OMET		FAD-binding oxidoreductase		FAD dependent oxidoreductase	E	DAO	fila_con_anotacion	391	homólogos_en_otros_loci
+QCY28582.1	NBRC	cand_NBRC_plasmido	EQG57_29055	0	confianza baja (Transferencia de electrones y redox (genérico))	OMET		(2Fe-2S)-binding protein		BFD-like [2Fe-2S] binding domain	C	Fer2_BFD	fila_con_anotacion	90	proteína_corta
+QCY28583.1	NBRC	cand_NBRC_plasmido	EQG57_29060	0	confianza baja (Transferencia de electrones y redox (genérico))	OMET		(2Fe-2S)-binding protein		2Fe-2S iron-sulfur cluster binding domain	C	Fer2_4	fila_con_anotacion	110	
+QCY28584.1	NBRC	cand_NBRC_plasmido	EQG57_29065	0	confianza baja (Transferencia de electrones y redox (genérico))	OMET		FAD-dependent oxidoreductase		HI0933-like protein	C	GIDA,Pyr_redox_2	fila_con_anotacion	414	homólogos_en_otros_loci
+QCY28586.1	NBRC	cand_NBRC_plasmido	EQG57_29080	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	90	proteína_corta
+QCY28627.1	NBRC	cand_NBRC_plasmido	EQG57_29205	0	confianza baja (Transferasas (sustrato no definido))	OTRAS		class I SAM-dependent methyltransferase		Methyltransferase	Q	Methyltransf_11	fila_con_anotacion	274	homólogos_en_otros_loci,patrón_multicopia
+QCY28639.1	NBRC	cand_NBRC_plasmido	EQG57_29265	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	60	homólogos_en_otros_loci,proteína_corta
+QCY28674.1	NBRC	cand_NBRC_plasmido	EQG57_29270	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	14	proteína_corta
+QCY28642.1	NBRC	cand_NBRC_plasmido	EQG57_29290	0	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	150	duplicado_en_origen
+QCY28676.1	NBRC	cand_NBRC_plasmido	EQG57_29310	0	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	71	proteína_corta
+QCY28646.1	NBRC	cand_NBRC_plasmido	EQG57_29320	0	DESC:dominio_generico	DESC		hypothetical protein		ATPase (AAA superfamily	S		fila_con_anotacion	71	proteína_corta
+QCY28656.1	NBRC	cand_NBRC_plasmido	EQG57_29370	0	confianza baja (Otras enzimas o dominios con actividad general)	OTRAS		thiamine pyrophosphate-binding protein		Belongs to the TPP enzyme family	EH	TPP_enzyme_C,TPP_enzyme_M,TPP_enzyme_N	fila_con_anotacion	550	homólogos_en_otros_loci,patrón_multicopia
+QCY28661.1	NBRC	cand_NBRC_plasmido	EQG57_29395	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	87	proteína_corta
+QCY28662.1	NBRC	cand_NBRC_plasmido	EQG57_29400	0	confianza baja (Transferencia de electrones y redox (genérico))	OMET		alcohol dehydrogenase	qor	COG0604 NADPH quinone reductase and related Zn-dependent oxidoreductases	C	ADH_N,ADH_zinc_N	fila_con_anotacion	324	homólogos_en_otros_loci
+QCY28666.1	NBRC	cand_NBRC_plasmido	EQG57_29420	0	DESC:sin_fila_eggnog	DESC	MOVIL (2 de 7 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	99	proteína_corta
+QCY28668.1	NBRC	cand_NBRC_plasmido	EQG57_29430	0	confianza baja (Replicación y mantenimiento de plásmidos)	MOVIL		hypothetical protein				Replic_Relax	fila_solo_PFAM	231	
+QCY28671.1	NBRC	cand_NBRC_plasmido	EQG57_29445	0	DESC:sin_fila_eggnog	DESC	MOVIL (2 de 7 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	71	proteína_corta
+QCY28672.1	NBRC	cand_NBRC_plasmido	EQG57_29450	0	DESC:hipotetica_o_DUF	DESC	MOVIL (2 de 7 vecinas en la racha)	DUF4365 domain-containing protein					fila_solo_ortologo	517	
+QCY28679.1	NBRC	cand_NBRC_plasmido	EQG57_29460	0	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	150	duplicado_en_origen
+QCY28680.1	NBRC	cand_NBRC_plasmido	EQG57_29465	0	confianza baja (Conjugación / movilización de plásmidos)	MOVIL		molybdopterin-guanine dinucleotide biosynthesis protein MobA	traA	MobA/MobL family	L	MobA_MobL	fila_con_anotacion	660	
+QCY28681.1	NBRC	cand_NBRC_plasmido	EQG57_29470	0	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	103	
+QCY28683.1	NBRC	cand_NBRC_plasmido	EQG57_29480	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	179	
+QCY28685.1	NBRC	cand_NBRC_plasmido	EQG57_29490	0	confianza baja (Transferasas (sustrato no definido))	OTRAS		GNAT family N-acetyltransferase		Acetyltransferase (GNAT) domain	K	Acetyltransf_10,Acetyltransf_7	fila_con_anotacion	192	
+QCY28686.1	NBRC	cand_NBRC_plasmido	EQG57_29495	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	68	proteína_corta
+QCY28687.1	NBRC	cand_NBRC_plasmido	EQG57_29505	0	DESC:solo_ortologo_eggnog	DESC	MOVIL (3 de 6 vecinas en la racha)	hypothetical protein					fila_solo_ortologo	196	
+QCY28691.1	NBRC	cand_NBRC_plasmido	EQG57_29525	0	DESC:sin_fila_eggnog	DESC	MOVIL (3 de 6 vecinas en la racha)	hypothetical protein					sin_fila_eggnog	61	proteína_corta
+QCY28694.1	NBRC	cand_NBRC_plasmido	EQG57_29545	0	DESC:solo_ortologo_eggnog	DESC		hypothetical protein					fila_solo_ortologo	180	
+QCY28697.1	NBRC	cand_NBRC_plasmido	EQG57_29555	0	confianza baja (Asignada solo por COG)	INFO		replication initiation protein		Replication initiation factor	L	Rep_trans	fila_con_anotacion	285	
+QCY28698.1	NBRC	cand_NBRC_plasmido	EQG57_29560	0	DESC:sin_fila_eggnog	DESC		hypothetical protein					sin_fila_eggnog	61	proteína_corta

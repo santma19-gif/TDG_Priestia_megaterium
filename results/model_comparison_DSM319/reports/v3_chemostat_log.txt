@@ -1,0 +1,21 @@
+script: v3_chemostat
+inicio (UTC): 2026-12-10T03:41:51+00:00
+python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
+entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
+entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+entrada: results/model_comparison_DSM319/tables/p1_media.tsv | sha256 f58d96684e5ca6f33fbc847ac7da5d33c4cda099d650683ba892998b2d040276
+entrada: data/experimental/iJA1121_Aminian-Dehkordi_2019/table2_chemostat.tsv | sha256 7a94f7360c04506c5ea5196e9b85db9e6a2347dc42ef5096e20c8ebbf733aa32
+
+== iJA1121
+   DSM319 c1 glucosa  1.52 | mu exp 0.106 | mu pred 0.0705 | pred/exp 0.67 | rendimiento exp 0.0697 pred 0.0464
+   MS941  c1 glucosa  1.62 | mu exp 0.110 | mu pred 0.0752 | pred/exp 0.68 | rendimiento exp 0.0679 pred 0.0464
+   MS941  c2 glucosa  5.17 | mu exp 0.426 | mu pred 0.2399 | pred/exp 0.56 | rendimiento exp 0.0824 pred 0.0464
+   WH320  c1 glucosa  1.31 | mu exp 0.096 | mu pred 0.0608 | pred/exp 0.63 | rendimiento exp 0.0733 pred 0.0464
+   WH323  c1 glucosa  1.53 | mu exp 0.107 | mu pred 0.0710 | pred/exp 0.66 | rendimiento exp 0.0699 pred 0.0464
+== gapseq_DSM319
+   DSM319 c1 glucosa  1.52 | mu exp 0.106 | mu pred 0.1515 | pred/exp 1.43 | rendimiento exp 0.0697 pred 0.0997
+   MS941  c1 glucosa  1.62 | mu exp 0.110 | mu pred 0.1615 | pred/exp 1.47 | rendimiento exp 0.0679 pred 0.0997
+   MS941  c2 glucosa  5.17 | mu exp 0.426 | mu pred 0.5153 | pred/exp 1.21 | rendimiento exp 0.0824 pred 0.0997
+   WH320  c1 glucosa  1.31 | mu exp 0.096 | mu pred 0.1306 | pred/exp 1.36 | rendimiento exp 0.0733 pred 0.0997
+   WH323  c1 glucosa  1.53 | mu exp 0.107 | mu pred 0.1525 | pred/exp 1.43 | rendimiento exp 0.0699 pred 0.0997
+fin (UTC): 2026-12-10T03:41:54+00:00

@@ -1,0 +1,3 @@
+item	kind	n_tables	blocks	tables
+DHP[c]	metabolito	1	Siete	tables/critical_reactions_reference_7.tsv
+NH3[c]	metabolito	2	ATP;G2	atp_amp_ppi/tables/internal_comparators.tsv;oxoacid_dehydrogenase/tables/related_reactions.tsv

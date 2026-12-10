@@ -1,0 +1,139 @@
+grupo	clase_pa	COG	descripcion	n_proteinas	n_proteinas_clase	pct_de_la_clase
+cand_NBRC_cromosoma	1a	M	Pared, membrana y envoltura	1	8	12.5
+cand_NBRC_cromosoma	1a	N	Motilidad	1	8	12.5
+cand_NBRC_cromosoma	1a	I	Transporte y metabolismo de lípidos	1	8	12.5
+cand_NBRC_cromosoma	1a	Q	Metabolitos secundarios	1	8	12.5
+cand_NBRC_cromosoma	1a	S	Función desconocida	3	8	37.5
+cand_NBRC_cromosoma	1a	-	Sin categoría COG	2	8	25.0
+cand_NBRC_cromosoma	1b	J	Traducción y ribosomas	1	66	1.5
+cand_NBRC_cromosoma	1b	K	Transcripción	2	66	3.0
+cand_NBRC_cromosoma	1b	L	Replicación, recombinación y reparación	1	66	1.5
+cand_NBRC_cromosoma	1b	T	Transducción de señales	1	66	1.5
+cand_NBRC_cromosoma	1b	M	Pared, membrana y envoltura	2	66	3.0
+cand_NBRC_cromosoma	1b	G	Transporte y metabolismo de carbohidratos	1	66	1.5
+cand_NBRC_cromosoma	1b	E	Transporte y metabolismo de aminoácidos	1	66	1.5
+cand_NBRC_cromosoma	1b	S	Función desconocida	15	66	22.7
+cand_NBRC_cromosoma	1b	-	Sin categoría COG	42	66	63.6
+cand_NBRC_cromosoma	1c	K	Transcripción	1	24	4.2
+cand_NBRC_cromosoma	1c	E	Transporte y metabolismo de aminoácidos	4	24	16.7
+cand_NBRC_cromosoma	1c	F	Transporte y metabolismo de nucleótidos	2	24	8.3
+cand_NBRC_cromosoma	1c	H	Transporte y metabolismo de coenzimas	1	24	4.2
+cand_NBRC_cromosoma	1c	P	Transporte y metabolismo de iones inorgánicos	2	24	8.3
+cand_NBRC_cromosoma	1c	Q	Metabolitos secundarios	1	24	4.2
+cand_NBRC_cromosoma	1c	S	Función desconocida	8	24	33.3
+cand_NBRC_cromosoma	1c	-	Sin categoría COG	6	24	25.0
+cand_NBRC_cromosoma	2	J	Traducción y ribosomas	1	257	0.4
+cand_NBRC_cromosoma	2	K	Transcripción	13	257	5.1
+cand_NBRC_cromosoma	2	L	Replicación, recombinación y reparación	19	257	7.4
+cand_NBRC_cromosoma	2	D	Ciclo celular y división	2	257	0.8
+cand_NBRC_cromosoma	2	V	Mecanismos de defensa	3	257	1.2
+cand_NBRC_cromosoma	2	T	Transducción de señales	6	257	2.3
+cand_NBRC_cromosoma	2	M	Pared, membrana y envoltura	24	257	9.3
+cand_NBRC_cromosoma	2	N	Motilidad	2	257	0.8
+cand_NBRC_cromosoma	2	U	Tráfico intracelular y secreción	3	257	1.2
+cand_NBRC_cromosoma	2	O	Modificación postraduccional y chaperonas	1	257	0.4
+cand_NBRC_cromosoma	2	C	Producción y conversión de energía	1	257	0.4
+cand_NBRC_cromosoma	2	G	Transporte y metabolismo de carbohidratos	19	257	7.4
+cand_NBRC_cromosoma	2	E	Transporte y metabolismo de aminoácidos	11	257	4.3
+cand_NBRC_cromosoma	2	H	Transporte y metabolismo de coenzimas	1	257	0.4
+cand_NBRC_cromosoma	2	I	Transporte y metabolismo de lípidos	2	257	0.8
+cand_NBRC_cromosoma	2	P	Transporte y metabolismo de iones inorgánicos	4	257	1.6
+cand_NBRC_cromosoma	2	Q	Metabolitos secundarios	1	257	0.4
+cand_NBRC_cromosoma	2	S	Función desconocida	62	257	24.1
+cand_NBRC_cromosoma	2	-	Sin categoría COG	94	257	36.6
+cand_NBRC_cromosoma	3	K	Transcripción	2	9	22.2
+cand_NBRC_cromosoma	3	L	Replicación, recombinación y reparación	1	9	11.1
+cand_NBRC_cromosoma	3	V	Mecanismos de defensa	1	9	11.1
+cand_NBRC_cromosoma	3	M	Pared, membrana y envoltura	2	9	22.2
+cand_NBRC_cromosoma	3	E	Transporte y metabolismo de aminoácidos	1	9	11.1
+cand_NBRC_cromosoma	3	S	Función desconocida	3	9	33.3
+cand_NBRC_cromosoma	3	-	Sin categoría COG	0	9	0.0
+cand_NBRC_cromosoma	4	K	Transcripción	2	91	2.2
+cand_NBRC_cromosoma	4	L	Replicación, recombinación y reparación	5	91	5.5
+cand_NBRC_cromosoma	4	D	Ciclo celular y división	3	91	3.3
+cand_NBRC_cromosoma	4	V	Mecanismos de defensa	2	91	2.2
+cand_NBRC_cromosoma	4	M	Pared, membrana y envoltura	2	91	2.2
+cand_NBRC_cromosoma	4	U	Tráfico intracelular y secreción	1	91	1.1
+cand_NBRC_cromosoma	4	O	Modificación postraduccional y chaperonas	2	91	2.2
+cand_NBRC_cromosoma	4	G	Transporte y metabolismo de carbohidratos	1	91	1.1
+cand_NBRC_cromosoma	4	E	Transporte y metabolismo de aminoácidos	1	91	1.1
+cand_NBRC_cromosoma	4	F	Transporte y metabolismo de nucleótidos	1	91	1.1
+cand_NBRC_cromosoma	4	I	Transporte y metabolismo de lípidos	1	91	1.1
+cand_NBRC_cromosoma	4	P	Transporte y metabolismo de iones inorgánicos	1	91	1.1
+cand_NBRC_cromosoma	4	Q	Metabolitos secundarios	2	91	2.2
+cand_NBRC_cromosoma	4	S	Función desconocida	19	91	20.9
+cand_NBRC_cromosoma	4	-	Sin categoría COG	51	91	56.0
+cand_NBRC_plasmido	0	J	Traducción y ribosomas	2	278	0.7
+cand_NBRC_plasmido	0	K	Transcripción	24	278	8.6
+cand_NBRC_plasmido	0	L	Replicación, recombinación y reparación	40	278	14.4
+cand_NBRC_plasmido	0	D	Ciclo celular y división	4	278	1.4
+cand_NBRC_plasmido	0	V	Mecanismos de defensa	8	278	2.9
+cand_NBRC_plasmido	0	T	Transducción de señales	6	278	2.2
+cand_NBRC_plasmido	0	M	Pared, membrana y envoltura	8	278	2.9
+cand_NBRC_plasmido	0	N	Motilidad	1	278	0.4
+cand_NBRC_plasmido	0	U	Tráfico intracelular y secreción	3	278	1.1
+cand_NBRC_plasmido	0	O	Modificación postraduccional y chaperonas	3	278	1.1
+cand_NBRC_plasmido	0	C	Producción y conversión de energía	7	278	2.5
+cand_NBRC_plasmido	0	G	Transporte y metabolismo de carbohidratos	1	278	0.4
+cand_NBRC_plasmido	0	E	Transporte y metabolismo de aminoácidos	15	278	5.4
+cand_NBRC_plasmido	0	F	Transporte y metabolismo de nucleótidos	3	278	1.1
+cand_NBRC_plasmido	0	H	Transporte y metabolismo de coenzimas	3	278	1.1
+cand_NBRC_plasmido	0	I	Transporte y metabolismo de lípidos	1	278	0.4
+cand_NBRC_plasmido	0	P	Transporte y metabolismo de iones inorgánicos	5	278	1.8
+cand_NBRC_plasmido	0	Q	Metabolitos secundarios	3	278	1.1
+cand_NBRC_plasmido	0	S	Función desconocida	48	278	17.3
+cand_NBRC_plasmido	0	-	Sin categoría COG	104	278	37.4
+cand_DSM	1a	K	Transcripción	1	10	10.0
+cand_DSM	1a	M	Pared, membrana y envoltura	1	10	10.0
+cand_DSM	1a	N	Motilidad	1	10	10.0
+cand_DSM	1a	U	Tráfico intracelular y secreción	1	10	10.0
+cand_DSM	1a	O	Modificación postraduccional y chaperonas	1	10	10.0
+cand_DSM	1a	S	Función desconocida	3	10	30.0
+cand_DSM	1a	-	Sin categoría COG	2	10	20.0
+cand_DSM	1b	L	Replicación, recombinación y reparación	1	131	0.8
+cand_DSM	1b	S	Función desconocida	2	131	1.5
+cand_DSM	1b	-	Sin categoría COG	128	131	97.7
+cand_DSM	1c	J	Traducción y ribosomas	1	58	1.7
+cand_DSM	1c	K	Transcripción	6	58	10.3
+cand_DSM	1c	L	Replicación, recombinación y reparación	1	58	1.7
+cand_DSM	1c	V	Mecanismos de defensa	1	58	1.7
+cand_DSM	1c	T	Transducción de señales	6	58	10.3
+cand_DSM	1c	M	Pared, membrana y envoltura	2	58	3.4
+cand_DSM	1c	N	Motilidad	2	58	3.4
+cand_DSM	1c	U	Tráfico intracelular y secreción	2	58	3.4
+cand_DSM	1c	G	Transporte y metabolismo de carbohidratos	1	58	1.7
+cand_DSM	1c	E	Transporte y metabolismo de aminoácidos	7	58	12.1
+cand_DSM	1c	F	Transporte y metabolismo de nucleótidos	1	58	1.7
+cand_DSM	1c	I	Transporte y metabolismo de lípidos	1	58	1.7
+cand_DSM	1c	P	Transporte y metabolismo de iones inorgánicos	1	58	1.7
+cand_DSM	1c	S	Función desconocida	10	58	17.2
+cand_DSM	1c	-	Sin categoría COG	20	58	34.5
+cand_DSM	1_indeterminado	-	Sin categoría COG	5	5	100.0
+cand_DSM	2	K	Transcripción	7	121	5.8
+cand_DSM	2	L	Replicación, recombinación y reparación	2	121	1.7
+cand_DSM	2	V	Mecanismos de defensa	3	121	2.5
+cand_DSM	2	T	Transducción de señales	7	121	5.8
+cand_DSM	2	M	Pared, membrana y envoltura	6	121	5.0
+cand_DSM	2	C	Producción y conversión de energía	5	121	4.1
+cand_DSM	2	G	Transporte y metabolismo de carbohidratos	15	121	12.4
+cand_DSM	2	E	Transporte y metabolismo de aminoácidos	16	121	13.2
+cand_DSM	2	F	Transporte y metabolismo de nucleótidos	1	121	0.8
+cand_DSM	2	H	Transporte y metabolismo de coenzimas	1	121	0.8
+cand_DSM	2	I	Transporte y metabolismo de lípidos	1	121	0.8
+cand_DSM	2	P	Transporte y metabolismo de iones inorgánicos	6	121	5.0
+cand_DSM	2	Q	Metabolitos secundarios	6	121	5.0
+cand_DSM	2	S	Función desconocida	26	121	21.5
+cand_DSM	2	-	Sin categoría COG	30	121	24.8
+cand_DSM	3	M	Pared, membrana y envoltura	1	6	16.7
+cand_DSM	3	E	Transporte y metabolismo de aminoácidos	1	6	16.7
+cand_DSM	3	P	Transporte y metabolismo de iones inorgánicos	2	6	33.3
+cand_DSM	3	S	Función desconocida	2	6	33.3
+cand_DSM	3	-	Sin categoría COG	0	6	0.0
+cand_DSM	4	K	Transcripción	1	31	3.2
+cand_DSM	4	L	Replicación, recombinación y reparación	2	31	6.5
+cand_DSM	4	G	Transporte y metabolismo de carbohidratos	3	31	9.7
+cand_DSM	4	E	Transporte y metabolismo de aminoácidos	1	31	3.2
+cand_DSM	4	P	Transporte y metabolismo de iones inorgánicos	2	31	6.5
+cand_DSM	4	Q	Metabolitos secundarios	1	31	3.2
+cand_DSM	4	S	Función desconocida	8	31	25.8
+cand_DSM	4	-	Sin categoría COG	15	31	48.4

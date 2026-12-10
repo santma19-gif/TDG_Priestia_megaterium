@@ -19,6 +19,7 @@ env/
 
 # Logs
 *.log
+!results/strain_selection/**/busco.log
 
 # Archivos de sistema/editor
 .vscode/
@@ -33,3 +34,47 @@ results/genome_comparison/mmseqs/*_db_h.*
 results/genome_comparison/mmseqs/tmp_*/
 results/genome_comparison/mmseqs/NBRC_vs_DSM.[0-9]*
 results/genome_comparison/mmseqs/DSM_vs_NBRC.[0-9]*
+
+# Salidas pesadas y regenerables (añadido el 2026-12-10, decisión del usuario:
+# registrar código, documentación, modelos, tablas y registros; no las salidas brutas).
+# Los archivos siguen en el SSD; solo no se versionan.
+results/antismash/
+results/gapseq/**/*.RDS
+results/gapseq/**/*.xml
+results/gapseq/**/*-all-Reactions.tbl
+results/gapseq/**/*-Transporter.tbl
+results/gapseq/**/*.faa.gz
+results/gapseq/**/*.gff
+results/**/*.gbk
+results/**/*.gbff
+results/**/*.fna
+results/**/*.zip
+results/memote/*.html
+# bases de datos BLAST y MMseqs2
+results/**/*.phr
+results/**/*.pin
+results/**/*.psq
+results/**/*.pdb
+results/**/*.pot
+results/**/*.ptf
+results/**/*.pto
+results/**/*.pjs
+results/**/*.pos
+results/**/*.pog
+results/**/*.psd
+results/**/*.psi
+results/**/*.nhr
+results/**/*.nin
+results/**/*.nsq
+results/**/*.ndb
+results/**/*.not
+results/**/*.ntf
+results/**/*.nto
+results/**/*.njs
+results/**/*.nog
+results/**/*.nsd
+results/**/*.nsi
+results/**/*.dbtype
+results/**/*.index
+# respuestas brutas de APIs externas (clasificación de desbalances de iJA1121)
+results/iJA1121_imbalance_classification_234/**/external/

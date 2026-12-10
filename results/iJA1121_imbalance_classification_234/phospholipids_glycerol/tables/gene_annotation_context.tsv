@@ -1,0 +1,33 @@
+reaction_id	locus_tag	in_gff	gff_gene	gff_product	gpr
+bm00597	BMD_0484	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00597	BMD_0720	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00597	BMD_1477	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00597	BMD_5173	True	clsB	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00598	BMD_0484	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00598	BMD_0720	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00598	BMD_1477	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00598	BMD_5173	True	clsB	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00599	BMD_0484	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00599	BMD_0720	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00599	BMD_1477	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00599	BMD_5173	True	clsB	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00600	BMD_0484	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00600	BMD_0720	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00600	BMD_1477	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00600	BMD_5173	True	clsB	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00601	BMD_0484	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00601	BMD_0720	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00601	BMD_1477	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00601	BMD_5173	True	clsB	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00602	BMD_0484	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00602	BMD_0720	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00602	BMD_1477	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00602	BMD_5173	True	clsB	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00603	BMD_0484	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00603	BMD_0720	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00603	BMD_1477	True	cls	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00603	BMD_5173	True	clsB	cardiolipin synthetase	(BMD_5173 or BMD_1477 or BMD_0720 or BMD_0484)
+bm00604	BMD_0295	True		conserved hypothetical protein	BMD_0295
+bm01551	BMD_4147	True	cdsA	phosphatidate cytidylyltransferase	BMD_4147
+bm01228	BMD_4843	True		lysophospholipase	BMD_4843
+bm01229	BMD_4843	True		lysophospholipase	BMD_4843

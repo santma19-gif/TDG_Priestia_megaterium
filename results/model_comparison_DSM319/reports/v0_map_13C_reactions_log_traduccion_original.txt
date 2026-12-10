@@ -1,0 +1,42 @@
+script: v0_map_13C_reactions
+inicio (UTC): 2026-12-10T03:33:14+00:00
+python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
+entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
+entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+entrada: data/experimental/iJA1121_Aminian-Dehkordi_2019/fig10_13C_fluxes_fva.tsv | sha256 6f7ea8a8adfa76c116d090a3377310525068af5dd4a5ab1e926b39dca59499c7
+
+== iJA1121
+    1 G6P <-> F6P (fosfoglucosa isomerasa)                           candidatas  2 | propuesta incluir 2
+    2 Glucosa -> G6P (hexoquinasa / PTS)                             candidatas  3 | propuesta incluir 3
+    3 2PG <-> PEP (enolasa)                                          candidatas  1 | propuesta incluir 1
+    4 PEP -> piruvato (piruvato quinasa)                             candidatas 15 | propuesta incluir 3
+    5 E4P + X5P <-> GAP + F6P (transcetolasa)                        candidatas  1 | propuesta incluir 1
+    6 GAP + S7P <-> E4P + F6P (transaldolasa)                        candidatas  1 | propuesta incluir 1
+    7 3PG <-> 2PG (fosfoglicerato mutasa)                            candidatas  1 | propuesta incluir 0
+    8 FDP <-> DHAP + GAP (aldolasa)                                  candidatas  1 | propuesta incluir 1
+    9 X5P + R5P <-> GAP + S7P (transcetolasa)                        candidatas  1 | propuesta incluir 1
+   10 Piruvato -> acetil-CoA + CO2 (piruvato deshidrogenasa)         candidatas  2 | propuesta incluir 0
+   11 Acetato <-> acetil-CoA (acetil-CoA sintetasa / acetato quinasa) candidatas  5 | propuesta incluir 2
+   12 Piruvato -> OAA (piruvato carboxilasa)                         candidatas  1 | propuesta incluir 1
+   13 OAA + acetil-CoA -> citrato (citrato sintasa)                  candidatas  1 | propuesta incluir 1
+   14 Fumarato <-> malato (fumarasa)                                 candidatas  1 | propuesta incluir 1
+   15 Malato -> piruvato + CO2 (enzima málica)                       candidatas  1 | propuesta incluir 1
+   16 OAA -> PEP + CO2 (PEP carboxiquinasa)                          candidatas  2 | propuesta incluir 1
+== gapseq_DSM319
+    1 G6P <-> F6P (fosfoglucosa isomerasa)                           candidatas  3 | propuesta incluir 3
+    2 Glucosa -> G6P (hexoquinasa / PTS)                             candidatas 12 | propuesta incluir 9
+    3 2PG <-> PEP (enolasa)                                          candidatas  1 | propuesta incluir 1
+    4 PEP -> piruvato (piruvato quinasa)                             candidatas 24 | propuesta incluir 8
+    5 E4P + X5P <-> GAP + F6P (transcetolasa)                        candidatas  2 | propuesta incluir 2
+    6 GAP + S7P <-> E4P + F6P (transaldolasa)                        candidatas  1 | propuesta incluir 1
+    7 3PG <-> 2PG (fosfoglicerato mutasa)                            candidatas  1 | propuesta incluir 1
+    8 FDP <-> DHAP + GAP (aldolasa)                                  candidatas  2 | propuesta incluir 2
+    9 X5P + R5P <-> GAP + S7P (transcetolasa)                        candidatas  1 | propuesta incluir 1
+   10 Piruvato -> acetil-CoA + CO2 (piruvato deshidrogenasa)         candidatas  3 | propuesta incluir 2
+   11 Acetato <-> acetil-CoA (acetil-CoA sintetasa / acetato quinasa) candidatas 10 | propuesta incluir 2
+   12 Piruvato -> OAA (piruvato carboxilasa)                         candidatas  3 | propuesta incluir 1
+   13 OAA + acetil-CoA -> citrato (citrato sintasa)                  candidatas  1 | propuesta incluir 1
+   14 Fumarato <-> malato (fumarasa)                                 candidatas  1 | propuesta incluir 1
+   15 Malato -> piruvato + CO2 (enzima málica)                       candidatas  2 | propuesta incluir 2
+   16 OAA -> PEP + CO2 (PEP carboxiquinasa)                          candidatas  2 | propuesta incluir 1
+fin (UTC): 2026-12-10T03:33:17+00:00

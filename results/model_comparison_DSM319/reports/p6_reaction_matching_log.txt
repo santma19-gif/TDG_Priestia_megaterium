@@ -1,0 +1,85 @@
+script: p6_reaction_matching
+inicio (UTC): 2026-12-10T20:42:19+00:00
+python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
+entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
+entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+entrada: results/model_comparison_DSM319/tables/p01_gene_mapping.tsv | sha256 5bf83aaa32f8da4cf839e8fe0b0237e1970e02c6941820cc51446a022c7978dd
+entrada: results/model_comparison_DSM319/tables/p01_reaction_inventory.tsv | sha256 f1bb3c691c1a41905bad319296164d00508081cb0e478231d41f250d9915c41d
+entrada: results/model_comparison_DSM319/tables/v0_13C_reaction_mapping_proposal.tsv | sha256 8002f1d0567ca0585c99f0c8cee55844c44084f84dbad8da833f0d2d3aa954e4
+
+   grupo estéreo ['C00031', 'C00221', 'C00267']: ['cpd00027', 'cpd00190', 'cpd19001']
+   grupo estéreo ['C00092', 'C00668', 'C01172']: ['cpd00079', 'cpd00863', 'cpd19006']
+   grupo estéreo ['C00085', 'C05345']: ['cpd00072', 'cpd19035']
+   grupo estéreo ['C00354', 'C05378']: ['cpd00290', 'cpd19036']
+   grupo estéreo ['C00117', 'C03736']: ['cpd00101', 'cpd19028']
+   grupo estéreo ['C00311', 'C00451', 'C04617']: ['cpd00260', 'cpd00353', 'cpd02812']
+paso 0: 1171 metabolitos base en iJA1121 | rutas: {'kegg': 736, 'sin_traduccion': 231, 'manual': 20, 'nombre+formula': 20, 'bigg+formula': 9, 'id_modelseed': 155}
+   traducidos con fórmula sin H distinta: 45
+   clases de gapseq con más de un metabolito (unidas por iJA1121): 24; máximo 3
+reacciones consideradas (sin biomasa): iJA1121 1708, gapseq 2770
+excepciones aplicadas: 16 de 16
+capa 4s: 35 reacciones sin pareja explicadas como suma de dos (12 tipo i, 23 tipo ii); modos {'exacta': 34, 'cofactor': 1}
+   gapseq rxn00198_c0: exacta X=Y±Z Y=bm00285 Z=bm00286
+   gapseq rxn00674_c0: exacta X=Y±Z Y=bm00393 Z=bm00394
+   gapseq rxn00863_c0: exacta X±Y=W Y=rxn02159_c0 W=bm00168
+   gapseq rxn00974_c0: exacta X±Y=W Y=rxn01388_c0 W=bm00284
+   gapseq rxn01242_c0: exacta X±Y=W Y=rxn02342_c0 W=bm01186
+   gapseq rxn01243_c0: exacta X±Y=W Y=rxn02376_c0 W=bm00288
+   gapseq rxn01244_c0: exacta X±Y=W Y=rxn07431_c0 W=bm01194
+   gapseq rxn01270_c0: exacta X±Y=W Y=rxn05036_c0 W=bm00006
+   gapseq rxn01388_c0: exacta X±Y=W Y=rxn00974_c0 W=bm00284
+   gapseq rxn01953_c0: exacta X=Y±Z Y=bm00363 Z=bm01549
+   gapseq rxn02159_c0: exacta X±Y=W Y=rxn00863_c0 W=bm00168
+   gapseq rxn03374_c0: exacta X=Y±Z Y=bm00052 Z=bm00230
+   gapseq rxn04147_c0: exacta X=Y±Z Y=bm01136 Z=bm01137
+   gapseq rxn04676_c0: exacta X±Y=W Y=rxn04678_c0 W=bm00303
+   gapseq rxn04678_c0: exacta X±Y=W Y=rxn04676_c0 W=bm00303
+   gapseq rxn05036_c0: exacta X±Y=W Y=rxn01270_c0 W=bm00006
+   gapseq rxn06031_c0: exacta X±Y=W Y=rxn07433_c0 W=bm01196
+   gapseq rxn06621_c0: exacta X±Y=W Y=rxn07435_c0 W=bm01192
+   gapseq rxn07584_c0: exacta X±Y=W Y=rxn07585_c0 W=bm01249
+   gapseq rxn08764_c0: exacta X±Y=W Y=rxn03435_c0 W=bm00079
+   gapseq rxn09948_c0: exacta X±Y=W Y=rxn00456_c0 W=bm00052
+   gapseq rxn11208_c0: exacta X±Y=W Y=rxn00527_c0 W=bm00212
+   gapseq rxn12193_c0: exacta X=Y±Z Y=bm00092 Z=bm00093
+   gapseq rxn12649_c0: exacta X=Y±Z Y=bm00711 Z=bm00712
+   gapseq rxn14120_c0: cofactor X=Y±Z Y=bm00711 Z=bm00712
+   gapseq rxn14167_c0: exacta X±Y=W Y=rxn14359_c0 W=bm00072
+   gapseq rxn14245_c0: exacta X=Y±Z Y=bm00034 Z=bm00042
+   gapseq rxn15022_c0: exacta X=Y±Z Y=bm00285 Z=bm00286
+   gapseq rxn15023_c0: exacta X=Y±Z Y=bm00285 Z=bm00286
+   gapseq rxn15280_c0: exacta X±Y=W Y=rxn00974_c0 W=bm00284
+   gapseq rxn15281_c0: exacta X±Y=W Y=rxn00974_c0 W=bm00284
+   gapseq rxn15640_c0: exacta X±Y=W Y=rxn04676_c0 W=bm00303
+   gapseq rxn15699_c0: exacta X±Y=W Y=rxn07585_c0 W=bm01249
+   iJA1121 bm00185: exacta X=Y±Z Y=rxn00474_c0 Z=rxn01964_c0
+   iJA1121 bm01226: exacta X±Y=W Y=bm00049 W=rxn02230_c0
+iJA1121  agrupacion_distinta        56
+iJA1121  compartida                 1057
+iJA1121  compartida_dif_cofactor    25
+iJA1121  probable                   45
+iJA1121  sin_firma                  4
+iJA1121  solo_iJA1121               521
+gapseq   agrupacion_distinta        68
+gapseq   compartida                 1111
+gapseq   compartida_dif_cofactor    83
+gapseq   probable                   118
+gapseq   sin_firma                  3
+gapseq   solo_gapseq                1387
+parejas capa 1: 1018
+parejas capa 2: 141
+parejas capa 3: 162
+parejas capa 4: 254
+parejas capa 4s: 41
+parejas capa enzima: 2608
+parejas capa intercambio: 104
+parejas capa rechazada: 15
+solo_gapseq: 1387 | {'sin_genes': 241, 'enzima_compartida': 498, 'con_gen_presente_en_otro_modelo': 906, 'gapfill': 54}
+solo_iJA1121: 521 | {'sin_genes': 170, 'enzima_compartida': 24, 'con_gen_presente_en_otro_modelo': 123, 'gapfill': 0}
+control V1: 27/31 reacciones de iJA1121 incluidas en V1 tienen pareja (capas 1-3) con una reacción de gapseq incluida en la misma conversión
+   no recuperada: conversión 4 Rt_bm00988 | V1 gapseq rxn00147_c0;rxn00148_c0;rxn00304_c0;rxn00411_c0;rxn00460_c0;rxn00517_c0;rxn00840_c0;rxn01354_c0;rxn01667_c0;rxn02005_c0;rxn05226_c0;rxn05485_c0;rxn05518_c0;rxn05560_c0;rxn05569_c0;rxn05607_c0;rxn05610_c0;rxn05617_c0;rxn05647_c0;rxn05655_c0;rxn08158_c0;rxn08535_c0;rxn10865_c0;rxn90046_c0 | P6 
+   no recuperada: conversión 4 bm00264 | V1 gapseq rxn00147_c0;rxn00148_c0;rxn00304_c0;rxn00411_c0;rxn00460_c0;rxn00517_c0;rxn00840_c0;rxn01354_c0;rxn01667_c0;rxn02005_c0;rxn05226_c0;rxn05485_c0;rxn05518_c0;rxn05560_c0;rxn05569_c0;rxn05607_c0;rxn05610_c0;rxn05617_c0;rxn05647_c0;rxn05655_c0;rxn08158_c0;rxn08535_c0;rxn10865_c0;rxn90046_c0 | P6 
+   no recuperada: conversión 4 bm01670 | V1 gapseq rxn00147_c0;rxn00148_c0;rxn00304_c0;rxn00411_c0;rxn00460_c0;rxn00517_c0;rxn00840_c0;rxn01354_c0;rxn01667_c0;rxn02005_c0;rxn05226_c0;rxn05485_c0;rxn05518_c0;rxn05560_c0;rxn05569_c0;rxn05607_c0;rxn05610_c0;rxn05617_c0;rxn05647_c0;rxn05655_c0;rxn08158_c0;rxn08535_c0;rxn10865_c0;rxn90046_c0 | P6 
+   no recuperada: conversión 10 bm00374 | V1 gapseq rxn00154_c0;rxn05938_c0;rxn09167_c0;rxn10951_c0 | P6 
+revisión: 494 filas de parejas + 53 reacciones centrales sin pareja
+fin (UTC): 2026-12-10T20:42:25+00:00

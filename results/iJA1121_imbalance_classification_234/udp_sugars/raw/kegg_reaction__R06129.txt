@@ -1,0 +1,17 @@
+ENTRY       R06129                      Reaction
+DEFINITION  UDP-N-acetyl-D-mannosamine + N-Acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol <=> N-Acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol + UDP
+EQUATION    G11112 + G13164 <=> G00177 + G10619
+REMARK      Same as: R05566
+ENZYME      2.4.1.187
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.187
+                 R06129  UDP-N-acetyl-D-mannosamine + N-Acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol <=> N-Acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol + UDP
+            Glycosyltransferase reactions [br08203.html]
+             Other reactions
+              R06129
+ORTHOLOGY   K05946  N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase [EC:2.4.1.187]
+///

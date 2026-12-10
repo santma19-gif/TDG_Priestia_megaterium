@@ -1,0 +1,92 @@
+group	folder	reaction_id	subgroup	name	delta_elements	delta_charge	H_charge_relation	evaluability	odd_electron_species	hypotheses	without_internal_hypothesis	representative_priority	questions
+G3	acid_activation_acyl_coa	bm00391	SG1	acetate---CoA ligase	H-2	0	carga_0	completa	COA[c];ACCOA[c]	H1	False	1	Q01
+G3	acid_activation_acyl_coa	bm00392	SG1	acetate---CoA ligase	H+2	0	carga_0	completa	ATP[c];PPI[c]	H1	False		Q01
+G3	acid_activation_acyl_coa	bm00393	SG1	acetate---CoA ligase	H-2	0	carga_0	completa	COA[c];PROPCOA[c]	H1	False		Q01
+G3	acid_activation_acyl_coa	bm00394	SG1	acetate---CoA ligase	H+2	0	carga_0	completa	ATP[c];PPI[c]	H1	False		Q01
+G3	acid_activation_acyl_coa	bm01618	SG2	glycolaldehyde:NAD+ oxidoreductase|Glycolaldehyde dehydrogenase|glycolaldehyde:NAD+ oxidoreductase|GCALDDr|Glycolaldehyd	H-2	-2	H_igual_carga	completa	ATP[c];COA[c];PPI[c];PMTCOA[c]	H2	False	1	Q02
+G3	acid_activation_acyl_coa	bm01249	SG2	lipoate---protein ligase	H-1	-1	H_igual_carga	parcial_generica	ATP[c];PPI[c]	H2	False	2	Q02
+G3	acid_activation_acyl_coa	bm01251	SG2	biotin---[biotin carboxyl-carrier protein] ligase	H+2	-1	otra_relacion	completa	ATP[c];PPI[c];C05921[c]		True	2	Q03
+G3	acid_activation_acyl_coa	bm00223	SG3	enoyl-CoA hydratase	C-19;H-27;N-6;O-15;P-3;S-1	0	otros_elementos	completa	PRPECO[c];HPCOA[c]	H3	False	1	Q04
+G3	acid_activation_acyl_coa	bm01635	SG3	acyl-CoA dehydrogenase (octanoyl-CoA)	C-20;H-29;N-6;O-14;P-3;S-1	4	otros_elementos	completa		H4	False	1	Q05
+G3	acid_activation_acyl_coa	bm01647	SG4	(S)-2-methylbutanoyl-CoA:oxygen 2,3-oxidoreductase|acyl-CoA dehydrogenase (2-methylbutnoyl-CoA)	C+2;H-22;N+4;O-4;P-2;S-2	-4	otros_elementos	completa		H5	False	2	Q06
+G3	acid_activation_acyl_coa	bm01648	SG4	(S)-2-methylbutanoyl-CoA:acceptor 2,3-oxidoreductase|acyl-CoA dehydrogenase 2-Methyl-butanoyl-CoA	H-6	-3	otra_relacion	completa	MCRCOA[c]	H5	False	1	Q06
+G4	phospholipids_glycerol	bm00597	SG1	palmitoyl-cardiolipin synthase	C-3;H-7;S+1	-1	otros_elementos	completa		H1	False	1	Q01
+G4	phospholipids_glycerol	bm00598	SG1	myristoyl-cardiolipin synthase	C-3;H-7;S+1	-1	otros_elementos	completa		H1	False		Q01
+G4	phospholipids_glycerol	bm00599	SG1	stearoyl-cardiolipin synthase	C-3;H-7;S+1	-1	otros_elementos	completa		H1	False		Q01
+G4	phospholipids_glycerol	bm00600	SG1	isoheptadecanoyl-cardiolipin synthase	C-3;H-7;S+1	-1	otros_elementos	completa		H1	False		Q01
+G4	phospholipids_glycerol	bm00601	SG1	anteisoheptadecanoyl-cardiolipin synthase	C-3;H-7;S+1	-1	otros_elementos	completa		H1	False		Q01
+G4	phospholipids_glycerol	bm00602	SG1	anteisopentadecanoyl-cardiolipin synthase	C-3;H-7;S+1	-1	otros_elementos	completa		H1	False		Q01
+G4	phospholipids_glycerol	bm00603	SG1	isohexadecanoyl-cardiolipin synthase	C-3;H-7;S+1	-1	otros_elementos	completa		H1	False		Q01
+G4	phospholipids_glycerol	bm00604	SG1	diacylglycerol kinase (n-C14:0)	C-3;H-7;S+1	-1	otros_elementos	completa		H1	False		Q01
+G4	phospholipids_glycerol	bm01551	SG2	CTP:sn-glycerol-3-phosphate cytidylyltransferase|glycerol-3-phosphate cytidylyltransferase	H+1	0	carga_0	completa	GL3P[c];CTP[c];PPI[c]	H2	False	1	Q02
+G4	phospholipids_glycerol	bm01228	SG3	lysophospholipase	H-1	0	carga_0	parcial_generica		H3	False	2	Q03
+G4	phospholipids_glycerol	bm01229	SG3	lysophospholipase	H-1	0	carga_0	parcial_generica		H3	False		Q03
+G5	envelope_nucleotide_sugars	bm01565	SG1	Teichoic acid (unsubstituted) export	H+1	0	carga_0	parcial_generica	C00348[c]	H1;H2	False	1	Q01;Q02
+G5	envelope_nucleotide_sugars	bm01566	SG1	Teichoic acid (glucose substituted) export	H+1	0	carga_0	parcial_generica	C00348[c]	H1;H2	False		Q01;Q02
+G5	envelope_nucleotide_sugars	bm01567	SG1	Teichoic acid (D-alanine substituted) export	H+1	0	carga_0	parcial_generica	C00348[c]	H1;H2	False		Q01;Q02
+G5	envelope_nucleotide_sugars	bm01570	SG2	Peptidoglycan subunit synthesis|pentapeptide:peptidoglycan|N-acetylmuranoyl-N-acetyl-D-glucosaminyltransferase	H-1	0	carga_0	parcial_generica	UDCPDP[c]	H2	False		Q02
+G5	envelope_nucleotide_sugars	bm01557	SG2	UDPMurAc(oyl-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala):undecaprenyl-|phosphate phospho-N-acetylmuramoyl-pentapeptide-transfer	H+2	0	carga_0	completa	UDCPDP[c];C00348[c]	H1	False	1	Q01
+G5	envelope_nucleotide_sugars	bm01558	SG2	Undecaprenyl-diphosphate phosphohydrolase|undecaprenyl-diphosphatase|undecaprenyl-diphosphatase (periplasm)|Undecaprenyl	H+2	0	carga_0	completa	C00348[c];UMP[c]	H1	False		Q01
+G5	envelope_nucleotide_sugars	bm01223	SG2	undecaprenol kinase	H-1	-1	H_igual_carga	completa	ATP[c];ADP[c]		True		
+G5	envelope_nucleotide_sugars	bm01556	SG3	UDP-N-acetyl-D-mannosamine:N-acetyl-beta-D-|glucosaminyldiphosphoundecaprenol|beta-1,4-N-acetylmannosaminyltransferase	H-1	0	carga_0	completa	UDP[c]	H3	False	2	Q03
+G5	envelope_nucleotide_sugars	bm01550	SG3	UTP:N-acetyl-alpha-D-glucosamine-1-phosphate uridylyltransferase|UDP-N-acetylglucosamine diphosphorylase|UTP:N-acetyl-al	H-1	1	otra_relacion	completa	C04256[c];PPI[c]	H4	False	1	Q04
+G5	envelope_nucleotide_sugars	bm01552	SG4	dTTP:alpha-D-glucose-1-phosphate thymidylyltransferase|glucose-1-phosphate thymidylyltransferase	H+3	0	carga_0	completa	G1P[c];DTTP[c];PPI[c]	H5	False	2	Q05
+G5	envelope_nucleotide_sugars	bm01553	SG4	dTDPglucose 4,6-hydro-lyase|dTDPglucose 4,6-dehydratase|dTDP-glucose 4,6-dehydratase|dtdp-glucose 4,6-dehydratase	C-13;H-17;N-1;O-13;P-2	2	otros_elementos	completa		H6	False	1	Q05;Q06
+G6	gtp_cofactors	bm01240	SG1	cyclic pyranopterin monophosphate synthase	H-5	-4	otra_relacion	completa	PPI[c]	H1	False	2	Q02
+G6	gtp_cofactors	bm01224	SG1	molybdopterin adenylyltransferase	H+1	1	H_igual_carga	completa	ATP[c];PPI[c]	H1	False		Q01
+G6	gtp_cofactors	bm01206	SG1	molybdopterin molybdotransferase	H-2	-2	H_igual_carga	completa		H1	False	1	Q01
+G6	gtp_cofactors	bm01142	SG1	molybdenum cofactor cytidylyltransferase	H+1	1	H_igual_carga	completa	CTP[c];PPI[c]	H1	False		Q01
+G6	gtp_cofactors	bm01225	SG1	molybdenum cofactor guanylyltransferase	H+1	1	H_igual_carga	completa	GTP[c];PPI[c]	H1	False		Q01
+G6	gtp_cofactors	bm01239	SG2	7-carboxy-7-deazaguanine synthase	H+1	1	H_igual_carga	completa		H2	False	1	Q03
+G6	gtp_cofactors	bm01252	SG2	7-cyano-7-deazaguanine synthase	H-2	-2	H_igual_carga	completa	ATP[c];ADP[c]	H2	False		Q03
+G6	gtp_cofactors	bm01175	SG3	7,8-dihydroneopterin oxygenase	H-1	-1	H_igual_carga	completa		H3	False	2	Q04
+G7	central_carbohydrates	bm00258	SG1	alpha-D-Glucose 6-phosphate ketol-isomerase	H+2	0	carga_0	completa		H1	False	1	Q01
+G7	central_carbohydrates	bm00260	SG1	beta-D-Glucose 6-phosphate ketol-isomerase	H-2	1	otra_relacion	completa	F6P[c]	H1	False		Q01
+G7	central_carbohydrates	bm00268	SG2	6-phospho-beta-D-glucosyl-(1->4)-D-glucose 6-phosphoglucohydrolase	H-2	0	carga_0	completa		H2	False	2	Q02
+G7	central_carbohydrates	bm00296	SG1	glucose-6-phosphate 1-dehydrogenase (zwf)	H-2	0	carga_0	completa		H1	False		Q01
+G7	central_carbohydrates	bm01243	SG1	glucokinase	H+1	-1	otra_relacion	completa	ATP[c];ADP[c]	H1	False		Q01
+G7	central_carbohydrates	bm01141	SG2	protein-Npi-phosphohistidine---sucrose phosphotransferase	H-2	-2	H_igual_carga	parcial_generica		H3	False	2	Q03
+G7	central_carbohydrates	bm01148	SG2	oligo-1,6-glucosidase	C-12;H-20;O-10	0	otros_elementos	completa		H4	False	2	Q04
+G7	central_carbohydrates	bm00411	SG3	5-deoxy-glucuronate isomerase	H-1	0	carga_0	completa	C16737[c]	H5	False	2	Q05
+G7	central_carbohydrates	bm01166	SG3	2-dehydro-3-deoxy-D-gluconate 5-dehydrogenase	H+1	1	H_igual_carga	completa		H5	False		Q05
+G7	central_carbohydrates	bm00285	SG4	isocitrate dehydrogenase (icd)	H-2	0	carga_0	completa		H6	False		Q06
+G7	central_carbohydrates	bm00286	SG4	isocitrate:NADP+ oxidoreductase	H+3	1	otra_relacion	completa		H6	False	1	Q06
+G7	central_carbohydrates	bm01169	SG5	D-malate dehydrogenase (decarboxylating)	H-1	-1	H_igual_carga	completa		H7	False	2	Q07
+G8	amino_acids_amides	bm01158	SG1	4-hydroxy-tetrahydrodipicolinate synthase	H+1	-1	otra_relacion	completa		H1	False		Q01
+G8	amino_acids_amides	bm00014	SG1	2,3,4,5-tetrahydrodipicolinate:NAD+ 4-oxidoreductase	H-2	0	carga_0	completa		H1	False	1	Q01
+G8	amino_acids_amides	bm00015	SG1	2,3,4,5-tetrahydrodipicolinate:NADP+ 4-oxidoreductase	H-2	0	carga_0	completa		H1	False		Q01
+G8	amino_acids_amides	bm01221	SG1	succinyldiaminopimelate transaminase	H+3	3	H_igual_carga	completa		H2	False	1	Q02
+G8	amino_acids_amides	bm01177	SG2	L-lysine N6-monooxygenase (NADPH)	H-1	-1	H_igual_carga	completa		H2	False	2	Q02
+G8	amino_acids_amides	bm01237	SG2	diaminobutyrate decarboxylase	H-1	-1	H_igual_carga	completa		H2	False		Q02
+G8	amino_acids_amides	bm01152	SG3	glutamine---pyruvate transaminase	H+1	1	H_igual_carga	completa		H2	False		Q02
+G8	amino_acids_amides	bm01151	SG3	omega-amidase	H-1	-1	H_igual_carga	completa		H2	False	1	Q02
+G8	amino_acids_amides	bm01150	SG3	omega-amidase	H-1	-1	H_igual_carga	completa		H2	False		Q02
+G8	amino_acids_amides	bm01680	SG4	5-oxo-L-proline amidohydrolase (ATP-hydrolysing)	H-2	-2	H_igual_carga	completa	ATP[c];ADP[c]	H3	False	2	Q03
+G9	purines_nucleotides	bm00804	SG1	5-(carboxyamino)imidazole ribonucleotide mutase	H+2	2	H_igual_carga	completa	ATP[c];ADP[c]	H1	False		Q01
+G9	purines_nucleotides	bm00803	SG1	5-(carboxyamino)imidazole ribonucleotide mutase	H-3	-3	H_igual_carga	completa		H1	False	1	Q01
+G9	purines_nucleotides	bm00868	SG2	(S)-ureidoglycine---glyoxylate transaminase	H+1	1	H_igual_carga	completa		H2	False	2	Q02
+G9	purines_nucleotides	bm00857	SG3	3-nucleotidase	H-1	-1	H_igual_carga	completa		H3	False	1	Q03
+G9	purines_nucleotides	bm00858	SG3	3-nucleotidase	H-2	-2	H_igual_carga	completa		H3	False		Q03
+G10	isoprenoids	bm01201	SG1	geranylgeranyl-diphosphate:geranylgeranyl-diphosphate	H+3	4	otra_relacion	completa	PPI[c]	H1	False		Q01
+G10	isoprenoids	bm01202	SG1	prephytoene diphosphate:geranylgeranyl-diphosphate	H-3	-2	otra_relacion	completa	PPI[c]	H1	False	1	Q01
+G10	isoprenoids	bm01629	SG2	Butyryl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing)|enoyl-[acyl-c	H+3	4	otra_relacion	completa	PPI[c]	H2	False	1	Q01;Q02
+G11	individual_cases	bm01248	SG1	phosphoenolpyruvate mutase	H+3	2	otra_relacion	completa	PEP[c]	H1	False		Q01
+G11	individual_cases	bm01140	SG1	2-aminoethylphosphonate---pyruvate transaminase	H+1	1	H_igual_carga	completa		H1	False	1	Q01
+G11	individual_cases	bm01147	SG1	phosphonoacetaldehyde hydrolase	H-2	-2	H_igual_carga	completa		H1	False		Q01
+G11	individual_cases	bm01178	SG2	unspecific monooxygenase	P+1	0	otros_elementos	parcial_generica		H3	False	1	Q02
+G11	individual_cases	bm01179	SG2	unspecific monooxygenase	P+1	0	otros_elementos	parcial_generica		H3	False		Q02
+G11	individual_cases	bm01180	SG2	unspecific monooxygenase	C+1;H+2;P+1	0	otros_elementos	parcial_generica		H3	False		Q02
+G11	individual_cases	bm01144	SG3	L-seryl-tRNASec selenium transferase	H-2	-2	H_igual_carga	parcial_generica		H1	False		Q01
+G11	individual_cases	bm01145	SG3	selenide, water dikinase	H+1	0	carga_0	completa	ATP[c]		True		
+G11	individual_cases	bm00458	SG4	nitrogenase (flavodoxin)	O+3	0	otros_elementos	completa	ATP[c];ADP[c]		True	2	Q07
+G11	individual_cases	bm00656	SG4	5,6-dimethylbenzimidazole synthase	H-2;N+2;P+1	-3	otros_elementos	completa			True	2	Q08
+G11	individual_cases	bm01205	SG4	methionyl-tRNA formyltransferase	C+20;H+27;N+5;O+15;P+2;R+2;X-1	-1	otros_elementos	parcial_generica		H4	False	2	Q05
+G11	individual_cases	bm01406	SG4	2-methylbutanoyl-CoA:[acyl-carrier-protein] transferase	C-19.946735;H-27.895812;N+0.000507;O-0.987202;P+0.00145	-0.0009427	otros_elementos	completa		H6	False	2	Q06
+G11	individual_cases	bm01226	SG5	thiosulfate sulfurtransferase	H+1	0	carga_0	completa	C00177[c]	H5	False	2	Q04
+G11	individual_cases	bm00639	SG5	thiamine phosphate synthase	H-1	0	carga_0	completa	PPI[c]	H1	False		Q01
+G11	individual_cases	bm01156	SG5	4-carboxymuconolactone decarboxylase	H-1	-1	H_igual_carga	completa		H1	False		Q01
+G11	individual_cases	bm01662	SG5	quinic acid dehydrogenase	H-1	-1	H_igual_carga	completa		H1	False		Q01
+G11	individual_cases	bm01154	SG6	arylformamidase	H-1	-1	H_igual_carga	completa		H2	False	2	Q03
+G11	individual_cases	bm01174	SG6	acireductone dioxygenase (Ni2+-requiring)	H-1	-1	H_igual_carga	completa		H2	False		Q03
+G11	individual_cases	bm01200	SG5	coproporphyrinogen III oxidase (coproporphyrin-forming)	H+4	4	H_igual_carga	completa		H1	False	1	Q01
+G11	individual_cases	bm01163	SG5	4-hydroxy-2-oxovalerate aldolase	H+1	1	H_igual_carga	completa		H1	False		Q01

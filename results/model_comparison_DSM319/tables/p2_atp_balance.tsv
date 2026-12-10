@@ -1,0 +1,24 @@
+modelo	reaccion	nombre	atp_producido	atp_por_glucosa	tipo
+iJA1121	bm00273	phosphoglycerate kinase (pgk)	9.261	1.852	nivel de sustrato u otro
+iJA1121	bm00292	succinyl-CoA synthetase	6.9118	1.382	nivel de sustrato u otro
+iJA1121	bm00277	pyruvate kinase (pyk)	3.6865	0.737	nivel de sustrato u otro
+iJA1121	bm00937	ribonucleoside-triphosphate reductase	0.1628	0.033	nivel de sustrato u otro
+iJA1121	bm00838	guanylate kinase	0.1551	0.031	nivel de sustrato u otro
+iJA1121	bm00847	deoxyguanosine kinase	0.1551	0.031	nivel de sustrato u otro
+iJA1121	bm00900	dTMP kinase	0.0034	0.001	nivel de sustrato u otro
+iJA1121	bm00565	anteisopentadecanoyl-Diacylglycerol kinase	0.002	0.0	nivel de sustrato u otro
+iJA1121	bm00564	isopentadecanoyl-Diacylglycerol kinase	0.0012	0.0	nivel de sustrato u otro
+iJA1121	bm00562	anteisoheptadecanoyl-Diacylglycerol kinase	0.001	0.0	nivel de sustrato u otro
+iJA1121	bm00606	diacylglycerol kinase (n-C18:0)	0.0006	0.0	nivel de sustrato u otro
+iJA1121	bm00561	isoheptadecanoyl-Diacylglycerol kinase	0.0004	0.0	nivel de sustrato u otro
+iJA1121	bm00566	isohexadecanoyl-Diacylglycerol kinase	0.0003	0.0	nivel de sustrato u otro
+iJA1121	bm00607	CDP-diacylglycerol synthetase (n-C14:0)	0.0002	0.0	nivel de sustrato u otro
+iJA1121	bm00563	isotetradecanoyl-Diacylglycerol kinase	0.0001	0.0	nivel de sustrato u otro
+iJA1121	bm00605	diacylglycerol kinase (n-C16:0)	0.0001	0.0	nivel de sustrato u otro
+gapseq_DSM319	rxn08173_c0	F(1)-ATPase	9.254	1.851	fosforilación oxidativa
+gapseq_DSM319	rxn01100_c0	ATP:3-phospho-D-glycerate 1-phosphotransferase	7.9184	1.584	nivel de sustrato u otro
+gapseq_DSM319	rxn90055_c0	Na+ F1FO ATP synthase	7.131	1.426	fosforilación oxidativa
+gapseq_DSM319	rxn00285_c0	Succinate:CoA ligase (ADP-forming)	2.095	0.419	nivel de sustrato u otro
+gapseq_DSM319	rxn00247_c0	ATP:oxaloacetate carboxy-lyase (transphosphorylating;phosphoenolpyruvate-forming)	1.7584	0.352	nivel de sustrato u otro
+gapseq_DSM319	rxn01517_c0	ATP:dUMP phosphotransferase	0.0071	0.001	nivel de sustrato u otro
+gapseq_DSM319	rxn00104_c0	polyphosphate kinase	0.0022	0.0	nivel de sustrato u otro

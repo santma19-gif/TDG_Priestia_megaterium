@@ -1,0 +1,19 @@
+OK	01_especies_del_inventario_consideradas	35 especies (el encargo citaba 41)
+OK	02_doce_preguntas_cubiertas	
+OK	03_sin_especies_omitidas_ni_filas_duplicadas	[]
+OK	04_candidatos_con_registro_archivado	
+OK	04_formas_con_registro_archivado	
+OK	04_registro_de_fuentes_completo	
+OK	05_estados_D2_validos_y_justificados	
+OK	05_documentada_solo_con_xref_reciproca_constitucion_y_sin_estereoquimica	
+OK	05_sin_documentada_por_solo_formula_o_xref	
+OK	06_pares_comparados_para_la_misma_representacion	
+OK	07_formas_registradas_por_separado	
+OK	08_Mo_Se_R_identificadas	
+OK	08_R_sin_equivalencia_forzada	
+OK	08_limitaciones_en_preguntas	
+OK	09_C16737_conserva_carga_menos_1	
+OK	10_preguntas_pendientes_de_Rhea	
+OK	11_sin_niveles_de_clasificacion_de_reacciones	[]
+OK	12_archivos_fuera_de_tx01_chebi_intactos	2193
+OK	13_tablas_reproducibles_desde_raw	

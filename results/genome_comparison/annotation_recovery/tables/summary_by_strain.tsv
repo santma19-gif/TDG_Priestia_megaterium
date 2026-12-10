@@ -1,0 +1,181 @@
+grupo	metrica	n	n_proteinas_grupo	fuente	definicion
+NBRC 15308 (total)	proteinas_procesadas	733	733	presence_absence_full/proteins.tsv	Filas de la tabla maestra
+NBRC 15308 (total)	con_GBFF_product	733	733	GBFF	CDS del GBFF con el calificador /product
+NBRC 15308 (total)	con_GBFF_gene	21	733	GBFF	CDS del GBFF con el calificador /gene
+NBRC 15308 (total)	con_GBFF_EC_number	9	733	GBFF	CDS del GBFF con el calificador /EC_number
+NBRC 15308 (total)	con_GBFF_inference	733	733	GBFF	CDS del GBFF con el calificador /inference
+NBRC 15308 (total)	con_GBFF_note	733	733	GBFF	CDS del GBFF con el calificador /note
+NBRC 15308 (total)	con_GBFF_otros_calificadores	5	733	GBFF	CDS con calificadores fuera de la lista principal
+NBRC 15308 (total)	con_id_RefSeq_en_inference	512	733	GBFF (derivado)	Algún RefSeq:<id> en /inference
+NBRC 15308 (total)	con_id_HMM_en_inference	100	733	GBFF (derivado)	Algún HMM:<id> en /inference
+NBRC 15308 (total)	con_GFF_product	733	733	GFF	CDS del GFF con el atributo product
+NBRC 15308 (total)	con_GFF_gene	21	733	GFF	CDS del GFF con el atributo gene
+NBRC 15308 (total)	con_GFF_inference	733	733	GFF	CDS del GFF con el atributo inference
+NBRC 15308 (total)	con_GFF_Note	6	733	GFF	CDS del GFF con el atributo Note
+NBRC 15308 (total)	con_GFF_exception	5	733	GFF	CDS del GFF con el atributo exception
+NBRC 15308 (total)	CDS_GFF_varias_filas	5	733	GFF	CDS representadas en más de una fila del GFF
+NBRC 15308 (total)	con_fila_eggNOG	603	733	eggNOG	protein_id presente como query en *.emapper.annotations
+NBRC 15308 (total)	sin_fila_eggNOG	130	733	eggNOG	protein_id ausente del archivo eggNOG (causa no verificada)
+NBRC 15308 (total)	eggNOG_seed_ortholog_con_valor	603	733	eggNOG	"Fila eggNOG con seed_ortholog distinto de ""-"""
+NBRC 15308 (total)	eggNOG_evalue_con_valor	603	733	eggNOG	"Fila eggNOG con evalue distinto de ""-"""
+NBRC 15308 (total)	eggNOG_score_con_valor	603	733	eggNOG	"Fila eggNOG con score distinto de ""-"""
+NBRC 15308 (total)	eggNOG_eggNOG_OGs_con_valor	603	733	eggNOG	"Fila eggNOG con eggNOG_OGs distinto de ""-"""
+NBRC 15308 (total)	eggNOG_max_annot_lvl_con_valor	603	733	eggNOG	"Fila eggNOG con max_annot_lvl distinto de ""-"""
+NBRC 15308 (total)	eggNOG_COG_category_con_valor	434	733	eggNOG	"Fila eggNOG con COG_category distinto de ""-"""
+NBRC 15308 (total)	eggNOG_Description_con_valor	434	733	eggNOG	"Fila eggNOG con Description distinto de ""-"""
+NBRC 15308 (total)	eggNOG_Preferred_name_con_valor	91	733	eggNOG	"Fila eggNOG con Preferred_name distinto de ""-"""
+NBRC 15308 (total)	eggNOG_GOs_con_valor	18	733	eggNOG	"Fila eggNOG con GOs distinto de ""-"""
+NBRC 15308 (total)	eggNOG_EC_con_valor	50	733	eggNOG	"Fila eggNOG con EC distinto de ""-"""
+NBRC 15308 (total)	eggNOG_KEGG_ko_con_valor	144	733	eggNOG	"Fila eggNOG con KEGG_ko distinto de ""-"""
+NBRC 15308 (total)	eggNOG_KEGG_Pathway_con_valor	60	733	eggNOG	"Fila eggNOG con KEGG_Pathway distinto de ""-"""
+NBRC 15308 (total)	eggNOG_KEGG_Module_con_valor	35	733	eggNOG	"Fila eggNOG con KEGG_Module distinto de ""-"""
+NBRC 15308 (total)	eggNOG_KEGG_Reaction_con_valor	39	733	eggNOG	"Fila eggNOG con KEGG_Reaction distinto de ""-"""
+NBRC 15308 (total)	eggNOG_KEGG_rclass_con_valor	39	733	eggNOG	"Fila eggNOG con KEGG_rclass distinto de ""-"""
+NBRC 15308 (total)	eggNOG_BRITE_con_valor	144	733	eggNOG	"Fila eggNOG con BRITE distinto de ""-"""
+NBRC 15308 (total)	eggNOG_KEGG_TC_con_valor	33	733	eggNOG	"Fila eggNOG con KEGG_TC distinto de ""-"""
+NBRC 15308 (total)	eggNOG_CAZy_con_valor	4	733	eggNOG	"Fila eggNOG con CAZy distinto de ""-"""
+NBRC 15308 (total)	eggNOG_BiGG_Reaction_con_valor	2	733	eggNOG	"Fila eggNOG con BiGG_Reaction distinto de ""-"""
+NBRC 15308 (total)	eggNOG_PFAMs_con_valor	427	733	eggNOG	"Fila eggNOG con PFAMs distinto de ""-"""
+NBRC 15308 (total)	eggNOG_fila_sin_campos_funcionales	151	733	eggNOG	"Fila eggNOG con los 15 campos funcionales = ""-"""
+NBRC 15308 (total)	productos_distintos_NCBI	250	733	GBFF	Valores distintos de /product (texto literal)
+NBRC 15308 (total)	descripciones_distintas_eggNOG	308	733	eggNOG	"Valores distintos de Description en filas eggNOG (incluye ""-"")"
+NBRC 15308 (total)	registros_en_annotation_records	37185	733	annotation_records.tsv	Filas de la tabla larga
+NBRC 15308 (total)	registros_con_alguna_discrepancia_interna_NCBI	0	733	controles	Algún chk_* = diferente entre GBFF, GFF, FAA y proteins.tsv
+NBRC 15308 (total)	registros_con_EC_GBFF_ausente_en_GFF	9	733	controles	chk_EC_GBFF_en_GFF = EC_ausente_en_GFF
+NBRC 15308 (total)	dif_gene_vs_Preferred_name	6	733	controles	gene (NCBI) y Preferred_name (eggNOG) presentes y distintos
+NBRC 15308 (total)	dif_EC_NCBI_vs_eggNOG	1	733	controles	EC de NCBI y de eggNOG presentes y sin coincidencia total
+NBRC 15308 cromosoma	proteinas_procesadas	455	455	presence_absence_full/proteins.tsv	Filas de la tabla maestra
+NBRC 15308 cromosoma	con_GBFF_product	455	455	GBFF	CDS del GBFF con el calificador /product
+NBRC 15308 cromosoma	con_GBFF_gene	9	455	GBFF	CDS del GBFF con el calificador /gene
+NBRC 15308 cromosoma	con_GBFF_EC_number	6	455	GBFF	CDS del GBFF con el calificador /EC_number
+NBRC 15308 cromosoma	con_GBFF_inference	455	455	GBFF	CDS del GBFF con el calificador /inference
+NBRC 15308 cromosoma	con_GBFF_note	455	455	GBFF	CDS del GBFF con el calificador /note
+NBRC 15308 cromosoma	con_GBFF_otros_calificadores	2	455	GBFF	CDS con calificadores fuera de la lista principal
+NBRC 15308 cromosoma	con_id_RefSeq_en_inference	314	455	GBFF (derivado)	Algún RefSeq:<id> en /inference
+NBRC 15308 cromosoma	con_id_HMM_en_inference	65	455	GBFF (derivado)	Algún HMM:<id> en /inference
+NBRC 15308 cromosoma	con_GFF_product	455	455	GFF	CDS del GFF con el atributo product
+NBRC 15308 cromosoma	con_GFF_gene	9	455	GFF	CDS del GFF con el atributo gene
+NBRC 15308 cromosoma	con_GFF_inference	455	455	GFF	CDS del GFF con el atributo inference
+NBRC 15308 cromosoma	con_GFF_Note	3	455	GFF	CDS del GFF con el atributo Note
+NBRC 15308 cromosoma	con_GFF_exception	2	455	GFF	CDS del GFF con el atributo exception
+NBRC 15308 cromosoma	CDS_GFF_varias_filas	2	455	GFF	CDS representadas en más de una fila del GFF
+NBRC 15308 cromosoma	con_fila_eggNOG	368	455	eggNOG	protein_id presente como query en *.emapper.annotations
+NBRC 15308 cromosoma	sin_fila_eggNOG	87	455	eggNOG	protein_id ausente del archivo eggNOG (causa no verificada)
+NBRC 15308 cromosoma	eggNOG_seed_ortholog_con_valor	368	455	eggNOG	"Fila eggNOG con seed_ortholog distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_evalue_con_valor	368	455	eggNOG	"Fila eggNOG con evalue distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_score_con_valor	368	455	eggNOG	"Fila eggNOG con score distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_eggNOG_OGs_con_valor	368	455	eggNOG	"Fila eggNOG con eggNOG_OGs distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_max_annot_lvl_con_valor	368	455	eggNOG	"Fila eggNOG con max_annot_lvl distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_COG_category_con_valor	260	455	eggNOG	"Fila eggNOG con COG_category distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_Description_con_valor	260	455	eggNOG	"Fila eggNOG con Description distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_Preferred_name_con_valor	51	455	eggNOG	"Fila eggNOG con Preferred_name distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_GOs_con_valor	5	455	eggNOG	"Fila eggNOG con GOs distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_EC_con_valor	30	455	eggNOG	"Fila eggNOG con EC distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_KEGG_ko_con_valor	81	455	eggNOG	"Fila eggNOG con KEGG_ko distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_KEGG_Pathway_con_valor	36	455	eggNOG	"Fila eggNOG con KEGG_Pathway distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_KEGG_Module_con_valor	22	455	eggNOG	"Fila eggNOG con KEGG_Module distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_KEGG_Reaction_con_valor	23	455	eggNOG	"Fila eggNOG con KEGG_Reaction distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_KEGG_rclass_con_valor	23	455	eggNOG	"Fila eggNOG con KEGG_rclass distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_BRITE_con_valor	81	455	eggNOG	"Fila eggNOG con BRITE distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_KEGG_TC_con_valor	20	455	eggNOG	"Fila eggNOG con KEGG_TC distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_CAZy_con_valor	4	455	eggNOG	"Fila eggNOG con CAZy distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_BiGG_Reaction_con_valor	2	455	eggNOG	"Fila eggNOG con BiGG_Reaction distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_PFAMs_con_valor	259	455	eggNOG	"Fila eggNOG con PFAMs distinto de ""-"""
+NBRC 15308 cromosoma	eggNOG_fila_sin_campos_funcionales	98	455	eggNOG	"Fila eggNOG con los 15 campos funcionales = ""-"""
+NBRC 15308 cromosoma	productos_distintos_NCBI	178	455	GBFF	Valores distintos de /product (texto literal)
+NBRC 15308 cromosoma	descripciones_distintas_eggNOG	211	455	eggNOG	"Valores distintos de Description en filas eggNOG (incluye ""-"")"
+NBRC 15308 cromosoma	registros_en_annotation_records	22919	455	annotation_records.tsv	Filas de la tabla larga
+NBRC 15308 cromosoma	registros_con_alguna_discrepancia_interna_NCBI	0	455	controles	Algún chk_* = diferente entre GBFF, GFF, FAA y proteins.tsv
+NBRC 15308 cromosoma	registros_con_EC_GBFF_ausente_en_GFF	6	455	controles	chk_EC_GBFF_en_GFF = EC_ausente_en_GFF
+NBRC 15308 cromosoma	dif_gene_vs_Preferred_name	0	455	controles	gene (NCBI) y Preferred_name (eggNOG) presentes y distintos
+NBRC 15308 cromosoma	dif_EC_NCBI_vs_eggNOG	1	455	controles	EC de NCBI y de eggNOG presentes y sin coincidencia total
+NBRC 15308 plásmidos	proteinas_procesadas	278	278	presence_absence_full/proteins.tsv	Filas de la tabla maestra
+NBRC 15308 plásmidos	con_GBFF_product	278	278	GBFF	CDS del GBFF con el calificador /product
+NBRC 15308 plásmidos	con_GBFF_gene	12	278	GBFF	CDS del GBFF con el calificador /gene
+NBRC 15308 plásmidos	con_GBFF_EC_number	3	278	GBFF	CDS del GBFF con el calificador /EC_number
+NBRC 15308 plásmidos	con_GBFF_inference	278	278	GBFF	CDS del GBFF con el calificador /inference
+NBRC 15308 plásmidos	con_GBFF_note	278	278	GBFF	CDS del GBFF con el calificador /note
+NBRC 15308 plásmidos	con_GBFF_otros_calificadores	3	278	GBFF	CDS con calificadores fuera de la lista principal
+NBRC 15308 plásmidos	con_id_RefSeq_en_inference	198	278	GBFF (derivado)	Algún RefSeq:<id> en /inference
+NBRC 15308 plásmidos	con_id_HMM_en_inference	35	278	GBFF (derivado)	Algún HMM:<id> en /inference
+NBRC 15308 plásmidos	con_GFF_product	278	278	GFF	CDS del GFF con el atributo product
+NBRC 15308 plásmidos	con_GFF_gene	12	278	GFF	CDS del GFF con el atributo gene
+NBRC 15308 plásmidos	con_GFF_inference	278	278	GFF	CDS del GFF con el atributo inference
+NBRC 15308 plásmidos	con_GFF_Note	3	278	GFF	CDS del GFF con el atributo Note
+NBRC 15308 plásmidos	con_GFF_exception	3	278	GFF	CDS del GFF con el atributo exception
+NBRC 15308 plásmidos	CDS_GFF_varias_filas	3	278	GFF	CDS representadas en más de una fila del GFF
+NBRC 15308 plásmidos	con_fila_eggNOG	235	278	eggNOG	protein_id presente como query en *.emapper.annotations
+NBRC 15308 plásmidos	sin_fila_eggNOG	43	278	eggNOG	protein_id ausente del archivo eggNOG (causa no verificada)
+NBRC 15308 plásmidos	eggNOG_seed_ortholog_con_valor	235	278	eggNOG	"Fila eggNOG con seed_ortholog distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_evalue_con_valor	235	278	eggNOG	"Fila eggNOG con evalue distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_score_con_valor	235	278	eggNOG	"Fila eggNOG con score distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_eggNOG_OGs_con_valor	235	278	eggNOG	"Fila eggNOG con eggNOG_OGs distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_max_annot_lvl_con_valor	235	278	eggNOG	"Fila eggNOG con max_annot_lvl distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_COG_category_con_valor	174	278	eggNOG	"Fila eggNOG con COG_category distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_Description_con_valor	174	278	eggNOG	"Fila eggNOG con Description distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_Preferred_name_con_valor	40	278	eggNOG	"Fila eggNOG con Preferred_name distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_GOs_con_valor	13	278	eggNOG	"Fila eggNOG con GOs distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_EC_con_valor	20	278	eggNOG	"Fila eggNOG con EC distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_KEGG_ko_con_valor	63	278	eggNOG	"Fila eggNOG con KEGG_ko distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_KEGG_Pathway_con_valor	24	278	eggNOG	"Fila eggNOG con KEGG_Pathway distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_KEGG_Module_con_valor	13	278	eggNOG	"Fila eggNOG con KEGG_Module distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_KEGG_Reaction_con_valor	16	278	eggNOG	"Fila eggNOG con KEGG_Reaction distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_KEGG_rclass_con_valor	16	278	eggNOG	"Fila eggNOG con KEGG_rclass distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_BRITE_con_valor	63	278	eggNOG	"Fila eggNOG con BRITE distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_KEGG_TC_con_valor	13	278	eggNOG	"Fila eggNOG con KEGG_TC distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_CAZy_con_valor	0	278	eggNOG	"Fila eggNOG con CAZy distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_BiGG_Reaction_con_valor	0	278	eggNOG	"Fila eggNOG con BiGG_Reaction distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_PFAMs_con_valor	168	278	eggNOG	"Fila eggNOG con PFAMs distinto de ""-"""
+NBRC 15308 plásmidos	eggNOG_fila_sin_campos_funcionales	53	278	eggNOG	"Fila eggNOG con los 15 campos funcionales = ""-"""
+NBRC 15308 plásmidos	productos_distintos_NCBI	103	278	GBFF	Valores distintos de /product (texto literal)
+NBRC 15308 plásmidos	descripciones_distintas_eggNOG	130	278	eggNOG	"Valores distintos de Description en filas eggNOG (incluye ""-"")"
+NBRC 15308 plásmidos	registros_en_annotation_records	14266	278	annotation_records.tsv	Filas de la tabla larga
+NBRC 15308 plásmidos	registros_con_alguna_discrepancia_interna_NCBI	0	278	controles	Algún chk_* = diferente entre GBFF, GFF, FAA y proteins.tsv
+NBRC 15308 plásmidos	registros_con_EC_GBFF_ausente_en_GFF	3	278	controles	chk_EC_GBFF_en_GFF = EC_ausente_en_GFF
+NBRC 15308 plásmidos	dif_gene_vs_Preferred_name	6	278	controles	gene (NCBI) y Preferred_name (eggNOG) presentes y distintos
+NBRC 15308 plásmidos	dif_EC_NCBI_vs_eggNOG	0	278	controles	EC de NCBI y de eggNOG presentes y sin coincidencia total
+DSM 319 (cromosoma)	proteinas_procesadas	362	362	presence_absence_full/proteins.tsv	Filas de la tabla maestra
+DSM 319 (cromosoma)	con_GBFF_product	362	362	GBFF	CDS del GBFF con el calificador /product
+DSM 319 (cromosoma)	con_GBFF_gene	27	362	GBFF	CDS del GBFF con el calificador /gene
+DSM 319 (cromosoma)	con_GBFF_EC_number	34	362	GBFF	CDS del GBFF con el calificador /EC_number
+DSM 319 (cromosoma)	con_GBFF_inference	0	362	GBFF	CDS del GBFF con el calificador /inference
+DSM 319 (cromosoma)	con_GBFF_note	0	362	GBFF	CDS del GBFF con el calificador /note
+DSM 319 (cromosoma)	con_GBFF_otros_calificadores	0	362	GBFF	CDS con calificadores fuera de la lista principal
+DSM 319 (cromosoma)	con_id_RefSeq_en_inference	0	362	GBFF (derivado)	Algún RefSeq:<id> en /inference
+DSM 319 (cromosoma)	con_id_HMM_en_inference	0	362	GBFF (derivado)	Algún HMM:<id> en /inference
+DSM 319 (cromosoma)	con_GFF_product	362	362	GFF	CDS del GFF con el atributo product
+DSM 319 (cromosoma)	con_GFF_gene	27	362	GFF	CDS del GFF con el atributo gene
+DSM 319 (cromosoma)	con_GFF_inference	0	362	GFF	CDS del GFF con el atributo inference
+DSM 319 (cromosoma)	con_GFF_Note	0	362	GFF	CDS del GFF con el atributo Note
+DSM 319 (cromosoma)	con_GFF_exception	0	362	GFF	CDS del GFF con el atributo exception
+DSM 319 (cromosoma)	CDS_GFF_varias_filas	0	362	GFF	CDS representadas en más de una fila del GFF
+DSM 319 (cromosoma)	con_fila_eggNOG	245	362	eggNOG	protein_id presente como query en *.emapper.annotations
+DSM 319 (cromosoma)	sin_fila_eggNOG	117	362	eggNOG	protein_id ausente del archivo eggNOG (causa no verificada)
+DSM 319 (cromosoma)	eggNOG_seed_ortholog_con_valor	245	362	eggNOG	"Fila eggNOG con seed_ortholog distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_evalue_con_valor	245	362	eggNOG	"Fila eggNOG con evalue distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_score_con_valor	245	362	eggNOG	"Fila eggNOG con score distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_eggNOG_OGs_con_valor	245	362	eggNOG	"Fila eggNOG con eggNOG_OGs distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_max_annot_lvl_con_valor	245	362	eggNOG	"Fila eggNOG con max_annot_lvl distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_COG_category_con_valor	162	362	eggNOG	"Fila eggNOG con COG_category distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_Description_con_valor	162	362	eggNOG	"Fila eggNOG con Description distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_Preferred_name_con_valor	51	362	eggNOG	"Fila eggNOG con Preferred_name distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_GOs_con_valor	11	362	eggNOG	"Fila eggNOG con GOs distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_EC_con_valor	27	362	eggNOG	"Fila eggNOG con EC distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_KEGG_ko_con_valor	79	362	eggNOG	"Fila eggNOG con KEGG_ko distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_KEGG_Pathway_con_valor	30	362	eggNOG	"Fila eggNOG con KEGG_Pathway distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_KEGG_Module_con_valor	19	362	eggNOG	"Fila eggNOG con KEGG_Module distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_KEGG_Reaction_con_valor	21	362	eggNOG	"Fila eggNOG con KEGG_Reaction distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_KEGG_rclass_con_valor	21	362	eggNOG	"Fila eggNOG con KEGG_rclass distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_BRITE_con_valor	79	362	eggNOG	"Fila eggNOG con BRITE distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_KEGG_TC_con_valor	22	362	eggNOG	"Fila eggNOG con KEGG_TC distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_CAZy_con_valor	3	362	eggNOG	"Fila eggNOG con CAZy distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_BiGG_Reaction_con_valor	1	362	eggNOG	"Fila eggNOG con BiGG_Reaction distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_PFAMs_con_valor	159	362	eggNOG	"Fila eggNOG con PFAMs distinto de ""-"""
+DSM 319 (cromosoma)	eggNOG_fila_sin_campos_funcionales	80	362	eggNOG	"Fila eggNOG con los 15 campos funcionales = ""-"""
+DSM 319 (cromosoma)	productos_distintos_NCBI	92	362	GBFF	Valores distintos de /product (texto literal)
+DSM 319 (cromosoma)	descripciones_distintas_eggNOG	134	362	eggNOG	"Valores distintos de Description en filas eggNOG (incluye ""-"")"
+DSM 319 (cromosoma)	registros_en_annotation_records	16264	362	annotation_records.tsv	Filas de la tabla larga
+DSM 319 (cromosoma)	registros_con_alguna_discrepancia_interna_NCBI	1	362	controles	Algún chk_* = diferente entre GBFF, GFF, FAA y proteins.tsv
+DSM 319 (cromosoma)	registros_con_EC_GBFF_ausente_en_GFF	34	362	controles	chk_EC_GBFF_en_GFF = EC_ausente_en_GFF
+DSM 319 (cromosoma)	dif_gene_vs_Preferred_name	1	362	controles	gene (NCBI) y Preferred_name (eggNOG) presentes y distintos
+DSM 319 (cromosoma)	dif_EC_NCBI_vs_eggNOG	7	362	controles	EC de NCBI y de eggNOG presentes y sin coincidencia total

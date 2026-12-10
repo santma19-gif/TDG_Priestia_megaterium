@@ -1,0 +1,69 @@
+EC	nombres_eggnog	descripcion_ejemplo	n_prot_NBRC	clases_NBRC	proteinas_NBRC	n_prot_DSM	clases_DSM	proteinas_DSM	en_candidatas	en_proteoma_NBRC	en_proteoma_DSM
+1.6.5.2		NmrA-like family	1	4:1	QCY25438.1	2	2:1; 3:1	ADF39324.1, ADF39607.1	ambas	True	True
+1.1.1.18	iolG	Involved in the oxidation of myo-inositol (MI) and D- chiro-inositol (DCI) to 2-keto-myo-inositol (2KMI or 2-inosose) an	0			1	2:1	ADF40301.1	solo_DSM	True	True
+1.1.1.25	aroE	Involved in the biosynthesis of the chorismate, which leads to the biosynthesis of aromatic amino acids. Catalyzes the r	0			1	1c:1	ADF40443.1	solo_DSM	True	True
+1.1.1.369	iolG	Involved in the oxidation of myo-inositol (MI) and D- chiro-inositol (DCI) to 2-keto-myo-inositol (2KMI or 2-inosose) an	0			1	2:1	ADF40301.1	solo_DSM	True	True
+1.14.11.17		Taurine catabolism dioxygenase TauD, TfdA family	0			1	2:1	ADF40165.1	solo_DSM	False	True
+1.20.4.1	arsC	Catalyzes the reduction of arsenate As(V) to arsenite As(III)	0			1	1c:1	ADF40460.1	solo_DSM	True	True
+2.3.1.8		Involved in 1,2-propanediol (1,2-PD) degradation by catalyzing the conversion of propanoyl-CoA to propanoyl-phosphate	0			1	2:1	ADF40493.1	solo_DSM	True	True
+2.4.1.129	pbpF	penicillin-binding protein	0			1	3:1	ADF39596.1	solo_DSM	True	True
+2.6.1.37	phnW	Belongs to the class-V pyridoxal-phosphate-dependent aminotransferase family. PhnW subfamily	0			1	2:1	ADF40070.1	solo_DSM	False	True
+2.7.1.40		Belongs to the pyruvate kinase family	0			1	2:1	ADF38385.1	solo_DSM	True	True
+2.7.13.3	pdtaS	Histidine kinase	0			2	2:2	ADF40504.1, ADF42033.1	solo_DSM	True	True
+2.7.9.2	yvkC	Phosphotransferase	0			2	2:2	ADF40346.1, ADF40347.1	solo_DSM	True	True
+3.11.1.1	phnX	Belongs to the HAD-like hydrolase superfamily. PhnX family	0			1	2:1	ADF40071.1	solo_DSM	False	True
+3.2.1.20		Belongs to the glycosyl hydrolase 31 family	0			1	2:1	ADF40257.1	solo_DSM	True	True
+3.4.16.4	pbpF	penicillin-binding protein	0			1	3:1	ADF39596.1	solo_DSM	True	True
+3.5.1.28	lytC_3	COG3103 SH3 domain protein	0			2	1c:1; 2:1	ADF38532.1, ADF39902.1	solo_DSM	True	True
+4.1.1.44		Carboxymuconolactone decarboxylase family	0			1	2:1	ADF40472.1	solo_DSM	True	True
+4.1.3.17		Methyltransferase	0			1	2:1	ADF40514.1	solo_DSM	True	True
+4.3.1.7	eutC	Ethanolamine ammonia-lyase light chain (EutC)	0			1	2:1	ADF40497.1	solo_DSM	True	True
+4.99.1.12	larC	Protein of unknown function DUF111	0			2	2:2	ADF40259.1, ADF40260.1	solo_DSM	False	True
+5.3.1.12	uxaC	glucuronate isomerase	0			1	2:1	ADF40265.1	solo_DSM	False	True
+5.3.1.30	iolB	Involved in the isomerization of 5-deoxy-glucuronate (5DG) to 5-dehydro-2-deoxy-D-gluconate (DKG or 2-deoxy-5-keto-D- gl	0			1	2:1	ADF40305.1	solo_DSM	True	True
+5.3.99.11	iolI	Involved in the reversible interconverion of 2-keto-myo- inositol (2KMI, inosose or 2,4,6 3,5-pentahydroxycyclohexanone)	0			1	2:1	ADF40309.1	solo_DSM	False	True
+6.3.5.4	asnB	Asparagine synthase	0			1	2:1	ADF37970.1	solo_DSM	True	True
+1.1.1.271	fcl	Catalyzes the two-step NADP-dependent conversion of GDP- 4-dehydro-6-deoxy-D-mannose to GDP-fucose, involving an epimera	1	2:1	QCY24109.1	0			solo_NBRC	True	False
+1.1.1.3		Homoserine dehydrogenase	1	0:1	QCY28635.1	0			solo_NBRC	True	True
+1.1.1.408	pdxA	Belongs to the PdxA family	1	2:1	QCY23315.1	0			solo_NBRC	True	False
+1.1.1.409	pdxA	Belongs to the PdxA family	1	2:1	QCY23315.1	0			solo_NBRC	True	False
+1.11.1.10	yvaM	Serine aminopeptidase, S33	1	3:1	QCY26630.1	0			solo_NBRC	True	True
+1.11.1.6	katE	serves to protect cells from the toxic effects of hydrogen peroxide	1	1c:1	QCY26824.1	0			solo_NBRC	True	True
+1.17.4.1	nrdA	Catalyzes the reduction of ribonucleotides to deoxyribonucleotides. May function to provide a pool of deoxyribonucleotid	2	1c:2	QCY27346.1, QCY27347.1	0			solo_NBRC	True	True
+1.5.3.1		2Fe-2S iron-sulfur cluster binding domain	2	0:2	QCY28583.1, QCY28584.1	0			solo_NBRC	True	True
+2.1.1.187	rrmA	Methyltransferase domain	1	0:1	QCY28640.1	0			solo_NBRC	True	False
+2.2.1.6		Belongs to the TPP enzyme family	1	0:1	QCY28656.1	0			solo_NBRC	True	True
+2.3.1.247		beta-keto acid cleavage enzyme	1	2:1	QCY24660.1	0			solo_NBRC	True	False
+2.5.1.105		Metallo-beta-lactamase superfamily	1	0:1	QCY28517.1	0			solo_NBRC	True	False
+2.7.1.200		COG3414 Phosphotransferase system, galactitol-specific IIB component	3	2:3	QCY26172.1, QCY26173.1, QCY26174.1	0			solo_NBRC	True	False
+2.7.1.48		Phosphoribulokinase / Uridine kinase family	1	4:1	QCY25449.1	0			solo_NBRC	True	True
+2.7.7.13		mannose-1-phosphate guanylyltransferase	1	2:1	QCY24122.1	0			solo_NBRC	True	True
+2.7.7.49		N-terminal domain of reverse transcriptase	1	0:1	QCY28412.1	0			solo_NBRC	True	False
+2.7.7.7	polC; polYB	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged DNA at stalled replic	3	0:2; 2:1	QCY24790.1, QCY28377.1, QCY28379.1	0			solo_NBRC	True	True
+3.1.1.5		lipolytic protein G-D-S-L family	1	2:1	QCY27374.1	0			solo_NBRC	True	True
+3.1.1.81		Metallo-beta-lactamase superfamily	1	2:1	QCY25756.1	0			solo_NBRC	True	False
+3.1.4.46		Glycerophosphoryl diester phosphodiesterase family	1	2:1	QCY26214.1	0			solo_NBRC	True	True
+3.4.13.21	ygaJ	Belongs to the peptidase S51 family	1	1c:1	QCY25710.1	0			solo_NBRC	True	False
+3.4.13.9		Creatinase/Prolidase N-terminal domain	1	0:1	QCY28631.1	0			solo_NBRC	True	True
+3.4.21.92	clpP	Serine dehydrogenase proteinase	1	4:1	QCY25140.1	0			solo_NBRC	True	True
+3.5.1.104		Polysaccharide deacetylase	1	2:1	QCY24849.1	0			solo_NBRC	True	True
+3.5.1.49	amiF	Is an aliphatic amidase with a restricted substrate specificity, as it only hydrolyzes formamide	1	0:1	QCY28431.1	0			solo_NBRC	True	False
+3.5.4.5		Reclaims exogenous and endogenous cytidine and 2'-deoxycytidine molecules for UMP synthesis	1	0:1	QCY28425.1	0			solo_NBRC	True	True
+3.5.5.1		Carbon-nitrogen hydrolase	1	3:1	QCY24763.1	0			solo_NBRC	True	False
+3.6.1.11	ppx	Ppx/GppA phosphatase family	2	0:2	QCY28415.1, QCY28416.1	0			solo_NBRC	True	True
+3.6.1.40	ppx	Ppx/GppA phosphatase family	2	0:2	QCY28415.1, QCY28416.1	0			solo_NBRC	True	True
+3.6.3.40	tagH	Part of the ABC transporter complex TagGH involved in teichoic acids export. Responsible for energy coupling to the tran	1	2:1	QCY24105.1	0			solo_NBRC	True	False
+3.6.4.12		UvrD-like helicase C-terminal domain	1	0:1	QCY28381.1	0			solo_NBRC	True	True
+4.2.1.141		Fumarylacetoacetate (FAA) hydrolase family	1	2:1	QCY24679.1	0			solo_NBRC	True	False
+4.2.1.47	gmd	Catalyzes the conversion of GDP-D-mannose to GDP-4- dehydro-6-deoxy-D-mannose	1	2:1	QCY24110.1	0			solo_NBRC	True	False
+4.2.1.6	dgoD	Belongs to the mandelate racemase muconate lactonizing enzyme family	1	3:1	QCY26580.1	0			solo_NBRC	True	False
+4.2.1.82		Dehydratase family	1	2:1	QCY24683.1	0			solo_NBRC	True	False
+4.3.1.12		Ornithine cyclodeaminase/mu-crystallin family	1	0:1	QCY28632.1	0			solo_NBRC	True	False
+4.3.1.19	eutB	Pyridoxal-phosphate dependent enzyme	1	0:1	QCY28629.1	0			solo_NBRC	True	True
+4.3.3.7		Dihydrodipicolinate synthetase family	1	0:1	QCY28489.1	0			solo_NBRC	True	True
+5.1.1.13	racD	Belongs to the aspartate glutamate racemases family	1	2:1	QCY26504.1	0			solo_NBRC	True	False
+5.1.1.4		Belongs to the proline racemase family	1	0:1	QCY28579.1	0			solo_NBRC	True	False
+5.1.3.2		GDP-mannose 4,6 dehydratase	1	2:1	QCY24091.1	0			solo_NBRC	True	True
+5.3.1.8	manA	mannose-6-phosphate isomerase	1	2:1	QCY24124.1	0			solo_NBRC	True	False
+5.4.2.11	gpmA1	Phosphoglycerate mutase	1	2:1	QCY26716.1	0			solo_NBRC	True	True
+6.3.2.5	coaB	DNA / pantothenate metabolism flavoprotein	1	0:1	QCY28388.1	0			solo_NBRC	True	True

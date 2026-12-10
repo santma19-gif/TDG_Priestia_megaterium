@@ -1,0 +1,72 @@
+racha_id	cepa	replicon	primer_locus	ultimo_locus	n_proteinas	n_asignadas	clases	categorias	subcategorias	nombres
+484	DSM	CP001982.1	BMD_3657	BMD_3664	8	7	2:8	OMET:6; OTRAS:1	Etanolamina / propanodiol / microcompartimentos BMC:6; Otras enzimas o dominios con actividad general:1	eutN, eutL, eutC
+303	DSM	CP001982.1	BMD_1116	BMD_1121	6	6	2:3; 1a:2; 4:1	PARED:5; TRANS:1	Glicosiltransferasa (sustrato no definido):4; Asignada por ruta KEGG del KO:1; Polisacáridos de superficie y azúcares-nucleótido:1	
+302	DSM	CP001982.1	BMD_1109	BMD_1113	5	5	2:5	AA:2; DEFENSA:1; MOVIL:1; REG:1	Aminoácidos:2; Resistencia a antimicrobianos:1; Transposasa / secuencia de inserción:1; Segundos mensajeros y dominios sensores:1	asnB, hetA, is18
+485	DSM	CP001982.1	BMD_3667	BMD_3672	6	5	2:6	OMET:3; REG:2	Etanolamina / propanodiol / microcompartimentos BMC:3; Segundos mensajeros y dominios sensores:1; Sistema de dos componentes:1	eutH, pdtaS
+347	DSM	CP001982.1	BMD_1807	BMD_1819	13	4	2:13	TRANS:3; ESTRES:1	Transportador secundario / permeasa:3; Resistencia a metales:1	ycnJ, ycnI, ycgQ, ycgR
+300	DSM	CP001982.1	BMD_1096	BMD_1098	3	3	2:1; 1c:1; 1a:1	MOTIL:2; PARED:1	Flagelo:2; Peptidoglicano y autolisinas:1	flaA
+413	DSM	CP001982.1	BMD_2940	BMD_2942	3	3	2:3	TRANS:3	Transportador ABC:3	livM
+440	DSM	CP001982.1	BMD_3229	BMD_3231	3	3	2:3	OMET:2; REG:1	Fosfonatos:2; Regulador transcripcional:1	phnW, phnX
+455	DSM	CP001982.1	BMD_3419	BMD_3422	4	3	2:4	COF:3	Cofactores y vitaminas:3	larC, larB
+461	DSM	CP001982.1	BMD_3460	BMD_3462	3	3	2:3	CARB:2; TRANS:1	Azúcares y polioles:2; Transportador secundario / permeasa:1	iolH, iolG, yxlH
+468	DSM	CP001982.1	BMD_3505	BMD_3507	3	3	2:3	CARB:2; TRANS:1	Transportador secundario / permeasa:1; Asignada por ruta KEGG del KO:1; Metabolismo central de carbono (piruvato, lactato, acetato):1	ywoD, yvkC
+344	DSM	CP001982.1	BMD_1784	BMD_1787	4	2	4:4	ESTRES:2	Daño en el ADN (respuesta SOS):2	yoqW, yoqW
+402	DSM	CP001982.1	BMD_2761	BMD_2764	4	2	4:3; 3:1	TRANS:1; OMET:1	Transportador secundario / permeasa:1; Compuestos azufrados (taurina, sulfonatos, tiosulfato):1	M1-671
+487	DSM	CP001982.1	BMD_3680	BMD_3682	3	2	2:3	COF:1; REG:1	Cofactores y vitaminas:1; Regulador transcripcional:1	
+215	NBRC	CP035095.1	EQG57_27645	EQG57_27850	41	23	0:41	MOVIL:9; REG:6; OTRAS:3; INFO:2; DEFENSA:1; PARED:1; TRANS:1	Regulador transcripcional:4; Transposasa / secuencia de inserción:3; Integrasa / resolvasa / recombinasa específica de sitio:2; Conjugación / movilización de plásmidos:2	tnpB, ydjC
+201	NBRC	CP035094.1	EQG57_23230	EQG57_23535	62	21	2:62	MOVIL:8; REG:4; INFO:3; PARED:3; DEFENSA:1; LIP:1; OTRAS:1	Proteínas de fago:6; Regulador transcripcional:4; Peptidoglicano y autolisinas:3; Replicación y mantenimiento de plásmidos:1	xhlA, yqaL, pi112, ydcN
+86	NBRC	CP035094.1	EQG57_11230	EQG57_11350	25	17	4:23; 3:2	MOVIL:14; OTRAS:2; PARED:1	Proteínas de fago:14; Nucleasas (función no definida):1; Proteólisis:1; Peptidoglicano y autolisinas:1	clpP
+25	NBRC	CP035094.1	EQG57_05750	EQG57_05805	12	12	2:10; 1a:2	PARED:9; OTRAS:2; CARB:1	Glicosiltransferasa (sustrato no definido):5; Polisacáridos de superficie y azúcares-nucleótido:4; Transferasas (sustrato no definido):2; Asignada solo por COG:1	fcl, gmd
+23	NBRC	CP035094.1	EQG57_05650	EQG57_05705	12	10	2:12	PARED:6; CARB:2; REG:1; OMET:1	Polisacáridos de superficie y azúcares-nucleótido:3; Glicosiltransferasa (sustrato no definido):2; Ácidos teicoicos / teicurónicos:1; Azúcares y polioles:1	tuaG
+254	NBRC	CP035095.1	EQG57_28870	EQG57_28970	20	10	0:20	MOVIL:5; REG:2; DEFENSA:2; OTRAS:1	Regulador transcripcional:2; Replicación y mantenimiento de plásmidos:2; Integrasa / resolvasa / recombinasa específica de sitio:2; Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH):1	yckC, tnpB
+271	NBRC	CP035096.1	EQG57_29340	EQG57_29370	7	7	0:7	MOVIL:4; ESPOR:1; REG:1; OTRAS:1	Transposasa / secuencia de inserción:3; Integrasa / resolvasa / recombinasa específica de sitio:1; Esporulación (regulación y desarrollo):1; Sistema de dos componentes:1	
+123	NBRC	CP035094.1	EQG57_14505	EQG57_14555	9	6	2:8; 4:1	DEFENSA:5; OTRAS:1	Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH):5; Proteólisis:1	yokK
+221	NBRC	CP035095.1	EQG57_28005	EQG57_28035	7	6	0:7	DEFENSA:2; OTRAS:2; OMET:1; TRANS:1	Toxinas, bacteriocinas y sistemas polimórficos:2; Transferencia de electrones y redox (genérico):1; Otras enzimas o dominios con actividad general:1; Transportador ABC:1	salB
+18	NBRC	CP035094.1	EQG57_05525	EQG57_05555	6	5	2:5; 1a:1	MOTIL:2; REG:1; PARED:1; CARB:1	Segundos mensajeros y dominios sensores:1; Glicosiltransferasa (sustrato no definido):1; Polisacárido liasas (genérico):1; Flagelo:1	fliC
+83	NBRC	CP035094.1	EQG57_11130	EQG57_11160	7	5	4:7	MOVIL:2; REG:2; OTRAS:1	Regulador transcripcional:2; Integrasa / resolvasa / recombinasa específica de sitio:1; Proteólisis:1; Proteínas de fago:1	XK27_09445
+141	NBRC	CP035094.1	EQG57_16905	EQG57_16925	5	5	2:5	TRANS:4; REG:1	Sistema PTS:4; Regulador transcripcional:1	gatC
+163	NBRC	CP035094.1	EQG57_18735	EQG57_18760	6	5	2:6	MOVIL:4; OTRAS:1	Transposasa / secuencia de inserción:3; Integrasa / resolvasa / recombinasa específica de sitio:1; Transferasas (sustrato no definido):1	
+217	NBRC	CP035095.1	EQG57_27885	EQG57_27930	10	5	0:10	INFO:4; DEFENSA:1	Replicación, recombinación y reparación del ADN:4; Restricción-modificación:1	polYB, polC
+249	NBRC	CP035095.1	EQG57_28705	EQG57_28790	17	5	0:17	ESPOR:2; OTRAS:1; INFO:1; PARED:1	Germinación:1; Hidrolasas (sustrato no definido):1; Traducción y ARN:1; Esporulación (regulación y desarrollo):1	gerKB, csaA, lytB, ywlA, yoqH
+261	NBRC	CP035096.1	EQG57_29135	EQG57_29155	5	5	0:5	REG:3; MOVIL:2	Regulador transcripcional:3; Replicación y mantenimiento de plásmidos:2	
+273	NBRC	CP035096.1	EQG57_29130	EQG57_29450	8	5	0:8	MOVIL:3; REG:1; INFO:1	Transposasa / secuencia de inserción:2; Regulador transcripcional:1; División y segregación cromosómica:1; Replicación y mantenimiento de plásmidos:1	
+275	NBRC	CP035098.1	EQG57_29500	EQG57_29530	7	5	0:7	MOVIL:3; REG:2	Regulador transcripcional:2; Conjugación / movilización de plásmidos:2; Replicación y mantenimiento de plásmidos:1	
+5	NBRC	CP035094.1	EQG57_01355	EQG57_01370	4	4	2:4	COF:1; CARB:1; TRANS:1; OTRAS:1	Cofactores y vitaminas:1; Asignada solo por COG:1; Transportador secundario / permeasa:1; Hidrolasas (sustrato no definido):1	pdxA
+117	NBRC	CP035094.1	EQG57_14105	EQG57_14135	5	4	2:5	DEFENSA:3; OTRAS:1	Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH):3; Nucleasas (función no definida):1	
+162	NBRC	CP035094.1	EQG57_18710	EQG57_18725	4	4	2:4	REG:2; TRANS:1; AA:1	Transportador secundario / permeasa:1; Regulador transcripcional:1; Aminoácidos:1; Sistema de dos componentes:1	racD
+211	NBRC	CP035095.1	EQG57_27535	EQG57_27550	4	4	0:4	REG:2; MOVIL:1; OTRAS:1	Regulador transcripcional:2; Integrasa / resolvasa / recombinasa específica de sitio:1; Otras enzimas o dominios con actividad general:1	binR, sinR
+222	NBRC	CP035095.1	EQG57_28045	EQG57_28080	8	4	0:8	MOVIL:2; DEFENSA:1; REG:1	Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH):1; Transposasa / secuencia de inserción:1; Regulador transcripcional:1; Retroelemento / transcriptasa inversa:1	ywbB
+226	NBRC	CP035095.1	EQG57_28180	EQG57_28210	6	4	0:6	ESTRES:1; OMET:1; REG:1; TRANS:1	Estrés oxidativo:1; Compuestos nitrogenados (nitrilos, amidas):1; Regulador transcripcional:1; Transportador secundario / permeasa:1	amiF
+231	NBRC	CP035095.1	EQG57_28290	EQG57_28305	4	4	0:4	REG:2; MOVIL:1; OTRAS:1	Regulador transcripcional:2; Integrasa / resolvasa / recombinasa específica de sitio:1; Otras enzimas o dominios con actividad general:1	binR, sinR
+274	NBRC	CP035097.1	EQG57_29460	EQG57_29495	8	4	0:8	MOVIL:2; REG:1; OTRAS:1	Conjugación / movilización de plásmidos:1; Replicación y mantenimiento de plásmidos:1; Regulador transcripcional:1; Transferasas (sustrato no definido):1	traA
+24	NBRC	CP035094.1	EQG57_05715	EQG57_05730	4	3	2:4	TRANS:2; DEFENSA:1	Transportador secundario / permeasa:1; Transportador ABC:1; Resistencia a antimicrobianos:1	tagG, tagH
+26	NBRC	CP035094.1	EQG57_05815	EQG57_05825	3	3	2:3	PARED:2; CARB:1	Polisacáridos de superficie y azúcares-nucleótido:1; Peptidoglicano y autolisinas:1; Azúcares y polioles:1	manA
+56	NBRC	CP035094.1	EQG57_08960	EQG57_08975	3	3	4:3	ESPOR:1; OTRAS:1; REG:1	Esporulación (regulación y desarrollo):1; Nucleasas (función no definida):1; Regulador transcripcional:1	
+62	NBRC	CP035094.1	EQG57_09150	EQG57_09175	5	3	4:4; 3:1	MOVIL:3	Integrasa / resolvasa / recombinasa específica de sitio:2; Transposasa / secuencia de inserción:1	tnpB
+119	NBRC	CP035094.1	EQG57_14400	EQG57_14415	4	3	2:4	DEFENSA:3	Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH):3	
+202	NBRC	CP035094.1	EQG57_23545	EQG57_23560	4	3	2:4	OTRAS:1; REG:1; MOVIL:1	Proteólisis:1; Regulador transcripcional:1; Integrasa / resolvasa / recombinasa específica de sitio:1	xkdA
+209	NBRC	CP035094.1	EQG57_27205	EQG57_27215	3	3	2:3	TRANS:2; PARED:1	Transportador secundario / permeasa:2; Glicosiltransferasa (sustrato no definido):1	ycbB
+216	NBRC	CP035095.1	EQG57_27860	EQG57_27875	4	3	0:4	REG:1; MOVIL:1; INFO:1	Regulador transcripcional:1; Replicación y mantenimiento de plásmidos:1; División y segregación cromosómica:1	
+223	NBRC	CP035095.1	EQG57_28090	EQG57_28100	3	3	0:3	NUC:2; OTRAS:1	Nucleótidos:2; Hidrolasas (sustrato no definido):1	ppx, ppx
+224	NBRC	CP035095.1	EQG57_28115	EQG57_28140	6	3	0:6	MOVIL:2; OTRAS:1	Transposasa / secuencia de inserción:2; Transferasas (sustrato no definido):1	yqjY
+225	NBRC	CP035095.1	EQG57_28155	EQG57_28165	3	3	0:3	OTRAS:2; NUC:1	Hidrolasas (sustrato no definido):2; Nucleótidos:1	
+227	NBRC	CP035095.1	EQG57_28220	EQG57_28230	3	3	0:3	MOVIL:1; ESPOR:1; REG:1	Transposasa / secuencia de inserción:1; Esporulación (regulación y desarrollo):1; Factor sigma / anti-sigma:1	
+232	NBRC	CP035095.1	EQG57_28320	EQG57_28350	4	3	0:4	MOVIL:2; ESTRES:1	Transposasa / secuencia de inserción:2; Choque térmico, frío y chaperonas:1	hsp
+239	NBRC	CP035095.1	EQG57_28490	EQG57_28500	3	3	0:3	MOVIL:2; REG:1	Transposasa / secuencia de inserción:1; Unión a ADN (genérica):1; Integrasa / resolvasa / recombinasa específica de sitio:1	
+243	NBRC	CP035095.1	EQG57_28565	EQG57_28590	6	3	0:6	ESPOR:1; MOVIL:1; INFO:1	Esporulación (regulación y desarrollo):1; Replicación y mantenimiento de plásmidos:1; División y segregación cromosómica:1	
+245	NBRC	CP035095.1	EQG57_28620	EQG57_28640	5	3	0:5	REG:1; ESPOR:1; MOVIL:1	Regulador transcripcional:1; Esporulación (regulación y desarrollo):1; Transposasa / secuencia de inserción:1	hpr
+258	NBRC	CP035095.1	EQG57_29035	EQG57_29045	3	3	0:3	AA:2; OMET:1	Aminoácidos:2; Transferencia de electrones y redox (genérico):1	
+259	NBRC	CP035095.1	EQG57_29055	EQG57_29065	3	3	0:3	OMET:3	Transferencia de electrones y redox (genérico):3	
+262	NBRC	CP035096.1	EQG57_29165	EQG57_29175	3	3	0:3	REG:2; DEFENSA:1	Regulador transcripcional:2; Resistencia a antimicrobianos:1	sinR, sinR
+264	NBRC	CP035096.1	EQG57_29205	EQG57_29215	3	3	0:3	OTRAS:1; REG:1; OMET:1	Transferasas (sustrato no definido):1; Regulador transcripcional:1; Etanolamina / propanodiol / microcompartimentos BMC:1	pucR, eutB
+19	NBRC	CP035094.1	EQG57_05575	EQG57_05595	5	2	2:5	OTRAS:1; MOVIL:1	Proteólisis:1; Conjugación / movilización de plásmidos:1	wprA
+39	NBRC	CP035094.1	EQG57_08390	EQG57_08415	6	2	2:6	REG:1; OTRAS:1	Regulador transcripcional:1; Transferasas (sustrato no definido):1	
+93	NBRC	CP035094.1	EQG57_11605	EQG57_11630	6	2	2:4; 4:1; 1b:1	PARED:2	Polisacáridos de superficie y azúcares-nucleótido:1; Glicosiltransferasa (sustrato no definido):1	
+106	NBRC	CP035094.1	EQG57_13050	EQG57_13065	4	2	4:4	OTRAS:1; REG:1	Transferasas (sustrato no definido):1; Regulador transcripcional:1	
+161	NBRC	CP035094.1	EQG57_18690	EQG57_18700	3	2	2:2; 4:1	TRANS:1; OTRAS:1	Transportador secundario / permeasa:1; Hidrolasas (sustrato no definido):1	yoaV5
+212	NBRC	CP035095.1	EQG57_27565	EQG57_27590	6	2	0:6	ESTRES:1; MOVIL:1	Choque térmico, frío y chaperonas:1; Transposasa / secuencia de inserción:1	hsp
+220	NBRC	CP035095.1	EQG57_27985	EQG57_27995	3	2	0:3	REG:1; OTRAS:1	Regulador transcripcional:1; Proteólisis:1	
+228	NBRC	CP035095.1	EQG57_28240	EQG57_28250	3	2	0:3	OTRAS:2	Transferasas (sustrato no definido):2	
+247	NBRC	CP035095.1	EQG57_28660	EQG57_28670	3	2	0:3	REG:1; OMET:1	Regulador transcripcional:1; Transferencia de electrones y redox (genérico):1	yozG, qor
+269	NBRC	CP035096.1	EQG57_29300	EQG57_29310	3	2	0:3	MOVIL:1; ESTRES:1	Transposasa / secuencia de inserción:1; Estrés oxidativo:1	
+277	NBRC	CP035099.1	EQG57_29550	EQG57_29560	3	2	0:3	REG:1; INFO:1	Regulador transcripcional:1; Asignada solo por COG:1	

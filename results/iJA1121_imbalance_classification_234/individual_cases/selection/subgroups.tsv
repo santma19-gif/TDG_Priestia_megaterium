@@ -1,0 +1,7 @@
+subgroup	name	reactions	transformation
+SG1	Fosfonatos	bm01248;bm01140;bm01147	PEP mutasa; 2-aminoetilfosfonato transaminasa; fosfonoacetaldehído hidrolasa
+SG2	Monooxigenasas con flavoproteína genérica	bm01178;bm01179;bm01180	Monooxigenasa inespecífica con C03024 → C03161
+SG3	Selenio	bm01144;bm01145	Selenofosfato sintetasa; selenocisteinil-tRNA
+SG4	Ecuaciones incoherentes o de composición	bm00458;bm00656;bm01205;bm01406	Nitrogenasa; dimetilbencimidazol sintasa; formiltransferasa de Met-tRNA; composición de lípidos
+SG5	Especies KEGG neutras en reacciones aisladas	bm00639;bm01156;bm01662;bm01200;bm01163;bm01226	Tiamina fosfato sintasa; descarboxilasa; quinato deshidrogenasa; coproporfirinógeno oxidasa; aldolasa; tiosulfato sulfurtransferasa
+SG6	Formiato	bm01154;bm01174	Arilformamidasa; acirreductona dioxigenasa

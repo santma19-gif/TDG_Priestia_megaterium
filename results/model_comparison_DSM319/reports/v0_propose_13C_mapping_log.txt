@@ -1,0 +1,42 @@
+script: v0_propose_13C_mapping
+inicio (UTC): 2026-12-10T03:54:08+00:00
+python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
+entrada: results/model_comparison_DSM319/tables/v0_13C_reaction_mapping_candidates.tsv | sha256 c8119b31d0ad21f75a56445a76fc4bba3fcefa60f2445e0d5dba6dc525a5b711
+
+== iJA1121
+    1 incluir  2: bm00259, bm00260
+    2 incluir  3: bm00270, Re_bm00986, bm01243
+    3 incluir  1: bm00276
+    4 incluir 15: bm00264, Re_bm00265, bm00277, bm00373, bm00832, bm00846, Re_bm00986, Rt_bm00988, Rt_bm00989, Rt_bm00990, Rt_bm00991, Rt_bm00992, Rt_bm00993, Rt_bm01651, bm01670
+    5 incluir  1: bm00301
+    6 incluir  1: bm00302
+    7 incluir  1: bm00275
+    8 incluir  1: bm00263
+    9 incluir  1: bm00303
+   10 incluir  3: bm00374, bm01198, bm01693
+   11 incluir  1: Re_bm01320
+   12 incluir  1: bm00281
+   13 incluir  1: bm00283
+   14 incluir  1: bm00294
+   15 incluir  1: bm00370
+   16 incluir  1: bm00282
+== gapseq_DSM319
+    1 incluir  3: rxn00558_c0, rxn02380_c0, rxn15364_c0
+    2 incluir 12: rxn00216_c0, rxn00518_c0, rxn00841_c0, rxn01169_c0, rxn05226_c0, rxn06231_c0, rxn15058_c0, rxn15059_c0, rxn15148_c0, rxn15149_c0, rxn15249_c0, rxn15363_c0
+    3 incluir  1: rxn00459_c0
+    4 incluir 24: rxn00147_c0, rxn00148_c0, rxn00304_c0, rxn00411_c0, rxn00460_c0, rxn00517_c0, rxn00840_c0, rxn01354_c0, rxn01667_c0, rxn02005_c0, rxn05226_c0, rxn05485_c0, rxn05518_c0, rxn05560_c0, rxn05569_c0, rxn05607_c0, rxn05610_c0, rxn05617_c0, rxn05647_c0, rxn05655_c0, rxn08158_c0, rxn08535_c0, rxn10865_c0, rxn90046_c0
+    5 incluir  2: rxn00785_c0, rxn15271_c0
+    6 incluir  1: rxn01333_c0
+    7 incluir  1: rxn01106_c0
+    8 incluir  2: rxn00786_c0, rxn15116_c0
+    9 incluir  1: rxn01200_c0
+   10 incluir  4: rxn00154_c0, rxn05938_c0, rxn09167_c0, rxn10951_c0
+   11 incluir  1: EX_cpd00029_e0
+   12 incluir  1: rxn00250_c0
+   13 incluir  1: rxn00256_c0
+   14 incluir  1: rxn00799_c0
+   15 incluir  2: rxn00159_c0, rxn00161_c0
+   16 incluir  1: rxn00247_c0
+
+filas sin decidir (revisar): 0 []
+fin (UTC): 2026-12-10T03:54:08+00:00

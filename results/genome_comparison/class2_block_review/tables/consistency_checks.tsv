@@ -1,0 +1,32 @@
+control	resultado	detalle
+functional_classification: 1095 proteínas	OK	1095
+RBH_A_forward: 4500 pares	OK	4500
+gene_categories_v3: 5596 + 5100	OK	10696
+B01: CDS del bloque en un solo replicón	OK	['CP001982.1']
+B02: CDS del bloque en un solo replicón	OK	['CP001982.1']
+B03: CDS del bloque en un solo replicón	OK	['CP001982.1']
+B04: CDS del bloque en un solo replicón	OK	['CP001982.1']
+B05: CDS del bloque en un solo replicón	OK	['CP001982.1']
+B06: CDS del bloque en un solo replicón	OK	['CP001982.1']
+B07: CDS del bloque en un solo replicón	OK	['CP001982.1']
+B08: CDS del bloque en un solo replicón	OK	['CP035094.1']
+B09: CDS del bloque en un solo replicón	OK	['CP035094.1']
+B10: CDS del bloque en un solo replicón	OK	['CP035094.1']
+B11: CDS del bloque en un solo replicón	OK	['CP035094.1']
+Todas las proteínas de los bloques tienen veredicto	OK	
+Las candidatas de los bloques conservan su clase de functional_classification	OK	100 proteínas de clase 2 en los bloques
+md5 sin cambios: results/genome_comparison/functional_differences/tables/functional_classification.tsv	OK	b367ab60d7965364cbffb78b42f3a627
+md5 sin cambios: results/genome_comparison/presence_absence_full/tables/proteins.tsv	OK	30020d56ddb315d4542fae43292abd3d
+md5 sin cambios: results/genome_comparison/presence_absence_full/tables/chains.tsv	OK	63b815eda39014ad111f5efb49c60680
+md5 sin cambios: results/genome_comparison/presence_absence_full/tables/chain_features.tsv	OK	dbfdc49f86463d602189493ae873d8a7
+md5 sin cambios: results/genome_comparison/presence_absence_full/tables/noise.tsv	OK	97c1d07b367e8fcf43fe9f0fd29a7dbc
+md5 sin cambios: results/genome_comparison/mmseqs/RBH_A_forward.tsv	OK	6e2f54b426cb8b866ce267bf6b0afdf3
+md5 sin cambios: results/genome_comparison/mmseqs/gene_categories_v3.tsv	OK	be5f8681b269e9be1828d2bfee2555ff
+md5 sin cambios: results/genome_comparison/mmseqs/NBRC_vs_DSM.tsv	OK	420421a2f060ce9523487624a65f431a
+md5 sin cambios: results/genome_comparison/mmseqs/DSM_vs_NBRC.tsv	OK	6c5cf763ca8601aabe8638c66e7e641e
+md5 sin cambios: results/genome_comparison/mmseqs/NBRC_15308_recuperado.faa	OK	66d063316e7097609ee10af30640676e
+md5 sin cambios: results/genome_comparison/mmseqs/DSM_319_recuperado.faa	OK	0ef5c367c3cab809488ae6451523c38b
+md5 sin cambios: results/genome_comparison/eggnog/NBRC_15308.emapper.annotations	OK	f55e6670ca322f2eb53ae795771471cb
+md5 sin cambios: results/genome_comparison/eggnog/DSM_319.emapper.annotations	OK	f427e1981ae818709a1728fd2ca83c83
+md5 sin cambios: data/genomes/gbff_synteny/NBRC_15308.gbff	OK	4652b885fc5b85ba1f86506f8179fa34
+md5 sin cambios: data/genomes/gbff_synteny/DSM_319.gbff	OK	cf74003de3231d4b51dc472836e5a474

@@ -1,0 +1,133 @@
+ruta	nombre	nivel_B	grupo	n_proteinas	n_loci	n_KO_ausente_en_otra_cepa
+map00260	Glycine, serine and threonine metabolism	Amino acid metabolism	NBRC_cromosoma	1	1	0
+map00260	Glycine, serine and threonine metabolism	Amino acid metabolism	NBRC_plasmidos	4	3	2
+map00260	Glycine, serine and threonine metabolism	Amino acid metabolism	DSM_cromosoma	0	0	0
+map00380	Tryptophan metabolism	Amino acid metabolism	NBRC_cromosoma	2	2	1
+map00380	Tryptophan metabolism	Amino acid metabolism	NBRC_plasmidos	0	0	0
+map00380	Tryptophan metabolism	Amino acid metabolism	DSM_cromosoma	0	0	0
+map00250	Alanine, aspartate and glutamate metabolism	Amino acid metabolism	NBRC_cromosoma	1	1	1
+map00250	Alanine, aspartate and glutamate metabolism	Amino acid metabolism	NBRC_plasmidos	0	0	0
+map00250	Alanine, aspartate and glutamate metabolism	Amino acid metabolism	DSM_cromosoma	1	1	0
+map00300	Lysine biosynthesis	Amino acid metabolism	NBRC_cromosoma	0	0	0
+map00300	Lysine biosynthesis	Amino acid metabolism	NBRC_plasmidos	2	2	0
+map00300	Lysine biosynthesis	Amino acid metabolism	DSM_cromosoma	0	0	0
+map00330	Arginine and proline metabolism	Amino acid metabolism	NBRC_cromosoma	0	0	0
+map00330	Arginine and proline metabolism	Amino acid metabolism	NBRC_plasmidos	2	2	2
+map00330	Arginine and proline metabolism	Amino acid metabolism	DSM_cromosoma	0	0	0
+map00290	Valine, leucine and isoleucine biosynthesis	Amino acid metabolism	NBRC_cromosoma	0	0	0
+map00290	Valine, leucine and isoleucine biosynthesis	Amino acid metabolism	NBRC_plasmidos	2	2	0
+map00290	Valine, leucine and isoleucine biosynthesis	Amino acid metabolism	DSM_cromosoma	0	0	0
+map00310	Lysine degradation	Amino acid metabolism	NBRC_cromosoma	1	1	1
+map00310	Lysine degradation	Amino acid metabolism	NBRC_plasmidos	0	0	0
+map00310	Lysine degradation	Amino acid metabolism	DSM_cromosoma	0	0	0
+map00270	Cysteine and methionine metabolism	Amino acid metabolism	NBRC_cromosoma	0	0	0
+map00270	Cysteine and methionine metabolism	Amino acid metabolism	NBRC_plasmidos	1	1	0
+map00270	Cysteine and methionine metabolism	Amino acid metabolism	DSM_cromosoma	0	0	0
+map00400	Phenylalanine, tyrosine and tryptophan biosynthesis	Amino acid metabolism	NBRC_cromosoma	0	0	0
+map00400	Phenylalanine, tyrosine and tryptophan biosynthesis	Amino acid metabolism	NBRC_plasmidos	0	0	0
+map00400	Phenylalanine, tyrosine and tryptophan biosynthesis	Amino acid metabolism	DSM_cromosoma	1	1	0
+map00261	Monobactam biosynthesis	Biosynthesis of other secondary metabolites	NBRC_cromosoma	0	0	0
+map00261	Monobactam biosynthesis	Biosynthesis of other secondary metabolites	NBRC_plasmidos	1	1	0
+map00261	Monobactam biosynthesis	Biosynthesis of other secondary metabolites	DSM_cromosoma	0	0	0
+map00521	Streptomycin biosynthesis	Biosynthesis of other secondary metabolites	NBRC_cromosoma	0	0	0
+map00521	Streptomycin biosynthesis	Biosynthesis of other secondary metabolites	NBRC_plasmidos	0	0	0
+map00521	Streptomycin biosynthesis	Biosynthesis of other secondary metabolites	DSM_cromosoma	1	1	0
+map00052	Galactose metabolism	Carbohydrate metabolism	NBRC_cromosoma	6	3	5
+map00052	Galactose metabolism	Carbohydrate metabolism	NBRC_plasmidos	0	0	0
+map00052	Galactose metabolism	Carbohydrate metabolism	DSM_cromosoma	1	1	0
+map00051	Fructose and mannose metabolism	Carbohydrate metabolism	NBRC_cromosoma	4	2	4
+map00051	Fructose and mannose metabolism	Carbohydrate metabolism	NBRC_plasmidos	0	0	0
+map00051	Fructose and mannose metabolism	Carbohydrate metabolism	DSM_cromosoma	0	0	0
+map00620	Pyruvate metabolism	Carbohydrate metabolism	NBRC_cromosoma	0	0	0
+map00620	Pyruvate metabolism	Carbohydrate metabolism	NBRC_plasmidos	0	0	0
+map00620	Pyruvate metabolism	Carbohydrate metabolism	DSM_cromosoma	4	3	1
+map00040	Pentose and glucuronate interconversions	Carbohydrate metabolism	NBRC_cromosoma	2	2	2
+map00040	Pentose and glucuronate interconversions	Carbohydrate metabolism	NBRC_plasmidos	0	0	0
+map00040	Pentose and glucuronate interconversions	Carbohydrate metabolism	DSM_cromosoma	1	1	1
+map00562	Inositol phosphate metabolism	Carbohydrate metabolism	NBRC_cromosoma	0	0	0
+map00562	Inositol phosphate metabolism	Carbohydrate metabolism	NBRC_plasmidos	0	0	0
+map00562	Inositol phosphate metabolism	Carbohydrate metabolism	DSM_cromosoma	3	3	1
+map00010	Glycolysis / Gluconeogenesis	Carbohydrate metabolism	NBRC_cromosoma	1	1	0
+map00010	Glycolysis / Gluconeogenesis	Carbohydrate metabolism	NBRC_plasmidos	0	0	0
+map00010	Glycolysis / Gluconeogenesis	Carbohydrate metabolism	DSM_cromosoma	1	1	0
+map00630	Glyoxylate and dicarboxylate metabolism	Carbohydrate metabolism	NBRC_cromosoma	1	1	0
+map00630	Glyoxylate and dicarboxylate metabolism	Carbohydrate metabolism	NBRC_plasmidos	1	1	1
+map00630	Glyoxylate and dicarboxylate metabolism	Carbohydrate metabolism	DSM_cromosoma	0	0	0
+map00660	C5-Branched dibasic acid metabolism	Carbohydrate metabolism	NBRC_cromosoma	0	0	0
+map00660	C5-Branched dibasic acid metabolism	Carbohydrate metabolism	NBRC_plasmidos	1	1	0
+map00660	C5-Branched dibasic acid metabolism	Carbohydrate metabolism	DSM_cromosoma	1	1	0
+map00650	Butanoate metabolism	Carbohydrate metabolism	NBRC_cromosoma	0	0	0
+map00650	Butanoate metabolism	Carbohydrate metabolism	NBRC_plasmidos	1	1	0
+map00650	Butanoate metabolism	Carbohydrate metabolism	DSM_cromosoma	0	0	0
+map00500	Starch and sucrose metabolism	Carbohydrate metabolism	NBRC_cromosoma	0	0	0
+map00500	Starch and sucrose metabolism	Carbohydrate metabolism	NBRC_plasmidos	0	0	0
+map00500	Starch and sucrose metabolism	Carbohydrate metabolism	DSM_cromosoma	1	1	0
+map00640	Propanoate metabolism	Carbohydrate metabolism	NBRC_cromosoma	0	0	0
+map00640	Propanoate metabolism	Carbohydrate metabolism	NBRC_plasmidos	0	0	0
+map00640	Propanoate metabolism	Carbohydrate metabolism	DSM_cromosoma	1	1	1
+map00680	Methane metabolism	Energy metabolism	NBRC_cromosoma	1	1	0
+map00680	Methane metabolism	Energy metabolism	NBRC_plasmidos	0	0	0
+map00680	Methane metabolism	Energy metabolism	DSM_cromosoma	2	1	0
+map00720	Other carbon fixation pathways	Energy metabolism	NBRC_cromosoma	0	0	0
+map00720	Other carbon fixation pathways	Energy metabolism	NBRC_plasmidos	0	0	0
+map00720	Other carbon fixation pathways	Energy metabolism	DSM_cromosoma	3	2	1
+map00910	Nitrogen metabolism	Energy metabolism	NBRC_cromosoma	1	1	1
+map00910	Nitrogen metabolism	Energy metabolism	NBRC_plasmidos	1	1	1
+map00910	Nitrogen metabolism	Energy metabolism	DSM_cromosoma	0	0	0
+map00920	Sulfur metabolism	Energy metabolism	NBRC_cromosoma	0	0	0
+map00920	Sulfur metabolism	Energy metabolism	NBRC_plasmidos	0	0	0
+map00920	Sulfur metabolism	Energy metabolism	DSM_cromosoma	2	2	2
+map00520	Amino sugar and nucleotide sugar metabolism	Glycan biosynthesis and metabolism	NBRC_cromosoma	5	3	4
+map00520	Amino sugar and nucleotide sugar metabolism	Glycan biosynthesis and metabolism	NBRC_plasmidos	0	0	0
+map00520	Amino sugar and nucleotide sugar metabolism	Glycan biosynthesis and metabolism	DSM_cromosoma	0	0	0
+map00540	Lipopolysaccharide biosynthesis	Glycan biosynthesis and metabolism	NBRC_cromosoma	1	1	1
+map00540	Lipopolysaccharide biosynthesis	Glycan biosynthesis and metabolism	NBRC_plasmidos	0	0	0
+map00540	Lipopolysaccharide biosynthesis	Glycan biosynthesis and metabolism	DSM_cromosoma	0	0	0
+map00550	Peptidoglycan biosynthesis	Glycan biosynthesis and metabolism	NBRC_cromosoma	0	0	0
+map00550	Peptidoglycan biosynthesis	Glycan biosynthesis and metabolism	NBRC_plasmidos	0	0	0
+map00550	Peptidoglycan biosynthesis	Glycan biosynthesis and metabolism	DSM_cromosoma	1	1	0
+map00564	Glycerophospholipid metabolism	Lipid metabolism	NBRC_cromosoma	1	1	0
+map00564	Glycerophospholipid metabolism	Lipid metabolism	NBRC_plasmidos	0	0	0
+map00564	Glycerophospholipid metabolism	Lipid metabolism	DSM_cromosoma	1	1	0
+map01040	Biosynthesis of unsaturated fatty acids	Lipid metabolism	NBRC_cromosoma	1	1	1
+map01040	Biosynthesis of unsaturated fatty acids	Lipid metabolism	NBRC_plasmidos	0	0	0
+map01040	Biosynthesis of unsaturated fatty acids	Lipid metabolism	DSM_cromosoma	0	0	0
+map00130	Ubiquinone and other terpenoid-quinone biosynthesis	Metabolism of cofactors and vitamins	NBRC_cromosoma	1	1	1
+map00130	Ubiquinone and other terpenoid-quinone biosynthesis	Metabolism of cofactors and vitamins	NBRC_plasmidos	0	0	0
+map00130	Ubiquinone and other terpenoid-quinone biosynthesis	Metabolism of cofactors and vitamins	DSM_cromosoma	2	2	2
+map00790	Folate biosynthesis	Metabolism of cofactors and vitamins	NBRC_cromosoma	0	0	0
+map00790	Folate biosynthesis	Metabolism of cofactors and vitamins	NBRC_plasmidos	1	1	1
+map00790	Folate biosynthesis	Metabolism of cofactors and vitamins	DSM_cromosoma	0	0	0
+map00770	Pantothenate and CoA biosynthesis	Metabolism of cofactors and vitamins	NBRC_cromosoma	0	0	0
+map00770	Pantothenate and CoA biosynthesis	Metabolism of cofactors and vitamins	NBRC_plasmidos	1	1	0
+map00770	Pantothenate and CoA biosynthesis	Metabolism of cofactors and vitamins	DSM_cromosoma	0	0	0
+map00460	Cyanoamino acid metabolism	Metabolism of other amino acids	NBRC_cromosoma	1	1	1
+map00460	Cyanoamino acid metabolism	Metabolism of other amino acids	NBRC_plasmidos	1	1	1
+map00460	Cyanoamino acid metabolism	Metabolism of other amino acids	DSM_cromosoma	0	0	0
+map00440	Phosphonate and phosphinate metabolism	Metabolism of other amino acids	NBRC_cromosoma	0	0	0
+map00440	Phosphonate and phosphinate metabolism	Metabolism of other amino acids	NBRC_plasmidos	0	0	0
+map00440	Phosphonate and phosphinate metabolism	Metabolism of other amino acids	DSM_cromosoma	2	1	2
+map00430	Taurine and hypotaurine metabolism	Metabolism of other amino acids	NBRC_cromosoma	0	0	0
+map00430	Taurine and hypotaurine metabolism	Metabolism of other amino acids	NBRC_plasmidos	0	0	0
+map00430	Taurine and hypotaurine metabolism	Metabolism of other amino acids	DSM_cromosoma	2	2	2
+map01054	Nonribosomal peptide structures	Metabolism of terpenoids and polyketides	NBRC_cromosoma	1	1	1
+map01054	Nonribosomal peptide structures	Metabolism of terpenoids and polyketides	NBRC_plasmidos	0	0	0
+map01054	Nonribosomal peptide structures	Metabolism of terpenoids and polyketides	DSM_cromosoma	0	0	0
+map00240	Pyrimidine metabolism	Nucleotide metabolism	NBRC_cromosoma	3	2	0
+map00240	Pyrimidine metabolism	Nucleotide metabolism	NBRC_plasmidos	2	2	0
+map00240	Pyrimidine metabolism	Nucleotide metabolism	DSM_cromosoma	0	0	0
+map00230	Purine metabolism	Nucleotide metabolism	NBRC_cromosoma	2	1	0
+map00230	Purine metabolism	Nucleotide metabolism	NBRC_plasmidos	1	1	0
+map00230	Purine metabolism	Nucleotide metabolism	DSM_cromosoma	1	1	0
+map00983	Drug metabolism - other enzymes	Xenobiotics biodegradation and metabolism	NBRC_cromosoma	1	1	0
+map00983	Drug metabolism - other enzymes	Xenobiotics biodegradation and metabolism	NBRC_plasmidos	1	1	0
+map00983	Drug metabolism - other enzymes	Xenobiotics biodegradation and metabolism	DSM_cromosoma	0	0	0
+map00362	Benzoate degradation	Xenobiotics biodegradation and metabolism	NBRC_cromosoma	0	0	0
+map00362	Benzoate degradation	Xenobiotics biodegradation and metabolism	NBRC_plasmidos	0	0	0
+map00362	Benzoate degradation	Xenobiotics biodegradation and metabolism	DSM_cromosoma	2	2	0
+map00627	Aminobenzoate degradation	Xenobiotics biodegradation and metabolism	NBRC_cromosoma	1	1	1
+map00627	Aminobenzoate degradation	Xenobiotics biodegradation and metabolism	NBRC_plasmidos	0	0	0
+map00627	Aminobenzoate degradation	Xenobiotics biodegradation and metabolism	DSM_cromosoma	0	0	0
+map00643	Styrene degradation	Xenobiotics biodegradation and metabolism	NBRC_cromosoma	1	1	1
+map00643	Styrene degradation	Xenobiotics biodegradation and metabolism	NBRC_plasmidos	0	0	0
+map00643	Styrene degradation	Xenobiotics biodegradation and metabolism	DSM_cromosoma	0	0	0

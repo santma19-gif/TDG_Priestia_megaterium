@@ -1,0 +1,787 @@
+fuente	cepa	valor_original	n_proteinas	marcadores_lexicos	protein_ids
+NCBI_GBFF_product	DSM	hypothetical protein	197	hypothetical	ADF37006.1 | ADF37368.1 | ADF37385.1 | ADF37395.1 | ADF37425.1 | ADF37458.1 | ADF37737.1 | ADF37738.1 | ADF37775.1 | ADF37790.1 | ADF37811.1 | ADF37826.1 | ADF37827.1 | ADF37856.1 | ADF37871.1 | ADF37897.1 | ADF37901.1 | ADF37920.1 | ADF37924.1 | ADF37940.1 | ADF37946.1 | ADF37971.1 | ADF37973.1 | ADF38047.1 | ADF38074.1 | ADF38090.1 | ADF38115.1 | ADF38249.1 | ADF38263.1 | ADF38265.1 | ADF38273.1 | ADF38282.1 | ADF38296.1 | ADF38315.1 | ADF38394.1 | ADF38406.1 | ADF38410.1 | ADF38413.1 | ADF38445.1 | ADF38450.1 | ADF38465.1 | ADF38489.1 | ADF38492.1 | ADF38502.1 | ADF38503.1 | ADF38530.1 | ADF38531.1 | ADF38533.1 | ADF38544.1 | ADF38546.1 | ADF38585.1 | ADF38586.1 | ADF38588.1 | ADF38638.1 | ADF38639.1 | ADF38642.1 | ADF38660.1 | ADF38664.1 | ADF38668.1 | ADF38669.1 | ADF38671.1 | ADF38674.1 | ADF38675.1 | ADF38676.1 | ADF38682.1 | ADF38690.1 | ADF38696.1 | ADF38704.1 | ADF38774.1 | ADF38784.1 | ADF38813.1 | ADF38839.1 | ADF38897.1 | ADF38899.1 | ADF38938.1 | ADF38982.1 | ADF39033.1 | ADF39048.1 | ADF39057.1 | ADF39082.1 | ADF39105.1 | ADF39106.1 | ADF39107.1 | ADF39108.1 | ADF39122.1 | ADF39124.1 | ADF39205.1 | ADF39214.1 | ADF39237.1 | ADF39246.1 | ADF39247.1 | ADF39253.1 | ADF39258.1 | ADF39261.1 | ADF39264.1 | ADF39265.1 | ADF39267.1 | ADF39268.1 | ADF39286.1 | ADF39369.1 | ADF39382.1 | ADF39399.1 | ADF39411.1 | ADF39453.1 | ADF39491.1 | ADF39512.1 | ADF39517.1 | ADF39570.1 | ADF39574.1 | ADF39600.1 | ADF39602.1 | ADF39621.1 | ADF39636.1 | ADF39684.1 | ADF39702.1 | ADF39721.1 | ADF39727.1 | ADF39746.1 | ADF39786.1 | ADF39793.1 | ADF39817.1 | ADF39824.1 | ADF39853.1 | ADF39854.1 | ADF39863.1 | ADF39893.1 | ADF39908.1 | ADF39918.1 | ADF39935.1 | ADF39937.1 | ADF39954.1 | ADF39964.1 | ADF40000.1 | ADF40011.1 | ADF40013.1 | ADF40024.1 | ADF40028.1 | ADF40037.1 | ADF40046.1 | ADF40051.1 | ADF40062.1 | ADF40082.1 | ADF40083.1 | ADF40102.1 | ADF40111.1 | ADF40127.1 | ADF40129.1 | ADF40181.1 | ADF40243.1 | ADF40252.1 | ADF40259.1 | ADF40260.1 | ADF40267.1 | ADF40275.1 | ADF40298.1 | ADF40326.1 | ADF40336.1 | ADF40361.1 | ADF40363.1 | ADF40381.1 | ADF40395.1 | ADF40451.1 | ADF40468.1 | ADF40475.1 | ADF40476.1 | ADF40488.1 | ADF40492.1 | ADF40505.1 | ADF40557.1 | ADF40562.1 | ADF40571.1 | ADF40607.1 | ADF40626.1 | ADF40628.1 | ADF40643.1 | ADF40651.1 | ADF40653.1 | ADF40661.1 | ADF40670.1 | ADF40675.1 | ADF40746.1 | ADF40790.1 | ADF40807.1 | ADF40812.1 | ADF40845.1 | ADF40848.1 | ADF40866.1 | ADF40878.1 | ADF40890.1 | ADF40915.1 | ADF41265.1 | ADF41319.1 | ADF41328.1 | ADF41333.1 | ADF41422.1 | ADF41597.1 | ADF41618.1
+NCBI_GBFF_product	DSM	conserved hypothetical protein	53	hypothetical,conserved	ADF37538.1 | ADF37958.1 | ADF37963.1 | ADF38079.1 | ADF38080.1 | ADF38113.1 | ADF38250.1 | ADF38252.1 | ADF38328.1 | ADF38606.1 | ADF38637.1 | ADF38651.1 | ADF38661.1 | ADF38662.1 | ADF38665.1 | ADF38672.1 | ADF38680.1 | ADF38681.1 | ADF38775.1 | ADF38971.1 | ADF39154.1 | ADF39158.1 | ADF39236.1 | ADF39285.1 | ADF39565.1 | ADF39566.1 | ADF39572.1 | ADF39597.1 | ADF39604.1 | ADF39605.1 | ADF39703.1 | ADF39738.1 | ADF39943.1 | ADF40100.1 | ADF40200.1 | ADF40262.1 | ADF40264.1 | ADF40323.1 | ADF40380.1 | ADF40432.1 | ADF40478.1 | ADF40513.1 | ADF40525.1 | ADF40564.1 | ADF40565.1 | ADF40586.1 | ADF40589.1 | ADF40603.1 | ADF40659.1 | ADF40811.1 | ADF40842.1 | ADF41163.1 | ADF42031.1
+NCBI_GBFF_product	DSM	putative membrane protein	11	putative	ADF37977.1 | ADF38640.1 | ADF38667.1 | ADF39326.1 | ADF39629.1 | ADF40066.1 | ADF40099.1 | ADF40269.1 | ADF40909.1 | ADF42008.1 | ADF42009.1
+NCBI_GBFF_product	DSM	glycosyl transferase, family 2	4	family	ADF37978.1 | ADF37979.1 | ADF40657.1 | ADF42006.1
+NCBI_GBFF_product	DSM	acetyltransferase, GNAT family	2	family	ADF38467.1 | ADF39319.1
+NCBI_GBFF_product	DSM	ethanolamine utilization protein	2		ADF40490.1 | ADF40493.1
+NCBI_GBFF_product	DSM	flavodoxin-like fold family protein	2	-like,family	ADF39324.1 | ADF39607.1
+NCBI_GBFF_product	DSM	glycosyl transferase, group 1	2		ADF37980.1 | ADF37981.1
+NCBI_GBFF_product	DSM	permease family protein	2	family	ADF38663.1 | ADF38666.1
+NCBI_GBFF_product	DSM	putative branched-chain amino acid ABC transporter, permease protein	2	putative	ADF39781.1 | ADF39782.1
+NCBI_GBFF_product	DSM	putative lipoprotein	2	putative	ADF40103.1 | ADF40573.1
+NCBI_GBFF_product	DSM	spore germination protein KB	2		ADF39974.1 | ADF40720.1
+NCBI_GBFF_product	DSM	two-component sensor histidine kinase	2		ADF40871.1 | ADF42033.1
+NCBI_GBFF_product	DSM	2-aminoethylphosphonate--pyruvate transaminase	1		ADF40070.1
+NCBI_GBFF_product	DSM	3-demethylubiquinone-9 3-methyltransferase	1		ADF39323.1
+NCBI_GBFF_product	DSM	5-deoxy-glucuronate isomerase	1		ADF40305.1
+NCBI_GBFF_product	DSM	ABC transporter, ATP-binding protein, C-terminal end	1		ADF40270.1
+NCBI_GBFF_product	DSM	Alpha-ketoglutarate-dependent taurine dioxygenase	1		ADF40165.1
+NCBI_GBFF_product	DSM	ComG operon protein	1		ADF41310.1
+NCBI_GBFF_product	DSM	DNA protecting protein DprA	1		ADF41020.1
+NCBI_GBFF_product	DSM	HIT domain protein	1	domain protein	ADF39938.1
+NCBI_GBFF_product	DSM	LD-carboxypeptidase family protein	1	family	ADF40387.1
+NCBI_GBFF_product	DSM	MepB family protein	1	family	ADF40433.1
+NCBI_GBFF_product	DSM	N-acetylmuramoyl-L-alanine amidase cwlB (Cell wall hydrolase) (Autolysin)	1		ADF39902.1
+NCBI_GBFF_product	DSM	PEP-utilizing enzyme, mobile domain protein	1	domain protein	ADF40346.1
+NCBI_GBFF_product	DSM	PEP/pyruvate binding domain protein	1	domain protein	ADF40347.1
+NCBI_GBFF_product	DSM	Putative Transport Protein (Major Facilitator Superfamily)	1	putative,family,superfamily	ADF39467.1
+NCBI_GBFF_product	DSM	S-adenosylmethionine:2-demethylmenaquinone methyltransferase	1		ADF40514.1
+NCBI_GBFF_product	DSM	Translation elongation factor G	1		ADF39293.1
+NCBI_GBFF_product	DSM	acetaldehyde dehydrogenase (acetylating)	1		ADF40495.1
+NCBI_GBFF_product	DSM	amidohydrolase	1		ADF39466.1
+NCBI_GBFF_product	DSM	amino acid permease	1		ADF38439.1
+NCBI_GBFF_product	DSM	arsenate reductase	1		ADF40460.1
+NCBI_GBFF_product	DSM	bacillus transposase family protein	1	family	ADF39514.1
+NCBI_GBFF_product	DSM	bacterial SH3 domain protein	1	domain protein	ADF38532.1
+NCBI_GBFF_product	DSM	carboxymuconolactone decarboxylase family protein	1	family	ADF40472.1
+NCBI_GBFF_product	DSM	cold shock protein	1		ADF39635.1
+NCBI_GBFF_product	DSM	ethanolamine ammonia-lyase, small subunit	1		ADF40497.1
+NCBI_GBFF_product	DSM	ethanolamine two-component response regulator	1		ADF40503.1
+NCBI_GBFF_product	DSM	ethanolamine two-component sensor histidine kinase	1		ADF40504.1
+NCBI_GBFF_product	DSM	ethanolamine utilization protein EutH	1		ADF40502.1
+NCBI_GBFF_product	DSM	ethanolamine utilization protein EutL	1		ADF40496.1
+NCBI_GBFF_product	DSM	ethanolamine utilization protein EutM	1		ADF40494.1
+NCBI_GBFF_product	DSM	ethanolamine utilization protein EutN	1		ADF40491.1
+NCBI_GBFF_product	DSM	ethanolamine utilization protein EutP	1		ADF40500.1
+NCBI_GBFF_product	DSM	ethanolamine utilization protein EutS	1		ADF40501.1
+NCBI_GBFF_product	DSM	extracellular solute-binding protein, family 5	1	family	ADF40663.1
+NCBI_GBFF_product	DSM	flagellin	1		ADF37959.1
+NCBI_GBFF_product	DSM	gas vesicle protein GvpT	1		ADF40134.1
+NCBI_GBFF_product	DSM	glucuronate isomerase	1		ADF40265.1
+NCBI_GBFF_product	DSM	glycosyl hydrolase, family 31	1	family	ADF40257.1
+NCBI_GBFF_product	DSM	glycosyl hydrolase, family 5	1	family	ADF37974.1
+NCBI_GBFF_product	DSM	iron permease, FTR1 family	1	family	ADF39603.1
+NCBI_GBFF_product	DSM	isochorismatase family protein	1	family	ADF39320.1
+NCBI_GBFF_product	DSM	major facilitator family transporter	1	family	ADF38627.1
+NCBI_GBFF_product	DSM	methyltransferase	1		ADF39630.1
+NCBI_GBFF_product	DSM	modulator protein RsbR	1		ADF40467.1
+NCBI_GBFF_product	DSM	myo-inositol 2-dehydrogenase	1		ADF40301.1
+NCBI_GBFF_product	DSM	myo-inositol catabolism protein IolH	1		ADF40300.1
+NCBI_GBFF_product	DSM	myo-inositol catabolism protein IolI	1		ADF40309.1
+NCBI_GBFF_product	DSM	neutral protease B	1		ADF40437.1
+NCBI_GBFF_product	DSM	oligopeptide ABC transporter, oligopeptide-binding protein	1		ADF38685.1
+NCBI_GBFF_product	DSM	penicillin-binding protein 1F	1		ADF39596.1
+NCBI_GBFF_product	DSM	phosphonoacetaldehyde hydrolase	1		ADF40071.1
+NCBI_GBFF_product	DSM	polysaccharide biosynthesis protein	1		ADF37982.1
+NCBI_GBFF_product	DSM	putative asparagine synthetase	1	putative	ADF37970.1
+NCBI_GBFF_product	DSM	putative branched-chain amino acid ABC transporter, branched-chain amino acid-binding protein	1	putative	ADF39783.1
+NCBI_GBFF_product	DSM	putative cadmium-transporting ATPase (cadmium efflux ATPase)	1	putative	ADF38670.1
+NCBI_GBFF_product	DSM	putative glutamine amidotransferase	1	putative	ADF38684.1
+NCBI_GBFF_product	DSM	putative peptidase	1	putative	ADF42034.1
+NCBI_GBFF_product	DSM	putative peptidoglycan binding domain protein	1	putative,domain protein	ADF37957.1
+NCBI_GBFF_product	DSM	putative phosphoribosylaminoimidazole carboxylase	1	putative	ADF40261.1
+NCBI_GBFF_product	DSM	putative taurine ABC transporter, taurine-binding protein	1	putative	ADF40163.1
+NCBI_GBFF_product	DSM	putative tetracycline resistance protein	1	putative	ADF38597.1
+NCBI_GBFF_product	DSM	putative transporter, major facilitator family	1	putative,family	ADF40302.1
+NCBI_GBFF_product	DSM	pyruvate kinase	1		ADF38385.1
+NCBI_GBFF_product	DSM	serine acetyltransferase (SAT)	1		ADF37972.1
+NCBI_GBFF_product	DSM	shikimate 5-dehydrogenase	1		ADF40443.1
+NCBI_GBFF_product	DSM	sigma-54 dependent transcriptional regulator	1		ADF38463.1
+NCBI_GBFF_product	DSM	spore germination protein	1		ADF39973.1
+NCBI_GBFF_product	DSM	spore germination protein, putative	1	putative	ADF40343.1
+NCBI_GBFF_product	DSM	transcription regulatory protein, putative	1	putative	ADF40474.1
+NCBI_GBFF_product	DSM	transcriptional regulator Fnr (anaerobic regulatory protein)	1		ADF37541.1
+NCBI_GBFF_product	DSM	transcriptional regulator family protein (rpiR)	1	family	ADF40515.1
+NCBI_GBFF_product	DSM	transcriptional regulator, AraC family	1	family	ADF40297.1
+NCBI_GBFF_product	DSM	transcriptional regulator, DeoR family	1	family	ADF40069.1
+NCBI_GBFF_product	DSM	transcriptional regulator, LysR family	1	family	ADF38294.1
+NCBI_GBFF_product	DSM	transcriptional regulator, MarR family	1	family	ADF38598.1
+NCBI_GBFF_product	DSM	transcriptional regulator, MerR family	1	family	ADF38608.1
+NCBI_GBFF_product	DSM	transcriptional regulator, TetR family	1	family	ADF40509.1
+NCBI_GBFF_product	DSM	transporter, major facilitator family	1	family	ADF40345.1
+NCBI_GBFF_product	DSM	trkA-N domain protein	1	domain protein	ADF38610.1
+NCBI_GBFF_product	NBRC	hypothetical protein	325	hypothetical	QCY23250.1 | QCY23355.1 | QCY23480.1 | QCY23682.1 | QCY23691.1 | QCY23735.1 | QCY28176.1 | QCY23843.1 | QCY23931.1 | QCY24027.1 | QCY24028.1 | QCY24029.1 | QCY24030.1 | QCY24063.1 | QCY24072.1 | QCY24078.1 | QCY24081.1 | QCY24083.1 | QCY24096.1 | QCY24097.1 | QCY24098.1 | QCY24099.1 | QCY24101.1 | QCY24102.1 | QCY24106.1 | QCY24123.1 | QCY24149.1 | QCY28190.1 | QCY24448.1 | QCY24577.1 | QCY24579.1 | QCY24580.1 | QCY24582.1 | QCY24585.1 | QCY24597.1 | QCY24598.1 | QCY24604.1 | QCY28200.1 | QCY24612.1 | QCY24613.1 | QCY24614.1 | QCY24637.1 | QCY24638.1 | QCY24642.1 | QCY24643.1 | QCY24644.1 | QCY24646.1 | QCY24663.1 | QCY24673.1 | QCY24705.1 | QCY24707.1 | QCY24713.1 | QCY24717.1 | QCY24720.1 | QCY24725.1 | QCY24732.1 | QCY24737.1 | QCY24740.1 | QCY28203.1 | QCY24755.1 | QCY24771.1 | QCY28204.1 | QCY24792.1 | QCY24794.1 | QCY24818.1 | QCY24863.1 | QCY28208.1 | QCY24890.1 | QCY24891.1 | QCY24993.1 | QCY25038.1 | QCY28218.1 | QCY25132.1 | QCY25133.1 | QCY25134.1 | QCY28221.1 | QCY25136.1 | QCY25138.1 | QCY25144.1 | QCY25145.1 | QCY25147.1 | QCY25148.1 | QCY25149.1 | QCY25150.1 | QCY25151.1 | QCY25152.1 | QCY25153.1 | QCY25154.1 | QCY25155.1 | QCY25156.1 | QCY25161.1 | QCY25162.1 | QCY25187.1 | QCY25196.1 | QCY25198.1 | QCY25200.1 | QCY25201.1 | QCY25202.1 | QCY25203.1 | QCY25273.1 | QCY25378.1 | QCY25415.1 | QCY25442.1 | QCY25448.1 | QCY25450.1 | QCY25452.1 | QCY28233.1 | QCY25466.1 | QCY25468.1 | QCY25472.1 | QCY25474.1 | QCY25499.1 | QCY25567.1 | QCY25577.1 | QCY25658.1 | QCY25660.1 | QCY25662.1 | QCY25665.1 | QCY25666.1 | QCY28238.1 | QCY25718.1 | QCY25719.1 | QCY25722.1 | QCY25728.1 | QCY25736.1 | QCY25737.1 | QCY25738.1 | QCY28242.1 | QCY25741.1 | QCY25761.1 | QCY25762.1 | QCY25763.1 | QCY25769.1 | QCY25790.1 | QCY25792.1 | QCY25991.1 | QCY26115.1 | QCY26158.1 | QCY26225.1 | QCY28257.1 | QCY26297.1 | QCY26301.1 | QCY26345.1 | QCY26354.1 | QCY26362.1 | QCY28263.1 | QCY26396.1 | QCY26412.1 | QCY26425.1 | QCY26431.1 | QCY26448.1 | QCY26498.1 | QCY26511.1 | QCY28266.1 | QCY26515.1 | QCY26519.1 | QCY26523.1 | QCY26540.1 | QCY26542.1 | QCY26543.1 | QCY26565.1 | QCY26571.1 | QCY28269.1 | QCY26578.1 | QCY26587.1 | QCY26588.1 | QCY26589.1 | QCY26590.1 | QCY28272.1 | QCY26655.1 | QCY26673.1 | QCY26683.1 | QCY26731.1 | QCY26911.1 | QCY28280.1 | QCY26936.1 | QCY26953.1 | QCY27174.1 | QCY27362.1 | QCY27363.1 | QCY27364.1 | QCY27365.1 | QCY27368.1 | QCY27369.1 | QCY27372.1 | QCY27373.1 | QCY27375.1 | QCY27378.1 | QCY27379.1 | QCY27380.1 | QCY27382.1 | QCY27383.1 | QCY27386.1 | QCY27387.1 | QCY28291.1 | QCY27389.1 | QCY27391.1 | QCY27395.1 | QCY27398.1 | QCY27399.1 | QCY27403.1 | QCY27404.1 | QCY27405.1 | QCY27407.1 | QCY27408.1 | QCY27410.1 | QCY28292.1 | QCY27413.1 | QCY27414.1 | QCY27415.1 | QCY27417.1 | QCY27418.1 | QCY27419.1 | QCY27646.1 | QCY27827.1 | QCY27908.1 | QCY28105.1 | QCY28309.1 | QCY28319.1 | QCY28320.1 | QCY28321.1 | QCY28322.1 | QCY28325.1 | QCY28326.1 | QCY28327.1 | QCY28330.1 | QCY28596.1 | QCY28337.1 | QCY28339.1 | QCY28340.1 | QCY28341.1 | QCY28342.1 | QCY28343.1 | QCY28344.1 | QCY28347.1 | QCY28348.1 | QCY28349.1 | QCY28350.1 | QCY28351.1 | QCY28352.1 | QCY28354.1 | QCY28355.1 | QCY28357.1 | QCY28358.1 | QCY28359.1 | QCY28360.1 | QCY28362.1 | QCY28365.1 | QCY28371.1 | QCY28373.1 | QCY28383.1 | QCY28388.1 | QCY28395.1 | QCY28396.1 | QCY28404.1 | QCY28409.1 | QCY28413.1 | QCY28415.1 | QCY28416.1 | QCY28604.1 | QCY28430.1 | QCY28432.1 | QCY28437.1 | QCY28442.1 | QCY28445.1 | QCY28458.1 | QCY28461.1 | QCY28468.1 | QCY28492.1 | QCY28495.1 | QCY28497.1 | QCY28506.1 | QCY28507.1 | QCY28608.1 | QCY28512.1 | QCY28610.1 | QCY28519.1 | QCY28520.1 | QCY28521.1 | QCY28522.1 | QCY28523.1 | QCY28524.1 | QCY28525.1 | QCY28526.1 | QCY28527.1 | QCY28528.1 | QCY28529.1 | QCY28531.1 | QCY28532.1 | QCY28535.1 | QCY28537.1 | QCY28538.1 | QCY28540.1 | QCY28543.1 | QCY28545.1 | QCY28549.1 | QCY28551.1 | QCY28552.1 | QCY28557.1 | QCY28558.1 | QCY28559.1 | QCY28560.1 | QCY28562.1 | QCY28568.1 | QCY28569.1 | QCY28576.1 | QCY28586.1 | QCY28639.1 | QCY28674.1 | QCY28642.1 | QCY28645.1 | QCY28676.1 | QCY28646.1 | QCY28661.1 | QCY28666.1 | QCY28668.1 | QCY28671.1 | QCY28679.1 | QCY28681.1 | QCY28683.1 | QCY28686.1 | QCY28687.1 | QCY28691.1 | QCY28694.1 | QCY28698.1
+NCBI_GBFF_product	NBRC	XRE family transcriptional regulator	12	family	QCY25123.1 | QCY25124.1 | QCY26503.1 | QCY27366.1 | QCY27416.1 | QCY27420.1 | QCY27424.1 | QCY28022.1 | QCY28598.1 | QCY28363.1 | QCY28370.1 | QCY28548.1
+NCBI_GBFF_product	NBRC	ISL3 family transposase	10	family	QCY25398.1 | QCY25951.1 | QCY26507.1 | QCY26510.1 | QCY28318.1 | QCY28456.1 | QCY28457.1 | QCY28505.1 | QCY28650.1 | QCY28653.1
+NCBI_GBFF_product	NBRC	SMI1/KNR4 family protein	10	family	QCY25664.1 | QCY28237.1 | QCY25717.1 | QCY25732.1 | QCY28241.1 | QCY25733.1 | QCY25734.1 | QCY25735.1 | QCY28406.1 | QCY28553.1
+NCBI_GBFF_product	NBRC	DNA-binding anti-repressor SinI	9		QCY24721.1 | QCY25467.1 | QCY28313.1 | QCY28595.1 | QCY28451.1 | QCY28606.1 | QCY28501.1 | QCY28620.1 | QCY28621.1
+NCBI_GBFF_product	NBRC	IS3 family transposase	9	family	QCY24753.1 | QCY25546.1 | QCY26692.1 | QCY28421.1 | QCY28436.1 | QCY28474.1 | QCY28481.1 | QCY28644.1 | QCY28669.1
+NCBI_GBFF_product	NBRC	transposase	9		QCY24757.1 | QCY24758.1 | QCY24759.1 | QCY28332.1 | QCY28333.1 | QCY28334.1 | QCY28564.1 | QCY28565.1 | QCY28566.1
+NCBI_GBFF_product	NBRC	GNAT family N-acetyltransferase	7	family	QCY24603.1 | QCY24712.1 | QCY25164.1 | QCY26215.1 | QCY28422.1 | QCY28440.1 | QCY28685.1
+NCBI_GBFF_product	NBRC	MerR family transcriptional regulator	7	family	QCY25460.1 | QCY28345.1 | QCY28556.1 | QCY28613.1 | QCY28614.1 | QCY28684.1 | QCY28699.1
+NCBI_GBFF_product	NBRC	aspartyl-phosphate phosphatase Spo0E family protein	7	family	QCY23785.1 | QCY28202.1 | QCY24739.1 | QCY24786.1 | QCY24799.1 | QCY28494.1 | QCY28654.1
+NCBI_GBFF_product	NBRC	MarR family transcriptional regulator	6	family	QCY24558.1 | QCY24690.1 | QCY26538.1 | QCY28503.1 | QCY28504.1 | QCY28688.1
+NCBI_GBFF_product	NBRC	glycosyltransferase family 2 protein	5	family	QCY24069.1 | QCY24094.1 | QCY24114.1 | QCY25204.1 | QCY28308.1
+NCBI_GBFF_product	NBRC	replication protein	5		QCY28367.1 | QCY28555.1 | QCY28616.1 | QCY28682.1 | QCY28700.1
+NCBI_GBFF_product	NBRC	ABC transporter permease	4		QCY24104.1 | QCY26584.1 | QCY28392.1 | QCY28619.1
+NCBI_GBFF_product	NBRC	DinB family protein	4	family	QCY24708.1 | QCY25105.1 | QCY26520.1 | QCY28419.1
+NCBI_GBFF_product	NBRC	IS110 family transposase	4	family	QCY26941.1 | QCY28346.1 | QCY28361.1 | QCY28408.1
+NCBI_GBFF_product	NBRC	acyltransferase	4		QCY24087.1 | QCY24112.1 | QCY24113.1 | QCY24117.1
+NCBI_GBFF_product	NBRC	alpha/beta hydrolase	4		QCY23318.1 | QCY26516.1 | QCY26630.1 | QCY28426.1
+NCBI_GBFF_product	NBRC	glycosyltransferase	4		QCY24115.1 | QCY24116.1 | QCY24131.1 | QCY24849.1
+NCBI_GBFF_product	NBRC	glycosyltransferase family 1 protein	4	family	QCY24095.1 | QCY24100.1 | QCY24119.1 | QCY25205.1
+NCBI_GBFF_product	NBRC	recombinase family protein	4	family	QCY27425.1 | QCY28312.1 | QCY28450.1 | QCY28467.1
+NCBI_GBFF_product	NBRC	AraC family transcriptional regulator	3	family	QCY24610.1 | QCY28391.1 | QCY28485.1
+NCBI_GBFF_product	NBRC	DUF3888 domain-containing protein	3	DUF,domain-containing	QCY25791.1 | QCY28493.1 | QCY28530.1
+NCBI_GBFF_product	NBRC	ImmA/IrrE family metallo-endopeptidase	3	family	QCY27422.1 | QCY28338.1 | QCY28561.1
+NCBI_GBFF_product	NBRC	MFS transporter	3		QCY26502.1 | QCY28434.1 | QCY28607.1
+NCBI_GBFF_product	NBRC	chromosome partitioning protein ParA	3		QCY28372.1 | QCY28496.1 | QCY28667.1
+NCBI_GBFF_product	NBRC	group II intron reverse transcriptase/maturase	3		QCY24564.1 | QCY28353.1 | QCY28412.1
+NCBI_GBFF_product	NBRC	helix-turn-helix domain-containing protein	3	domain-containing	QCY26691.1 | QCY28420.1 | QCY28670.1
+NCBI_GBFF_product	NBRC	plasmid stabilization protein	3		QCY28368.1 | QCY28554.1 | QCY28615.1
+NCBI_GBFF_product	NBRC	restriction endonuclease	3		QCY28335.1 | QCY28384.1 | QCY28563.1
+NCBI_GBFF_product	NBRC	spore coat protein	3		QCY25251.1 | QCY28249.1 | QCY25844.1
+NCBI_GBFF_product	NBRC	stress protein	3		QCY24694.1 | QCY28310.1 | QCY28448.1
+NCBI_GBFF_product	NBRC	transcriptional regulator	3		QCY28220.1 | QCY26536.1 | QCY28673.1
+NCBI_GBFF_product	NBRC	(2Fe-2S)-binding protein	2		QCY28582.1 | QCY28583.1
+NCBI_GBFF_product	NBRC	ABC transporter substrate-binding protein	2		QCY26816.1 | QCY28625.1
+NCBI_GBFF_product	NBRC	ATP-binding protein	2		QCY26509.1 | QCY28652.1
+NCBI_GBFF_product	NBRC	DNA-binding protein	2		QCY28482.1 | QCY28695.1
+NCBI_GBFF_product	NBRC	DUF1657 domain-containing protein	2	DUF,domain-containing	QCY28460.1 | QCY28465.1
+NCBI_GBFF_product	NBRC	DUF3991 domain-containing protein	2	DUF,domain-containing	QCY28336.1 | QCY28611.1
+NCBI_GBFF_product	NBRC	DUF4183 domain-containing protein	2	DUF,domain-containing	QCY28250.1 | QCY25871.1
+NCBI_GBFF_product	NBRC	HAMP domain-containing histidine kinase	2	domain-containing	QCY25036.1 | QCY28600.1
+NCBI_GBFF_product	NBRC	HNH endonuclease	2		QCY25137.1 | QCY27401.1
+NCBI_GBFF_product	NBRC	Hsp20/alpha crystallin family protein	2	family	QCY28317.1 | QCY28455.1
+NCBI_GBFF_product	NBRC	IS21 family transposase	2	family	QCY26508.1 | QCY28651.1
+NCBI_GBFF_product	NBRC	LysM peptidoglycan-binding domain-containing protein	2	domain-containing	QCY25158.1 | QCY28290.1
+NCBI_GBFF_product	NBRC	MBL fold metallo-hydrolase	2		QCY28517.1 | QCY28542.1
+NCBI_GBFF_product	NBRC	PTS galactitol transporter subunit IIB	2		QCY26172.1 | QCY26173.1
+NCBI_GBFF_product	NBRC	SDR family oxidoreductase	2	family	QCY25437.1 | QCY25438.1
+NCBI_GBFF_product	NBRC	YjcZ family sporulation protein	2	family	QCY28277.1 | QCY26928.1
+NCBI_GBFF_product	NBRC	YolD-like family protein	2	-like,family	QCY24791.1 | QCY28376.1
+NCBI_GBFF_product	NBRC	alcohol dehydrogenase	2		QCY28511.1 | QCY28662.1
+NCBI_GBFF_product	NBRC	class I SAM-dependent methyltransferase	2		QCY28441.1 | QCY28627.1
+NCBI_GBFF_product	NBRC	glycosyltransferase WbuB	2		QCY24111.1 | QCY24130.1
+NCBI_GBFF_product	NBRC	lysine transporter LysE	2		QCY26594.1 | QCY28514.1
+NCBI_GBFF_product	NBRC	mechanosensitive ion channel	2		QCY25866.1 | QCY26570.1
+NCBI_GBFF_product	NBRC	peptidase	2		QCY24565.1 | QCY24819.1
+NCBI_GBFF_product	NBRC	pirin	2		QCY28314.1 | QCY28452.1
+NCBI_GBFF_product	NBRC	proline racemase	2		QCY28578.1 | QCY28579.1
+NCBI_GBFF_product	NBRC	site-specific integrase	2		QCY25121.1 | QCY28483.1
+NCBI_GBFF_product	NBRC	type 2 lantibiotic	2		QCY28398.1 | QCY28399.1
+NCBI_GBFF_product	NBRC	3'-5' exonuclease	1		QCY28379.1
+NCBI_GBFF_product	NBRC	3-keto-5-aminohexanoate cleavage protein	1		QCY24660.1
+NCBI_GBFF_product	NBRC	4-hydroxythreonine-4-phosphate dehydrogenase PdxA	1		QCY23315.1
+NCBI_GBFF_product	NBRC	50S ribosomal protein L36	1		QCY23232.1
+NCBI_GBFF_product	NBRC	ATP-binding cassette domain-containing protein	1	domain-containing	QCY28394.1
+NCBI_GBFF_product	NBRC	ATP-binding protein IstB	1		QCY27411.1
+NCBI_GBFF_product	NBRC	ATP-dependent helicase	1		QCY28381.1
+NCBI_GBFF_product	NBRC	AbgT family transporter	1	family	QCY28252.1
+NCBI_GBFF_product	NBRC	ArpU family transcriptional regulator	1	family	QCY27400.1
+NCBI_GBFF_product	NBRC	ArsR family transcriptional regulator	1	family	QCY28433.1
+NCBI_GBFF_product	NBRC	BCCT family transporter	1	family	QCY28509.1
+NCBI_GBFF_product	NBRC	BglG family transcription antiterminator	1	family	QCY26175.1
+NCBI_GBFF_product	NBRC	CGP-CTERM sorting domain-containing protein	1	domain-containing	QCY28246.1
+NCBI_GBFF_product	NBRC	CPBP family intramembrane metalloprotease	1	family	QCY26355.1
+NCBI_GBFF_product	NBRC	Clp protease ClpP	1		QCY25140.1
+NCBI_GBFF_product	NBRC	DEAD/DEAH box helicase	1		QCY28356.1
+NCBI_GBFF_product	NBRC	DJ-1 family protein	1	family	QCY28479.1
+NCBI_GBFF_product	NBRC	DMT family transporter	1	family	QCY26499.1
+NCBI_GBFF_product	NBRC	DNA helicase	1		QCY28375.1
+NCBI_GBFF_product	NBRC	DUF1048 domain-containing protein	1	DUF,domain-containing	QCY26586.1
+NCBI_GBFF_product	NBRC	DUF1073 domain-containing protein	1	DUF,domain-containing	QCY27394.1
+NCBI_GBFF_product	NBRC	DUF1311 domain-containing protein	1	DUF,domain-containing	QCY24781.1
+NCBI_GBFF_product	NBRC	DUF1416 domain-containing protein	1	DUF,domain-containing	QCY26833.1
+NCBI_GBFF_product	NBRC	DUF1446 domain-containing protein	1	DUF,domain-containing	QCY24817.1
+NCBI_GBFF_product	NBRC	DUF1450 domain-containing protein	1	DUF,domain-containing	QCY24773.1
+NCBI_GBFF_product	NBRC	DUF1697 domain-containing protein	1	DUF,domain-containing	QCY28603.1
+NCBI_GBFF_product	NBRC	DUF1827 family protein	1	DUF,family	QCY25122.1
+NCBI_GBFF_product	NBRC	DUF2184 domain-containing protein	1	DUF,domain-containing	QCY27390.1
+NCBI_GBFF_product	NBRC	DUF2213 domain-containing protein	1	DUF,domain-containing	QCY27392.1
+NCBI_GBFF_product	NBRC	DUF2304 domain-containing protein	1	DUF,domain-containing	QCY28104.1
+NCBI_GBFF_product	NBRC	DUF2500 domain-containing protein	1	DUF,domain-containing	QCY26424.1
+NCBI_GBFF_product	NBRC	DUF2634 domain-containing protein	1	DUF,domain-containing	QCY27377.1
+NCBI_GBFF_product	NBRC	DUF2642 domain-containing protein	1	DUF,domain-containing	QCY27397.1
+NCBI_GBFF_product	NBRC	DUF2711 family protein	1	DUF,family	QCY28407.1
+NCBI_GBFF_product	NBRC	DUF2812 domain-containing protein	1	DUF,domain-containing	QCY28410.1
+NCBI_GBFF_product	NBRC	DUF2813 domain-containing protein	1	DUF,domain-containing	QCY28382.1
+NCBI_GBFF_product	NBRC	DUF2974 domain-containing protein	1	DUF,domain-containing	QCY24077.1
+NCBI_GBFF_product	NBRC	DUF3006 domain-containing protein	1	DUF,domain-containing	QCY28541.1
+NCBI_GBFF_product	NBRC	DUF3237 family protein	1	DUF,family	QCY28168.1
+NCBI_GBFF_product	NBRC	DUF3277 domain-containing protein	1	DUF,domain-containing	QCY27384.1
+NCBI_GBFF_product	NBRC	DUF3383 family protein	1	DUF,family	QCY27385.1
+NCBI_GBFF_product	NBRC	DUF3923 family protein	1	DUF,family	QCY24596.1
+NCBI_GBFF_product	NBRC	DUF3954 domain-containing protein	1	DUF,domain-containing	QCY27402.1
+NCBI_GBFF_product	NBRC	DUF3967 domain-containing protein	1	DUF,domain-containing	QCY28366.1
+NCBI_GBFF_product	NBRC	DUF3973 domain-containing protein	1	DUF,domain-containing	QCY26688.1
+NCBI_GBFF_product	NBRC	DUF4030 domain-containing protein	1	DUF,domain-containing	QCY26376.1
+NCBI_GBFF_product	NBRC	DUF4054 domain-containing protein	1	DUF,domain-containing	QCY27388.1
+NCBI_GBFF_product	NBRC	DUF4177 domain-containing protein	1	DUF,domain-containing	QCY25128.1
+NCBI_GBFF_product	NBRC	DUF4263 domain-containing protein	1	DUF,domain-containing	QCY28380.1
+NCBI_GBFF_product	NBRC	DUF4352 domain-containing protein	1	DUF,domain-containing	QCY27423.1
+NCBI_GBFF_product	NBRC	DUF4365 domain-containing protein	1	DUF,domain-containing	QCY28672.1
+NCBI_GBFF_product	NBRC	DUF4386 domain-containing protein	1	DUF,domain-containing	QCY24756.1
+NCBI_GBFF_product	NBRC	DUF600 family protein	1	DUF,family	QCY28236.1
+NCBI_GBFF_product	NBRC	DUF805 domain-containing protein	1	DUF,domain-containing	QCY25798.1
+NCBI_GBFF_product	NBRC	DUF87 domain-containing protein	1	DUF,domain-containing	QCY24080.1
+NCBI_GBFF_product	NBRC	DnaD domain protein	1	domain protein	QCY27412.1
+NCBI_GBFF_product	NBRC	EAL domain-containing protein	1	domain-containing	QCY24068.1
+NCBI_GBFF_product	NBRC	FAD-binding oxidoreductase	1		QCY28580.1
+NCBI_GBFF_product	NBRC	FAD-dependent oxidoreductase	1		QCY28584.1
+NCBI_GBFF_product	NBRC	FMN-binding glutamate synthase family protein	1	family	QCY28587.1
+NCBI_GBFF_product	NBRC	FMN-binding protein	1		QCY23279.1
+NCBI_GBFF_product	NBRC	FtsX-like permease family protein	1	-like,family	QCY25381.1
+NCBI_GBFF_product	NBRC	Fur-regulated basic protein FbpA	1		QCY27409.1
+NCBI_GBFF_product	NBRC	GDP-L-fucose synthase	1		QCY24109.1
+NCBI_GBFF_product	NBRC	GDP-mannose 4,6-dehydratase	1		QCY24110.1
+NCBI_GBFF_product	NBRC	GHKL domain-containing protein	1	domain-containing	QCY28655.1
+NCBI_GBFF_product	NBRC	GreA/GreB family elongation factor	1	family	QCY28486.1
+NCBI_GBFF_product	NBRC	HAD-IIIA family hydrolase	1	family	QCY28534.1
+NCBI_GBFF_product	NBRC	HTH domain-containing protein	1	domain-containing	QCY28696.1
+NCBI_GBFF_product	NBRC	IS6 family transposase	1	family	QCY28470.1
+NCBI_GBFF_product	NBRC	LysM domain-containing protein	1	domain-containing	QCY27381.1
+NCBI_GBFF_product	NBRC	M24 family metallopeptidase	1	family	QCY28631.1
+NCBI_GBFF_product	NBRC	N-acyl homoserine lactonase family protein	1	family	QCY25756.1
+NCBI_GBFF_product	NBRC	NAAT family transporter	1	family	QCY25767.1
+NCBI_GBFF_product	NBRC	NAD-dependent epimerase/dehydratase family protein	1	family	QCY24091.1
+NCBI_GBFF_product	NBRC	NDxxF motif lipoprotein	1		QCY24611.1
+NCBI_GBFF_product	NBRC	O-antigen ligase domain-containing protein	1	domain-containing	QCY24093.1
+NCBI_GBFF_product	NBRC	PAS domain S-box protein	1		QCY26505.1
+NCBI_GBFF_product	NBRC	PLDc_N domain-containing protein	1	domain-containing	QCY24716.1
+NCBI_GBFF_product	NBRC	PLP-dependent aminotransferase family protein	1	family	QCY24676.1
+NCBI_GBFF_product	NBRC	PRK06696 family protein	1	family	QCY25449.1
+NCBI_GBFF_product	NBRC	PTS beta-glucoside transporter subunit EIIBCA	1		QCY26305.1
+NCBI_GBFF_product	NBRC	PTS galactitol transporter subunit IIC	1		QCY26171.1
+NCBI_GBFF_product	NBRC	PTS mannose transporter subunit IID	1		QCY27370.1
+NCBI_GBFF_product	NBRC	PTS sugar transporter subunit IIA	1		QCY26174.1
+NCBI_GBFF_product	NBRC	PadR family transcriptional regulator	1	family	QCY28411.1
+NCBI_GBFF_product	NBRC	PucR family transcriptional regulator	1	family	QCY28628.1
+NCBI_GBFF_product	NBRC	RDD family protein	1	family	QCY28550.1
+NCBI_GBFF_product	NBRC	RES domain-containing protein	1	domain-containing	QCY28378.1
+NCBI_GBFF_product	NBRC	Rha family transcriptional regulator	1	family	QCY27406.1
+NCBI_GBFF_product	NBRC	SGNH/GDSL hydrolase family protein	1	family	QCY27374.1
+NCBI_GBFF_product	NBRC	SecY-interacting protein Syd	1		QCY25716.1
+NCBI_GBFF_product	NBRC	TIGR04255 family protein	1	family	QCY27367.1
+NCBI_GBFF_product	NBRC	TetR/AcrR family transcriptional regulator	1	family	QCY28617.1
+NCBI_GBFF_product	NBRC	VOC family protein	1	family	QCY24578.1
+NCBI_GBFF_product	NBRC	VanZ family protein	1	family	QCY24107.1
+NCBI_GBFF_product	NBRC	Y-family DNA polymerase	1	family	QCY24790.1
+NCBI_GBFF_product	NBRC	YjhG/YagF family D-xylonate dehydratase	1	family	QCY24683.1
+NCBI_GBFF_product	NBRC	YqzL family protein	1	family	QCY27470.1
+NCBI_GBFF_product	NBRC	abhydrolase domain-containing 18	1	domain-containing	QCY28364.1
+NCBI_GBFF_product	NBRC	alginate lyase family protein	1	family	QCY24070.1
+NCBI_GBFF_product	NBRC	amidohydrolase	1		QCY26500.1
+NCBI_GBFF_product	NBRC	aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme	1		QCY24768.1
+NCBI_GBFF_product	NBRC	amylo-alpha-1,6-glucosidase	1		QCY26817.1
+NCBI_GBFF_product	NBRC	aspartate/glutamate racemase family protein	1	family	QCY26504.1
+NCBI_GBFF_product	NBRC	baseplate J/gp47 family protein	1	family	QCY27376.1
+NCBI_GBFF_product	NBRC	bh protein	1		QCY26168.1
+NCBI_GBFF_product	NBRC	carbon-nitrogen hydrolase family protein	1	family	QCY24763.1
+NCBI_GBFF_product	NBRC	carbonate dehydratase	1		QCY28260.1
+NCBI_GBFF_product	NBRC	carboxymuconolactone decarboxylase family protein	1	family	QCY28429.1
+NCBI_GBFF_product	NBRC	catalase	1		QCY26824.1
+NCBI_GBFF_product	NBRC	chaperone CsaA	1		QCY28518.1
+NCBI_GBFF_product	NBRC	cupin	1		QCY24774.1
+NCBI_GBFF_product	NBRC	cupin domain-containing protein	1	domain-containing	QCY24122.1
+NCBI_GBFF_product	NBRC	cyclodeaminase	1		QCY28632.1
+NCBI_GBFF_product	NBRC	cytidine deaminase	1		QCY28425.1
+NCBI_GBFF_product	NBRC	damage repair protein	1		QCY28377.1
+NCBI_GBFF_product	NBRC	damage-inducible protein DinB	1		QCY25730.1
+NCBI_GBFF_product	NBRC	diaminopimelate epimerase	1		QCY25013.1
+NCBI_GBFF_product	NBRC	diguanylate cyclase	1		QCY26317.1
+NCBI_GBFF_product	NBRC	dihydrodipicolinate synthase family protein	1	family	QCY28489.1
+NCBI_GBFF_product	NBRC	esterase-like activity of phytase family protein	1	-like,family	QCY28602.1
+NCBI_GBFF_product	NBRC	ethanolamine permease	1		QCY25517.1
+NCBI_GBFF_product	NBRC	exo-alpha-sialidase	1		QCY23316.1
+NCBI_GBFF_product	NBRC	flagellin	1		QCY24071.1
+NCBI_GBFF_product	NBRC	flavodoxin family protein	1	family	QCY28400.1
+NCBI_GBFF_product	NBRC	flippase	1		QCY24120.1
+NCBI_GBFF_product	NBRC	formamidase	1		QCY28431.1
+NCBI_GBFF_product	NBRC	four-carbon acid sugar kinase family protein	1	family	QCY23312.1
+NCBI_GBFF_product	NBRC	fumarylacetoacetate hydrolase	1		QCY24679.1
+NCBI_GBFF_product	NBRC	galactonate dehydratase	1		QCY26580.1
+NCBI_GBFF_product	NBRC	glycerophosphodiester phosphodiesterase	1		QCY26214.1
+NCBI_GBFF_product	NBRC	group-specific protein	1		QCY25125.1
+NCBI_GBFF_product	NBRC	histidine phosphatase family protein	1	family	QCY26716.1
+NCBI_GBFF_product	NBRC	holin	1		QCY25157.1
+NCBI_GBFF_product	NBRC	homoserine dehydrogenase	1		QCY28635.1
+NCBI_GBFF_product	NBRC	hydroxyectoine utilization dehydratase EutB	1		QCY28629.1
+NCBI_GBFF_product	NBRC	isochorismatase family protein	1	family	QCY26521.1
+NCBI_GBFF_product	NBRC	isoprenylcysteine carboxylmethyltransferase family protein	1	family	QCY28572.1
+NCBI_GBFF_product	NBRC	mannose-6-phosphate isomerase, class I	1		QCY24124.1
+NCBI_GBFF_product	NBRC	membrane transport protein	1		QCY23317.1
+NCBI_GBFF_product	NBRC	metallophosphoesterase	1		QCY28264.1
+NCBI_GBFF_product	NBRC	methionine/alanine import family NSS transporter small subunit	1	family	QCY27875.1
+NCBI_GBFF_product	NBRC	methyl-accepting chemotaxis protein	1		QCY28500.1
+NCBI_GBFF_product	NBRC	methyltransferase domain-containing protein	1	domain-containing	QCY28640.1
+NCBI_GBFF_product	NBRC	molybdopterin-guanine dinucleotide biosynthesis protein MobA	1		QCY28680.1
+NCBI_GBFF_product	NBRC	oligosaccharide repeat unit polymerase	1	repeat	QCY24118.1
+NCBI_GBFF_product	NBRC	peptidase E	1		QCY25710.1
+NCBI_GBFF_product	NBRC	peptidase S8	1		QCY28403.1
+NCBI_GBFF_product	NBRC	peptidase domain-containing ABC transporter	1	domain-containing	QCY28402.1
+NCBI_GBFF_product	NBRC	permease	1		QCY25037.1
+NCBI_GBFF_product	NBRC	peroxiredoxin family protein	1	family	QCY25432.1
+NCBI_GBFF_product	NBRC	phage gp6-like head-tail connector protein	1	-like	QCY25142.1
+NCBI_GBFF_product	NBRC	phage head morphogenesis protein	1		QCY27393.1
+NCBI_GBFF_product	NBRC	phage head-tail adapter protein	1		QCY25143.1
+NCBI_GBFF_product	NBRC	phage major capsid protein	1		QCY25141.1
+NCBI_GBFF_product	NBRC	phage portal protein	1		QCY28222.1
+NCBI_GBFF_product	NBRC	phage regulatory protein	1		QCY25126.1
+NCBI_GBFF_product	NBRC	phage tail protein	1		QCY25146.1
+NCBI_GBFF_product	NBRC	phospholipase	1		QCY25015.1
+NCBI_GBFF_product	NBRC	plasmid mobilization relaxosome protein MobC	1		QCY28690.1
+NCBI_GBFF_product	NBRC	polysaccharide biosynthesis tyrosine autokinase	1		QCY24089.1
+NCBI_GBFF_product	NBRC	protein xhlA	1		QCY27371.1
+NCBI_GBFF_product	NBRC	putative motility protein	1	putative	QCY24073.1
+NCBI_GBFF_product	NBRC	recombinase XerC	1		QCY26460.1
+NCBI_GBFF_product	NBRC	relaxase/mobilization nuclease domain-containing protein	1	domain-containing	QCY28689.1
+NCBI_GBFF_product	NBRC	replication initiation protein	1		QCY28697.1
+NCBI_GBFF_product	NBRC	response regulator transcription factor	1		QCY28599.1
+NCBI_GBFF_product	NBRC	ribonucleotide reductase	1		QCY27347.1
+NCBI_GBFF_product	NBRC	serine hydrolase	1		QCY28424.1
+NCBI_GBFF_product	NBRC	serine hydrolase family protein	1	family	QCY24710.1
+NCBI_GBFF_product	NBRC	shikimate kinase	1		QCY26224.1
+NCBI_GBFF_product	NBRC	sigma-54-dependent transcriptional regulator	1		QCY23311.1
+NCBI_GBFF_product	NBRC	sigma-70 family RNA polymerase sigma factor	1	family	QCY28438.1
+NCBI_GBFF_product	NBRC	sodium/proline symporter PutP	1		QCY24391.1
+NCBI_GBFF_product	NBRC	sodium:proline symporter	1		QCY26413.1
+NCBI_GBFF_product	NBRC	spore gernimation protein	1		QCY25184.1
+NCBI_GBFF_product	NBRC	stage V sporulation protein SpoVM	1		QCY28285.1
+NCBI_GBFF_product	NBRC	sugar translocase	1		QCY24092.1
+NCBI_GBFF_product	NBRC	teichoic acids export ABC transporter ATP-binding subunit TagH	1		QCY24105.1
+NCBI_GBFF_product	NBRC	terminase large subunit	1		QCY25139.1
+NCBI_GBFF_product	NBRC	terminase small subunit	1		QCY27396.1
+NCBI_GBFF_product	NBRC	tetratricopeptide repeat protein	1	repeat	QCY25657.1
+NCBI_GBFF_product	NBRC	thiamine pyrophosphate-binding protein	1		QCY28656.1
+NCBI_GBFF_product	NBRC	toll/interleukin-1 receptor domain-containing protein	1	domain-containing	QCY25159.1
+NCBI_GBFF_product	NBRC	transglutaminase domain-containing protein	1	domain-containing	QCY26427.1
+NCBI_GBFF_product	NBRC	type 2 lantipeptide synthetase LanM	1		QCY28401.1
+NCBI_GBFF_product	NBRC	type IV secretion system protein VirB4	1		QCY28597.1
+NCBI_GBFF_product	NBRC	vitamin B12-dependent ribonucleotide reductase	1		QCY27346.1
+NCBI_GBFF_product	NBRC	zinc ribbon domain-containing protein	1	domain-containing	QCY24079.1
+eggNOG_Description	DSM	No disponible: sin fila en el archivo eggNOG	117		ADF37006.1 | ADF37368.1 | ADF37385.1 | ADF37395.1 | ADF37425.1 | ADF37458.1 | ADF37775.1 | ADF37790.1 | ADF37811.1 | ADF37826.1 | ADF37827.1 | ADF37924.1 | ADF37940.1 | ADF38047.1 | ADF38074.1 | ADF38080.1 | ADF38090.1 | ADF38273.1 | ADF38282.1 | ADF38296.1 | ADF38315.1 | ADF38394.1 | ADF38406.1 | ADF38413.1 | ADF38445.1 | ADF38450.1 | ADF38489.1 | ADF38502.1 | ADF38503.1 | ADF38530.1 | ADF38531.1 | ADF38544.1 | ADF38585.1 | ADF38586.1 | ADF38639.1 | ADF38640.1 | ADF38664.1 | ADF38696.1 | ADF38774.1 | ADF38839.1 | ADF38897.1 | ADF38899.1 | ADF38938.1 | ADF38982.1 | ADF39033.1 | ADF39057.1 | ADF39107.1 | ADF39108.1 | ADF39122.1 | ADF39124.1 | ADF39246.1 | ADF39253.1 | ADF39258.1 | ADF39261.1 | ADF39267.1 | ADF39268.1 | ADF39382.1 | ADF39399.1 | ADF39411.1 | ADF39491.1 | ADF39517.1 | ADF39629.1 | ADF39721.1 | ADF39727.1 | ADF39746.1 | ADF39786.1 | ADF39793.1 | ADF39824.1 | ADF39863.1 | ADF39908.1 | ADF39918.1 | ADF39935.1 | ADF39954.1 | ADF39964.1 | ADF40000.1 | ADF40011.1 | ADF40013.1 | ADF40024.1 | ADF40028.1 | ADF40046.1 | ADF40051.1 | ADF40062.1 | ADF40066.1 | ADF40082.1 | ADF40083.1 | ADF40102.1 | ADF40111.1 | ADF40127.1 | ADF40129.1 | ADF40200.1 | ADF40252.1 | ADF40267.1 | ADF40275.1 | ADF40326.1 | ADF40361.1 | ADF40363.1 | ADF40451.1 | ADF40505.1 | ADF40562.1 | ADF40643.1 | ADF40651.1 | ADF40670.1 | ADF40675.1 | ADF40746.1 | ADF40790.1 | ADF40807.1 | ADF40812.1 | ADF40845.1 | ADF40848.1 | ADF40866.1 | ADF40878.1 | ADF40915.1 | ADF41265.1 | ADF41328.1 | ADF41333.1 | ADF41422.1 | ADF41618.1
+eggNOG_Description	DSM	-	83		ADF37538.1 | ADF37871.1 | ADF37901.1 | ADF37920.1 | ADF37963.1 | ADF38113.1 | ADF38249.1 | ADF38252.1 | ADF38263.1 | ADF38265.1 | ADF38410.1 | ADF38492.1 | ADF38533.1 | ADF38546.1 | ADF38588.1 | ADF38606.1 | ADF38642.1 | ADF38667.1 | ADF38668.1 | ADF38669.1 | ADF38671.1 | ADF38672.1 | ADF38674.1 | ADF38675.1 | ADF38676.1 | ADF38681.1 | ADF38682.1 | ADF38704.1 | ADF38775.1 | ADF38784.1 | ADF38813.1 | ADF38971.1 | ADF39082.1 | ADF39106.1 | ADF39154.1 | ADF39158.1 | ADF39205.1 | ADF39214.1 | ADF39247.1 | ADF39264.1 | ADF39265.1 | ADF39285.1 | ADF39326.1 | ADF39453.1 | ADF39570.1 | ADF39572.1 | ADF39602.1 | ADF39636.1 | ADF39684.1 | ADF39738.1 | ADF39817.1 | ADF39853.1 | ADF39854.1 | ADF39943.1 | ADF40037.1 | ADF40134.1 | ADF40181.1 | ADF40243.1 | ADF40298.1 | ADF40336.1 | ADF40380.1 | ADF40395.1 | ADF40437.1 | ADF40475.1 | ADF40478.1 | ADF40492.1 | ADF40525.1 | ADF40557.1 | ADF40565.1 | ADF40571.1 | ADF40586.1 | ADF40589.1 | ADF40603.1 | ADF40607.1 | ADF40626.1 | ADF40628.1 | ADF40653.1 | ADF40659.1 | ADF40811.1 | ADF40842.1 | ADF40890.1 | ADF41319.1 | ADF41597.1
+eggNOG_Description	DSM	Spore germination protein	5		ADF39048.1 | ADF39973.1 | ADF39974.1 | ADF40343.1 | ADF40720.1
+eggNOG_Description	DSM	Major Facilitator Superfamily	4	family,superfamily	ADF38627.1 | ADF39467.1 | ADF40302.1 | ADF40345.1
+eggNOG_Description	DSM	BMC	3		ADF40490.1 | ADF40496.1 | ADF40501.1
+eggNOG_Description	DSM	Glycosyltransferase like family 2	3	family	ADF37978.1 | ADF37979.1 | ADF42006.1
+eggNOG_Description	DSM	Protein of unknown function (DUF3231)	3	unknown function,DUF	ADF37737.1 | ADF37738.1 | ADF37946.1
+eggNOG_Description	DSM	4-amino-4-deoxy-alpha-L-arabinopyranosyl undecaprenyl phosphate biosynthetic process	2		ADF38690.1 | ADF40661.1
+eggNOG_Description	DSM	Acetyltransferase (GNAT) domain	2		ADF38467.1 | ADF39319.1
+eggNOG_Description	DSM	Bacterial extracellular solute-binding proteins, family 5 Middle	2	family	ADF38685.1 | ADF40663.1
+eggNOG_Description	DSM	Belongs to the SOS response-associated peptidase family	2	family	ADF38637.1 | ADF38638.1
+eggNOG_Description	DSM	EamA-like transporter family	2	-like,family	ADF42008.1 | ADF42009.1
+eggNOG_Description	DSM	Flavodoxin-like fold	2	-like	ADF39324.1 | ADF39607.1
+eggNOG_Description	DSM	LysR substrate binding domain	2		ADF38294.1 | ADF40474.1
+eggNOG_Description	DSM	Peptidase propeptide and YPEB domain	2		ADF42031.1 | ADF42034.1
+eggNOG_Description	DSM	Phage integrase family	2	family	ADF39105.1 | ADF39286.1
+eggNOG_Description	DSM	Protein of unknown function DUF111	2	unknown function,DUF	ADF40259.1 | ADF40260.1
+eggNOG_Description	DSM	SMI1 / KNR4 family	2	family	ADF38680.1 | ADF40564.1
+eggNOG_Description	DSM	STAS domain	2		ADF40467.1 | ADF40468.1
+eggNOG_Description	DSM	amino acid	2		ADF38115.1 | ADF38439.1
+eggNOG_Description	DSM	helix_turn_helix, mercury resistance	2		ADF38465.1 | ADF38608.1
+eggNOG_Description	DSM	membrane	2		ADF38662.1 | ADF38665.1
+eggNOG_Description	DSM	permeases	2		ADF38663.1 | ADF38666.1
+eggNOG_Description	DSM	3-demethylubiquinone-9 3-methyltransferase	1		ADF39323.1
+eggNOG_Description	DSM	ABC-2 family transporter protein	1	family	ADF40269.1
+eggNOG_Description	DSM	ABC-type multidrug transport system, ATPase and permease	1		ADF37971.1
+eggNOG_Description	DSM	AIR carboxylase	1		ADF40261.1
+eggNOG_Description	DSM	ANTAR	1		ADF40503.1
+eggNOG_Description	DSM	ATPases associated with a variety of cellular activities	1		ADF40270.1
+eggNOG_Description	DSM	Aldehyde dehydrogenase family	1	family	ADF40495.1
+eggNOG_Description	DSM	AraC-like ligand binding domain	1	-like	ADF40297.1
+eggNOG_Description	DSM	Asparagine synthase	1		ADF37970.1
+eggNOG_Description	DSM	BMC domain	1		ADF40494.1
+eggNOG_Description	DSM	Bacterial PH domain	1		ADF39237.1
+eggNOG_Description	DSM	Bacterial flagellin C-terminal helical region	1		ADF37958.1
+eggNOG_Description	DSM	Bacterial regulatory proteins, tetR family	1	family	ADF40509.1
+eggNOG_Description	DSM	Belongs to the HAD-like hydrolase superfamily. PhnX family	1	-like,family,superfamily	ADF40071.1
+eggNOG_Description	DSM	Belongs to the binding-protein-dependent transport system permease family	1	family	ADF39782.1
+eggNOG_Description	DSM	Belongs to the class-V pyridoxal-phosphate-dependent aminotransferase family. PhnW subfamily	1	family	ADF40070.1
+eggNOG_Description	DSM	Belongs to the glycosyl hydrolase 31 family	1	family	ADF40257.1
+eggNOG_Description	DSM	Belongs to the pyruvate kinase family	1	family	ADF38385.1
+eggNOG_Description	DSM	COG0346 Lactoylglutathione lyase and related lyases	1	related	ADF40381.1
+eggNOG_Description	DSM	COG0477 Permeases of the major facilitator superfamily	1	family,superfamily	ADF38597.1
+eggNOG_Description	DSM	COG0563 Adenylate kinase and related kinases	1	related	ADF39703.1
+eggNOG_Description	DSM	COG0642 Signal transduction histidine kinase	1		ADF42033.1
+eggNOG_Description	DSM	COG0664 cAMP-binding proteins - catabolite gene activator and regulatory subunit of cAMP-dependent protein kinases	1		ADF37541.1
+eggNOG_Description	DSM	COG0683 ABC-type branched-chain amino acid transport systems, periplasmic component	1		ADF39783.1
+eggNOG_Description	DSM	COG1226 Kef-type K transport systems	1		ADF38610.1
+eggNOG_Description	DSM	COG2801 Transposase and inactivated derivatives	1		ADF37973.1
+eggNOG_Description	DSM	COG2804 Type II secretory pathway, ATPase PulE Tfp pilus assembly pathway, ATPase PilB	1		ADF41310.1
+eggNOG_Description	DSM	COG3103 SH3 domain protein	1	domain protein	ADF39902.1
+eggNOG_Description	DSM	COG4177 ABC-type branched-chain amino acid transport system, permease component	1		ADF39781.1
+eggNOG_Description	DSM	Carboxymuconolactone decarboxylase family	1	family	ADF40472.1
+eggNOG_Description	DSM	Catalyzes the reduction of arsenate As(V) to arsenite As(III)	1		ADF40460.1
+eggNOG_Description	DSM	Chromate resistance exported protein	1		ADF39597.1
+eggNOG_Description	DSM	Cold shock	1		ADF39635.1
+eggNOG_Description	DSM	DeoR C terminal sensor domain	1		ADF40069.1
+eggNOG_Description	DSM	Dimerisation domain of Zinc Transporter	1		ADF39600.1
+eggNOG_Description	DSM	Dolichyl-phosphate-mannose-protein mannosyltransferase	1		ADF40909.1
+eggNOG_Description	DSM	Domain in cystathionine beta-synthase and other proteins.	1		ADF39893.1
+eggNOG_Description	DSM	Domain of unknown function (DUF1932)	1	unknown function,DUF	ADF40513.1
+eggNOG_Description	DSM	Domain of unknown function (DUF2088)	1	unknown function,DUF	ADF40264.1
+eggNOG_Description	DSM	Domain of unknown function (DUF2935)	1	unknown function,DUF	ADF39605.1
+eggNOG_Description	DSM	Domain of unknown function (DUF4357)	1	unknown function,DUF	ADF39565.1
+eggNOG_Description	DSM	Elongation factor G, domain IV	1		ADF39293.1
+eggNOG_Description	DSM	ErfK YbiS YcfS YnhG family protein	1	family	ADF37897.1
+eggNOG_Description	DSM	Ethanolamine ammonia-lyase light chain (EutC)	1		ADF40497.1
+eggNOG_Description	DSM	Ethanolamine utilisation - propanediol utilisation	1		ADF40500.1
+eggNOG_Description	DSM	Ethanolamine utilisation protein EutN/carboxysome	1		ADF40491.1
+eggNOG_Description	DSM	Ethanolamine utilisation protein, EutH	1		ADF40502.1
+eggNOG_Description	DSM	Family of unknown function (DUF5359)	1	unknown function,DUF,family	ADF41163.1
+eggNOG_Description	DSM	Flagellin is the subunit protein which polymerizes to form the filaments of bacterial flagella	1		ADF37959.1
+eggNOG_Description	DSM	Fusaric acid resistance protein-like	1	-like	ADF40488.1
+eggNOG_Description	DSM	Glycosyl transferase 4-like domain	1	-like	ADF37980.1
+eggNOG_Description	DSM	Glycosyl transferase family 2	1	family	ADF40657.1
+eggNOG_Description	DSM	Glycosyl transferases group 1	1		ADF37981.1
+eggNOG_Description	DSM	HNH endonuclease	1		ADF39566.1
+eggNOG_Description	DSM	Helix-turn-helix domain, rpiR family	1	family	ADF40515.1
+eggNOG_Description	DSM	His Kinase A (phosphoacceptor) domain	1		ADF40871.1
+eggNOG_Description	DSM	Histidine kinase	1		ADF40504.1
+eggNOG_Description	DSM	Hydrolyzes cAMP to 5'-AMP. Plays an important regulatory role in modulating the intracellular concentration of cAMP, thereby influencing cAMP-dependent processes	1		ADF37974.1
+eggNOG_Description	DSM	Immunity protein 22	1		ADF40432.1
+eggNOG_Description	DSM	Involved in 1,2-propanediol (1,2-PD) degradation by catalyzing the conversion of propanoyl-CoA to propanoyl-phosphate	1		ADF40493.1
+eggNOG_Description	DSM	Involved in the biosynthesis of the chorismate, which leads to the biosynthesis of aromatic amino acids. Catalyzes the reversible NADPH linked reduction of 3-dehydroshikimate (DHSA) to yield shikimate (SA)	1		ADF40443.1
+eggNOG_Description	DSM	Involved in the isomerization of 5-deoxy-glucuronate (5DG) to 5-dehydro-2-deoxy-D-gluconate (DKG or 2-deoxy-5-keto-D- gluconate)	1		ADF40305.1
+eggNOG_Description	DSM	Involved in the oxidation of myo-inositol (MI) and D- chiro-inositol (DCI) to 2-keto-myo-inositol (2KMI or 2-inosose) and 1-keto-D-chiro-inositol (1KDCI), respectively	1		ADF40301.1
+eggNOG_Description	DSM	Involved in the reversible interconverion of 2-keto-myo- inositol (2KMI, inosose or 2,4,6 3,5-pentahydroxycyclohexanone) to 1-keto-D-chiro-inositol (1KDCI or 2,3,5 4,6- pentahydroxycyclohexanone)	1		ADF40309.1
+eggNOG_Description	DSM	Iron permease FTR1 family	1	family	ADF39603.1
+eggNOG_Description	DSM	Isochorismatase family	1	family	ADF39320.1
+eggNOG_Description	DSM	LXG domain of WXG superfamily	1	family,superfamily	ADF39514.1
+eggNOG_Description	DSM	MepB protein	1		ADF40433.1
+eggNOG_Description	DSM	MerR family transcriptional regulator	1	family	ADF39937.1
+eggNOG_Description	DSM	Methyltransferase	1		ADF40514.1
+eggNOG_Description	DSM	Methyltransferase domain	1		ADF39630.1
+eggNOG_Description	DSM	N-acetylmuramoyl-L-alanine amidase	1		ADF38532.1
+eggNOG_Description	DSM	NAD synthase	1		ADF40262.1
+eggNOG_Description	DSM	NADPH-dependent FMN reductase	1		ADF38651.1
+eggNOG_Description	DSM	NMT1-like family	1	-like,family	ADF40163.1
+eggNOG_Description	DSM	PepSY-associated TM region	1		ADF40099.1
+eggNOG_Description	DSM	Peptidase C26	1		ADF38684.1
+eggNOG_Description	DSM	Phosphotransferase	1		ADF40346.1
+eggNOG_Description	DSM	Polysaccharide biosynthesis protein	1		ADF37982.1
+eggNOG_Description	DSM	Predicted membrane protein (DUF2254)	1	predicted,DUF	ADF39702.1
+eggNOG_Description	DSM	Protein of unknown function (DUF1524)	1	unknown function,DUF	ADF39236.1
+eggNOG_Description	DSM	Protein of unknown function (DUF2690)	1	unknown function,DUF	ADF40323.1
+eggNOG_Description	DSM	Proton-coupled thiamine transporter YuaJ	1		ADF39369.1
+eggNOG_Description	DSM	Psort location Cytoplasmic, score	1		ADF40476.1
+eggNOG_Description	DSM	Psort location CytoplasmicMembrane, score	1		ADF37977.1
+eggNOG_Description	DSM	Putative peptidoglycan binding domain	1	putative	ADF37957.1
+eggNOG_Description	DSM	Rhs element vgr protein	1		ADF39512.1
+eggNOG_Description	DSM	Rossmann fold nucleotide-binding protein involved in DNA uptake	1		ADF41020.1
+eggNOG_Description	DSM	SNARE associated Golgi protein	1		ADF38328.1
+eggNOG_Description	DSM	Scavenger mRNA decapping enzyme C-term binding	1		ADF39938.1
+eggNOG_Description	DSM	Sigma-54 interaction domain	1		ADF38463.1
+eggNOG_Description	DSM	Sporulation lipoprotein YhcN/YlaJ (Spore_YhcN_YlaJ)	1		ADF40103.1
+eggNOG_Description	DSM	Stage 0 Sporulation Regulatory protein	1		ADF38079.1
+eggNOG_Description	DSM	TQO small subunit DoxD	1		ADF39604.1
+eggNOG_Description	DSM	Taurine catabolism dioxygenase TauD, TfdA family	1	family	ADF40165.1
+eggNOG_Description	DSM	The  BURPS668_1122 family of deaminases	1	family	ADF39574.1
+eggNOG_Description	DSM	Xylose isomerase-like TIM barrel	1	-like	ADF40300.1
+eggNOG_Description	DSM	YppF-like protein	1	-like,like protein	ADF38250.1
+eggNOG_Description	DSM	YtkA-like	1	-like	ADF40100.1
+eggNOG_Description	DSM	Zinc uptake transporter	1		ADF39621.1
+eggNOG_Description	DSM	amidohydrolase	1		ADF39466.1
+eggNOG_Description	DSM	diguanylate cyclase	1		ADF37856.1
+eggNOG_Description	DSM	glucuronate isomerase	1		ADF40265.1
+eggNOG_Description	DSM	heavy metal translocating P-type ATPase	1		ADF38670.1
+eggNOG_Description	DSM	helix_turn_helix multiple antibiotic resistance protein	1		ADF38598.1
+eggNOG_Description	DSM	penicillin-binding protein	1		ADF39596.1
+eggNOG_Description	DSM	phosphoenolpyruvate synthase	1		ADF40347.1
+eggNOG_Description	DSM	protein conserved in bacteria	1	conserved	ADF38661.1
+eggNOG_Description	DSM	protein, homolog of Cu resistance protein CopC	1	homolog	ADF38660.1
+eggNOG_Description	DSM	proteins, homologs of microcin C7 resistance protein MccF	1	homolog	ADF40387.1
+eggNOG_Description	DSM	serine acetyltransferase	1		ADF37972.1
+eggNOG_Description	DSM	sulfurtransferase activity	1		ADF40573.1
+eggNOG_Description	NBRC	-	169		QCY23480.1 | QCY23682.1 | QCY28176.1 | QCY24027.1 | QCY24028.1 | QCY24029.1 | QCY24030.1 | QCY24063.1 | QCY24072.1 | QCY24079.1 | QCY24083.1 | QCY24106.1 | QCY24577.1 | QCY24579.1 | QCY24582.1 | QCY24597.1 | QCY24604.1 | QCY24611.1 | QCY24613.1 | QCY24637.1 | QCY24638.1 | QCY24642.1 | QCY24643.1 | QCY24644.1 | QCY24646.1 | QCY24673.1 | QCY24694.1 | QCY24705.1 | QCY24716.1 | QCY24717.1 | QCY24725.1 | QCY24737.1 | QCY24759.1 | QCY24771.1 | QCY28204.1 | QCY24792.1 | QCY24794.1 | QCY24818.1 | QCY28208.1 | QCY24890.1 | QCY24891.1 | QCY25013.1 | QCY25015.1 | QCY25124.1 | QCY25125.1 | QCY25138.1 | QCY25142.1 | QCY25143.1 | QCY25144.1 | QCY25145.1 | QCY25147.1 | QCY25148.1 | QCY25149.1 | QCY25154.1 | QCY25156.1 | QCY25161.1 | QCY25202.1 | QCY25378.1 | QCY25468.1 | QCY25662.1 | QCY25664.1 | QCY25666.1 | QCY25719.1 | QCY25728.1 | QCY25735.1 | QCY25738.1 | QCY25792.1 | QCY25844.1 | QCY26168.1 | QCY26225.1 | QCY26297.1 | QCY26362.1 | QCY28263.1 | QCY26412.1 | QCY26448.1 | QCY26511.1 | QCY26542.1 | QCY26578.1 | QCY26587.1 | QCY26588.1 | QCY26589.1 | QCY26590.1 | QCY26683.1 | QCY26936.1 | QCY27174.1 | QCY27362.1 | QCY27363.1 | QCY27367.1 | QCY27368.1 | QCY27369.1 | QCY27370.1 | QCY27373.1 | QCY27375.1 | QCY27378.1 | QCY27379.1 | QCY27380.1 | QCY27383.1 | QCY27384.1 | QCY27386.1 | QCY27387.1 | QCY28291.1 | QCY27389.1 | QCY27391.1 | QCY27400.1 | QCY27401.1 | QCY27413.1 | QCY27416.1 | QCY27418.1 | QCY28309.1 | QCY28310.1 | QCY28322.1 | QCY28330.1 | QCY28332.1 | QCY28337.1 | QCY28339.1 | QCY28340.1 | QCY28342.1 | QCY28343.1 | QCY28344.1 | QCY28345.1 | QCY28356.1 | QCY28357.1 | QCY28358.1 | QCY28359.1 | QCY28360.1 | QCY28368.1 | QCY28370.1 | QCY28371.1 | QCY28383.1 | QCY28404.1 | QCY28409.1 | QCY28432.1 | QCY28442.1 | QCY28448.1 | QCY28458.1 | QCY28468.1 | QCY28482.1 | QCY28492.1 | QCY28495.1 | QCY28519.1 | QCY28522.1 | QCY28523.1 | QCY28525.1 | QCY28527.1 | QCY28529.1 | QCY28531.1 | QCY28532.1 | QCY28538.1 | QCY28548.1 | QCY28551.1 | QCY28554.1 | QCY28556.1 | QCY28557.1 | QCY28559.1 | QCY28560.1 | QCY28562.1 | QCY28566.1 | QCY28569.1 | QCY28673.1 | QCY28615.1 | QCY28642.1 | QCY28676.1 | QCY28668.1 | QCY28672.1 | QCY28679.1 | QCY28681.1 | QCY28687.1 | QCY28696.1 | QCY28694.1
+eggNOG_Description	NBRC	No disponible: sin fila en el archivo eggNOG	130		QCY23250.1 | QCY28168.1 | QCY23691.1 | QCY23735.1 | QCY23843.1 | QCY23931.1 | QCY24078.1 | QCY24081.1 | QCY24098.1 | QCY24118.1 | QCY28190.1 | QCY24448.1 | QCY24580.1 | QCY24598.1 | QCY24612.1 | QCY24713.1 | QCY24721.1 | QCY24732.1 | QCY24740.1 | QCY24755.1 | QCY24773.1 | QCY24863.1 | QCY25132.1 | QCY25133.1 | QCY25134.1 | QCY28221.1 | QCY25136.1 | QCY25162.1 | QCY25187.1 | QCY25196.1 | QCY25198.1 | QCY25200.1 | QCY25201.1 | QCY25203.1 | QCY25251.1 | QCY25415.1 | QCY25442.1 | QCY25448.1 | QCY25450.1 | QCY25452.1 | QCY25466.1 | QCY25467.1 | QCY25472.1 | QCY25499.1 | QCY25567.1 | QCY25737.1 | QCY28242.1 | QCY25761.1 | QCY25762.1 | QCY25763.1 | QCY25769.1 | QCY25790.1 | QCY28246.1 | QCY25991.1 | QCY26158.1 | QCY28257.1 | QCY26301.1 | QCY26345.1 | QCY26425.1 | QCY26431.1 | QCY26498.1 | QCY26515.1 | QCY26519.1 | QCY26523.1 | QCY26543.1 | QCY28272.1 | QCY26673.1 | QCY26731.1 | QCY28277.1 | QCY26911.1 | QCY28280.1 | QCY26953.1 | QCY27372.1 | QCY27397.1 | QCY27398.1 | QCY27399.1 | QCY27402.1 | QCY27403.1 | QCY27404.1 | QCY27407.1 | QCY27408.1 | QCY27410.1 | QCY27415.1 | QCY27417.1 | QCY27419.1 | QCY27646.1 | QCY27827.1 | QCY28595.1 | QCY28319.1 | QCY28320.1 | QCY28321.1 | QCY28325.1 | QCY28326.1 | QCY28327.1 | QCY28596.1 | QCY28351.1 | QCY28355.1 | QCY28365.1 | QCY28373.1 | QCY28396.1 | QCY28413.1 | QCY28604.1 | QCY28430.1 | QCY28445.1 | QCY28606.1 | QCY28497.1 | QCY28506.1 | QCY28507.1 | QCY28512.1 | QCY28521.1 | QCY28526.1 | QCY28535.1 | QCY28537.1 | QCY28540.1 | QCY28543.1 | QCY28549.1 | QCY28552.1 | QCY28568.1 | QCY28586.1 | QCY28614.1 | QCY28639.1 | QCY28674.1 | QCY28661.1 | QCY28666.1 | QCY28671.1 | QCY28683.1 | QCY28686.1 | QCY28691.1 | QCY28699.1 | QCY28698.1
+eggNOG_Description	NBRC	IMG reference gene	9		QCY25398.1 | QCY25951.1 | QCY26507.1 | QCY26510.1 | QCY28318.1 | QCY28456.1 | QCY28505.1 | QCY28650.1 | QCY28653.1
+eggNOG_Description	NBRC	Spo0E like sporulation regulatory protein	7		QCY23785.1 | QCY28202.1 | QCY24739.1 | QCY24786.1 | QCY24799.1 | QCY28494.1 | QCY28654.1
+eggNOG_Description	NBRC	Transcriptional regulator	7		QCY28220.1 | QCY26115.1 | QCY26540.1 | QCY28391.1 | QCY28613.1 | QCY28684.1 | QCY28695.1
+eggNOG_Description	NBRC	Belongs to the 'phage' integrase family	6	family	QCY24758.1 | QCY25121.1 | QCY26460.1 | QCY28333.1 | QCY28483.1 | QCY28565.1
+eggNOG_Description	NBRC	ATPase (AAA superfamily	5	family,superfamily	QCY28367.1 | QCY28555.1 | QCY28616.1 | QCY28646.1 | QCY28682.1
+eggNOG_Description	NBRC	SMI1-KNR4 cell-wall	5		QCY25665.1 | QCY25717.1 | QCY25732.1 | QCY25734.1 | QCY28406.1
+eggNOG_Description	NBRC	sequence-specific DNA binding	5		QCY25123.1 | QCY27366.1 | QCY27420.1 | QCY27424.1 | QCY28598.1
+eggNOG_Description	NBRC	Acetyltransferase (GNAT) domain	4		QCY25164.1 | QCY26215.1 | QCY28440.1 | QCY28685.1
+eggNOG_Description	NBRC	DDE domain	4		QCY26692.1 | QCY28421.1 | QCY28470.1 | QCY28669.1
+eggNOG_Description	NBRC	FtsK/SpoIIIE family	4	family	QCY27365.1 | QCY28372.1 | QCY28496.1 | QCY28667.1
+eggNOG_Description	NBRC	Helix-turn-helix domain of resolvase	4		QCY26508.1 | QCY28312.1 | QCY28450.1 | QCY28651.1
+eggNOG_Description	NBRC	Molecular Function DNA binding, Biological Process DNA recombination	4		QCY25546.1 | QCY28436.1 | QCY28474.1 | QCY28644.1
+eggNOG_Description	NBRC	PFAM transposase IS116 IS110 IS902	4		QCY26941.1 | QCY28346.1 | QCY28361.1 | QCY28408.1
+eggNOG_Description	NBRC	SMI1 / KNR4 family	4	family	QCY28237.1 | QCY28241.1 | QCY25733.1 | QCY28553.1
+eggNOG_Description	NBRC	transcriptional	4		QCY26536.1 | QCY28313.1 | QCY28451.1 | QCY28621.1
+eggNOG_Description	NBRC	EamA-like transporter family	3	-like,family	QCY26499.1 | QCY28104.1 | QCY28105.1
+eggNOG_Description	NBRC	Glycosyl transferase family 2	3	family	QCY24114.1 | QCY24116.1 | QCY28308.1
+eggNOG_Description	NBRC	Helix-turn-helix XRE-family like proteins	3	like protein,family	QCY24707.1 | QCY26503.1 | QCY28022.1
+eggNOG_Description	NBRC	Metallo-beta-lactamase superfamily	3	family,superfamily	QCY25756.1 | QCY28517.1 | QCY28542.1
+eggNOG_Description	NBRC	Phage integrase, N-terminal SAM-like domain	3	-like	QCY24757.1 | QCY28334.1 | QCY28564.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF3888)	3	unknown function,DUF	QCY25791.1 | QCY28493.1 | QCY28530.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF664)	3	unknown function,DUF	QCY24708.1 | QCY26520.1 | QCY28419.1
+eggNOG_Description	NBRC	Restriction endonuclease	3		QCY28335.1 | QCY28384.1 | QCY28563.1
+eggNOG_Description	NBRC	leucine-zipper of insertion element IS481	3		QCY26691.1 | QCY28420.1 | QCY28670.1
+eggNOG_Description	NBRC	Acyltransferase family	2	family	QCY24087.1 | QCY24113.1
+eggNOG_Description	NBRC	Belongs to the peptidase S51 family	2	family	QCY24565.1 | QCY25710.1
+eggNOG_Description	NBRC	Belongs to the peptidase S8 family	2	family	QCY24077.1 | QCY28403.1
+eggNOG_Description	NBRC	Belongs to the pirin family	2	family	QCY28314.1 | QCY28452.1
+eggNOG_Description	NBRC	COG0604 NADPH quinone reductase and related Zn-dependent oxidoreductases	2	related	QCY28511.1 | QCY28662.1
+eggNOG_Description	NBRC	COG0790 FOG TPR repeat, SEL1 subfamily	2	family,repeat	QCY28341.1 | QCY28558.1
+eggNOG_Description	NBRC	COG2801 Transposase and inactivated derivatives	2		QCY24753.1 | QCY28481.1
+eggNOG_Description	NBRC	COG3414 Phosphotransferase system, galactitol-specific IIB component	2		QCY26172.1 | QCY26173.1
+eggNOG_Description	NBRC	Catalyzes the reduction of ribonucleotides to deoxyribonucleotides. May function to provide a pool of deoxyribonucleotide precursors for DNA repair during oxygen limitation and or for immediate growth after restoration of oxygen	2		QCY27346.1 | QCY27347.1
+eggNOG_Description	NBRC	DNA polymerase	2		QCY24564.1 | QCY28353.1
+eggNOG_Description	NBRC	Diguanylate cyclase	2		QCY24068.1 | QCY26317.1
+eggNOG_Description	NBRC	Domain of unknown function (DUF4183)	2	unknown function,DUF	QCY28250.1 | QCY25871.1
+eggNOG_Description	NBRC	Enoyl-(Acyl carrier protein) reductase	2		QCY25437.1 | QCY27908.1
+eggNOG_Description	NBRC	Glycosyl transferases group 1	2		QCY24095.1 | QCY24111.1
+eggNOG_Description	NBRC	Heparinase II/III N-terminus	2		QCY24070.1 | QCY24102.1
+eggNOG_Description	NBRC	Hexapeptide repeat of succinyl-transferase	2	repeat	QCY24112.1 | QCY24117.1
+eggNOG_Description	NBRC	Histidine kinase	2		QCY25036.1 | QCY28655.1
+eggNOG_Description	NBRC	Hsp20/alpha crystallin family	2	family	QCY28317.1 | QCY28455.1
+eggNOG_Description	NBRC	IstB-like ATP binding protein	2	-like	QCY26509.1 | QCY28652.1
+eggNOG_Description	NBRC	LysM domain	2		QCY27381.1 | QCY28528.1
+eggNOG_Description	NBRC	Mechanosensitive ion channel	2		QCY25866.1 | QCY26570.1
+eggNOG_Description	NBRC	MerR HTH family regulatory protein	2	family	QCY25460.1 | QCY28366.1
+eggNOG_Description	NBRC	Methyltransferase domain	2		QCY28441.1 | QCY28640.1
+eggNOG_Description	NBRC	N-acetylmuramoyl-L-alanine amidase	2		QCY25158.1 | QCY28290.1
+eggNOG_Description	NBRC	Pfam:DUF955	2	DUF	QCY28338.1 | QCY28561.1
+eggNOG_Description	NBRC	Phage minor structural protein	2		QCY25153.1 | QCY25155.1
+eggNOG_Description	NBRC	Phage regulatory protein Rha (Phage_pRha)	2		QCY25126.1 | QCY27406.1
+eggNOG_Description	NBRC	Phage tail tape measure protein	2		QCY25150.1 | QCY25151.1
+eggNOG_Description	NBRC	Polysaccharide biosynthesis protein	2		QCY24092.1 | QCY24120.1
+eggNOG_Description	NBRC	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged DNA at stalled replication forks, which arise in vivo from mismatched or misaligned primer ends. These misaligned primers can be extended by PolIV. Exhibits no 3'-5' exonuclease (proofreading) activity. May be involved in translesional synthesis, in conjunction with the beta clamp from PolIII	2		QCY24790.1 | QCY28377.1
+eggNOG_Description	NBRC	Ppx/GppA phosphatase family	2	family	QCY28415.1 | QCY28416.1
+eggNOG_Description	NBRC	Protein conserved in bacteria	2	conserved	QCY23312.1 | QCY25038.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF1657)	2	unknown function,DUF	QCY28460.1 | QCY28465.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF3991)	2	unknown function,DUF	QCY28336.1 | QCY28611.1
+eggNOG_Description	NBRC	Resolvase, N terminal domain	2		QCY28467.1 | QCY28576.1
+eggNOG_Description	NBRC	Spore germination protein	2		QCY25184.1 | QCY28610.1
+eggNOG_Description	NBRC	TraM recognition site of TraD and TraG	2		QCY28352.1 | QCY28354.1
+eggNOG_Description	NBRC	Transport permease protein	2		QCY24104.1 | QCY26584.1
+eggNOG_Description	NBRC	Two-component Enterococcus faecalis cytolysin (EFC)	2		QCY28398.1 | QCY28399.1
+eggNOG_Description	NBRC	Uncharacterised protein family (UPF0715)	2	uncharacterised,family	QCY28269.1 | QCY28524.1
+eggNOG_Description	NBRC	Winged helix DNA-binding domain	2		QCY24558.1 | QCY26538.1
+eggNOG_Description	NBRC	YesK-like protein	2	-like,like protein	QCY24585.1 | QCY24663.1
+eggNOG_Description	NBRC	YolD-like protein	2	-like,like protein	QCY24791.1 | QCY28376.1
+eggNOG_Description	NBRC	acetyltransferase	2		QCY24603.1 | QCY28422.1
+eggNOG_Description	NBRC	chaperone-mediated protein folding	2		QCY25657.1 | QCY25658.1
+eggNOG_Description	NBRC	helix_turn_helix multiple antibiotic resistance protein	2		QCY24690.1 | QCY28503.1
+eggNOG_Description	NBRC	peptidyl-tyrosine sulfation	2		QCY28233.1 | QCY28266.1
+eggNOG_Description	NBRC	transferase activity, transferring glycosyl groups	2		QCY24100.1 | QCY24119.1
+eggNOG_Description	NBRC	2Fe-2S iron-sulfur cluster binding domain	1		QCY28583.1
+eggNOG_Description	NBRC	AAA ATPase domain	1		QCY28382.1
+eggNOG_Description	NBRC	AAA domain	1		QCY28375.1
+eggNOG_Description	NBRC	ABC transporter transmembrane region	1		QCY28402.1
+eggNOG_Description	NBRC	ABC-2 type transporter	1		QCY28392.1
+eggNOG_Description	NBRC	ATPase. Has a role at an early stage in the morphogenesis of the spore coat	1		QCY23355.1
+eggNOG_Description	NBRC	AbgT putative transporter family	1	putative,family	QCY28252.1
+eggNOG_Description	NBRC	Abhydrolase domain containing 18	1		QCY28364.1
+eggNOG_Description	NBRC	Alpha/beta hydrolase family	1	family	QCY28426.1
+eggNOG_Description	NBRC	Amidohydrolase	1		QCY26500.1
+eggNOG_Description	NBRC	Amino acid permease	1		QCY25517.1
+eggNOG_Description	NBRC	Amino acid transporter LysE	1		QCY26594.1
+eggNOG_Description	NBRC	Aminotransferase class I and II	1		QCY24768.1
+eggNOG_Description	NBRC	Anti-repressor SinI	1		QCY28501.1
+eggNOG_Description	NBRC	Antioxidant protein with alkyl hydroperoxidase activity. Required for the reduction of the AhpC active site cysteine residues and for the regeneration of the AhpC enzyme activity	1		QCY28429.1
+eggNOG_Description	NBRC	AraC-type transcriptional regulator N-terminus	1		QCY28485.1
+eggNOG_Description	NBRC	ArsR family transcriptional regulator	1	family	QCY28433.1
+eggNOG_Description	NBRC	Arylsulfotransferase (ASST)	1		QCY24614.1
+eggNOG_Description	NBRC	BFD-like [2Fe-2S] binding domain	1	-like	QCY28582.1
+eggNOG_Description	NBRC	Bacterial dnaA  protein	1		QCY27411.1
+eggNOG_Description	NBRC	Bacterial extracellular solute-binding protein	1		QCY26816.1
+eggNOG_Description	NBRC	Bacterial mobilisation protein (MobC)	1		QCY28690.1
+eggNOG_Description	NBRC	Bacterial regulatory proteins, tetR family	1	family	QCY28617.1
+eggNOG_Description	NBRC	Bacterial transcription activator, effector binding domain	1		QCY24610.1
+eggNOG_Description	NBRC	Bacterial transferase hexapeptide (six repeats)	1	repeat	QCY28260.1
+eggNOG_Description	NBRC	Bacteriophage holin family	1	family	QCY25157.1
+eggNOG_Description	NBRC	Belongs to the BCCT transporter (TC 2.A.15) family	1	family	QCY28509.1
+eggNOG_Description	NBRC	Belongs to the PdxA family	1	family	QCY23315.1
+eggNOG_Description	NBRC	Belongs to the TPP enzyme family	1	family	QCY28656.1
+eggNOG_Description	NBRC	Belongs to the aspartate glutamate racemases family	1	family	QCY26504.1
+eggNOG_Description	NBRC	Belongs to the bacterial ribosomal protein bL36 family	1	family	QCY23232.1
+eggNOG_Description	NBRC	Belongs to the glycosyl hydrolase 28 family	1	family	QCY24096.1
+eggNOG_Description	NBRC	Belongs to the mandelate racemase muconate lactonizing enzyme family	1	family	QCY26580.1
+eggNOG_Description	NBRC	Belongs to the proline racemase family	1	family	QCY28579.1
+eggNOG_Description	NBRC	Belongs to the sodium solute symporter (SSF) (TC 2.A.21) family	1	family	QCY24391.1
+eggNOG_Description	NBRC	CAAX protease self-immunity	1		QCY26354.1
+eggNOG_Description	NBRC	COG0433 Predicted ATPase	1	predicted	QCY28597.1
+eggNOG_Description	NBRC	COG0463, glycosyltransferases involved in cell wall biogenesis	1		QCY25204.1
+eggNOG_Description	NBRC	COG0489 ATPases involved in chromosome partitioning	1		QCY24089.1
+eggNOG_Description	NBRC	COG1167 Transcriptional regulators containing a DNA-binding HTH domain and an aminotransferase domain (MocR family) and their eukaryotic orthologs	1	family	QCY24676.1
+eggNOG_Description	NBRC	COG1989 Type II secretory pathway, prepilin signal peptidase PulO and related peptidases	1	related	QCY25577.1
+eggNOG_Description	NBRC	COG2508 Regulator of polyketide synthase expression	1		QCY28628.1
+eggNOG_Description	NBRC	COG3711 Transcriptional antiterminator	1		QCY26175.1
+eggNOG_Description	NBRC	COG3775 Phosphotransferase system, galactitol-specific IIC component	1		QCY26171.1
+eggNOG_Description	NBRC	COG4767 Glycopeptide antibiotics resistance protein	1		QCY24107.1
+eggNOG_Description	NBRC	Calcineurin-like phosphoesterase	1	-like	QCY28264.1
+eggNOG_Description	NBRC	Carbon-nitrogen hydrolase	1		QCY24763.1
+eggNOG_Description	NBRC	Carboxylesterase family	1	family	QCY23318.1
+eggNOG_Description	NBRC	Catalyzes the conversion of GDP-D-mannose to GDP-4- dehydro-6-deoxy-D-mannose	1		QCY24110.1
+eggNOG_Description	NBRC	Catalyzes the specific phosphorylation of the 3-hydroxyl group of shikimic acid using ATP as a cosubstrate	1		QCY26224.1
+eggNOG_Description	NBRC	Catalyzes the two-step NADP-dependent conversion of GDP- 4-dehydro-6-deoxy-D-mannose to GDP-fucose, involving an epimerase and a reductase reaction	1		QCY24109.1
+eggNOG_Description	NBRC	Cell division protein FtsJ	1		QCY24149.1
+eggNOG_Description	NBRC	Cell wall formation. Catalyzes the transfer of a GlcNAc subunit on undecaprenyl-pyrophosphoryl-MurNAc-pentapeptide (lipid intermediate I) to form undecaprenyl-pyrophosphoryl-MurNAc- (pentapeptide)GlcNAc (lipid intermediate II)	1		QCY24123.1
+eggNOG_Description	NBRC	Citrate transporter	1		QCY23317.1
+eggNOG_Description	NBRC	Conserved region in glutamate synthase	1	conserved	QCY28587.1
+eggNOG_Description	NBRC	Creatinase/Prolidase N-terminal domain	1		QCY28631.1
+eggNOG_Description	NBRC	Cro/C1-type HTH DNA-binding domain	1		QCY28608.1
+eggNOG_Description	NBRC	Cupin domain	1		QCY24774.1
+eggNOG_Description	NBRC	Cysteine-rich CWC	1		QCY24993.1
+eggNOG_Description	NBRC	DJ-1/PfpI family	1	family	QCY28479.1
+eggNOG_Description	NBRC	DNA / pantothenate metabolism flavoprotein	1		QCY28388.1
+eggNOG_Description	NBRC	DUF based on E. rectale Gene description (DUF3880)	1	DUF	QCY24099.1
+eggNOG_Description	NBRC	Dehydratase family	1	family	QCY24683.1
+eggNOG_Description	NBRC	Deoxyribonuclease NucA/NucB	1		QCY24720.1
+eggNOG_Description	NBRC	Dihydrodipicolinate synthetase family	1	family	QCY28489.1
+eggNOG_Description	NBRC	DinB family	1	family	QCY25730.1
+eggNOG_Description	NBRC	DinB superfamily	1	family,superfamily	QCY25105.1
+eggNOG_Description	NBRC	DnaD domain protein	1	domain protein	QCY27412.1
+eggNOG_Description	NBRC	Domain of unknown function (DUF1827)	1	unknown function,DUF	QCY25122.1
+eggNOG_Description	NBRC	Domain of unknown function (DUF3471)	1	unknown function,DUF	QCY28424.1
+eggNOG_Description	NBRC	Domain of unknown function (DUF3973)	1	unknown function,DUF	QCY26688.1
+eggNOG_Description	NBRC	Domain of unknown function (DUF4135)	1	unknown function,DUF	QCY28401.1
+eggNOG_Description	NBRC	Domain of unknown function (DUF4177)	1	unknown function,DUF	QCY25128.1
+eggNOG_Description	NBRC	Domain of unknown function (DUF4263)	1	unknown function,DUF	QCY28380.1
+eggNOG_Description	NBRC	Domain of unknown function (DUF4352)	1	unknown function,DUF	QCY27423.1
+eggNOG_Description	NBRC	Domain of unknown function (DUF4386)	1	unknown function,DUF	QCY24756.1
+eggNOG_Description	NBRC	Esterase-like activity of phytase	1	-like	QCY28602.1
+eggNOG_Description	NBRC	Exporter of polyketide antibiotics	1		QCY28619.1
+eggNOG_Description	NBRC	FAD dependent oxidoreductase	1		QCY28580.1
+eggNOG_Description	NBRC	FMN_bind	1		QCY23279.1
+eggNOG_Description	NBRC	Family of unknown function	1	unknown function,family	QCY28362.1
+eggNOG_Description	NBRC	Family of unknown function (DUF5344)	1	unknown function,DUF,family	QCY25741.1
+eggNOG_Description	NBRC	Flagellin is the subunit protein which polymerizes to form the filaments of bacterial flagella	1		QCY24071.1
+eggNOG_Description	NBRC	FtsX-like permease family	1	-like,family	QCY25381.1
+eggNOG_Description	NBRC	Fumarylacetoacetate (FAA) hydrolase family	1	family	QCY24679.1
+eggNOG_Description	NBRC	Fur-regulated basic protein A	1		QCY27409.1
+eggNOG_Description	NBRC	GCN5 family acetyltransferase	1	family	QCY24712.1
+eggNOG_Description	NBRC	GDP-mannose 4,6 dehydratase	1		QCY24091.1
+eggNOG_Description	NBRC	Glycerophosphoryl diester phosphodiesterase family	1	family	QCY26214.1
+eggNOG_Description	NBRC	Glycosyl Transferase	1		QCY24131.1
+eggNOG_Description	NBRC	Glycosyl transferase 4-like	1	-like	QCY25205.1
+eggNOG_Description	NBRC	Glycosyl transferase family group 2	1	family	QCY24069.1
+eggNOG_Description	NBRC	Glycosyl transferase group 1 protein	1		QCY24130.1
+eggNOG_Description	NBRC	Glycosyltransferase like family 2	1	family	QCY24094.1
+eggNOG_Description	NBRC	Glycosyltransferase, group 1 family protein	1	family	QCY24115.1
+eggNOG_Description	NBRC	HI0933-like protein	1	-like,like protein	QCY28584.1
+eggNOG_Description	NBRC	HNH nucleases	1		QCY25137.1
+eggNOG_Description	NBRC	Haemolysin XhlA	1		QCY27371.1
+eggNOG_Description	NBRC	Histidine kinase-like ATPases	1	-like	QCY28600.1
+eggNOG_Description	NBRC	Homoserine dehydrogenase	1		QCY28635.1
+eggNOG_Description	NBRC	Hypothetical protein Yqai	1	hypothetical	QCY27414.1
+eggNOG_Description	NBRC	Immunity protein 47	1		QCY25660.1
+eggNOG_Description	NBRC	Immunity protein 48	1		QCY25718.1
+eggNOG_Description	NBRC	Inner spore coat protein D	1		QCY26655.1
+eggNOG_Description	NBRC	IrrE N-terminal-like domain	1	-like	QCY27422.1
+eggNOG_Description	NBRC	Is an aliphatic amidase with a restricted substrate specificity, as it only hydrolyzes formamide	1		QCY28431.1
+eggNOG_Description	NBRC	Isochorismatase family	1	family	QCY26521.1
+eggNOG_Description	NBRC	LXG domain of WXG superfamily	1	family,superfamily	QCY25722.1
+eggNOG_Description	NBRC	Lysozyme inhibitor LprI	1		QCY24781.1
+eggNOG_Description	NBRC	LytTr DNA-binding domain	1		QCY28394.1
+eggNOG_Description	NBRC	Major Facilitator Superfamily	1	family,superfamily	QCY26502.1
+eggNOG_Description	NBRC	Methyltransferase	1		QCY28627.1
+eggNOG_Description	NBRC	MobA/MobL family	1	family	QCY28680.1
+eggNOG_Description	NBRC	Motif C-terminal to PAS motifs (likely to contribute to PAS structural domain)	1		QCY26505.1
+eggNOG_Description	NBRC	N-terminal domain of (some) glycogen debranching enzymes	1		QCY26817.1
+eggNOG_Description	NBRC	N-terminal domain of reverse transcriptase	1		QCY28412.1
+eggNOG_Description	NBRC	NADPH-dependent FMN reductase	1		QCY28400.1
+eggNOG_Description	NBRC	Negative regulator of protease production and sporulation	1		QCY28504.1
+eggNOG_Description	NBRC	NmrA-like family	1	-like,family	QCY25438.1
+eggNOG_Description	NBRC	O-Antigen ligase	1		QCY24093.1
+eggNOG_Description	NBRC	Ornithine cyclodeaminase/mu-crystallin family	1	family	QCY28632.1
+eggNOG_Description	NBRC	PDDEXK-like domain of unknown function (DUF3799)	1	unknown function,-like,DUF	QCY28292.1
+eggNOG_Description	NBRC	PFAM Integrase catalytic region	1		QCY28203.1
+eggNOG_Description	NBRC	PFAM TrkA-C domain protein	1	domain protein	QCY26565.1
+eggNOG_Description	NBRC	PFAM chemotaxis sensory transducer, histidine kinase HAMP region domain protein	1	domain protein	QCY26396.1
+eggNOG_Description	NBRC	PFAM transposase IS204 IS1001 IS1096 IS1165 family protein	1	family	QCY28457.1
+eggNOG_Description	NBRC	Part of the ABC transporter complex TagGH involved in teichoic acids export. Responsible for energy coupling to the transport system	1		QCY24105.1
+eggNOG_Description	NBRC	Peptidase M50	1		QCY28395.1
+eggNOG_Description	NBRC	Periplasmic binding protein	1		QCY28625.1
+eggNOG_Description	NBRC	Permease	1		QCY25037.1
+eggNOG_Description	NBRC	Pfam:DUF1446	1	DUF	QCY24817.1
+eggNOG_Description	NBRC	Phage Mu protein F like protein	1	like protein	QCY27393.1
+eggNOG_Description	NBRC	Phage capsid family	1	family	QCY25141.1
+eggNOG_Description	NBRC	Phage portal protein	1		QCY28222.1
+eggNOG_Description	NBRC	Phage tail tape measure protein, TP901 family	1	family	QCY25152.1
+eggNOG_Description	NBRC	Phage tail tube protein	1		QCY25146.1
+eggNOG_Description	NBRC	Phosphoenolpyruvate-dependent sugar phosphotransferase system, EIIA 2	1		QCY26174.1
+eggNOG_Description	NBRC	Phosphoglycerate mutase	1		QCY26716.1
+eggNOG_Description	NBRC	Phospholipid methyltransferase	1		QCY28572.1
+eggNOG_Description	NBRC	Phosphoribulokinase / Uridine kinase family	1	family	QCY25449.1
+eggNOG_Description	NBRC	Polynucleotide kinase 3 phosphatase	1		QCY28534.1
+eggNOG_Description	NBRC	Polysaccharide deacetylase	1		QCY24849.1
+eggNOG_Description	NBRC	Proline racemase	1		QCY28578.1
+eggNOG_Description	NBRC	Propionate catabolism activator	1		QCY23311.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF1048)	1	unknown function,DUF	QCY26586.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF1073)	1	unknown function,DUF	QCY27394.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF1697)	1	unknown function,DUF	QCY28603.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF2500)	1	unknown function,DUF	QCY26424.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF2634)	1	unknown function,DUF	QCY27377.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF2711)	1	unknown function,DUF	QCY28407.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF2812)	1	unknown function,DUF	QCY28410.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF3006)	1	unknown function,DUF	QCY28541.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF3383)	1	unknown function,DUF	QCY27385.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF3923)	1	unknown function,DUF	QCY24596.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF4030)	1	unknown function,DUF	QCY26376.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF4054)	1	unknown function,DUF	QCY27388.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF421)	1	unknown function,DUF	QCY28545.1
+eggNOG_Description	NBRC	Protein of unknown function (DUF805)	1	unknown function,DUF	QCY25798.1
+eggNOG_Description	NBRC	Protein of unknown function (Tiny_TM_bacill)	1	unknown function	QCY26928.1
+eggNOG_Description	NBRC	Protein of unknown function, DUF600	1	unknown function,DUF	QCY28236.1
+eggNOG_Description	NBRC	Psort location CytoplasmicMembrane, score	1		QCY28200.1
+eggNOG_Description	NBRC	Putative esterase	1	putative	QCY24819.1
+eggNOG_Description	NBRC	Putative methionine and alanine importer, small subunit	1	putative	QCY27875.1
+eggNOG_Description	NBRC	Putative motility protein	1	putative	QCY24073.1
+eggNOG_Description	NBRC	Pyridoxal-phosphate dependent enzyme	1		QCY28629.1
+eggNOG_Description	NBRC	RES domain	1		QCY28378.1
+eggNOG_Description	NBRC	RePlication protein	1		QCY28700.1
+eggNOG_Description	NBRC	Reclaims exogenous and endogenous cytidine and 2'-deoxycytidine molecules for UMP synthesis	1		QCY28425.1
+eggNOG_Description	NBRC	Recombinase	1		QCY27425.1
+eggNOG_Description	NBRC	Redoxin	1		QCY25432.1
+eggNOG_Description	NBRC	Relaxase/Mobilisation nuclease domain	1		QCY28689.1
+eggNOG_Description	NBRC	Replication initiation factor	1		QCY28697.1
+eggNOG_Description	NBRC	Replication protein	1		QCY28688.1
+eggNOG_Description	NBRC	Replication-relaxation	1		QCY27364.1
+eggNOG_Description	NBRC	Required for replicative DNA synthesis. This DNA polymerase also exhibits 3' to 5' exonuclease activity	1		QCY28379.1
+eggNOG_Description	NBRC	Right handed beta helix region	1		QCY25474.1
+eggNOG_Description	NBRC	Rubrerythrin	1		QCY28645.1
+eggNOG_Description	NBRC	Serine aminopeptidase, S33	1		QCY26630.1
+eggNOG_Description	NBRC	Serine dehydrogenase proteinase	1		QCY25140.1
+eggNOG_Description	NBRC	Serine hydrolase	1		QCY24710.1
+eggNOG_Description	NBRC	Serine hydrolase involved in the detoxification of formaldehyde	1		QCY24101.1
+eggNOG_Description	NBRC	Sigma-70 region 2	1		QCY28438.1
+eggNOG_Description	NBRC	Sodium:solute symporter family	1	family	QCY26413.1
+eggNOG_Description	NBRC	Spore Coat Protein X and V domain	1		QCY28249.1
+eggNOG_Description	NBRC	Spore germination protein gerPA/gerPF	1		QCY25273.1
+eggNOG_Description	NBRC	Sporulation lipoprotein YhcN/YlaJ (Spore_YhcN_YlaJ)	1		QCY28461.1
+eggNOG_Description	NBRC	Stage II sporulation protein	1		QCY28520.1
+eggNOG_Description	NBRC	Stage II sporulation protein P (SpoIIP)	1		QCY28437.1
+eggNOG_Description	NBRC	Stage V sporulation protein family	1	family	QCY28285.1
+eggNOG_Description	NBRC	Syd protein (SUKH-2)	1		QCY25716.1
+eggNOG_Description	NBRC	TIR domain	1		QCY25159.1
+eggNOG_Description	NBRC	Terminase	1		QCY25139.1
+eggNOG_Description	NBRC	Terminase small subunit	1		QCY27396.1
+eggNOG_Description	NBRC	Terminase-like family	1	-like,family	QCY27395.1
+eggNOG_Description	NBRC	Transcription elongation factor, GreA/GreB, C-term	1		QCY28486.1
+eggNOG_Description	NBRC	Transcriptional	1		QCY28363.1
+eggNOG_Description	NBRC	Transcriptional regulator PadR-like family	1	-like,family	QCY28411.1
+eggNOG_Description	NBRC	Transglutaminase-like superfamily	1	-like,family,superfamily	QCY26427.1
+eggNOG_Description	NBRC	Transmembrane secretion effector	1		QCY28434.1
+eggNOG_Description	NBRC	Type IV secretory pathway VirD4	1		QCY24080.1
+eggNOG_Description	NBRC	UPF0056 membrane protein	1		QCY25767.1
+eggNOG_Description	NBRC	Uncharacterised MFS-type transporter YbfB	1	uncharacterised	QCY28607.1
+eggNOG_Description	NBRC	Uncharacterized protein conserved in bacteria (DUF2184)	1	uncharacterized,conserved,DUF	QCY27390.1
+eggNOG_Description	NBRC	Uncharacterized protein conserved in bacteria (DUF2213)	1	uncharacterized,conserved,DUF	QCY27392.1
+eggNOG_Description	NBRC	Uncharacterized protein pXO2-11	1	uncharacterized	QCY28349.1
+eggNOG_Description	NBRC	UvrD-like helicase C-terminal domain	1	-like	QCY28381.1
+eggNOG_Description	NBRC	YopX protein	1		QCY27405.1
+eggNOG_Description	NBRC	YqzL-like protein	1	-like,like protein	QCY27470.1
+eggNOG_Description	NBRC	Zn peptidase	1		QCY28218.1
+eggNOG_Description	NBRC	beta-keto acid cleavage enzyme	1		QCY24660.1
+eggNOG_Description	NBRC	cell wall anchor domain	1		QCY26833.1
+eggNOG_Description	NBRC	cheY-homologous receiver domain	1	homolog	QCY28599.1
+eggNOG_Description	NBRC	chemotaxis protein	1		QCY28500.1
+eggNOG_Description	NBRC	cog cog0346	1		QCY24578.1
+eggNOG_Description	NBRC	gas vesicle protein	1		QCY26571.1
+eggNOG_Description	NBRC	histidine kinase HAMP region domain protein	1	domain protein	QCY24097.1
+eggNOG_Description	NBRC	homolog of phage Mu protein gp47	1	homolog	QCY27376.1
+eggNOG_Description	NBRC	hydrolases or acyltransferases (alpha beta hydrolase superfamily)	1	family,superfamily	QCY26516.1
+eggNOG_Description	NBRC	infection protein	1		QCY26355.1
+eggNOG_Description	NBRC	lipolytic protein G-D-S-L family	1	family	QCY27374.1
+eggNOG_Description	NBRC	lytic transglycosylase activity	1		QCY28347.1
+eggNOG_Description	NBRC	mannose-1-phosphate guanylyltransferase	1		QCY24122.1
+eggNOG_Description	NBRC	mannose-6-phosphate isomerase	1		QCY24124.1
+eggNOG_Description	NBRC	mechanosensitive ion channel activity	1		QCY28350.1
+eggNOG_Description	NBRC	membrane	1		QCY28550.1
+eggNOG_Description	NBRC	neuraminidase (sialidase)	1		QCY23316.1
+eggNOG_Description	NBRC	nuclease activity	1		QCY28238.1
+eggNOG_Description	NBRC	nucleotidyltransferase activity	1		QCY28348.1
+eggNOG_Description	NBRC	peptidoglycan catabolic process	1		QCY27382.1
+eggNOG_Description	NBRC	phosphotransferase system	1		QCY26305.1
+eggNOG_Description	NBRC	self proteolysis	1		QCY25736.1
+eggNOG_Description	NBRC	serves to protect cells from the toxic effects of hydrogen peroxide	1		QCY26824.1
+eggNOG_Description	NBRC	tRNA-binding protein	1		QCY28518.1
+eggNOG_Description	NBRC	transcriptional regulator	1		QCY28620.1
+eggNOG_Description	NBRC	transporter LysE	1		QCY28514.1

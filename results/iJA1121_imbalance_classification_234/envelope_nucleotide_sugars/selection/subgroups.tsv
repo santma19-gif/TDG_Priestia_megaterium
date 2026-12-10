@@ -1,0 +1,5 @@
+subgroup	name	reactions	transformation
+SG1	Unión de ácidos teicoicos al peptidoglicano	bm01565;bm01566;bm01567	Polímero de teicoico unido a undecaprenilo + peptidoglicano (n-1) ⇌ undecaprenil fosfato + teicoico unido al peptidoglicano
+SG2	Ciclo del transportador undecaprenilo	bm01570;bm01557;bm01558;bm01223	Transferencia del lípido II al peptidoglicano; desfosforilación del undecaprenil difosfato; MraY; fosforilación del undecaprenol
+SG3	Azúcares-nucleótido y glicosiltransferasa de teicoicos	bm01556;bm01550	UDP-N-acetilmanosamina + lípido; uridililtransferasa de N-acetilglucosamina 1-fosfato
+SG4	Ruta de dTDP-glucosa	bm01552;bm01553	Glucosa 1-fosfato + dTTP → dTDP-glucosa; deshidratasa de dTDP-glucosa

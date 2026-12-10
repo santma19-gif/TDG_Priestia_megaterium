@@ -1,0 +1,40 @@
+reaction_id	name	equation	mass_balanced	delta_elements	delta_charge	status	shared_species	gpr
+bm00030	L-threonine ammonia-lyase (2-oxobutanoate-forming)	THR[c] --> NH3[c] + OBUT[c]	True	0	0	balanceada, fuera de las 234	OBUT[c]	BMD_4043
+bm00052	cystathionine gamma-synthase (metB)	H2O[c] + OSLHSER[c] --> NH3[c] + H[c] + SUCC[c] + OBUT[c]	True	0	0	balanceada, fuera de las 234	OBUT[c]	(BMD_1878 or BMD_1396)
+bm00072	L-methionine methanethiol-lyase (deaminating;2-oxobutanoate-forming)	H2O[c] + MET[c] --> NH3[c] + OBUT[c] + METH[c]	True	0	0	balanceada, fuera de las 234	OBUT[c]	BMD_1512
+bm00076	3-isopropylmalate dehydrogenase	NAD[c] + ERY3MEM[c] --> NADH[c] + CO2[c] + OBUT[c]	True	0	0	balanceada, fuera de las 234	OBUT[c]	(BMD_4682 or BMD_1601)
+bm00078	acetolactate synthase	PYR[c] + H[c] + OBUT[c] --> CO2[c] + ABUT[c]	True	0	0	balanceada, fuera de las 234	OBUT[c]	
+bm00083	dihydroxy-acid dehydratase I	DHMP[c] --> H2O[c] + 3MOP[c]	True	0	0	balanceada, fuera de las 234	3MOP[c]	BMD_2497
+bm00084	dihydroxy-acid dehydratase II	DHMVA[c] --> H2O[c] + OMVAL[c]	True	0	0	balanceada, fuera de las 234	OMVAL[c]	BMD_2497
+bm00085	dihydroxy-acid dehydratase III	DH3MVA[c] --> H2O[c] + OMVAL[c]	True	0	0	balanceada, fuera de las 234	OMVAL[c]	BMD_2497
+bm00086	branched-chain amino acid aminotransferase	GLU[c] + 3MOP[c] <=> AKG[c] + ILE[c]	True	0	0	balanceada, fuera de las 234	3MOP[c]	BMD_2502
+bm00087	leucine dehydrogenase	NH3[c] + NADH[c] + H[c] + 3MOP[c] --> NAD[c] + H2O[c] + ILE[c]	True	0	0	balanceada, fuera de las 234	3MOP[c]	BMD_4428
+bm00088	L-valine:2-oxoglutarate aminotransferase	GLU[c] + OMVAL[c] <=> AKG[c] + VAL[c]	True	0	0	balanceada, fuera de las 234	OMVAL[c]	BMD_2502
+bm00089	leucine dehydrogenase	NH3[c] + NADH[c] + H[c] + OMVAL[c] --> NAD[c] + H2O[c] + VAL[c]	True	0	0	balanceada, fuera de las 234	OMVAL[c]	BMD_4428
+bm00090	valine-pyruvate aminotransferase (avtA)	ALA[c] + OMVAL[c] --> PYR[c] + VAL[c]	True	0	0	balanceada, fuera de las 234	OMVAL[c]	BMD_2353
+bm00091	2-isopropylmalate synthase (leuA)	H2O[c] + ACCOA[c] + OMVAL[c] --> H[c] + COA[c] + IPPMAL[c]	True	0	0	balanceada, fuera de las 234	OMVAL[c]	BMD_4683
+bm00095	spontaneous	H[c] + OICAP[c] --> CO2[c] + 4MOP[c]	True	0	0	balanceada, fuera de las 234	4MOP[c]	
+bm00096	branched-chain amino acid aminotransferase	GLU[c] + 4MOP[c] <=> AKG[c] + LEU[c]	True	0	0	balanceada, fuera de las 234	4MOP[c]	BMD_2502
+bm00097	leucine dehydrogenase	NH3[c] + NADH[c] + H[c] + 4MOP[c] <=> NAD[c] + H2O[c] + LEU[c]	True	0	0	balanceada, fuera de las 234	4MOP[c]	BMD_4428
+bm00207	L-cystathionine lysteine-lyase	H2O[c] + LLCT[c] --> NH3[c] + OBUT[c] + CYS[c]	True	0	0	balanceada, fuera de las 234	OBUT[c]	BMD_4580
+bm00215	valine dehydrogenase (NADP+)	H2O[c] + NADP[c] + VAL[c] --> NH3[c] + H[c] + NADPH[c] + OMVAL[c]	True	0	0	balanceada, fuera de las 234	OMVAL[c]	
+bm00233	methionine-gamma-lyase	H2O[c] + SEMET[c] <=> NH3[c] + OBUT[c] + MSEL[c]	True	0	0	balanceada, fuera de las 234	OBUT[c]	BMD_1512
+bm00289	succinyl-CoA:enzyme N6-(dihydrolipoyl)lysine S-succinyltransferase	SUCCOA[c] + C15973[c] --> COA[c] + C16254[c]	False	H+1	+1	investigada (bloque Acil-CoA y ACP, S4)	C16254[c]	BMD_2925
+bm00290	enzyme N6-(dihydrolipoyl)lysine:NAD+ oxidoreductase	NAD[c] + C15973[c] <=> NADH[c] + H[c] + C15972[c]	True	0	0	balanceada, fuera de las 234	C15972[c]	(BMD_4426 or BMD_1875 or BMD_1329)
+bm00388	L-lactate dehydrogenase	NAD[c] + HBUT[c] --> NADH[c] + H[c] + OBUT[c]	True	0	0	balanceada, fuera de las 234	OBUT[c]	BMD_0524
+bm00389	2-oxobutanoate:oxygen 2-oxidoreductase (phosphorylating)	3 H[c] + O2[c] + PI[c] + OBUT[c] --> 2 H2O[c] + CO2[c] + PPAP[c]	True	0	-1	balanceada, fuera de las 234	OBUT[c]	
+bm00464	homocysteine gamma-lyase	NH3[c] + OBUT[c] + H2S[c] --> H2O[c] + HCYS[c]	True	0	0	balanceada, fuera de las 234	OBUT[c]	BMD_4580
+bm00641	adenylate kinase	ADP[c] + THDP[c] --> AMP[c] + THTP[c]	True	0	-1	balanceada, fuera de las 234	THDP[c]	BMD_0155
+bm00642	thiamine pyrophosphokinase	ATP[c] + THME[c] --> H[c] + AMP[c] + THDP[c]	True	0	-1	balanceada, fuera de las 234	THDP[c]	BMD_4219
+bm00643	thiamine pyrophosphokinase	ATP[c] + THDP[c] --> ADP[c] + THTP[c]	True	0	0	balanceada, fuera de las 234	THDP[c]	BMD_4219
+bm00644	thiamin diphosphate phosphohydrolase	H2O[c] + THDP[c] --> H[c] + PI[c] + THMP[c]	True	0	0	balanceada, fuera de las 234	THDP[c]	BMD_4221
+bm00670	3-methyl-2-oxobutanoate hydroxymethyltransferase	H2O[c] + METTHF[c] + OMVAL[c] --> THF[c] + AKP[c]	True	0	0	balanceada, fuera de las 234	OMVAL[c]	BMD_1371
+bm01189	oxoglutarate dehydrogenase (succinyl-transferring)	C15972[c] + C00322[c] --> CO2[c] + C06157[c]	True	0	0	balanceada, fuera de las 234	C00322[c];C15972[c]	BMD_2926
+bm01207	dihydrolipoyllysine-residue acetyltransferase	ACCOA[c] + C15973[c] <=> COA[c] + C16255[c]	True	0	0	balanceada, fuera de las 234	C16255[c]	(BMD_1874 or BMD_1328)
+bm01208	dihydrolipoyllysine-residue acetyltransferase	COA[c] + C15977[c] --> IBCOA[c] + C15973[c]	True	0	0	balanceada, fuera de las 234	C15977[c]	BMD_4423
+bm01209	dihydrolipoyllysine-residue acetyltransferase	COA[c] + C15979[c] --> MBCOA[c] + C15973[c]	True	0	0	balanceada, fuera de las 234	C15979[c]	BMD_4423
+bm01210	dihydrolipoyllysine-residue acetyltransferase	COA[c] + C15975[c] --> MBUTCOA[c] + C15973[c]	True	0	0	balanceada, fuera de las 234	C15975[c]	BMD_4423
+bm01211	dihydrolipoyllysine-residue acetyltransferase	COA[c] + C21018[c] --> PROPCOA[c] + C15973[c]	True	0	0	balanceada, fuera de las 234	C21018[c]	BMD_4423
+bm01215	dihydrolipoyllysine-residue succinyltransferase	C15973[c] + C00527[c] <=> COA[c] + C06157[c]	False	H-4	-3	investigada (bloque Acil-CoA y ACP, S4)	C00527[c]	BMD_2925
+bm01220	cystathionine gamma-synthase	NH3[c] + OBUT[c] + CYS[c] --> H2O[c] + C02291[c]	True	0	0	balanceada, fuera de las 234	OBUT[c]	BMD_4580
+Rt_bm01698	Tr9	H[c] + OBUT[c] <=> H[e] + OBUT[e]	True	0	0	balanceada, fuera de las 234	OBUT[c]	

@@ -1,0 +1,158 @@
+cepa_origen	categoria_principal	tipo_evidencia_comparativa	n_proteinas
+DSM	CARB	sin señal en el locus; KO ausente del otro proteoma	3
+DSM	CARB	sin señal en el locus; KO presente en otra proteína de la otra cepa	6
+DSM	AA	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	2
+DSM	AA	no concluyente	1
+DSM	AA	sin señal en el locus; KO presente en otra proteína de la otra cepa	1
+DSM	AA	sin señal en el locus; sin KO	3
+DSM	NUC	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	1
+DSM	NUC	sin señal en el locus; sin KO	1
+DSM	COF	sin señal en el locus; KO ausente del otro proteoma	3
+DSM	COF	sin señal en el locus; KO presente en otra proteína de la otra cepa	1
+DSM	COF	sin señal en el locus; sin KO	1
+DSM	OMET	homólogo solo en otro locus	1
+DSM	OMET	no concluyente	2
+DSM	OMET	sin señal en el locus; KO ausente del otro proteoma	12
+DSM	OMET	sin señal en el locus; KO presente en otra proteína de la otra cepa	2
+DSM	OMET	sin señal en el locus; sin KO	1
+DSM	PARED	correspondencia en el locus: gen anotado	3
+DSM	PARED	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	2
+DSM	PARED	homólogo solo en otro locus	1
+DSM	PARED	no concluyente	2
+DSM	PARED	sin señal en el locus; KO ausente del otro proteoma	1
+DSM	PARED	sin señal en el locus; sin KO	6
+DSM	TRANS	correspondencia en el locus: gen anotado	1
+DSM	TRANS	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	2
+DSM	TRANS	homólogo solo en otro locus	3
+DSM	TRANS	no concluyente	3
+DSM	TRANS	sin señal en el locus; KO ausente del otro proteoma	8
+DSM	TRANS	sin señal en el locus; KO presente en otra proteína de la otra cepa	2
+DSM	TRANS	sin señal en el locus; sin KO	6
+DSM	REG	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	8
+DSM	REG	no concluyente	1
+DSM	REG	sin señal en el locus; KO ausente del otro proteoma	4
+DSM	REG	sin señal en el locus; KO presente en otra proteína de la otra cepa	1
+DSM	REG	sin señal en el locus; sin KO	6
+DSM	ESTRES	correspondencia en el locus: gen anotado	1
+DSM	ESTRES	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	1
+DSM	ESTRES	no concluyente	3
+DSM	ESTRES	sin señal en el locus; KO ausente del otro proteoma	1
+DSM	ESPOR	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	5
+DSM	ESPOR	correspondencia en el locus: región no anotada en la otra cepa	1
+DSM	ESPOR	sin señal en el locus; sin KO	1
+DSM	MOTIL	correspondencia en el locus: gen anotado	1
+DSM	MOTIL	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	1
+DSM	MOTIL	correspondencia en el locus: región no anotada en la otra cepa	1
+DSM	COMP	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	2
+DSM	DEFENSA	correspondencia en el locus: gen anotado	1
+DSM	DEFENSA	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	4
+DSM	DEFENSA	sin señal en el locus; KO presente en otra proteína de la otra cepa	1
+DSM	DEFENSA	sin señal en el locus; sin KO	3
+DSM	MOVIL	correspondencia en el locus: región no anotada en la otra cepa	1
+DSM	MOVIL	no concluyente	1
+DSM	MOVIL	sin señal en el locus; sin KO	1
+DSM	OTRAS	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	3
+DSM	OTRAS	no concluyente	1
+DSM	OTRAS	sin señal en el locus; KO ausente del otro proteoma	2
+DSM	OTRAS	sin señal en el locus; sin KO	3
+DSM	DESC	correspondencia en el locus: gen anotado	3
+DSM	DESC	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	27
+DSM	DESC	correspondencia en el locus: región no anotada en la otra cepa	128
+DSM	DESC	correspondencia en el locus: subtipo indeterminado	5
+DSM	DESC	homólogo solo en otro locus	1
+DSM	DESC	no concluyente	17
+DSM	DESC	sin señal en el locus; KO ausente del otro proteoma	3
+DSM	DESC	sin señal en el locus; sin KO	38
+NBRC	CARB	homólogo solo en otro locus	1
+NBRC	CARB	sin señal en el locus; KO ausente del otro proteoma	1
+NBRC	CARB	sin señal en el locus; KO presente en otra proteína de la otra cepa	1
+NBRC	CARB	sin señal en el locus; sin KO	7
+NBRC	AA	correspondencia en el locus: región no anotada en la otra cepa	1
+NBRC	AA	homólogo solo en otro locus	1
+NBRC	AA	no evaluable (plásmido NBRC)	7
+NBRC	AA	sin señal en el locus; KO ausente del otro proteoma	1
+NBRC	AA	sin señal en el locus; sin KO	4
+NBRC	NUC	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	2
+NBRC	NUC	no concluyente	1
+NBRC	NUC	no evaluable (plásmido NBRC)	3
+NBRC	LIP	correspondencia en el locus: gen anotado	1
+NBRC	LIP	correspondencia en el locus: región no anotada en la otra cepa	1
+NBRC	LIP	no concluyente	2
+NBRC	LIP	no evaluable (plásmido NBRC)	1
+NBRC	LIP	sin señal en el locus; KO ausente del otro proteoma	1
+NBRC	LIP	sin señal en el locus; KO presente en otra proteína de la otra cepa	1
+NBRC	LIP	sin señal en el locus; sin KO	1
+NBRC	COF	no evaluable (plásmido NBRC)	1
+NBRC	COF	sin señal en el locus; KO ausente del otro proteoma	1
+NBRC	OMET	homólogo solo en otro locus	1
+NBRC	OMET	no evaluable (plásmido NBRC)	9
+NBRC	OMET	sin señal en el locus; KO ausente del otro proteoma	2
+NBRC	OMET	sin señal en el locus; sin KO	2
+NBRC	PARED	correspondencia en el locus: gen anotado	2
+NBRC	PARED	correspondencia en el locus: región no anotada en la otra cepa	2
+NBRC	PARED	homólogo solo en otro locus	1
+NBRC	PARED	no evaluable (plásmido NBRC)	2
+NBRC	PARED	sin señal en el locus; KO ausente del otro proteoma	6
+NBRC	PARED	sin señal en el locus; KO presente en otra proteína de la otra cepa	2
+NBRC	PARED	sin señal en el locus; sin KO	18
+NBRC	TRANS	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	3
+NBRC	TRANS	correspondencia en el locus: región no anotada en la otra cepa	2
+NBRC	TRANS	no concluyente	1
+NBRC	TRANS	no evaluable (plásmido NBRC)	8
+NBRC	TRANS	sin señal en el locus; KO ausente del otro proteoma	10
+NBRC	TRANS	sin señal en el locus; KO presente en otra proteína de la otra cepa	1
+NBRC	TRANS	sin señal en el locus; sin KO	7
+NBRC	REG	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	1
+NBRC	REG	correspondencia en el locus: región no anotada en la otra cepa	4
+NBRC	REG	homólogo solo en otro locus	2
+NBRC	REG	no concluyente	5
+NBRC	REG	no evaluable (plásmido NBRC)	35
+NBRC	REG	sin señal en el locus; KO presente en otra proteína de la otra cepa	4
+NBRC	REG	sin señal en el locus; sin KO	14
+NBRC	ESTRES	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	1
+NBRC	ESTRES	no concluyente	1
+NBRC	ESTRES	no evaluable (plásmido NBRC)	7
+NBRC	ESTRES	sin señal en el locus; sin KO	3
+NBRC	ESPOR	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	2
+NBRC	ESPOR	correspondencia en el locus: región no anotada en la otra cepa	8
+NBRC	ESPOR	no concluyente	3
+NBRC	ESPOR	no evaluable (plásmido NBRC)	7
+NBRC	ESPOR	sin señal en el locus; KO ausente del otro proteoma	1
+NBRC	ESPOR	sin señal en el locus; sin KO	1
+NBRC	MOTIL	correspondencia en el locus: gen anotado	1
+NBRC	MOTIL	no concluyente	1
+NBRC	MOTIL	no evaluable (plásmido NBRC)	1
+NBRC	MOTIL	sin señal en el locus; sin KO	1
+NBRC	COMP	correspondencia en el locus: región no anotada en la otra cepa	1
+NBRC	DEFENSA	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	2
+NBRC	DEFENSA	no concluyente	1
+NBRC	DEFENSA	no evaluable (plásmido NBRC)	8
+NBRC	DEFENSA	sin señal en el locus; KO ausente del otro proteoma	2
+NBRC	DEFENSA	sin señal en el locus; sin KO	13
+NBRC	INFO	correspondencia en el locus: región no anotada en la otra cepa	2
+NBRC	INFO	no evaluable (plásmido NBRC)	13
+NBRC	INFO	sin señal en el locus; KO ausente del otro proteoma	1
+NBRC	INFO	sin señal en el locus; KO presente en otra proteína de la otra cepa	2
+NBRC	INFO	sin señal en el locus; sin KO	2
+NBRC	MOVIL	correspondencia en el locus: región no anotada en la otra cepa	1
+NBRC	MOVIL	homólogo solo en otro locus	2
+NBRC	MOVIL	no concluyente	18
+NBRC	MOVIL	no evaluable (plásmido NBRC)	49
+NBRC	MOVIL	sin señal en el locus; KO ausente del otro proteoma	5
+NBRC	MOVIL	sin señal en el locus; KO presente en otra proteína de la otra cepa	1
+NBRC	MOVIL	sin señal en el locus; sin KO	15
+NBRC	OTRAS	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	3
+NBRC	OTRAS	correspondencia en el locus: región no anotada en la otra cepa	1
+NBRC	OTRAS	homólogo solo en otro locus	1
+NBRC	OTRAS	no concluyente	8
+NBRC	OTRAS	no evaluable (plásmido NBRC)	21
+NBRC	OTRAS	sin señal en el locus; KO ausente del otro proteoma	5
+NBRC	OTRAS	sin señal en el locus; KO presente en otra proteína de la otra cepa	3
+NBRC	OTRAS	sin señal en el locus; sin KO	13
+NBRC	DESC	correspondencia en el locus: gen anotado	4
+NBRC	DESC	correspondencia en el locus: posible fragmento/pseudogén en la otra cepa	10
+NBRC	DESC	correspondencia en el locus: región no anotada en la otra cepa	43
+NBRC	DESC	no concluyente	50
+NBRC	DESC	no evaluable (plásmido NBRC)	106
+NBRC	DESC	sin señal en el locus; KO ausente del otro proteoma	2
+NBRC	DESC	sin señal en el locus; sin KO	103

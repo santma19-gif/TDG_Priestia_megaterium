@@ -1,0 +1,19 @@
+reaction_id	locus_tag	in_gff	gff_gene	gff_product	gpr
+bm00391	BMD_2437	True		acetate-CoA ligase	(BMD_4798 or BMD_2437)
+bm00391	BMD_4798	True	acsA	acetyl-coenzyme A synthetase	(BMD_4798 or BMD_2437)
+bm00392	BMD_2437	True		acetate-CoA ligase	(BMD_4798 or BMD_2437)
+bm00392	BMD_4798	True	acsA	acetyl-coenzyme A synthetase	(BMD_4798 or BMD_2437)
+bm00393	BMD_2437	True		acetate-CoA ligase	(BMD_4798 or BMD_2437)
+bm00393	BMD_4798	True	acsA	acetyl-coenzyme A synthetase	(BMD_4798 or BMD_2437)
+bm00394	BMD_2437	True		acetate-CoA ligase	(BMD_4798 or BMD_2437)
+bm00394	BMD_4798	True	acsA	acetyl-coenzyme A synthetase	(BMD_4798 or BMD_2437)
+bm01618	BMD_0612	True	lcfA	long chain fatty acid-CoA ligase	(BMD_0612 or BMD_4716 or BMD_4910 or BMD_2317 or BMD_4720)
+bm01618	BMD_2317	True		putative long-chain fatty-acid-CoA ligase	(BMD_0612 or BMD_4716 or BMD_4910 or BMD_2317 or BMD_4720)
+bm01618	BMD_4716	True	etfA	electron transfer flavoprotein, alpha subunit	(BMD_0612 or BMD_4716 or BMD_4910 or BMD_2317 or BMD_4720)
+bm01618	BMD_4720	True	lcfA	long-chain-fatty-acid--CoA ligase	(BMD_0612 or BMD_4716 or BMD_4910 or BMD_2317 or BMD_4720)
+bm01618	BMD_4910	True		AMP-binding enzyme domain protein	(BMD_0612 or BMD_4716 or BMD_4910 or BMD_2317 or BMD_4720)
+bm01249	BMD_0611	True		lipoyltransferase and lipoate-protein ligase	(BMD_0611 or BMD_4467)
+bm01249	BMD_4467	True		lipoate protein ligase	(BMD_0611 or BMD_4467)
+bm01251	BMD_1370	True	birA	bifunctional protein BirA	BMD_1370
+bm00223	BMD_4718	True	fadB	enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase	BMD_4718
+bm01635	BMD_2315	True		acyl-CoA dehydrogenase	BMD_2315

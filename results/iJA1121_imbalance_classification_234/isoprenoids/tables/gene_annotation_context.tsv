@@ -1,0 +1,4 @@
+reaction_id	locus_tag	in_gff	gff_gene	gff_product	gpr
+bm01201	BMD_0659	True		phytoene synthase	BMD_0659
+bm01202	BMD_0659	True		phytoene synthase	BMD_0659
+bm01629	BMD_4316	True	menH	menaquinone methyltransferase	BMD_4316

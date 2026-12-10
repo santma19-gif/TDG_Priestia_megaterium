@@ -1,0 +1,2 @@
+reactions	orientation	uses_disallowed_direction	net_equation	net_delta_elements	net_delta_charge	cancelled_intermediates
+bm01565;bm01566;bm01567;bm01570;bm01557;bm01558	bm01565:directa;bm01566:directa;bm01567:directa;bm01570:directa;bm01557:directa;bm01558:directa	False	1 cpd15661[c] + 4 cpd15666[c] + 1 cpd15662[c] + 1 cpd15663[c] + 1 UAAGMDA[c] + 1 H2O[c] + 1 UGMDA[c] => 3 C00348[c] + 1 cpd15667[c] + 1 cpd15669[c] + 1 cpd15668[c] + 1 cpd15665[c] + 1 H[c] + 1 PI[c] + 1 UMP[c] + 1 C05897[c]	H+6	0	UDCPDP[c]

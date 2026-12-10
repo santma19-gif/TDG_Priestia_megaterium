@@ -1,0 +1,9 @@
+priority	reaction_id	reason	questions
+1	bm00391	Representa H1; su pareja del acetato tiene un equivalente agregado balanceado (bm00279)	Q01
+1	bm01618	Representa H2 y tiene una gemela balanceada en masa (bm01626) que aísla las especies que difieren	Q02
+1	bm00223	Única reacción con una especie cuyo nombre y fórmula contradicen su identificador	Q04
+1	bm01635	Puede resolver a la vez la pregunta de AONA del bloque Acil-CoA y ACP (Q10)	Q05
+1	bm01648	Representa H5 y conecta con la forma de C01033 ya caracterizada	Q06
+2	bm01249	Variante de H2 con especies con R; la desprotonación del lipoato cerraría la reacción	Q02
+2	bm01647	Variante de H5 con una sustitución aritmética distinta	Q06
+2	bm01251	Caso sin hipótesis interna; requiere la forma del biotinil-AMP	Q03

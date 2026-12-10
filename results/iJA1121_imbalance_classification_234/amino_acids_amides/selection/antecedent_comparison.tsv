@@ -1,0 +1,3 @@
+antecedent	result_consulted	comparable_observation	similarity	difference_preventing_transfer
+ATP → AMP + PPI	ATP y ADP con paridad impar; LYS[c] en metabolites.tsv y metabolite_forms.tsv del bloque ATP	ATP y ADP en bm01680; LYS en bm01177	Mismas especies	En bm01177 y bm01680 el residuo se reproduce con la especie KEGG de cada reacción; la hipótesis del bloque ATP sobre sus cargas no se transfiere
+G2	PYR[c] coincide con la forma aniónica de ChEBI	PYR[c] en bm01158 y bm01152	Misma especie	Las transaminasas del modelo con PYR y ALA (bm00090, bm00210, bm00211) están balanceadas: PYR y ALA no explican el residuo

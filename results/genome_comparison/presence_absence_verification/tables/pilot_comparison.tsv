@@ -1,0 +1,111 @@
+protein_id	grupo	clase_longitud	patron_piloto	anot_clase_piloto	clase_nueva	marcas	motivo_clase
+QCY27591.1	control_RBH	corta	A	CDS_anotada	1a	proteína_corta	cadena sobre el ruido en el locus correspondiente
+QCY25784.1	control_RBH	corta	A	CDS_anotada	1a	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente
+QCY26348.1	control_RBH	corta	A	CDS_anotada	1a	homólogos_en_otros_loci,patrón_multicopia,proteína_corta	cadena sobre el ruido en el locus correspondiente
+QCY26563.1	control_RBH	corta	A	CDS_anotada	1a	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente
+QCY23825.1	control_RBH	corta	A	CDS_anotada	1a	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente
+QCY25498.1	control_RBH	corta	A	CDS_anotada	1a	proteína_corta	cadena sobre el ruido en el locus correspondiente
+QCY23288.1	control_RBH	intermedia	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+QCY27530.1	control_RBH	intermedia	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+QCY26959.1	control_RBH	intermedia	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+QCY28159.1	control_RBH	intermedia	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+QCY23711.1	control_RBH	intermedia	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+QCY25957.1	control_RBH	intermedia	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+QCY27017.1	control_RBH	larga	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+QCY26321.1	control_RBH	larga	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+QCY23181.1	control_RBH	larga	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+QCY28044.1	control_RBH	larga	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+QCY27974.1	control_RBH	larga	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+QCY23533.1	control_RBH	larga	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+QCY28657.1	control_RBH	intermedia	A	CDS_anotada	0	homólogos_en_otros_loci	sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+QCY28593.1	control_RBH	larga	A	CDS_anotada	0	homólogos_en_otros_loci,patrón_multicopia	sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+QCY26928.1	cand_NBRC_cromosoma	corta	A	region_no_anotada	1b	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente
+QCY24737.1	cand_NBRC_cromosoma	corta	B	region_no_anotada	4	homólogos_en_otros_loci,duplicado_en_origen,proteína_corta	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína
+QCY25147.1	cand_NBRC_cromosoma	corta	C	CDS_anotada	4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos
+QCY25737.1	cand_NBRC_cromosoma	corta	C	CDS_anotada_hebra_opuesta	2	proteína_corta	intervalo entre anclas sin cadena por encima del ruido
+QCY26362.1	cand_NBRC_cromosoma	corta	A	region_no_anotada	1b	proteína_corta	cadena sobre el ruido en el locus correspondiente
+QCY25762.1	cand_NBRC_cromosoma	corta	C	CDS_anotada	2	proteína_corta	intervalo entre anclas sin cadena por encima del ruido
+QCY24721.1	cand_NBRC_cromosoma	corta	B	CDS_anotada	4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos
+QCY28237.1	cand_NBRC_cromosoma	intermedia	C	CDS_anotada	2		intervalo entre anclas sin cadena por encima del ruido
+QCY25138.1	cand_NBRC_cromosoma	intermedia	C	CDS_anotada	4		sin intervalo, sin proyección y sin homólogos significativos
+QCY24112.1	cand_NBRC_cromosoma	intermedia	B	CDS_anotada	2	homólogos_en_otros_loci	intervalo entre anclas sin cadena por encima del ruido
+QCY26168.1	cand_NBRC_cromosoma	intermedia	C	CDS_anotada	2		intervalo entre anclas sin cadena por encima del ruido
+QCY24598.1	cand_NBRC_cromosoma	intermedia	C	CDS_anotada_solape_parcial	2		intervalo entre anclas sin cadena por encima del ruido
+QCY26215.1	cand_NBRC_cromosoma	intermedia	B	CDS_anotada	2	homólogos_en_otros_loci,patrón_multicopia	intervalo entre anclas sin cadena por encima del ruido
+QCY25733.1	cand_NBRC_cromosoma	intermedia	C	CDS_anotada	2		intervalo entre anclas sin cadena por encima del ruido
+QCY24028.1	cand_NBRC_cromosoma	larga	C	CDS_anotada	2		intervalo entre anclas sin cadena por encima del ruido
+QCY24758.1	cand_NBRC_cromosoma	larga	B	CDS_anotada	3	homólogos_en_otros_loci,duplicado_en_origen	locus no evaluable; todas las fundadoras significativas fuera del locus en CDS de socios RBH de otras proteínas
+QCY26413.1	cand_NBRC_cromosoma	larga	B	CDS_anotada	2	homólogos_en_otros_loci	intervalo entre anclas sin cadena por encima del ruido
+QCY28252.1	cand_NBRC_cromosoma	larga	A	pseudogen	1c		cadena sobre el ruido en el locus correspondiente
+QCY25951.1	cand_NBRC_cromosoma	larga	C	CDS_anotada_hebra_opuesta	2	duplicado_en_origen	intervalo entre anclas sin cadena por encima del ruido
+QCY24790.1	cand_NBRC_cromosoma	larga	B	CDS_anotada	2	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido
+QCY28582.1	cand_NBRC_plasmido	corta	C	CDS_anotada_hebra_opuesta	0	proteína_corta	sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+QCY28373.1	cand_NBRC_plasmido	corta	C	CDS_anotada_hebra_opuesta	0	proteína_corta	sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+QCY28310.1	cand_NBRC_plasmido	intermedia	C	region_no_anotada	0		sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+QCY28392.1	cand_NBRC_plasmido	intermedia	B	CDS_anotada	0		sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+QCY28565.1	cand_NBRC_plasmido	larga	B	CDS_anotada	0	homólogos_en_otros_loci,duplicado_en_origen	sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+QCY28652.1	cand_NBRC_plasmido	intermedia	B	CDS_anotada	0	homólogos_en_otros_loci,duplicado_en_origen	sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+QCY28686.1	cand_NBRC_plasmido	corta	C	CDS_anotada	0	proteína_corta	sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+QCY28688.1	cand_NBRC_plasmido	intermedia	C	CDS_anotada	0		sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+QCY28698.1	cand_NBRC_plasmido	corta	C	CDS_anotada	0	proteína_corta	sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+QCY28700.1	cand_NBRC_plasmido	larga	C	CDS_anotada_hebra_opuesta	0		sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+QCY23850.1	parcial_NBRC	corta	A	region_no_anotada	1c	homólogos_en_otros_loci,patrón_multicopia,proteína_corta	cadena sobre el ruido en el locus correspondiente
+QCY26492.1	parcial_NBRC	corta	A	CDS_anotada_solape_parcial	1_indeterminado	proteína_corta	cadena sobre el ruido en el locus correspondiente
+QCY24789.1	parcial_NBRC	corta	B	CDS_anotada	2	homólogos_en_otros_loci,homólogo_fuera_no_ocupado,proteína_corta	intervalo entre anclas sin cadena por encima del ruido
+QCY25294.1	parcial_NBRC	intermedia	A	CDS_anotada	1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+QCY24185.1	parcial_NBRC	intermedia	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+QCY24657.1	parcial_NBRC	intermedia	A	CDS_anotada_solape_parcial	1c		cadena sobre el ruido en el locus correspondiente
+QCY25341.1	parcial_NBRC	larga	A	CDS_anotada	1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+QCY23662.1	parcial_NBRC	larga	A	CDS_anotada	1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+QCY28516.1	parcial_NBRC	intermedia	A	CDS_anotada	0	homólogos_en_otros_loci	sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+QCY28638.1	parcial_NBRC	intermedia	A	CDS_anotada	0		sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+ADF41484.1	control_RBH	corta	A	CDS_anotada	1a	proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF39625.1	control_RBH	corta	A	CDS_anotada	1a	homólogos_en_otros_loci,patrón_multicopia,proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF40244.1	control_RBH	corta	A	CDS_anotada	1a	homólogos_en_otros_loci,patrón_multicopia,proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF38613.1	control_RBH	corta	A	CDS_anotada	1a	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF37693.1	control_RBH	corta	A	CDS_anotada	1a	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF39347.1	control_RBH	corta	A	CDS_anotada	1a	proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF37153.1	control_RBH	intermedia	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+ADF41419.1	control_RBH	intermedia	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+ADF40896.1	control_RBH	intermedia	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+ADF42065.1	control_RBH	intermedia	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+ADF37578.1	control_RBH	intermedia	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+ADF39823.1	control_RBH	intermedia	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+ADF40960.1	control_RBH	larga	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+ADF40216.1	control_RBH	larga	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+ADF37045.1	control_RBH	larga	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+ADF41943.1	control_RBH	larga	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+ADF41872.1	control_RBH	larga	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+ADF37398.1	control_RBH	larga	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+ADF38652.1	control_RBH	intermedia	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+ADF38603.1	control_RBH	larga	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+ADF40100.1	cand_DSM	corta	B	CDS_anotada	2	homólogos_en_otros_loci,proteína_corta	intervalo entre anclas sin cadena por encima del ruido
+ADF38047.1	cand_DSM	corta	A	region_no_anotada	1b	proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF39703.1	cand_DSM	corta	A	pseudogen	1c	proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF40243.1	cand_DSM	corta	A	region_no_anotada	1b	homólogos_en_otros_loci,patrón_multicopia,proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF40127.1	cand_DSM	corta	A	region_no_anotada	1b	proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF38315.1	cand_DSM	corta	A	CDS_anotada_hebra_opuesta_solape_parcial	1b	proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF39721.1	cand_DSM	corta	A	region_no_anotada	1b	proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF40309.1	cand_DSM	intermedia	B	CDS_anotada	2	homólogos_en_otros_loci	intervalo entre anclas sin cadena por encima del ruido
+ADF38680.1	cand_DSM	intermedia	C	CDS_anotada	2		intervalo entre anclas sin cadena por encima del ruido
+ADF40298.1	cand_DSM	intermedia	C	CDS_anotada	2		intervalo entre anclas sin cadena por encima del ruido
+ADF38637.1	cand_DSM	intermedia	C	CDS_anotada_hebra_opuesta	4		sin intervalo, sin proyección y sin homólogos significativos
+ADF38642.1	cand_DSM	intermedia	C	CDS_anotada_hebra_opuesta	4		sin intervalo, sin proyección y sin homólogos significativos
+ADF40603.1	cand_DSM	intermedia	A	CDS_anotada	1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+ADF40503.1	cand_DSM	intermedia	B	CDS_anotada	2	homólogos_en_otros_loci,patrón_multicopia	intervalo entre anclas sin cadena por encima del ruido
+ADF39261.1	cand_DSM	larga	C	CDS_anotada	2		intervalo entre anclas sin cadena por encima del ruido
+ADF37978.1	cand_DSM	larga	B	CDS_anotada	1a	homólogos_en_otros_loci,patrón_multicopia,mejor_cadena_global_fuera_del_locus,cobertura_parcial	cadena sobre el ruido en el locus correspondiente
+ADF40661.1	cand_DSM	larga	B	CDS_anotada	2	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido
+ADF39603.1	cand_DSM	larga	C	CDS_anotada	4		sin intervalo, sin proyección y sin homólogos significativos
+ADF38597.1	cand_DSM	larga	B	CDS_anotada	4	homólogos_en_otros_loci,patrón_multicopia	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína
+ADF37982.1	cand_DSM	larga	B	CDS_anotada	4	homólogos_en_otros_loci	solo señal cercana al ruido en el locus correspondiente
+ADF40545.1	parcial_DSM	corta	A	CDS_anotada	1a	homólogos_en_otros_loci,patrón_multicopia,proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF39681.1	parcial_DSM	corta	A	CDS_anotada	1a	proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF38475.1	parcial_DSM	corta	A	CDS_anotada	1a	proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF39564.1	parcial_DSM	corta	A	CDS_anotada	1a	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente
+ADF41164.1	parcial_DSM	intermedia	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+ADF39759.1	parcial_DSM	intermedia	A	CDS_anotada	1a		cadena sobre el ruido en el locus correspondiente
+ADF38196.1	parcial_DSM	intermedia	B	CDS_anotada_hebra_opuesta_solape_parcial	1c	homólogos_en_otros_loci,patrón_multicopia,mejor_cadena_global_fuera_del_locus	cadena sobre el ruido en el locus correspondiente
+ADF40749.1	parcial_DSM	intermedia	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+ADF41621.1	parcial_DSM	larga	A	CDS_anotada	1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente
+ADF37530.1	parcial_DSM	larga	A	CDS_anotada	1a	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente

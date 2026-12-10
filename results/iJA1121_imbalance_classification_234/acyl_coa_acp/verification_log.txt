@@ -1,0 +1,41 @@
+OK	24_reacciones	24
+OK	sin_duplicados	
+OK	coinciden_con_familias_de_firma	
+OK	coinciden_con_clasificacion	
+OK	sin_solape_con_ACP_fragmento	
+OK	ecuaciones_reproducibles	
+OK	balance_elemental_reproducible	
+OK	balance_de_carga_reproducible	
+OK	prediccion_22_de_22	22 True
+OK	subgrupos_particion	
+OK	subgrupo_tabla_igual_subgrupos	
+OK	representativas_validas	11
+OK	representativas_cubren_subgrupos	
+OK	sin_nivel_de_evidencia	
+OK	preguntas_reacciones_validas	[]
+OK	informe_cita_todas_las_representativas	
+OK	informe_numero_representativas	
+OK	informe_S1_n	
+OK	informe_S2_n	
+OK	informe_S3_n	
+OK	informe_S4_n	
+OK	informe_S5_n	
+OK	informe_S6_n	
+OK	informe_escenario_E1	
+OK	informe_escenario_E2	
+OK	informe_escenario_E3	
+OK	informe_11_vectores	
+OK	informe_comparadores	
+OK	informe_otros_8	
+OK	rerun_iguales_entre_si	
+OK	rerun_igual_a_tablas	8 archivos
+OK	sha256_41598_2019_55041_MOESM2_ESM.xml	
+OK	sha256_iJA1121.xml	
+OK	memote_reporte_DSM_319_bactabolize.html	
+OK	memote_reporte_DSM_319_gapseq.html	
+OK	memote_reporte_NBRC_15308_bactabolize.html	
+OK	memote_reporte_NBRC_15308_gapseq.html	
+OK	memote_reporte_iJA1121.html	
+OK	sin_cambios_fuera_de_la_carpeta	
+OK	sin_pycache	
+RESULTADO SIN FALLOS

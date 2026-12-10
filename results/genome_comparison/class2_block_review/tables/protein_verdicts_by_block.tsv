@@ -1,0 +1,39 @@
+bloque	veredicto_proteina	n_proteinas
+B01	actividad presente en ambas cepas (otra familia)	1
+B01	conservada (similitud_alineada_no_RBH)	3
+B01	función presente en ambas cepas (copia adicional)	1
+B01	homólogo distante en otro locus	3
+B01	sin correspondencia detectada	10
+B02	homólogo distante en otro locus	2
+B02	sin correspondencia detectada	1
+B03	actividad presente en ambas cepas (otra familia)	1
+B03	conservada (similitud_alineada_no_RBH)	2
+B03	sin correspondencia detectada	6
+B04	conservada (similitud_alineada_no_RBH)	6
+B04	función presente en ambas cepas (copia adicional)	2
+B04	homólogo distante en otro locus	3
+B04	sin correspondencia detectada	2
+B05	conservada (similitud_alineada_no_RBH)	2
+B05	sin correspondencia detectada	3
+B06	homólogo distante en otro locus	2
+B06	sin correspondencia detectada	11
+B07	conservada (RBH)	2
+B07	correspondencia en el locus (1a)	2
+B07	función presente en ambas cepas (copia adicional)	2
+B07	homólogo distante en otro locus	4
+B07	no concluyente (clase 4)	1
+B07	sin correspondencia detectada	2
+B08	actividad presente en ambas cepas (otra familia)	1
+B08	conservada (RBH)	4
+B08	conservada (similitud_alineada_no_RBH)	2
+B08	correspondencia en el locus (1a)	2
+B08	función presente en ambas cepas (copia adicional)	1
+B08	homólogo distante en otro locus	8
+B08	sin correspondencia detectada	20
+B09	homólogo distante en otro locus	1
+B09	sin correspondencia detectada	4
+B10	homólogo distante en otro locus	1
+B10	sin correspondencia detectada	3
+B11	conservada (similitud_alineada_no_RBH)	1
+B11	homólogo distante en otro locus	3
+B11	sin correspondencia detectada	2

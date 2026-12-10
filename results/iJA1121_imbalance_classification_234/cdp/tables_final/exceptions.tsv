@@ -1,0 +1,3 @@
+reaction_id	in_block	reason	equation	delta_elements	delta_charge	formula_substitutions	charge_substitutions	delta_after_chebi	delta_charge_after_chebi	external_reference	closes_with_protons
+bm01563	True	Dentro de las 19: 2 H adicionales por la fórmula de C04881[c]	45 CDPGL[c] + C04881[c] <=> 45 CMP[c] + cpd15661[c]	H-47	0	C04881[c]=C71H116N2O17P2	CMP[c]=-2	H-45	-45	RHEA:33815;RHEA:13565	True
+bm01551	False	Fuera de las 19 (firma distinta): CTP + GL3P = PPI + CDP-glicerol	GL3P[c] + CTP[c] <=> PPI[c] + CDPGL[c]	H+1	0		CTP[c]=-4;GL3P[c]=-2;PPI[c]=-3	H+1	+1	RHEA:13361 (H+ como sustrato)	True

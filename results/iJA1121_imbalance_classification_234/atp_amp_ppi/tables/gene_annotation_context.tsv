@@ -1,0 +1,5 @@
+locus_tag	gene	product	in_model_gpr_of_block
+BMD_0098	lysS	lysyl-tRNA synthetase	False
+BMD_0213	ddl	D-alanine--D-alanine ligase	False
+BMD_0913	dltE	D-alanyl-lipoteichoic acid biosynthesis protein	False
+BMD_5108	degU	two-component response regulator DegU	True

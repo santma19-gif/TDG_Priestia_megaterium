@@ -1,0 +1,5 @@
+subgroup	name	reactions	transformation
+SG1	Activación en dos pasos vía acil-adenilato	bm00392;bm00391;bm00394;bm00393	Ácido + ATP → acil-adenilato + PPI; acil-adenilato + CoA → acil-CoA + AMP (acetato y propionato)
+SG2	Ligasas de un paso con ATP → AMP + PPI	bm01618;bm01249;bm01251	Palmitato a palmitoil-CoA; lipoato a proteína; biotina a biotinil-AMP
+SG3	Especie incoherente con la ecuación	bm00223;bm01635	Hidratación de propenoil-CoA; reducción de trans-oct-2-enoil-CoA
+SG4	Oxidación de 2-metilbutanoil-CoA	bm01648;bm01647	Deshidrogenación del acil-CoA y reoxidación con O2

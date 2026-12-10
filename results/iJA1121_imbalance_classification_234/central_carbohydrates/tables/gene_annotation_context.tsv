@@ -1,0 +1,21 @@
+reaction_id	locus_tag	in_gff	gff_gene	gff_product	gpr
+bm00258	BMD_4923	True	pgi	glucose-6-phosphate isomerase	BMD_4923
+bm00260	BMD_4923	True	pgi	glucose-6-phosphate isomerase	BMD_4923
+bm00268	BMD_0773	True	licH	6-phospho-beta-glucosidase	(BMD_3359 or BMD_1020 or BMD_0773)
+bm00268	BMD_1020	True		6-phospho-beta-glucosidase	(BMD_3359 or BMD_1020 or BMD_0773)
+bm00268	BMD_3359	True		6-phospho-beta-glucosidase	(BMD_3359 or BMD_1020 or BMD_0773)
+bm00296	BMD_1913	True	zwf	glucose-6-phosphate 1-dehydrogenase	(BMD_5196 or BMD_3268 or BMD_1913)
+bm00296	BMD_3268	True	zwf	glucose-6-phosphate 1-dehydrogenase	(BMD_5196 or BMD_3268 or BMD_1913)
+bm00296	BMD_5196	True	zwf	glucose-6-phosphate 1-dehydrogenase	(BMD_5196 or BMD_3268 or BMD_1913)
+bm01243	BMD_4487	True	glk	glucokinase	BMD_4487
+bm01141	BMD_0882	True	sacP	phosphotransferase system (PTS) sucrose-specific enzyme IIBC component	(BMD_3721 or BMD_0882 or BMD_3696 or BMD_4002)
+bm01141	BMD_3696	True		PTS system, glucose subfamily	(BMD_3721 or BMD_0882 or BMD_3696 or BMD_4002)
+bm01141	BMD_3721	True		PTS system, sucrose-specific IIABC component	(BMD_3721 or BMD_0882 or BMD_3696 or BMD_4002)
+bm01141	BMD_4002	True		PTS system, sucrose-specific IIBC component	(BMD_3721 or BMD_0882 or BMD_3696 or BMD_4002)
+bm01148	BMD_1797	True		oligo-1,6-glucosidase (Oligosaccharide alpha-1,6-glucosidase) (Sucrase-isomaltase) (Isomaltase) (Dextrin 6-alpha-D-glucanohydrolase)	BMD_1797
+bm00411	BMD_0497	True	iolB	5-deoxy-glucuronate isomerase	(BMD_3465 and BMD_0497)
+bm00411	BMD_3465	True	iolB	5-deoxy-glucuronate isomerase	(BMD_3465 and BMD_0497)
+bm01166	BMD_2852	True	kduD	2-deoxy-D-gluconate 3-dehydrogenase	BMD_2852
+bm00285	BMD_4755	True	icd	isocitrate dehydrogenase, NADP-dependent	BMD_4755
+bm00286	BMD_4755	True	icd	isocitrate dehydrogenase, NADP-dependent	BMD_4755
+bm01169	BMD_1915	True	ycsA	tartrate dehydrogenase/decarboxylase	BMD_1915

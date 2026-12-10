@@ -1,0 +1,60 @@
+inicio: 2026-12-02T03:52:21+00:00
+python 3.10.22 | cobra 0.32.1 | memote 0.17.0 | optlang 1.9.1
+
+===== NBRC_15308
+sbml: models/gapseq/NBRC_15308_gapseq.xml sha256: 200a34b1dd0d8144b6ad7aa7e772f88a344ca7a08417231309c2fe84094536c9
+informe: results/memote/reporte_NBRC_15308_gapseq.html
+reacciones 2804 | metabolitos 2267 | genes 1089 | frontera 198 | biomasa ['bio1'] | internas 2605
+consistencia estequiométrica (reproducida): True | informe: True
+metabolitos no conservados (reproducido): 0 | informe: 0
+conjuntos mínimos inconsistentes (informe): 0
+desbalance de masa: 4 ['rxn06302_c0', 'rxn06596_c0', 'rxn11975_c0', 'rxn12029_c0'] | coincide con informe: True
+desbalance de carga: 2 ['rxn11975_c0', 'rxn12029_c0'] | coincide con informe: True
+metabolitos sin fórmula: 0 | sin carga en el SBML: 0
+metabolitos con símbolos que no son elementos químicos (excluidos R y X): 4
+   cpd12795_c0 (Crosslinked peptideglycan-c0) fórmula='NA' -> {'N': 1, 'A': 1} | reacciones: ['rxn06302_c0']
+   cpd11632_e0 (hn-e0) fórmula='Z' -> {'Z': 1} | reacciones: ['EX_cpd11632_e0', 'rxn31154_c0']
+   cpd11632_c0 (hn-c0) fórmula='Z' -> {'Z': 1} | reacciones: ['rxn31154_c0']
+   cpd11416_c0 (Biomass) fórmula='NA' -> {'N': 1, 'A': 1} | reacciones: ['EX_cpd11416_c0', 'bio1']
+metabolitos con R o X en la fórmula: 270
+  rxn06302_c0 | masa:True carga:False | Δelem: A=-1;C=29;H=41;N=4;O=16;R=2 | Δcarga: 0 | solo H: False | sin fórmula: - | sin carga: -
+      D-Alanine-c0 + Crosslinked peptideglycan-c0 <=> Murein-c0
+  rxn06596_c0 | masa:True carga:False | Δelem: C=2;H=4 | Δcarga: 0 | solo H: False | sin fórmula: - | sin carga: -
+      O2-c0 + Carboxylic acid-c0 + Reduced flavoprotein-c0 --> H2O-c0 + Oxidized flavoprotein-c0 + alpha-Hydroxy fatty acid-c0
+  rxn11975_c0 | masa:True carga:True | Δelem: H=1 | Δcarga: 1 | solo H: True | sin fórmula: - | sin carga: -
+      H2O-c0 + Formate-c0 + Estradiol-c0 + Oxidized flavoprotein-c0 <-- O2-c0 + Reduced flavoprotein-c0 + 19-Oxotestosterone-c0
+  rxn12029_c0 | masa:True carga:True | Δelem: H=1 | Δcarga: 1 | solo H: True | sin fórmula: - | sin carga: -
+      2.0 O2-c0 + 2.0 Reduced flavoprotein-c0 + Irinotecan-c0 --> 2.0 H2O-c0 + 2.0 Oxidized flavoprotein-c0 + NPC-c0 + Glutaral-c0
+matriz consistente: ninguna reacción la rompe; cualquier subconjunto de reacciones internas también es consistente.
+
+===== DSM_319
+sbml: models/gapseq/DSM_319_gapseq.xml sha256: c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
+informe: results/memote/reporte_DSM_319_gapseq.html
+reacciones 2771 | metabolitos 2249 | genes 1057 | frontera 195 | biomasa ['bio1'] | internas 2575
+consistencia estequiométrica (reproducida): True | informe: True
+metabolitos no conservados (reproducido): 0 | informe: 0
+conjuntos mínimos inconsistentes (informe): 0
+desbalance de masa: 4 ['rxn06302_c0', 'rxn06596_c0', 'rxn11975_c0', 'rxn12029_c0'] | coincide con informe: True
+desbalance de carga: 2 ['rxn11975_c0', 'rxn12029_c0'] | coincide con informe: True
+metabolitos sin fórmula: 0 | sin carga en el SBML: 0
+metabolitos con símbolos que no son elementos químicos (excluidos R y X): 4
+   cpd12795_c0 (Crosslinked peptideglycan-c0) fórmula='NA' -> {'N': 1, 'A': 1} | reacciones: ['rxn06302_c0']
+   cpd11632_e0 (hn-e0) fórmula='Z' -> {'Z': 1} | reacciones: ['EX_cpd11632_e0', 'rxn31154_c0']
+   cpd11632_c0 (hn-c0) fórmula='Z' -> {'Z': 1} | reacciones: ['rxn31154_c0']
+   cpd11416_c0 (Biomass) fórmula='NA' -> {'N': 1, 'A': 1} | reacciones: ['EX_cpd11416_c0', 'bio1']
+metabolitos con R o X en la fórmula: 270
+  rxn06302_c0 | masa:True carga:False | Δelem: A=-1;C=29;H=41;N=4;O=16;R=2 | Δcarga: 0 | solo H: False | sin fórmula: - | sin carga: -
+      D-Alanine-c0 + Crosslinked peptideglycan-c0 <=> Murein-c0
+  rxn06596_c0 | masa:True carga:False | Δelem: C=2;H=4 | Δcarga: 0 | solo H: False | sin fórmula: - | sin carga: -
+      O2-c0 + Carboxylic acid-c0 + Reduced flavoprotein-c0 --> H2O-c0 + Oxidized flavoprotein-c0 + alpha-Hydroxy fatty acid-c0
+  rxn11975_c0 | masa:True carga:True | Δelem: H=1 | Δcarga: 1 | solo H: True | sin fórmula: - | sin carga: -
+      H2O-c0 + Formate-c0 + Estradiol-c0 + Oxidized flavoprotein-c0 <-- O2-c0 + Reduced flavoprotein-c0 + 19-Oxotestosterone-c0
+  rxn12029_c0 | masa:True carga:True | Δelem: H=1 | Δcarga: 1 | solo H: True | sin fórmula: - | sin carga: -
+      2.0 O2-c0 + 2.0 Reduced flavoprotein-c0 + Irinotecan-c0 --> 2.0 H2O-c0 + 2.0 Oxidized flavoprotein-c0 + NPC-c0 + Glutaral-c0
+matriz consistente: ninguna reacción la rompe; cualquier subconjunto de reacciones internas también es consistente.
+
+===== comparación
+masa  compartidas: ['rxn06302_c0', 'rxn06596_c0', 'rxn11975_c0', 'rxn12029_c0'] | solo NBRC: [] | solo DSM: []
+carga compartidas: ['rxn11975_c0', 'rxn12029_c0'] | solo NBRC: [] | solo DSM: []
+
+fin: 2026-12-02T03:52:33+00:00

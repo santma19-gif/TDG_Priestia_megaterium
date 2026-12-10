@@ -1,0 +1,34 @@
+script: v4_formaldehyde
+inicio (UTC): 2026-12-10T03:42:24+00:00
+python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
+entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
+entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+entrada: results/model_comparison_DSM319/tables/p1_media.tsv | sha256 f58d96684e5ca6f33fbc847ac7da5d33c4cda099d650683ba892998b2d040276
+
+== iJA1121: formaldehído = FALD[c] (Formaldehyde); reacciones que lo usan: 4
+   permitido v=   0 | crecimiento 0.070530 (optimal) | entrada usada (pFBA) -0.0
+   permitido v= 0.5 | crecimiento 0.074397 (optimal) | entrada usada (pFBA) 0.5
+   permitido v=   1 | crecimiento 0.078263 (optimal) | entrada usada (pFBA) 1.0
+   permitido v=   2 | crecimiento 0.085997 (optimal) | entrada usada (pFBA) 2.0
+   permitido v=   5 | crecimiento 0.109198 (optimal) | entrada usada (pFBA) 5.0
+   permitido v=  10 | crecimiento 0.147865 (optimal) | entrada usada (pFBA) 10.0
+   forzado   v=   0 | crecimiento 0.070530 (optimal) | entrada usada (pFBA) 
+   forzado   v= 0.5 | crecimiento 0.074397 (optimal) | entrada usada (pFBA) 
+   forzado   v=   1 | crecimiento 0.078263 (optimal) | entrada usada (pFBA) 
+   forzado   v=   2 | crecimiento 0.085997 (optimal) | entrada usada (pFBA) 
+   forzado   v=   5 | crecimiento 0.109198 (optimal) | entrada usada (pFBA) 
+   forzado   v=  10 | crecimiento 0.147865 (optimal) | entrada usada (pFBA) 
+== gapseq_DSM319: formaldehído = cpd00055_c0 (Formaldehyde-c0); reacciones que lo usan: 15
+   permitido v=   0 | crecimiento 0.151486 (optimal) | entrada usada (pFBA) -0.0
+   permitido v= 0.5 | crecimiento 0.159791 (optimal) | entrada usada (pFBA) 0.5
+   permitido v=   1 | crecimiento 0.168096 (optimal) | entrada usada (pFBA) 1.0
+   permitido v=   2 | crecimiento 0.184706 (optimal) | entrada usada (pFBA) 2.0
+   permitido v=   5 | crecimiento 0.234537 (optimal) | entrada usada (pFBA) 5.0
+   permitido v=  10 | crecimiento 0.317588 (optimal) | entrada usada (pFBA) 10.0
+   forzado   v=   0 | crecimiento 0.151486 (optimal) | entrada usada (pFBA) 
+   forzado   v= 0.5 | crecimiento 0.159791 (optimal) | entrada usada (pFBA) 
+   forzado   v=   1 | crecimiento 0.168096 (optimal) | entrada usada (pFBA) 
+   forzado   v=   2 | crecimiento 0.184706 (optimal) | entrada usada (pFBA) 
+   forzado   v=   5 | crecimiento 0.234537 (optimal) | entrada usada (pFBA) 
+   forzado   v=  10 | crecimiento 0.317588 (optimal) | entrada usada (pFBA) 
+fin (UTC): 2026-12-10T03:42:33+00:00

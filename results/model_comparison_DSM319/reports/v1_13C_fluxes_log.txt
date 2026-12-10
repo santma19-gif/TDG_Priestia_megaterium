@@ -1,0 +1,46 @@
+script: v1_13C_fluxes
+inicio (UTC): 2026-12-10T03:54:16+00:00
+python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
+entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
+entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+entrada: results/model_comparison_DSM319/tables/p1_media.tsv | sha256 f58d96684e5ca6f33fbc847ac7da5d33c4cda099d650683ba892998b2d040276
+entrada: results/model_comparison_DSM319/tables/v0_13C_reaction_mapping_proposal.tsv | sha256 8002f1d0567ca0585c99f0c8cee55844c44084f84dbad8da833f0d2d3aa954e4
+entrada: data/experimental/iJA1121_Aminian-Dehkordi_2019/fig10_13C_fluxes_fva.tsv | sha256 6f7ea8a8adfa76c116d090a3377310525068af5dd4a5ab1e926b39dca59499c7
+
+== iJA1121: glucosa fijada en 1.52 | crecimiento máximo 0.070530 h-1
+    1 exp   31.0 | FVA100          -1.2 a 98.0 | FVA90         -61.1 a 98.9 | dentro90 si | pFBA     98.0 (error +67.0)
+    2 exp  100.0 | FVA100           0.0 a 99.2 | FVA90          0.0 a 100.0 | dentro90 si | pFBA     99.2 (error -0.8)
+    3 exp  159.0 | FVA100        180.7 a 185.2 | FVA90        142.7 a 226.7 | dentro90 si | pFBA    180.7 (error +21.7)
+    4 exp  155.0 | FVA100        177.1 a 871.4 | FVA90       139.4 a 1072.2 | dentro90 si | pFBA    177.1 (error +22.1)
+    5 exp   21.0 | FVA100          -1.7 a -1.7 | FVA90         -41.5 a 18.5 | dentro90 no | pFBA     -1.7 (error -22.7)
+    6 exp   21.0 | FVA100          -0.1 a -0.1 | FVA90         -40.1 a 19.9 | dentro90 no | pFBA     -0.1 (error -21.1)
+    7 exp  157.0 | FVA100        180.7 a 185.2 | FVA90        142.7 a 226.7 | dentro90 si | pFBA    180.7 (error +23.7)
+    8 exp   75.0 | FVA100          -0.0 a 94.4 | FVA90        -16.2 a 135.0 | dentro90 si | pFBA     94.4 (error +19.4)
+    9 exp   22.0 | FVA100          -0.1 a -0.1 | FVA90         -40.1 a 19.9 | dentro90 no | pFBA     -0.1 (error -22.1)
+   10 exp  114.0 | FVA100           -inf a inf | FVA90           -inf a inf | dentro90 si | pFBA    141.0 (error +27.0)
+   11 exp   10.0 | FVA100            0.0 a 0.0 | FVA90           0.0 a 40.0 | dentro90 si | pFBA      0.0 (error -10.0)
+   12 exp   57.0 | FVA100            0.0 a 0.0 | FVA90           0.0 a 40.0 | dentro90 no | pFBA      0.0 (error -57.0)
+   13 exp   90.0 | FVA100       -562.6 a 136.1 | FVA90       -698.4 a 182.5 | dentro90 si | pFBA    131.6 (error +41.6)
+   14 exp   82.0 | FVA100          140.7 a inf | FVA90           66.6 a inf | dentro90 si | pFBA    140.7 (error +58.7)
+   15 exp   38.0 | FVA100          0.0 a 694.3 | FVA90          0.0 a 852.8 | dentro90 si | pFBA      0.0 (error -38.0)
+   16 exp    0.0 | FVA100          0.0 a 694.3 | FVA90          0.0 a 852.8 | dentro90 si | pFBA      0.0 (error +0.0)
+   resumen: dentro FVA100 6/16 | dentro FVA90 12/16 | FVA90 no acotados 2 | dentro y acotado 10 | MAE pFBA 28.3 %
+== gapseq_DSM319: glucosa fijada en 1.52 | crecimiento máximo 0.151486 h-1
+    1 exp   31.0 | FVA100          -3.2 a 96.8 | FVA90       -237.8 a 179.7 | dentro90 si | pFBA     90.7 (error +59.7)
+    2 exp  100.0 | FVA100          0.0 a 100.0 | FVA90          0.0 a 182.6 | dentro90 si | pFBA     93.9 (error -6.1)
+    3 exp  159.0 | FVA100        153.6 a 161.1 | FVA90         20.2 a 275.1 | dentro90 si | pFBA    153.7 (error -5.3)
+    4 exp  155.0 | FVA100        100.0 a 117.5 | FVA90       -140.0 a 293.5 | dentro90 si | pFBA    110.2 (error -44.8)
+    5 exp   21.0 | FVA100          -4.5 a -0.8 | FVA90         -60.7 a 79.9 | dentro90 si | pFBA     -4.5 (error -25.5)
+    6 exp   21.0 | FVA100          -52.1 a 3.4 | FVA90        -222.0 a 83.7 | dentro90 si | pFBA     -0.3 (error -21.3)
+    7 exp  157.0 | FVA100        153.6 a 161.1 | FVA90         18.3 a 183.2 | dentro90 si | pFBA    153.7 (error -3.3)
+    8 exp   75.0 | FVA100          38.1 a 90.1 | FVA90       -130.7 a 256.1 | dentro90 si | pFBA     83.7 (error +8.7)
+    9 exp   22.0 | FVA100           -inf a inf | FVA90           -inf a inf | dentro90 si | pFBA     -0.3 (error -22.3)
+   10 exp  114.0 | FVA100         -45.8 a 99.6 | FVA90       -163.5 a 247.9 | dentro90 si | pFBA     79.5 (error -34.5)
+   11 exp   10.0 | FVA100            0.0 a 0.0 | FVA90           0.0 a 41.3 | dentro90 si | pFBA      0.0 (error -10.0)
+   12 exp   57.0 | FVA100            0.0 a 0.0 | FVA90          0.0 a 165.0 | dentro90 si | pFBA      0.0 (error -57.0)
+   13 exp   90.0 | FVA100           0.0 a 67.3 | FVA90          0.0 a 190.5 | dentro90 si | pFBA     59.1 (error -30.9)
+   14 exp   82.0 | FVA100           50.3 a inf | FVA90          -56.3 a inf | dentro90 si | pFBA     50.4 (error -31.6)
+   15 exp   38.0 | FVA100           0.0 a 17.5 | FVA90          0.0 a 268.5 | dentro90 si | pFBA      0.0 (error -38.0)
+   16 exp    0.0 | FVA100        -52.7 a -35.2 | FVA90       -297.5 a 136.0 | dentro90 si | pFBA    -35.2 (error -35.2)
+   resumen: dentro FVA100 7/16 | dentro FVA90 16/16 | FVA90 no acotados 2 | dentro y acotado 14 | MAE pFBA 27.1 %
+fin (UTC): 2026-12-10T03:54:22+00:00

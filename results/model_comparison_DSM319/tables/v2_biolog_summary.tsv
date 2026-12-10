@@ -1,0 +1,10 @@
+modelo	umbral	subconjunto	n	VP	VN	FP	FN	exactitud	sensibilidad	especificidad	MCC
+iJA1121	abs	69_fuentes	69	44	19	1	5	0.913	0.898	0.95	0.808
+iJA1121	abs	56_no_TablaS1	56	34	19	1	2	0.946	0.944	0.95	0.885
+iJA1121	rel	69_fuentes	69	44	19	1	5	0.913	0.898	0.95	0.808
+iJA1121	rel	56_no_TablaS1	56	34	19	1	2	0.946	0.944	0.95	0.885
+gapseq_DSM319	abs	69_fuentes	69	29	16	4	20	0.652	0.592	0.8	0.356
+gapseq_DSM319	abs	56_no_TablaS1	56	25	16	4	11	0.732	0.694	0.8	0.474
+gapseq_DSM319	rel	69_fuentes	69	29	16	4	20	0.652	0.592	0.8	0.356
+gapseq_DSM319	rel	56_no_TablaS1	56	25	16	4	11	0.732	0.694	0.8	0.474
+iJA1121_vs_Fig3	abs	69_fuentes	69					0.913			beta-Methyl-D-Glucoside;D-Serine;L-Galactonic Acid Lactone;Methyl Pyruvate;alpha-Keto-Glutaric Acid;Bromo-Succinic Acid

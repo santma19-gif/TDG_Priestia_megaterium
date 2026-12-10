@@ -1,0 +1,112 @@
+cepa	replicon	locus_tag	protein_id	product	categoria
+NBRC	CP035094.1	EQG57_01340	QCY23312.1	four-carbon acid sugar kinase family protein	unico
+NBRC	CP035094.1	EQG57_01355	QCY23315.1	4-hydroxythreonine-4-phosphate dehydrogenase PdxA	unico
+NBRC	CP035094.1	EQG57_05530	QCY24069.1	glycosyltransferase family 2 protein	unico
+NBRC	CP035094.1	EQG57_05630	QCY24087.1	acyltransferase	unico
+NBRC	CP035094.1	EQG57_05640	QCY24089.1	polysaccharide biosynthesis tyrosine autokinase	unico
+NBRC	CP035094.1	EQG57_05665	QCY24094.1	glycosyltransferase family 2 protein	unico
+NBRC	CP035094.1	EQG57_05670	QCY24095.1	glycosyltransferase family 1 protein	unico
+NBRC	CP035094.1	EQG57_05695	QCY24100.1	glycosyltransferase family 1 protein	unico
+NBRC	CP035094.1	EQG57_05715	QCY24104.1	ABC transporter permease	unico
+NBRC	CP035094.1	EQG57_05720	QCY24105.1	teichoic acids export ABC transporter ATP-binding subunit TagH	unico
+NBRC	CP035094.1	EQG57_05750	QCY24109.1	GDP-L-fucose synthase	unico
+NBRC	CP035094.1	EQG57_05760	QCY24111.1	glycosyltransferase WbuB	unico
+NBRC	CP035094.1	EQG57_05765	QCY24112.1	acyltransferase	unico
+NBRC	CP035094.1	EQG57_05770	QCY24113.1	acyltransferase	unico
+NBRC	CP035094.1	EQG57_05775	QCY24114.1	glycosyltransferase family 2 protein	unico
+NBRC	CP035094.1	EQG57_05780	QCY24115.1	glycosyltransferase	unico
+NBRC	CP035094.1	EQG57_05785	QCY24116.1	glycosyltransferase	unico
+NBRC	CP035094.1	EQG57_05790	QCY24117.1	acyltransferase	unico
+NBRC	CP035094.1	EQG57_05800	QCY24119.1	glycosyltransferase family 1 protein	unico
+NBRC	CP035094.1	EQG57_05825	QCY24124.1	mannose-6-phosphate isomerase, class I	unico
+NBRC	CP035094.1	EQG57_05855	QCY24130.1	glycosyltransferase WbuB	unico
+NBRC	CP035094.1	EQG57_05860	QCY24131.1	glycosyltransferase	unico
+NBRC	CP035094.1	EQG57_06875	QCY24325.1	BCCT family transporter	unico
+NBRC	CP035094.1	EQG57_08345	QCY24603.1	GNAT family N-acetyltransferase	unico
+NBRC	CP035094.1	EQG57_08635	QCY24657.1	DMT family transporter	unico
+NBRC	CP035094.1	EQG57_08735	QCY24676.1	PLP-dependent aminotransferase family protein	unico
+NBRC	CP035094.1	EQG57_08920	QCY24712.1	GNAT family N-acetyltransferase	unico
+NBRC	CP035094.1	EQG57_09230	QCY24768.1	aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme	unico
+NBRC	CP035094.1	EQG57_09700	QCY24849.1	glycosyltransferase	unico
+NBRC	CP035094.1	EQG57_10675	QCY25036.1	HAMP domain-containing histidine kinase	unico
+NBRC	CP035094.1	EQG57_10685	QCY25037.1	permease	unico
+NBRC	CP035094.1	EQG57_10795	QCY25059.1	Gfo/Idh/MocA family oxidoreductase	unico
+NBRC	CP035094.1	EQG57_11040	QCY25104.1	nucleotidyltransferase domain-containing protein	unico
+NBRC	CP035094.1	EQG57_11385	QCY25164.1	GNAT family N-acetyltransferase	unico
+NBRC	CP035094.1	EQG57_11625	QCY25204.1	glycosyltransferase family 2 protein	unico
+NBRC	CP035094.1	EQG57_11630	QCY25205.1	glycosyltransferase family 1 protein	unico
+NBRC	CP035094.1	EQG57_12540	QCY25381.1	FtsX-like permease family protein	unico
+NBRC	CP035094.1	EQG57_12855	QCY25437.1	SDR family oxidoreductase	unico
+NBRC	CP035094.1	EQG57_12870	QCY25438.1	SDR family oxidoreductase	unico
+NBRC	CP035094.1	EQG57_13015	QCY25459.1	EamA family transporter	unico
+NBRC	CP035094.1	EQG57_13330	QCY25517.1	ethanolamine permease	unico
+NBRC	CP035094.1	EQG57_13350	QCY25521.1	energy-coupled thiamine transporter ThiT	unico
+NBRC	CP035094.1	EQG57_14760	QCY25767.1	NAAT family transporter	unico
+NBRC	CP035094.1	EQG57_14960	QCY25800.1	MFS transporter	unico
+NBRC	CP035094.1	EQG57_15615	QCY28252.1	AbgT family transporter	unico
+NBRC	CP035094.1	EQG57_16905	QCY26171.1	PTS galactitol transporter subunit IIC	unico
+NBRC	CP035094.1	EQG57_16910	QCY26172.1	PTS galactitol transporter subunit IIB	unico
+NBRC	CP035094.1	EQG57_16915	QCY26173.1	PTS galactitol transporter subunit IIB	unico
+NBRC	CP035094.1	EQG57_16920	QCY26174.1	PTS sugar transporter subunit IIA	unico
+NBRC	CP035094.1	EQG57_17130	QCY26215.1	GNAT family N-acetyltransferase	unico
+NBRC	CP035094.1	EQG57_17175	QCY26224.1	shikimate kinase	unico
+NBRC	CP035094.1	EQG57_17595	QCY26305.1	PTS beta-glucoside transporter subunit EIIBCA	unico
+NBRC	CP035094.1	EQG57_18695	QCY26499.1	DMT family transporter	unico
+NBRC	CP035094.1	EQG57_18710	QCY26502.1	MFS transporter	unico
+NBRC	CP035094.1	EQG57_19180	QCY26584.1	ABC transporter permease	unico
+NBRC	CP035094.1	EQG57_19235	QCY26594.1	lysine transporter LysE	unico
+NBRC	CP035094.1	EQG57_19245	QCY26596.1	terpene synthase	unico
+NBRC	CP035094.1	EQG57_20425	QCY26816.1	ABC transporter substrate-binding protein	unico
+NBRC	CP035094.1	EQG57_22490	QCY27217.1	glycosyltransferase	unico
+NBRC	CP035094.1	EQG57_23145	QCY27346.1	vitamin B12-dependent ribonucleotide reductase	unico
+NBRC	CP035094.1	EQG57_23150	QCY27347.1	ribonucleotide reductase	unico
+NBRC	CP035094.1	EQG57_23275	QCY27370.1	PTS mannose transporter subunit IID	unico
+NBRC	CP035094.1	EQG57_23830	QCY27473.1	diacylglycerol kinase family protein	unico
+NBRC	CP035094.1	EQG57_26015	QCY27875.1	methionine/alanine import family NSS transporter small subunit	unico
+NBRC	CP035094.1	EQG57_27205	QCY28308.1	glycosyltransferase family 2 protein	unico
+DSM	CP001982.1	BMD_1109	ADF37970.1	putative asparagine synthetase	unico
+DSM	CP001982.1	BMD_1111	ADF37972.1	serine acetyltransferase (SAT)	unico
+DSM	CP001982.1	BMD_1117	ADF37978.1	glycosyl transferase, family 2	unico
+DSM	CP001982.1	BMD_1118	ADF37979.1	glycosyl transferase, family 2	unico
+DSM	CP001982.1	BMD_1119	ADF37980.1	glycosyl transferase, group 1	unico
+DSM	CP001982.1	BMD_1120	ADF37981.1	glycosyl transferase, group 1	unico
+DSM	CP001982.1	BMD_1331	ADF38192.1	glycine/betaine transporter	unico
+DSM	CP001982.1	BMD_1526	ADF38385.1	pyruvate kinase	unico
+DSM	CP001982.1	BMD_1581	ADF38439.1	amino acid permease	unico
+DSM	CP001982.1	BMD_1610	ADF38467.1	acetyltransferase, GNAT family	unico
+DSM	CP001982.1	BMD_1774	ADF38627.1	major facilitator family transporter	unico
+DSM	CP001982.1	BMD_1810	ADF38663.1	permease family protein	unico
+DSM	CP001982.1	BMD_1813	ADF38666.1	permease family protein	unico
+DSM	CP001982.1	BMD_1831	ADF38684.1	putative glutamine amidotransferase	unico
+DSM	CP001982.1	BMD_1832	ADF38685.1	oligopeptide ABC transporter, oligopeptide-binding protein	unico
+DSM	CP001982.1	BMD_2104	ADF38957.1	NADH-dependent dehydrogenase	unico
+DSM	CP001982.1	BMD_2359	ADF39207.1	threonyl-tRNA synthetase	unico
+DSM	CP001982.1	BMD_2360	ADF39208.1	threonyl-tRNA synthetase 2 (Threonine--tRNA ligase)(ThrRS)	unico
+DSM	CP001982.1	BMD_2473	ADF39319.1	acetyltransferase, GNAT family	unico
+DSM	CP001982.1	BMD_2477	ADF39323.1	3-demethylubiquinone-9 3-methyltransferase	unico
+DSM	CP001982.1	BMD_2523	ADF39368.1	thiamine transporter protein (Thia_YuaJ) family protein	unico
+DSM	CP001982.1	BMD_2721	ADF39564.1	isoleucyl-tRNA synthetase (Isoleucine--tRNA ligase)(IleRS)	unico
+DSM	CP001982.1	BMD_2762	ADF39603.1	iron permease, FTR1 family	unico
+DSM	CP001982.1	BMD_2789	ADF39630.1	methyltransferase	unico
+DSM	CP001982.1	BMD_2810	ADF39651.1	permease	unico
+DSM	CP001982.1	BMD_2940	ADF39781.1	putative branched-chain amino acid ABC transporter, permease protein	unico
+DSM	CP001982.1	BMD_2941	ADF39782.1	putative branched-chain amino acid ABC transporter, permease protein	unico
+DSM	CP001982.1	BMD_2942	ADF39783.1	putative branched-chain amino acid ABC transporter, branched-chain amino acid-binding protein	unico
+DSM	CP001982.1	BMD_3323	ADF40163.1	putative taurine ABC transporter, taurine-binding protein	unico
+DSM	CP001982.1	BMD_3425	ADF40265.1	glucuronate isomerase	unico
+DSM	CP001982.1	BMD_3430	ADF40270.1	ABC transporter, ATP-binding protein, C-terminal end	unico
+DSM	CP001982.1	BMD_3461	ADF40301.1	myo-inositol 2-dehydrogenase	unico
+DSM	CP001982.1	BMD_3462	ADF40302.1	putative transporter, major facilitator family	unico
+DSM	CP001982.1	BMD_3465	ADF40305.1	5-deoxy-glucuronate isomerase	unico
+DSM	CP001982.1	BMD_3505	ADF40345.1	transporter, major facilitator family	unico
+DSM	CP001982.1	BMD_3610	ADF40443.1	shikimate 5-dehydrogenase	unico
+DSM	CP001982.1	BMD_3627	ADF40460.1	arsenate reductase	unico
+DSM	CP001982.1	BMD_3662	ADF40495.1	acetaldehyde dehydrogenase (acetylating)	unico
+DSM	CP001982.1	BMD_3671	ADF40504.1	ethanolamine two-component sensor histidine kinase	unico
+DSM	CP001982.1	BMD_3681	ADF40514.1	S-adenosylmethionine:2-demethylmenaquinone methyltransferase	unico
+DSM	CP001982.1	BMD_3824	ADF40657.1	glycosyl transferase, family 2	unico
+DSM	CP001982.1	BMD_4040	ADF40871.1	two-component sensor histidine kinase	unico
+DSM	CP001982.1	BMD_4536	ADF41360.1	diacylglycerol kinase	unico
+DSM	CP001982.1	BMD_4798	ADF41621.1	acetyl-coenzyme A synthetase	unico
+DSM	CP001982.1	BMD_5207	ADF42006.1	glycosyl transferase, family 2	unico
+DSM	CP001982.1	BMD_5234	ADF42033.1	two-component sensor histidine kinase	unico

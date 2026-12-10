@@ -1,0 +1,22 @@
+reaction_a	reaction_b	shared_metabolite	relation	producer	consumer	producer_direction	consumer_direction	direction_allowed_by_model	scale	net_equation	net_delta_elements	net_delta_charge	net_equivalent_in_model
+bm01565	bm01566	C00348[c];cpd15666[c]	comparten_metabolito										
+bm01565	bm01567	C00348[c];cpd15666[c]	comparten_metabolito										
+bm01565	bm01570	cpd15666[c]	comparten_metabolito										
+bm01565	bm01557	C00348[c]	comparten_metabolito										
+bm01565	bm01558	C00348[c]	consecutiva	bm01565	bm01558	directa	directa	True	1:1	1 cpd15661[c] + 1 cpd15666[c] + 1 UGMDA[c] => 1 cpd15667[c] + 1 UMP[c] + 1 C05897[c]	H+3	0	
+bm01565	bm01558	C00348[c]	consecutiva	bm01558	bm01565	inversa	inversa	True	1:1	1 UMP[c] + 1 C05897[c] + 1 cpd15667[c] => 1 UGMDA[c] + 1 cpd15661[c] + 1 cpd15666[c]	H-3	0	
+bm01566	bm01567	C00348[c];cpd15666[c]	comparten_metabolito										
+bm01566	bm01570	cpd15666[c]	comparten_metabolito										
+bm01566	bm01557	C00348[c]	comparten_metabolito										
+bm01566	bm01558	C00348[c]	consecutiva	bm01566	bm01558	directa	directa	True	1:1	1 cpd15662[c] + 1 cpd15666[c] + 1 UGMDA[c] => 1 cpd15669[c] + 1 UMP[c] + 1 C05897[c]	H+3	0	
+bm01566	bm01558	C00348[c]	consecutiva	bm01558	bm01566	inversa	inversa	True	1:1	1 UMP[c] + 1 C05897[c] + 1 cpd15669[c] => 1 UGMDA[c] + 1 cpd15662[c] + 1 cpd15666[c]	H-3	0	
+bm01567	bm01570	cpd15666[c]	comparten_metabolito										
+bm01567	bm01557	C00348[c]	comparten_metabolito										
+bm01567	bm01558	C00348[c]	consecutiva	bm01567	bm01558	directa	directa	True	1:1	1 cpd15663[c] + 1 cpd15666[c] + 1 UGMDA[c] => 1 cpd15668[c] + 1 UMP[c] + 1 C05897[c]	H+3	0	
+bm01567	bm01558	C00348[c]	consecutiva	bm01558	bm01567	inversa	inversa	True	1:1	1 UMP[c] + 1 C05897[c] + 1 cpd15668[c] => 1 UGMDA[c] + 1 cpd15663[c] + 1 cpd15666[c]	H-3	0	
+bm01570	bm01557	UDCPDP[c]	consecutiva	bm01570	bm01557	directa	directa	True	1:1	1 UAAGMDA[c] + 1 cpd15666[c] + 1 H2O[c] => 1 cpd15665[c] + 1 H[c] + 1 PI[c] + 1 C00348[c]	H+1	0	
+bm01570	bm01557	UDCPDP[c]	consecutiva	bm01557	bm01570	inversa	inversa	False	1:1	1 H[c] + 1 PI[c] + 1 C00348[c] + 1 cpd15665[c] => 1 H2O[c] + 1 UAAGMDA[c] + 1 cpd15666[c]	H-1	0	
+bm01557	bm01558	C00348[c]	consecutiva	bm01557	bm01558	directa	directa	True	1:1	1 H2O[c] + 1 UDCPDP[c] + 1 UGMDA[c] => 1 H[c] + 1 PI[c] + 1 UMP[c] + 1 C05897[c]	H+4	0	
+bm01557	bm01558	C00348[c]	consecutiva	bm01558	bm01557	inversa	inversa	False	1:1	1 UMP[c] + 1 C05897[c] + 1 H[c] + 1 PI[c] => 1 UGMDA[c] + 1 H2O[c] + 1 UDCPDP[c]	H-4	0	
+bm01552	bm01553	C00842[c]	consecutiva	bm01552	bm01553	directa	directa	True	1:1	1 G1P[c] + 1 DTTP[c] => 1 PPI[c] + 1 ALA[c] + 1 H2O[c]	C-13;H-14;N-1;O-13;P-2	2	
+bm01552	bm01553	C00842[c]	consecutiva	bm01553	bm01552	inversa	inversa	False	1:1	1 ALA[c] + 1 H2O[c] + 1 PPI[c] => 1 G1P[c] + 1 DTTP[c]	C+13;H+14;N+1;O+13;P+2	-2	

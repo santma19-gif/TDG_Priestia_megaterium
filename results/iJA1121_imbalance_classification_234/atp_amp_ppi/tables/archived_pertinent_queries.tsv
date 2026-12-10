@@ -1,0 +1,8 @@
+batch	source	identifier	purpose	url	retrieved_utc	http_status	sha256	file_matches_manifest
+cdp/raw	chebi	33019	PPI(3-)	https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:33019/	2026-11-10T01:49:49+00:00	200	0df99980abb41067e17be26b877dc3c58a307a031f36821da5f74311b102116d	True
+cdp/raw	bigg_universal_met	ppi	PPI en BiGG	http://bigg.ucsd.edu/api/v2/universal/metabolites/ppi	2026-11-10T01:51:34+00:00	200	f91eb318fb3b9feae20534f62069f66357cbdd78972bc311307744d1501a99e5	True
+cdp/raw_supplement	bigg_universal_met	atp	ATP en BiGG	http://bigg.ucsd.edu/api/v2/universal/metabolites/atp	2026-11-10T01:53:47+00:00	200	2d90d10acbbb66bc7acee1730f34b84eb0f6479d58368ce6e804d166fddf7a0d	True
+cdp/raw_supplement	bigg_universal_met	amp	AMP en BiGG	http://bigg.ucsd.edu/api/v2/universal/metabolites/amp	2026-11-10T01:53:46+00:00	200	ed3bda1d6bc3e954c9fffab421f6634e04ea35ead1736e7d2ffe850a2e64a771	True
+cdp/raw_supplement	bigg_universal_met	ala__D	D-alanina en BiGG	http://bigg.ucsd.edu/api/v2/universal/metabolites/ala__D	2026-11-10T01:53:44+00:00	200	4ac83a5fe82287d93669857f67e462a01476644b3bde53c82b36c438af6e201e	True
+cdp/raw_supplement	bigg_universal_rxn	LIPO3S24_BS	LTA con D-Ala en iYO844	http://bigg.ucsd.edu/api/v2/universal/reactions/LIPO3S24_BS	2026-11-10T01:53:29+00:00	200	20d3f09bbd7cce943176da3c165f525d816c498907fc06e42e5e7735eab7ae8f	True
+cdp/raw_supplement	bigg_universal_rxn	TECA2S	WTA con D-Ala en iSB619	http://bigg.ucsd.edu/api/v2/universal/reactions/TECA2S	2026-11-10T01:53:33+00:00	200	9f453bb371c7eb5dea999056d28d5fe5a5f1c915308ccded240169e00151a9ee	True

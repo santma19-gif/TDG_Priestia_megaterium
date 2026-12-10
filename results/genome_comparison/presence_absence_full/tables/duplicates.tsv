@@ -1,0 +1,21 @@
+id_grupo_duplicado	n_en_1095	proteinas_en_1095	grupos	clases	clase_concordante	copias_fuera_de_las_1095
+0342c29038ad	2	QCY28595.1,QCY28606.1	cand_NBRC_plasmido	0	True	
+0530942646a3	3	QCY24758.1,QCY28333.1,QCY28565.1	cand_NBRC_cromosoma,cand_NBRC_plasmido	0,3	False	
+07ecc5ca1da0	2	QCY26508.1,QCY28651.1	cand_NBRC_cromosoma,cand_NBRC_plasmido	0,2	False	
+1a470578f1ee	2	QCY28320.1,QCY28506.1	cand_NBRC_plasmido	0	True	
+2607813a7f0b	2	QCY26691.1,QCY28670.1	cand_NBRC_cromosoma,cand_NBRC_plasmido	0,2	False	
+2ecf150d06ac	2	QCY28312.1,QCY28450.1	cand_NBRC_plasmido	0	True	
+31c65b08b8a1	2	QCY24564.1,QCY28353.1	cand_NBRC_cromosoma,cand_NBRC_plasmido	0,2	False	
+3680488b937d	2	QCY24737.1,QCY26511.1	cand_NBRC_cromosoma	2,4	False	
+7471f990734d	3	QCY24759.1,QCY28332.1,QCY28566.1	cand_NBRC_cromosoma,cand_NBRC_plasmido	0,4	False	
+76113d141545	3	QCY24757.1,QCY28334.1,QCY28564.1	cand_NBRC_cromosoma,cand_NBRC_plasmido	0,4	False	
+7f8b25db3870	3	QCY25546.1,QCY28436.1,QCY28644.1	cand_NBRC_cromosoma,cand_NBRC_plasmido	0,2	False	
+84fea2d505a8	4	QCY26941.1,QCY28346.1,QCY28361.1,QCY28408.1	cand_NBRC_cromosoma,cand_NBRC_plasmido	0,2	False	
+99d2ccbbbd61	2	QCY28314.1,QCY28452.1	cand_NBRC_plasmido	0	True	
+9ecf5b81c1a6	2	QCY28319.1,QCY28507.1	cand_NBRC_plasmido	0	True	
+9f05ae422cda	2	QCY26692.1,QCY28669.1	cand_NBRC_cromosoma,cand_NBRC_plasmido	0,2	False	
+9f372eac9c54	9	QCY25398.1,QCY25951.1,QCY26507.1,QCY26510.1,QCY28318.1,QCY28456.1,QCY28505.1,QCY28650.1,QCY28653.1	cand_NBRC_cromosoma,cand_NBRC_plasmido	0,2	False	
+c6aaa2e0ddbe	2	QCY28317.1,QCY28455.1	cand_NBRC_plasmido	0	True	
+ce1cf724cc39	2	QCY26509.1,QCY28652.1	cand_NBRC_cromosoma,cand_NBRC_plasmido	0,2	False	
+d76f71846f54	2	QCY28642.1,QCY28679.1	cand_NBRC_plasmido	0	True	
+fb1fe28a4428	2	QCY28313.1,QCY28451.1	cand_NBRC_plasmido	0	True	

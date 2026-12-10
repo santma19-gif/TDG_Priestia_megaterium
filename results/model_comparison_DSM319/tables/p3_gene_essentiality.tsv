@@ -1,0 +1,1410 @@
+locus_tag	en_iJA1121	en_gapseq	gen_gapseq	crecimiento_iJA1121	esencial_abs_iJA1121	esencial_rel_iJA1121	reacciones_inactivadas_iJA1121	crecimiento_gapseq	esencial_abs_gapseq	esencial_rel_gapseq	reacciones_inactivadas_gapseq	causa_discrepancia_abs	clases_P6_inactivadas
+BMD_0013	si	si	CP001982_1_8	-0.0	si	si	bm00810	0.0	si	si	rxn00834_c0;rxn11768_c0		
+BMD_0014	no	si	CP001982_1_9					0.498308	no	no			
+BMD_0015	si	si	CP001982_1_10	0.232006	no	no		0.498308	no	no			
+BMD_0016	si	si	CP001982_1_11	0.232006	no	no		0.0	si	si	rxn05144_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_0017	no	si	CP001982_1_12					0.498308	no	no	rxn06446_c0		
+BMD_0019	si	si	CP001982_1_13	0.0	si	si	bm00819;bm00820;bm00833	0.498287	no	no	rxn00134_c0;rxn01220_c0;rxn01508_c0;rxn01668_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_0020	si	si	CP001982_1_14	0.230933	no	no	bm00847	0.498308	no	no			
+BMD_0045	no	si	CP001982_1_24					0.498308	no	no			
+BMD_0046	si	si	CP001982_1_25	0.0	si	si	bm00900;bm00903	0.0	si	si	rxn00108_c0;rxn01513_c0;rxn01517_c0		
+BMD_0055	si	si	CP001982_1_34	0.232006	no	no	bm00204	0.498308	no	no	rxn06443_c0		
+BMD_0063	si	si	CP001982_1_41	-0.0	si	si	bm01123	0.0	si	si	rxn03908_c0		
+BMD_0067	si	si	CP001982_1_45	-0.0	si	si	bm00361;bm00362;bm01550;bm01555	0.0	si	si	rxn00293_c0;rxn03638_c0		
+BMD_0068	si	si	CP001982_1_46	0.232006	no	no	bm00306	-0.0	si	si	rxn00770_c0;rxn15108_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_0076	no	si	CP001982_1_53					0.498308	no	no			
+BMD_0088	si	si	CP001982_1_63	0.232006	no	no	bm00813	0.498308	no	no	rxn00836_c0;rxn11765_c0;rxn11766_c0;rxn11773_c0		
+BMD_0089	no	si	CP001982_1_64					0.498308	no	no			
+BMD_0090	si	si	CP001982_1_65	0.232006	no	no	bm00674;bm00677	0.0	si	si	rxn02128_c0;rxn03047_c0;rxn12510_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_0092	si	si	CP001982_1_67	0.232006	no	no		0.498308	no	no			
+BMD_0093	si	si	CP001982_1_68	0.0	si	si	bm00706	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_0094	si	si	CP001982_1_69	-0.0	si	si	bm00706	0.0	si	si	rxn00726_c0;rxn00727_c0		
+BMD_0095	si	si	CP001982_1_70	-0.0	si	si	bm00707	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_0096	si	no		-0.0	si	si	bm00704;bm01175;bm01244						
+BMD_0097	si	no		0.232006	no	no	bm00705						
+BMD_0098	no	si	CP001982_1_73					0.498308	no	no	rxn08857_c0		
+BMD_0109	si	si	CP001982_1_81	-0.0	si	si	bm01122	0.0	si	si	rxn03907_c0		
+BMD_0110	si	si	CP001982_1_82	0.0	si	si	bm01124	-0.0	si	si	rxn03910_c0		
+BMD_0111	si	si	CP001982_1_83	0.232006	no	no	bm00725	0.0	si	si	rxn06937_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_0112	si	si	CP001982_1_84	0.232006	no	no		0.0	si	si	rxn00423_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_0113	no	si	CP001982_1_85					0.498308	no	no	rxn06435_c0		
+BMD_0155	si	si	CP001982_1_127	-0.0	si	si	bm00641;bm00830	0.0	si	si	rxn00097_c0;rxn01127_c0		
+BMD_0156	si	no		0.232006	no	no							
+BMD_0162	si	si	CP001982_1_134	0.232006	no	no	Rt_bm00985	0.498308	no	no			
+BMD_0163	si	si	CP001982_1_135	0.232006	no	no	Rt_bm00985	0.498308	no	no			
+BMD_0164	si	si	CP001982_1_136	0.232006	no	no	Rt_bm00985	0.498308	no	no			
+BMD_0169	no	si	CP001982_1_141					0.498308	no	no			
+BMD_0185	si	si	CP001982_1_148	0.232006	no	no		0.498308	no	no			
+BMD_0191	si	si	CP001982_1_154	-0.0	si	si	bm00360	-0.0	si	si	rxn01485_c0		
+BMD_0192	si	si	CP001982_1_155	0.0	si	si	bm00369	0.0	si	si	rxn00555_c0;rxn15064_c0		
+BMD_0196	si	si	CP001982_1_158	0.232006	no	no	Rt_bm00990	0.498308	no	no	rxn05617_c0		
+BMD_0198	si	si	CP001982_1_160	0.232006	no	no	bm00329	0.498308	no	no	rxn00546_c0;rxn15354_c0		
+BMD_0204	si	si	CP001982_1_166	0.232006	no	no	Rt_bm00981;Rt_bm00982	0.498308	no	no			
+BMD_0205	si	no		0.232006	no	no	Rt_bm00981;Rt_bm00982						
+BMD_0206	si	no		0.232006	no	no	Rt_bm00981;Rt_bm00982						
+BMD_0207	si	si	CP001982_1_169	0.232006	no	no	Rt_bm00981;Rt_bm00982	0.498308	no	no			
+BMD_0210	si	no		0.232006	no	no							
+BMD_0213	si	si	CP001982_1_175	0.0	si	si	bm00469	0.498308	no	no	rxn00851_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_0214	si	si	CP001982_1_176	0.0	si	si	bm00470	0.0	si	si	rxn03140_c0;rxn03141_c0;rxn03164_c0		
+BMD_0218	si	no		0.232006	no	no	bm00629						
+BMD_0220	si	si	CP001982_1_182	0.0	si	si	bm00224	0.498308	no	no	rxn00320_c0	esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_0226	si	si	CP001982_1_188	0.232006	no	no		0.498308	no	no			
+BMD_0230	si	no		0.232006	no	no							
+BMD_0265	si	si	CP001982_1_210	0.0	si	si	bm00811;bm00812	-0.0	si	si	rxn00916_c0;rxn00917_c0;rxn11772_c0		
+BMD_0266	si	si	CP001982_1_211	0.232006	no	no		0.498308	no	no			
+BMD_0271	si	si	CP001982_1_213	0.0	si	si	bm00803	0.498308	no	no	rxn05115_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_0272	si	si	CP001982_1_214	-0.0	si	si	bm00804	0.498308	no	no	rxn05114_c0;rxn10053_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_0273	si	si	CP001982_1_215	-0.0	si	si	bm00806;bm00818	0.0	si	si	rxn00800_c0;rxn03136_c0		
+BMD_0274	si	si	CP001982_1_216	0.0	si	si	bm00805	0.0	si	si	rxn03147_c0		
+BMD_0275	si	no		-0.0	si	si	bm00801						
+BMD_0276	si	si	CP001982_1_218	-0.0	si	si	bm00801	0.0	si	si	rxn03084_c0		
+BMD_0277	si	si	CP001982_1_219	-0.0	si	si	bm00801	-0.0	si	si	rxn03084_c0		
+BMD_0278	si	si	CP001982_1_220	-0.0	si	si	bm00798	0.0	si	si	rxn00790_c0		
+BMD_0279	si	si	CP001982_1_221	-0.0	si	si	bm00802	0.0	si	si	rxn02937_c0		
+BMD_0280	si	si	CP001982_1_222	0.0	si	si	bm00715;bm00800	0.497987	no	no	rxn03004_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida;probable
+BMD_0281	si	si	CP001982_1_223	-0.0	si	si	bm00808;bm00809	0.0	si	si	rxn00832_c0;rxn03137_c0		
+BMD_0282	si	si	CP001982_1_224	-0.0	si	si	bm00799	0.0	si	si	rxn02895_c0		
+BMD_0284	si	si	CP001982_1_226	0.232006	no	no		0.498308	no	no			
+BMD_0286	no	si	CP001982_1_228					0.498308	no	no	rxn06438_c0		
+BMD_0293	no	si	CP001982_1_235					0.498308	no	no	rxn00231_c0;rxn00938_c0;rxn01843_c0;rxn02222_c0;rxn02275_c0;rxn03839_c0;rxn03869_c0;rxn06522_c0		
+BMD_0294	no	si	CP001982_1_236					0.498308	no	no	rxn90115_c0		
+BMD_0295	si	si	CP001982_1_237	0.23194	no	no	bm00561;bm00562;bm00563;bm00564;bm00565;bm00566;bm00604;bm00605;bm00606	0.498308	no	no	rxn06139_c0;rxn08294_c0;rxn08295_c0;rxn08296_c0;rxn08297_c0;rxn08298_c0;rxn08299_c0;rxn08300_c0;rxn10253_c0;rxn10254_c0;rxn10255_c0;rxn10256_c0;rxn10257_c0;rxn10258_c0		
+BMD_0303	si	no		0.232006	no	no							
+BMD_0304	si	no		0.232006	no	no							
+BMD_0305	si	si	CP001982_1_248	0.232006	no	no	bm00297	0.498308	no	no	rxn01476_c0		
+BMD_0306	si	no		0.232006	no	no	bm01176						
+BMD_0311	no	si	CP001982_1_254					0.498308	no	no			
+BMD_0315	no	si	CP001982_1_258					0.498308	no	no			
+BMD_0326	si	no		0.232006	no	no							
+BMD_0335	si	si	CP001982_1_277	0.232006	no	no		0.498308	no	no			
+BMD_0339	si	no		0.232006	no	no							
+BMD_0352	no	si	CP001982_1_294					0.498308	no	no			
+BMD_0357	no	si	CP001982_1_299					0.498308	no	no	rxn90033_c0		
+BMD_0363	si	no		0.232006	no	no	bm00133						
+BMD_0366	no	si	CP001982_1_308					0.498308	no	no	rxn01313_c0;rxn01314_c0;rxn05087_c0;rxn05088_c0		
+BMD_0367	si	si	CP001982_1_309	0.232006	no	no		0.498308	no	no			
+BMD_0370	si	si	CP001982_1_312	0.232006	no	no		0.498308	no	no			
+BMD_0372	no	si	CP001982_1_314					0.498308	no	no			
+BMD_0375	no	si	CP001982_1_318					0.498308	no	no			
+BMD_0378	si	si	CP001982_1_321	0.232006	no	no	Rt_bm01000;Rt_bm01001;Rt_bm01005	0.498308	no	no			
+BMD_0383	si	si	CP001982_1_326	0.232006	no	no		0.498308	no	no			
+BMD_0387	si	si	CP001982_1_330	0.232006	no	no		0.498308	no	no			
+BMD_0391	si	si	CP001982_1_335	0.232006	no	no	Rt_bm01056;Rt_bm01058;Rt_bm01062	0.498308	no	no			
+BMD_0392	si	no		0.232006	no	no							
+BMD_0404	si	no		0.0	si	si	bm01412;bm01416;bm01420;bm01424;bm01428;bm01432;bm01437;bm01441;bm01445;bm01449;bm01453;bm01457;bm01462;bm01466;bm01470;bm01474;bm01478;bm01482;bm01512;bm01560						
+BMD_0405	no	si	CP001982_1_349					0.498308	no	no			
+BMD_0408	no	si	CP001982_1_352					0.498308	no	no	rxn00116_c0;rxn00120_c0;rxn00236_c0;rxn00241_c0;rxn00366_c0;rxn00408_c0;rxn00436_c0;rxn00513_c0;rxn00706_c0;rxn01511_c0;rxn01666_c0;rxn01677_c0;rxn09011_c0;rxn09012_c0;rxn09516_c0;rxn09517_c0;rxn10583_c0;rxn10584_c0;rxn38189_c0		
+BMD_0409	no	si	CP001982_1_353					0.498308	no	no			
+BMD_0411	si	si	CP001982_1_355	0.232006	no	no		0.498308	no	no			
+BMD_0415	si	no		0.232006	no	no							
+BMD_0450	si	si	CP001982_1_376	0.232006	no	no	bm00633	0.0	si	si	rxn08131_c0;rxn20643_c0;rxn41668_c0	esencial solo en gapseq: ruta_alternativa_en_otro	agrupacion_distinta;solo_gapseq
+BMD_0452	si	si	CP001982_1_378	0.232006	no	no		0.498308	no	no			
+BMD_0453	si	si	CP001982_1_379	0.232006	no	no		0.498308	no	no			
+BMD_0457	no	si	CP001982_1_383					0.498308	no	no			
+BMD_0459	si	si	CP001982_1_385	0.232006	no	no		0.498308	no	no			
+BMD_0460	si	si	CP001982_1_386	0.232006	no	no	bm00695	0.498308	no	no	rxn05927_c0		
+BMD_0462	si	si	CP001982_1_388	0.232006	no	no	Rt_bm00966	0.498308	no	no			
+BMD_0463	si	no		0.232006	no	no	Rt_bm00966						
+BMD_0464	si	no		0.232006	no	no	Rt_bm00966						
+BMD_0465	si	si	CP001982_1_391	0.232006	no	no	Rt_bm00966	0.498308	no	no			
+BMD_0466	si	no		0.232006	no	no							
+BMD_0469	no	si	CP001982_1_395					0.498308	no	no			
+BMD_0484	si	si	CP001982_1_406	0.232006	no	no		0.498308	no	no			
+BMD_0490	si	si	CP001982_1_412	0.232006	no	no		0.498308	no	no			
+BMD_0491	si	si	CP001982_1_413	0.232006	no	no		0.498308	no	no			
+BMD_0492	no	si	CP001982_1_414					0.498308	no	no			
+BMD_0493	si	si	CP001982_1_415	0.232006	no	no		0.498308	no	no			
+BMD_0494	si	si	CP001982_1_416	0.232006	no	no	bm00410	0.498308	no	no			
+BMD_0495	si	si	CP001982_1_417	0.232006	no	no	bm00409	0.498308	no	no			
+BMD_0497	si	no		0.232006	no	no	bm00411						
+BMD_0514	si	si	CP001982_1_436	0.232006	no	no		0.498308	no	no			
+BMD_0523	si	si	CP001982_1_445	0.232006	no	no		0.498308	no	no			
+BMD_0524	si	si	CP001982_1_446	0.232006	no	no	bm00048;bm00278;bm00388	0.498308	no	no			
+BMD_0533	si	no		0.232006	no	no	Rt_bm01028						
+BMD_0534	si	si	CP001982_1_456	0.232006	no	no	bm00508	0.498308	no	no	rxn00615_c0		
+BMD_0535	si	no		0.232006	no	no	bm00445						
+BMD_0536	si	si	CP001982_1_458	0.232006	no	no		0.498308	no	no			
+BMD_0537	si	no		0.232006	no	no							
+BMD_0543	no	si	CP001982_1_464					0.498308	no	no	rxn00668_c0		
+BMD_0544	si	si	CP001982_1_465	0.232006	no	no	bm00668;bm00815;bm00825;bm00836;bm00920	0.498308	no	no			
+BMD_0545	no	si	CP001982_1_466					0.498308	no	no			
+BMD_0551	si	no		0.232006	no	no	bm01247						
+BMD_0552	si	si	CP001982_1_473	0.232006	no	no	bm00198;bm00220;bm00636	0.0	si	si	rxn00269_c0;rxn01778_c0;rxn02071_c0;rxn02091_c0;rxn02946_c0;rxn04092_c0;rxn04093_c0;rxn04094_c0;rxn05110_c0;rxn05978_c0;rxn23045_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;probable;solo_gapseq
+BMD_0554	no	si	CP001982_1_475					-0.0	si	si	rxn27289_c0		
+BMD_0555	no	si	CP001982_1_476					0.498308	no	no			
+BMD_0556	si	si	CP001982_1_477	0.232006	no	no	bm00634;bm00635	0.498308	no	no			
+BMD_0557	no	si	CP001982_1_478					0.498308	no	no	rxn01104_c0;rxn01216_c0		
+BMD_0563	si	si	CP001982_1_484	0.232006	no	no		0.498308	no	no			
+BMD_0573	si	no		0.232006	no	no	bm00734						
+BMD_0574	no	si	CP001982_1_494					0.498308	no	no			
+BMD_0575	no	si	CP001982_1_495					0.498308	no	no			
+BMD_0578	si	no		0.232006	no	no							
+BMD_0579	si	no		0.232006	no	no							
+BMD_0587	no	si	CP001982_1_509					0.498308	no	no			
+BMD_0588	si	si	CP001982_1_510	0.232006	no	no	bm00032	0.498308	no	no	rxn02914_c0;rxn03445_c0		
+BMD_0596	no	si	CP001982_1_518					0.498308	no	no			
+BMD_0600	no	si	CP001982_1_522					0.498308	no	no			
+BMD_0601	si	si	CP001982_1_523	0.232006	no	no	bm00731;bm00733	-0.0	si	si	rxn02288_c0;rxn03384_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_0602	si	si	CP001982_1_524	0.232006	no	no	bm00737;bm00738	-0.0	si	si	rxn00224_c0;rxn46036_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_0603	si	si	CP001982_1_525	0.232006	no	no		0.498308	no	no			
+BMD_0605	no	si	CP001982_1_527					0.498308	no	no			
+BMD_0606	si	no		0.232006	no	no							
+BMD_0611	si	si	CP001982_1_533	0.232006	no	no		0.498308	no	no	rxn07584_c0;rxn07585_c0;rxn15699_c0		
+BMD_0612	si	si	CP001982_1_534	0.232006	no	no		0.498308	no	no	rxn00964_c0		
+BMD_0613	no	si	CP001982_1_535					0.498308	no	no	rxn01504_c0		
+BMD_0637	si	si	CP001982_1_537	0.232006	no	no	bm00380	0.498308	no	no	rxn00289_c0;rxn00336_c0;rxn09402_c0;rxn15045_c0;rxn15046_c0		
+BMD_0641	si	si	CP001982_1_541	0.232006	no	no		0.498308	no	no			
+BMD_0656	si	si	CP001982_1_556	0.232006	no	no		0.497274	no	no	rxn00340_c0;rxn00416_c0		
+BMD_0659	si	no		0.232006	no	no	bm01201;bm01202						
+BMD_0662	si	si	CP001982_1_562	0.232006	no	no		0.498308	no	no			
+BMD_0663	si	si	CP001982_1_563	0.232006	no	no	bm00136;bm00216	0.498308	no	no	rxn00467_c0;rxn00468_c0		
+BMD_0665	si	si	CP001982_1_565	0.232006	no	no		0.498308	no	no			
+BMD_0667	no	si	CP001982_1_568					0.498308	no	no			
+BMD_0675	no	si	CP001982_1_576					0.498308	no	no			
+BMD_0678	si	si	CP001982_1_579	0.0	si	si	bm00124	0.498308	no	no	rxn02465_c0;rxn16619_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_0679	si	si	CP001982_1_580	0.0	si	si	bm00122;bm00127	0.498308	no	no	rxn01636_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_0680	si	si	CP001982_1_581	-0.0	si	si	bm00123	0.498308	no	no	rxn01917_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_0681	si	si	CP001982_1_582	0.0	si	si	bm00125;bm01221	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_0682	si	si	CP001982_1_583	0.232006	no	no		0.498308	no	no			
+BMD_0683	si	si	CP001982_1_584	0.232006	no	no		0.498308	no	no			
+BMD_0684	si	si	CP001982_1_585	0.0	si	si	bm00128	-0.0	si	si	rxn01019_c0		
+BMD_0689	si	si	CP001982_1_591	0.232006	no	no	bm00337	0.498308	no	no	rxn00808_c0;rxn15120_c0;rxn15121_c0		
+BMD_0690	si	si	CP001982_1_592	0.232006	no	no	bm00338	0.498308	no	no	rxn00701_c0		
+BMD_0696	si	si	CP001982_1_599	0.232006	no	no		0.498308	no	no			
+BMD_0697	si	si	CP001982_1_600	0.0	si	si	bm00682;bm00683;bm01409;bm01413;bm01417;bm01421;bm01425;bm01429;bm01434;bm01438;bm01442;bm01446;bm01450;bm01454;bm01459;bm01463;bm01467;bm01471;bm01475;bm01479;bm01509;bm01536;bm01537;bm01538;bm01539;bm01540;bm01541;bm01632	0.498308	no	no	rxn07997_c0;rxn07998_c0;rxn08000_c0;rxn08001_c0;rxn08002_c0;rxn13667_c0;rxn13668_c0;rxn13669_c0;rxn13671_c0;rxn13673_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	agrupacion_distinta;compartida;solo_iJA1121
+BMD_0702	no	si	CP001982_1_605					0.498308	no	no			
+BMD_0705	no	si	CP001982_1_608					0.498308	no	no	rxn06448_c0		
+BMD_0707	no	si	CP001982_1_610					0.498308	no	no			
+BMD_0708	no	si	CP001982_1_611					0.498308	no	no			
+BMD_0712	no	si	CP001982_1_616					0.498308	no	no			
+BMD_0713	si	no		0.232006	no	no							
+BMD_0716	si	no		0.232006	no	no	Rt_bm01105						
+BMD_0717	si	si	CP001982_1_621	0.232006	no	no	Rt_bm01105	0.498308	no	no			
+BMD_0720	si	si	CP001982_1_624	0.232006	no	no		0.498308	no	no			
+BMD_0729	si	si	CP001982_1_633	0.232006	no	no		0.498308	no	no			
+BMD_0730	si	si	CP001982_1_634	0.232006	no	no		0.498308	no	no			
+BMD_0734	si	no		0.232006	no	no							
+BMD_0750	si	no		0.232006	no	no							
+BMD_0753	si	si	CP001982_1_660	0.232006	no	no		0.498308	no	no			
+BMD_0754	si	si	CP001982_1_661	0.232006	no	no	bm00314	0.498308	no	no			
+BMD_0755	si	no		0.232006	no	no							
+BMD_0756	si	si	CP001982_1_663	0.232006	no	no		0.498308	no	no			
+BMD_0765	si	si	CP001982_1_671	0.232006	no	no		0.498308	no	no			
+BMD_0770	si	no		0.232006	no	no							
+BMD_0771	si	no		0.232006	no	no							
+BMD_0772	si	no		0.232006	no	no							
+BMD_0773	si	no		0.232006	no	no							
+BMD_0778	si	si	CP001982_1_685	0.232006	no	no		0.498308	no	no			
+BMD_0779	si	si	CP001982_1_686	0.232006	no	no	bm00457	0.498308	no	no			
+BMD_0780	si	no		0.232006	no	no	Rt_bm01018						
+BMD_0781	si	si	CP001982_1_688	0.232006	no	no		0.498308	no	no			
+BMD_0785	si	si	CP001982_1_692	0.232006	no	no	bm01248	0.498308	no	no	rxn00462_c0		
+BMD_0786	si	no		0.232006	no	no	bm01236						
+BMD_0787	no	si	CP001982_1_694					0.498308	no	no			
+BMD_0789	si	si	CP001982_1_696	0.232006	no	no	bm00404	0.498308	no	no	rxn02113_c0;rxn15383_c0		
+BMD_0790	si	si	CP001982_1_697	0.232006	no	no		0.498308	no	no			
+BMD_0795	no	si	CP001982_1_703					0.498308	no	no	rxn03085_c0		
+BMD_0797	no	si	CP001982_1_705					0.498308	no	no	rxn14087_c0		
+BMD_0798	no	si	CP001982_1_706					0.498308	no	no	rxn09320_c0		
+BMD_0800	no	si	CP001982_1_708					0.498308	no	no	rxn08861_c0		
+BMD_0804	si	no		0.232006	no	no	bm00022;bm00240						
+BMD_0805	si	si	CP001982_1_713	0.232006	no	no		0.498308	no	no			
+BMD_0806	si	si	CP001982_1_714	0.232006	no	no		0.498308	no	no	rxn12585_c0		
+BMD_0809	no	si	CP001982_1_716					0.498308	no	no			
+BMD_0812	si	si	CP001982_1_719	0.232006	no	no	bm00372	0.498308	no	no	rxn00251_c0		
+BMD_0817	si	si	CP001982_1_724	0.232006	no	no		0.498308	no	no			
+BMD_0823	si	si	CP001982_1_730	0.0	si	si	bm00708;bm00709	0.0	si	si	rxn02200_c0;rxn02201_c0		
+BMD_0826	si	no		0.232006	no	no							
+BMD_0827	si	si	CP001982_1_734	0.232006	no	no		0.498308	no	no			
+BMD_0828	si	no		0.232006	no	no							
+BMD_0829	si	si	CP001982_1_736	0.232006	no	no	bm00694	0.498308	no	no	rxn02277_c0		
+BMD_0830	si	si	CP001982_1_737	0.232006	no	no	bm00693	0.498308	no	no			
+BMD_0833	si	si	CP001982_1_740	0.232006	no	no	Rt_bm01052;Rt_bm01053;Rt_bm01054	0.498308	no	no			
+BMD_0834	si	si	CP001982_1_741	0.232006	no	no	Rt_bm01052;Rt_bm01053;Rt_bm01054	0.498308	no	no			
+BMD_0835	si	no		0.232006	no	no							
+BMD_0837	si	si	CP001982_1_744	0.232006	no	no		0.498308	no	no			
+BMD_0838	si	si	CP001982_1_745	0.232006	no	no		0.498308	no	no			
+BMD_0849	si	no		0.232006	no	no							
+BMD_0852	si	si	CP001982_1_761	0.232006	no	no		0.498308	no	no			
+BMD_0859	si	si	CP001982_1_768	0.232006	no	no		0.498308	no	no			
+BMD_0860	si	si	CP001982_1_769	0.232006	no	no		0.498308	no	no			
+BMD_0861	si	no		0.232006	no	no							
+BMD_0863	si	si	CP001982_1_772	0.232006	no	no		0.498308	no	no			
+BMD_0864	si	si	CP001982_1_773	0.232006	no	no	bm00156	0.498308	no	no			
+BMD_0865	no	si	CP001982_1_774					0.498308	no	no			
+BMD_0866	no	si	CP001982_1_775					0.498308	no	no			
+BMD_0870	si	si	CP001982_1_779	0.232006	no	no		0.498308	no	no			
+BMD_0872	si	no		0.232006	no	no							
+BMD_0873	si	no		0.232006	no	no							
+BMD_0874	si	si	CP001982_1_783	0.232006	no	no		0.498308	no	no			
+BMD_0880	si	si	CP001982_1_790	0.232006	no	no		0.498308	no	no			
+BMD_0882	si	si	CP001982_1_792	0.232006	no	no	Rt_bm01651	0.498308	no	no			
+BMD_0885	si	si	CP001982_1_795	0.232006	no	no		0.498308	no	no	rxn01537_c0		
+BMD_0886	no	si	CP001982_1_796					0.498308	no	no	rxn05177_c0		
+BMD_0890	si	si	CP001982_1_800	0.232006	no	no	bm00299	0.498308	no	no	rxn03644_c0		
+BMD_0891	si	si	CP001982_1_801	0.232006	no	no		0.498308	no	no			
+BMD_0896	si	no		0.232006	no	no							
+BMD_0905	no	si	CP001982_1_815					0.498308	no	no			
+BMD_0906	si	si	CP001982_1_816	0.232006	no	no		0.498308	no	no			
+BMD_0908	si	si	CP001982_1_818	0.232006	no	no	Rt_bm01023	0.498308	no	no	rxn10559_c0		
+BMD_0912	no	si	CP001982_1_822					0.498308	no	no			
+BMD_0918	si	no		0.232006	no	no							
+BMD_0922	si	si	CP001982_1_831	0.232006	no	no	bm00307;bm00310	0.498308	no	no			
+BMD_0924	si	si	CP001982_1_833	0.232006	no	no		0.498308	no	no			
+BMD_0925	si	si	CP001982_1_834	0.232006	no	no		0.498308	no	no			
+BMD_0926	si	si	CP001982_1_835	0.232006	no	no		0.498308	no	no			
+BMD_0930	si	si	CP001982_1_838	0.232006	no	no	Rt_bm00962;Rt_bm00963;Rt_bm00964	0.498308	no	no			
+BMD_0931	si	si	CP001982_1_839	0.232006	no	no	Rt_bm00962;Rt_bm00963;Rt_bm00964	0.498308	no	no			
+BMD_0932	si	si	CP001982_1_840	0.232006	no	no	Rt_bm00962;Rt_bm00963;Rt_bm00964	0.498308	no	no			
+BMD_0941	si	no		0.232006	no	no							
+BMD_0945	si	si	CP001982_1_853	0.232006	no	no		0.498308	no	no			
+BMD_0948	no	si	CP001982_1_857					0.498308	no	no	rxn04777_c0;rxn04778_c0		
+BMD_0949	si	si	CP001982_1_858	0.232006	no	no		0.498308	no	no			
+BMD_0952	si	si	CP001982_1_860	-0.0	si	si	bm00176	0.0	si	si	rxn01739_c0		
+BMD_0953	no	si	CP001982_1_861					0.498308	no	no			
+BMD_0954	si	si	CP001982_1_862	0.232006	no	no		0.498308	no	no			
+BMD_0955	si	si	CP001982_1_863	0.232006	no	no		-0.0	si	si	rxn02213_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_0957	si	si	CP001982_1_865	0.232006	no	no	Rt_bm00992	0.498308	no	no			
+BMD_0958	si	si	CP001982_1_866	0.232006	no	no	bm00352	0.498308	no	no			
+BMD_0960	no	si	CP001982_1_868					0.498308	no	no			
+BMD_0961	no	si	CP001982_1_869					0.498308	no	no			
+BMD_0962	no	si	CP001982_1_870					0.498308	no	no			
+BMD_0963	si	no		0.232006	no	no							
+BMD_0969	si	no		0.232006	no	no	bm00656						
+BMD_0975	si	si	CP001982_1_880	0.0	si	si	bm00175	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_0976	si	no		0.232006	no	no	Rt_bm01036						
+BMD_0977	no	si	CP001982_1_882					0.498308	no	no	rxn00286_c0;rxn01136_c0;rxn01503_c0;rxn01734_c0;rxn02121_c0;rxn02258_c0;rxn22497_c0		
+BMD_0978	si	si	CP001982_1_883	0.232006	no	no		0.498308	no	no			
+BMD_0979	no	si	CP001982_1_884					0.498308	no	no			
+BMD_0981	si	si	CP001982_1_886	0.232006	no	no	bm00135	0.498308	no	no	rxn00002_c0		
+BMD_0982	si	si	CP001982_1_887	0.232006	no	no	bm00134	0.498308	no	no			
+BMD_0985	no	si	CP001982_1_890					0.498308	no	no			
+BMD_0986	si	no		0.232002	no	no	bm00882;bm00906						
+BMD_1008	si	no		0.232006	no	no							
+BMD_1017	si	no		0.232006	no	no							
+BMD_1018	si	no		0.232006	no	no							
+BMD_1020	si	no		0.232006	no	no							
+BMD_1022	si	no		0.232006	no	no							
+BMD_1032	si	si	CP001982_1_935	0.232006	no	no		0.496275	no	no	rxn00777_c0;rxn15114_c0		
+BMD_1044	si	si	CP001982_1_945	0.232006	no	no	bm01234	0.498308	no	no			
+BMD_1045	no	si	CP001982_1_946					0.498308	no	no			
+BMD_1046	si	si	CP001982_1_947	0.232006	no	no	bm00339	-0.0	si	si	rxn00214_c0;rxn00295_c0;rxn01075_c0;rxn02138_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_1053	si	si	CP001982_1_952	0.232006	no	no		0.498308	no	no			
+BMD_1054	si	si	CP001982_1_953	0.232006	no	no		0.498308	no	no			
+BMD_1057	si	no		0.232006	no	no							
+BMD_1062	si	si	CP001982_1_960	0.232006	no	no		0.498308	no	no			
+BMD_1068	no	si	CP001982_1_965					0.498308	no	no			
+BMD_1071	si	no		0.232006	no	no							
+BMD_1072	si	si	CP001982_1_969	0.232006	no	no		0.498308	no	no			
+BMD_1076	si	si	CP001982_1_973	0.232006	no	no		0.498308	no	no			
+BMD_1077	si	no		0.232006	no	no							
+BMD_1080	no	si	CP001982_1_976					0.498308	no	no			
+BMD_1088	no	si	CP001982_1_984					0.498308	no	no			
+BMD_1089	si	no		0.232006	no	no							
+BMD_1090	si	no		0.232006	no	no							
+BMD_1095	si	no		0.232006	no	no							
+BMD_1100	si	no		0.232006	no	no							
+BMD_1101	si	no		0.232006	no	no							
+BMD_1105	si	si	CP001982_1_999	0.232006	no	no		0.498308	no	no			
+BMD_1106	si	si	CP001982_1_1001	0.232006	no	no		0.498308	no	no			
+BMD_1109	si	no		0.232006	no	no							
+BMD_1111	si	no		0.232006	no	no							
+BMD_1114	no	si	CP001982_1_1012					0.498308	no	no			
+BMD_1122	si	si	CP001982_1_1020	0.232006	no	no	bm00322	0.498308	no	no	rxn00211_c0;rxn00638_c0		
+BMD_1126	si	si	CP001982_1_1024	0.232006	no	no		0.498308	no	no			
+BMD_1131	si	si	CP001982_1_1029	0.232006	no	no		0.498308	no	no			
+BMD_1132	no	si	CP001982_1_1030					0.498308	no	no			
+BMD_1134	si	si	CP001982_1_1032	0.232006	no	no	bm00420;bm00421	0.498308	no	no	rxn01280_c0;rxn01281_c0		
+BMD_1136	si	si	CP001982_1_1034	0.232006	no	no		0.498308	no	no			
+BMD_1140	si	si	CP001982_1_1038	0.232006	no	no		0.498308	no	no			
+BMD_1141	si	no		0.232006	no	no	bm00456						
+BMD_1142	si	si	CP001982_1_1040	0.232006	no	no		0.498308	no	no			
+BMD_1143	si	no		0.232006	no	no							
+BMD_1144	si	no		0.232006	no	no							
+BMD_1145	si	si	CP001982_1_1044	0.232006	no	no		0.498308	no	no			
+BMD_1152	si	no		0.232006	no	no							
+BMD_1159	si	si	CP001982_1_1058	0.232006	no	no	bm00368	0.498308	no	no	rxn00552_c0;rxn15061_c0		
+BMD_1160	si	si	CP001982_1_1059	0.232006	no	no	bm00359	0.498308	no	no	rxn01484_c0;rxn03504_c0		
+BMD_1161	si	si	CP001982_1_1060	0.232006	no	no	Rt_bm00991	0.498308	no	no			
+BMD_1184	no	si	CP001982_1_1082					0.498308	no	no			
+BMD_1193	si	si	CP001982_1_1091	0.232006	no	no		0.498308	no	no			
+BMD_1196	si	si	CP001982_1_1094	0.232006	no	no		0.498308	no	no			
+BMD_1197	si	si	CP001982_1_1095	0.232006	no	no		0.498308	no	no			
+BMD_1205	si	si	CP001982_1_1103	0.232006	no	no		0.498308	no	no			
+BMD_1207	si	no		0.232006	no	no							
+BMD_1215	si	si	CP001982_1_1112	0.232006	no	no	bm00387	0.498308	no	no			
+BMD_1216	si	no		0.232006	no	no	bm00403						
+BMD_1217	si	no		0.232006	no	no							
+BMD_1221	si	no		0.232006	no	no	bm01693						
+BMD_1222	si	si	CP001982_1_1119	0.232006	no	no	bm01513	0.498308	no	no			
+BMD_1223	si	si	CP001982_1_1120	0.232006	no	no		0.498308	no	no			
+BMD_1224	no	si	CP001982_1_1121					0.498308	no	no			
+BMD_1225	no	si	CP001982_1_1122					0.498308	no	no	rxn00145_c0		
+BMD_1226	no	si	CP001982_1_1123					0.498308	no	no			
+BMD_1230	si	si	CP001982_1_1127	0.232006	no	no	bm00067	0.498033	no	no	rxn03057_c0;rxn39251_c0		
+BMD_1231	si	si	CP001982_1_1128	0.232006	no	no	bm00066	0.498308	no	no	rxn02894_c0;rxn90084_c0		
+BMD_1232	si	si	CP001982_1_1129	0.232006	no	no		0.498308	no	no			
+BMD_1233	si	si	CP001982_1_1130	0.232006	no	no	bm00073	0.0	si	si	rxn07441_c0;rxn14382_c0	esencial solo en gapseq: sin_pareja	solo_gapseq
+BMD_1234	si	si	CP001982_1_1131	0.232006	no	no	bm00069	0.498308	no	no	rxn05105_c0		
+BMD_1235	si	si	CP001982_1_1132	0.232006	no	no	bm00070	0.498033	no	no	rxn05106_c0;rxn05107_c0		
+BMD_1236	si	si	CP001982_1_1133	0.232006	no	no	bm00068	0.498033	no	no	rxn05104_c0		
+BMD_1237	si	si	CP001982_1_1134	0.232006	no	no	bm00071;bm01174	0.498033	no	no	rxn05091_c0;rxn05092_c0		
+BMD_1238	si	no		0.232006	no	no							
+BMD_1239	si	si	CP001982_1_1136	0.232006	no	no		0.498308	no	no			
+BMD_1240	si	no		0.232006	no	no							
+BMD_1243	si	no		0.232006	no	no							
+BMD_1250	no	si	CP001982_1_1148					0.498308	no	no			
+BMD_1253	si	si	CP001982_1_1151	0.232006	no	no		0.498308	no	no			
+BMD_1255	si	no		0.232006	no	no	bm01252						
+BMD_1256	si	no		0.232006	no	no	bm00701;bm01238						
+BMD_1257	si	no		0.232006	no	no	bm01239						
+BMD_1258	si	no		0.232006	no	no	bm01204						
+BMD_1268	si	si	CP001982_1_1165	0.232006	no	no		0.498308	no	no			
+BMD_1273	si	si	CP001982_1_1170	0.23187	no	no	bm00717	-0.0	si	si	rxn00693_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_1274	si	si	CP001982_1_1171	0.23187	no	no	bm00723;bm00724	0.0	si	si	rxn00910_c0;rxn04954_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_1277	si	si	CP001982_1_1173	0.232006	no	no	bm00652	-0.0	si	si	rxn00048_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_1278	si	si	CP001982_1_1174	0.232006	no	no	bm00650	-0.0	si	si	rxn00300_c0;rxn05040_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_1279	si	si	CP001982_1_1175	0.232006	no	no	bm00651	-0.0	si	si	rxn03080_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_1282	si	si	CP001982_1_1179	0.232006	no	no		0.498308	no	no			
+BMD_1283	si	no		0.232006	no	no	Rt_bm01703						
+BMD_1284	no	si	CP001982_1_1181					0.498308	no	no			
+BMD_1290	si	no		0.232006	no	no							
+BMD_1292	si	si	CP001982_1_1189	0.0	si	si	bm00116	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_1299	si	no		0.232006	no	no	bm00849						
+BMD_1300	si	si	CP001982_1_1197	0.232006	no	no	bm00454;bm00455	0.498295	no	no	rxn00104_c0;rxn09176_c0		
+BMD_1310	si	si	CP001982_1_1207	0.0	si	si	bm00115	0.498308	no	no	rxn03030_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_1311	si	si	CP001982_1_1208	-0.0	si	si	bm00118	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_1316	no	si	CP001982_1_1213					0.498308	no	no			
+BMD_1317	no	si	CP001982_1_1214					0.498308	no	no			
+BMD_1318	no	si	CP001982_1_1215					0.498308	no	no			
+BMD_1326	si	si	CP001982_1_1223	0.232006	no	no	bm01186;bm01693	0.498308	no	no			
+BMD_1327	si	si	CP001982_1_1224	0.232006	no	no	bm01186;bm01693	0.498308	no	no			
+BMD_1328	si	si	CP001982_1_1225	0.232006	no	no		0.498308	no	no			
+BMD_1329	si	si	CP001982_1_1226	0.232006	no	no	bm01693	0.498308	no	no			
+BMD_1333	si	si	CP001982_1_1230	0.232006	no	no	bm00132	0.498308	no	no			
+BMD_1338	si	si	CP001982_1_1234	0.232006	no	no	bm00406	0.498308	no	no	rxn00881_c0;rxn00882_c0;rxn00883_c0;rxn07243_c0;rxn21253_c0;rxn21254_c0;rxn33927_c0		
+BMD_1350	si	si	CP001982_1_1246	0.232006	no	no	bm00281	0.498308	no	no	rxn00164_c0;rxn00250_c0;rxn00736_c0		
+BMD_1351	si	si	CP001982_1_1247	0.232006	no	no		0.498308	no	no			
+BMD_1352	si	no		0.232006	no	no							
+BMD_1353	si	no		0.232006	no	no	bm00452						
+BMD_1354	si	si	CP001982_1_1250	0.232006	no	no	bm00452	0.498308	no	no			
+BMD_1355	si	no		0.232006	no	no	bm00452						
+BMD_1356	si	si	CP001982_1_1252	0.232006	no	no	bm00452	0.498308	no	no	rxn35347_c0		
+BMD_1365	si	si	CP001982_1_1261	0.0	si	si	bm00014;bm00015;bm00114	-0.0	si	si	rxn02928_c0;rxn02929_c0		
+BMD_1366	si	no		0.232006	no	no	bm00378						
+BMD_1370	si	si	CP001982_1_1266	0.232006	no	no	bm01251	0.498308	no	no	rxn00792_c0;rxn06726_c0;rxn06864_c0		
+BMD_1371	si	si	CP001982_1_1267	0.232006	no	no	bm00670	0.0	si	si	rxn00905_c0;rxn00912_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_1372	si	si	CP001982_1_1268	0.232006	no	no	bm00673	-0.0	si	si	rxn01791_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_1373	si	si	CP001982_1_1269	0.232006	no	no		0.498308	no	no			
+BMD_1378	si	si	CP001982_1_1274	0.221982	no	no	bm00006;bm00045;bm00153	0.498308	no	no			
+BMD_1379	no	si	CP001982_1_1275					0.498308	no	no	rxn06434_c0		
+BMD_1383	no	si	CP001982_1_1279					0.498308	no	no			
+BMD_1396	si	si	CP001982_1_1293	0.232006	no	no		0.498308	no	no			
+BMD_1397	si	si	CP001982_1_1294	0.232006	no	no		0.498308	no	no			
+BMD_1420	si	si	CP001982_1_1316	0.232006	no	no	bm00443	0.498308	no	no			
+BMD_1425	si	no		0.232006	no	no							
+BMD_1426	si	no		0.232006	no	no							
+BMD_1427	si	no		0.232006	no	no							
+BMD_1428	si	si	CP001982_1_1323	0.232006	no	no		0.498308	no	no			
+BMD_1432	si	si	CP001982_1_1327	0.232006	no	no		0.498308	no	no			
+BMD_1433	si	no		0.232006	no	no							
+BMD_1435	si	si	CP001982_1_1330	0.232006	no	no		0.498308	no	no			
+BMD_1450	si	no		-0.0	si	si	bm01571;bm01572;bm01573;bm01574;bm01575;bm01576;bm01577;bm01578;bm01579						
+BMD_1454	si	si	CP001982_1_1349	0.232006	no	no		0.498308	no	no			
+BMD_1457	si	si	CP001982_1_1351	0.232006	no	no	Rt_bm00942;Rt_bm00943;Rt_bm00944;Rt_bm00945;Rt_bm00946;Rt_bm00947;Rt_bm00948;Rt_bm00949;Rt_bm00950;Rt_bm00951;Rt_bm00952;Rt_bm00953;Rt_bm00954;Rt_bm00955;Rt_bm00956;Rt_bm00957;Rt_bm00958;Rt_bm00959	0.498308	no	no			
+BMD_1458	si	si	CP001982_1_1352	0.232006	no	no	Rt_bm00942;Rt_bm00943;Rt_bm00944;Rt_bm00945;Rt_bm00946;Rt_bm00947;Rt_bm00948;Rt_bm00949;Rt_bm00950;Rt_bm00951;Rt_bm00952;Rt_bm00953;Rt_bm00954;Rt_bm00955;Rt_bm00956;Rt_bm00957;Rt_bm00958;Rt_bm00959	0.498308	no	no			
+BMD_1460	si	no		0.232006	no	no	Rt_bm00942;Rt_bm00943;Rt_bm00944;Rt_bm00945;Rt_bm00946;Rt_bm00947;Rt_bm00948;Rt_bm00949;Rt_bm00950;Rt_bm00951;Rt_bm00952;Rt_bm00953;Rt_bm00954;Rt_bm00955;Rt_bm00956;Rt_bm00957;Rt_bm00958;Rt_bm00959						
+BMD_1467	no	si	CP001982_1_1362					0.498308	no	no			
+BMD_1477	si	no		0.232006	no	no							
+BMD_1482	no	si	CP001982_1_1378					0.498308	no	no			
+BMD_1486	no	si	CP001982_1_1382					0.498308	no	no			
+BMD_1487	si	no		0.232006	no	no							
+BMD_1488	si	no		0.232006	no	no	bm01144						
+BMD_1489	no	si	CP001982_1_1385					0.498308	no	no	rxn00783_c0;rxn03884_c0		
+BMD_1490	si	no		0.232006	no	no							
+BMD_1492	si	si	CP001982_1_1388	0.232006	no	no		0.498308	no	no			
+BMD_1496	si	no		0.232006	no	no							
+BMD_1507	si	no		0.232006	no	no							
+BMD_1508	si	no		0.232006	no	no							
+BMD_1509	si	si	CP001982_1_1405	0.232006	no	no		0.498308	no	no			
+BMD_1510	si	si	CP001982_1_1406	0.232006	no	no		0.498308	no	no			
+BMD_1511	no	si	CP001982_1_1407					0.498308	no	no			
+BMD_1512	si	si	CP001982_1_1409	0.232006	no	no	bm00072;bm00233	0.498308	no	no			
+BMD_1514	no	si	CP001982_1_1411					0.498308	no	no			
+BMD_1517	no	si	CP001982_1_1414					0.498308	no	no			
+BMD_1519	si	si	CP001982_1_1416	0.232006	no	no		0.498308	no	no			
+BMD_1520	no	si	CP001982_1_1417					0.498308	no	no	rxn01141_c0		
+BMD_1521	si	si	CP001982_1_1418	0.232006	no	no	bm00199	0.498308	no	no	rxn00433_c0		
+BMD_1523	si	si	CP001982_1_1420	0.232006	no	no		0.498308	no	no			
+BMD_1524	si	si	CP001982_1_1421	0.232006	no	no		0.498308	no	no			
+BMD_1525	si	no		0.232006	no	no							
+BMD_1526	si	no		0.232006	no	no							
+BMD_1529	si	no		0.232006	no	no							
+BMD_1530	si	no		0.232006	no	no							
+BMD_1531	no	si	CP001982_1_1428					0.498308	no	no			
+BMD_1534	si	no		0.232006	no	no							
+BMD_1536	si	si	CP001982_1_1432	0.232006	no	no		0.498308	no	no			
+BMD_1537	si	si	CP001982_1_1433	0.232006	no	no	bm00356	0.498308	no	no	rxn15088_c0;rxn23749_c0;rxn90124_c0		
+BMD_1538	si	no		0.232006	no	no							
+BMD_1540	si	si	CP001982_1_1436	0.232006	no	no	bm00038	0.498308	no	no			
+BMD_1546	si	si	CP001982_1_1443	0.232006	no	no		0.498308	no	no			
+BMD_1550	si	no		0.232006	no	no							
+BMD_1559	si	no		0.232006	no	no							
+BMD_1560	no	si	CP001982_1_1456					0.498308	no	no			
+BMD_1565	no	si	CP001982_1_1461					0.498308	no	no			
+BMD_1566	si	si	CP001982_1_1462	0.232006	no	no		0.498308	no	no			
+BMD_1568	si	si	CP001982_1_1464	0.232006	no	no		0.498308	no	no			
+BMD_1570	si	no		0.232006	no	no							
+BMD_1571	si	no		0.232006	no	no							
+BMD_1572	si	si	CP001982_1_1468	0.232006	no	no		0.498308	no	no			
+BMD_1573	si	si	CP001982_1_1469	0.232006	no	no		0.498308	no	no			
+BMD_1575	si	no		0.232006	no	no							
+BMD_1576	si	no		0.232006	no	no							
+BMD_1577	si	no		0.232006	no	no							
+BMD_1578	si	no		0.232006	no	no							
+BMD_1579	si	si	CP001982_1_1475	0.232006	no	no		0.498308	no	no			
+BMD_1580	si	no		0.232006	no	no							
+BMD_1584	si	si	CP001982_1_1480	0.232006	no	no		0.498308	no	no			
+BMD_1585	si	si	CP001982_1_1481	0.232006	no	no		0.498308	no	no			
+BMD_1586	si	no		0.232006	no	no							
+BMD_1588	si	no		0.232006	no	no							
+BMD_1590	si	no		0.232006	no	no							
+BMD_1595	no	si	CP001982_1_1490					0.498308	no	no			
+BMD_1596	si	si	CP001982_1_1491	0.232006	no	no		0.498308	no	no			
+BMD_1597	si	si	CP001982_1_1492	0.232006	no	no		0.498308	no	no			
+BMD_1598	si	si	CP001982_1_1493	0.232006	no	no		0.498308	no	no			
+BMD_1599	si	si	CP001982_1_1494	0.232006	no	no		0.498308	no	no			
+BMD_1600	no	si	CP001982_1_1495					0.498308	no	no			
+BMD_1601	si	si	CP001982_1_1496	0.232006	no	no		0.498308	no	no			
+BMD_1602	no	si	CP001982_1_1497					0.498308	no	no			
+BMD_1621	si	no		0.232006	no	no							
+BMD_1639	si	no		0.232006	no	no							
+BMD_1644	si	no		0.0	si	si	bm00552;bm00553;bm00554;bm00555;bm00556;bm00557;bm00558;bm00559;bm00560;bm00579;bm00580;bm00581;bm00582;bm00583;bm00584;bm00585;bm00586;bm00587						
+BMD_1652	si	si	CP001982_1_1550	0.232006	no	no		0.498308	no	no			
+BMD_1654	no	si	CP001982_1_1552					0.498308	no	no			
+BMD_1655	si	si	CP001982_1_1553	0.232006	no	no		0.498308	no	no			
+BMD_1657	no	si	CP001982_1_1555					0.498308	no	no			
+BMD_1658	si	si	CP001982_1_1556	0.232006	no	no		0.498308	no	no			
+BMD_1659	no	si	CP001982_1_1557					0.498308	no	no			
+BMD_1660	si	no		0.232006	no	no							
+BMD_1683	si	si	CP001982_1_1587	0.232006	no	no		0.498308	no	no			
+BMD_1686	no	si	CP001982_1_1590					0.498308	no	no			
+BMD_1694	si	si	CP001982_1_1597	0.232006	no	no	bm01158	0.498308	no	no			
+BMD_1700	si	si	CP001982_1_1604	0.232006	no	no	bm00020	0.498308	no	no			
+BMD_1715	si	no		0.232006	no	no							
+BMD_1722	si	si	CP001982_1_1629	0.232006	no	no		0.498308	no	no			
+BMD_1724	si	no		0.232006	no	no	bm00159						
+BMD_1738	si	no		0.232006	no	no							
+BMD_1741	no	si	CP001982_1_1647					0.498308	no	no			
+BMD_1766	no	si	CP001982_1_1678					0.498308	no	no			
+BMD_1768	no	si	CP001982_1_1680					0.498308	no	no			
+BMD_1770	si	si	CP001982_1_1682	0.232006	no	no		0.498308	no	no			
+BMD_1771	si	si	CP001982_1_1683	0.232006	no	no		0.498308	no	no			
+BMD_1772	si	si	CP001982_1_1684	0.232006	no	no		0.498308	no	no			
+BMD_1773	si	si	CP001982_1_1685	0.232006	no	no		0.498308	no	no			
+BMD_1777	si	si	CP001982_1_1690	0.232006	no	no		0.498308	no	no			
+BMD_1778	si	si	CP001982_1_1691	0.232006	no	no		0.498308	no	no			
+BMD_1796	no	si	CP001982_1_1711					0.498308	no	no			
+BMD_1797	si	si	CP001982_1_1712	0.232006	no	no	bm01148;bm01149	0.498308	no	no			
+BMD_1817	no	si	CP001982_1_1732					0.498308	no	no			
+BMD_1825	no	si	CP001982_1_1741					0.498308	no	no			
+BMD_1830	no	si	CP001982_1_1745					0.498308	no	no			
+BMD_1833	no	si	CP001982_1_1748					0.498308	no	no			
+BMD_1840	si	si	CP001982_1_1755	0.232006	no	no		0.498308	no	no	rxn05211_c0;rxn12371_c0		
+BMD_1844	si	si	CP001982_1_1759	0.232006	no	no	bm00274	0.498308	no	no			
+BMD_1847	si	si	CP001982_1_1762	0.232006	no	no		0.498308	no	no			
+BMD_1850	si	si	CP001982_1_1765	0.232006	no	no	bm01241;bm01242;bm01676	0.498308	no	no	rxn01171_c0;rxn08582_c0		
+BMD_1858	si	si	CP001982_1_1772	0.231564	no	no	Rt_bm01029;bm00323;bm00417	0.498308	no	no	rxn00223_c0;rxn01044_c0;rxn15035_c0;rxn15087_c0;rxn15191_c0;rxn15192_c0		
+BMD_1859	si	si	CP001982_1_1773	0.232006	no	no	Rt_bm01030;bm00324	0.498308	no	no			
+BMD_1860	si	si	CP001982_1_1774	0.232006	no	no	Rt_bm01031	0.498308	no	no			
+BMD_1861	si	si	CP001982_1_1775	0.232006	no	no		0.498308	no	no			
+BMD_1862	si	si	CP001982_1_1776	0.232006	no	no		0.498308	no	no			
+BMD_1866	no	si	CP001982_1_1780					0.498308	no	no			
+BMD_1867	si	no		0.232006	no	no							
+BMD_1868	si	si	CP001982_1_1782	0.232006	no	no	bm00863	0.498308	no	no	rxn16356_c0		
+BMD_1870	si	si	CP001982_1_1784	0.232006	no	no		0.498308	no	no			
+BMD_1871	si	no		0.232006	no	no							
+BMD_1872	no	si	CP001982_1_1786					0.498308	no	no			
+BMD_1873	no	si	CP001982_1_1787					0.498308	no	no			
+BMD_1874	si	si	CP001982_1_1788	0.232006	no	no		0.498308	no	no			
+BMD_1875	si	si	CP001982_1_1789	0.232006	no	no		0.498308	no	no	rxn05747_c0;rxn07251_c0;rxn08976_c0;rxn08977_c0;rxn08979_c0;rxn10995_c0;rxn36796_c0;rxn36797_c0;rxn36810_c0;rxn36919_c0		
+BMD_1877	si	si	CP001982_1_1791	0.232006	no	no	bm00405	0.498308	no	no	rxn02112_c0		
+BMD_1878	si	si	CP001982_1_1792	0.232006	no	no		0.498308	no	no			
+BMD_1886	si	si	CP001982_1_1801	0.232006	no	no		0.498308	no	no			
+BMD_1887	no	si	CP001982_1_1802					0.498308	no	no			
+BMD_1892	si	no		0.232006	no	no							
+BMD_1896	no	si	CP001982_1_1811					0.498308	no	no			
+BMD_1899	no	si	CP001982_1_1814					0.498308	no	no	rxn05572_c0;rxn08578_c0		
+BMD_1906	si	si	CP001982_1_1822	0.232006	no	no		0.498308	no	no	rxn05507_c0;rxn13759_c0		
+BMD_1913	si	si	CP001982_1_1829	0.232006	no	no		0.498308	no	no			
+BMD_1915	si	si	CP001982_1_1831	0.232006	no	no	bm00205;bm00384;bm00385;bm01169	0.498308	no	no			
+BMD_1918	si	no		0.232006	no	no							
+BMD_1919	si	si	CP001982_1_1835	0.232006	no	no	bm00647;bm00648	0.0	si	si	rxn02474_c0;rxn02475_c0;rxn10506_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_1928	si	si	CP001982_1_1844	0.232006	no	no	bm00049;bm01226	0.498308	no	no	rxn02230_c0;rxn03524_c0		
+BMD_1929	no	si	CP001982_1_1845					0.498308	no	no			
+BMD_1937	si	si	CP001982_1_1852	0.231009	no	no	bm00050;bm01214	0.0	si	si	rxn01304_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_1938	si	si	CP001982_1_1853	0.232006	no	no	bm00720	0.498308	no	no	rxn00690_c0		
+BMD_1940	si	no		0.232006	no	no	bm00241						
+BMD_1949	si	no		0.232006	no	no							
+BMD_1951	si	si	CP001982_1_1866	0.232006	no	no	bm00768;bm00775	0.498308	no	no	rxn04384_c0;rxn05054_c0		
+BMD_1952	si	si	CP001982_1_1867	0.232006	no	no	bm00774	0.498308	no	no	rxn04385_c0		
+BMD_1953	si	no		0.232006	no	no	bm00770;bm00771;bm00772						
+BMD_1954	si	no		0.232006	no	no	Rt_bm01103;bm00778						
+BMD_1955	si	no		0.232006	no	no	bm00777						
+BMD_1957	si	si	CP001982_1_1872	0.232006	no	no		0.0	si	si	rxn03535_c0;rxn05029_c0;rxn08194_c0;rxn10091_c0;rxn11650_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida;solo_gapseq
+BMD_1962	si	no		0.232006	no	no							
+BMD_1968	si	no		0.232006	no	no							
+BMD_1975	no	si	CP001982_1_1890					0.498308	no	no			
+BMD_1976	si	no		0.232006	no	no							
+BMD_1993	no	si	CP001982_1_1909					0.498308	no	no			
+BMD_1994	no	si	CP001982_1_1910					0.498308	no	no			
+BMD_2004	si	si	CP001982_1_1921	0.232006	no	no	Rt_bm01049	0.498308	no	no			
+BMD_2006	si	si	CP001982_1_1923	0.232006	no	no	Rt_bm01067	0.498308	no	no			
+BMD_2007	si	no		-0.0	si	si	bm01411;bm01415;bm01419;bm01423;bm01427;bm01431;bm01436;bm01440;bm01444;bm01448;bm01452;bm01456;bm01461;bm01465;bm01469;bm01473;bm01477;bm01481						
+BMD_2011	si	si	CP001982_1_1929	0.232006	no	no	bm00866	0.498308	no	no			
+BMD_2014	si	si	CP001982_1_1932	0.232006	no	no		0.498308	no	no			
+BMD_2015	si	si	CP001982_1_1933	0.232006	no	no	Rt_bm01051	0.498308	no	no			
+BMD_2021	si	si	CP001982_1_1939	0.232006	no	no		0.498308	no	no			
+BMD_2022	si	si	CP001982_1_1940	0.232006	no	no		0.498308	no	no			
+BMD_2023	si	si	CP001982_1_1941	0.232006	no	no		0.498308	no	no			
+BMD_2024	si	si	CP001982_1_1942	0.232006	no	no		0.498308	no	no			
+BMD_2025	no	si	CP001982_1_1943					0.498308	no	no			
+BMD_2034	si	no		0.232006	no	no							
+BMD_2035	si	si	CP001982_1_1953	0.232006	no	no		0.498308	no	no			
+BMD_2036	si	no		0.232006	no	no	bm00839;bm00887						
+BMD_2037	si	si	CP001982_1_1955	0.232006	no	no		0.498308	no	no			
+BMD_2040	si	si	CP001982_1_1958	0.232006	no	no	bm00035	0.498308	no	no	rxn00166_c0		
+BMD_2041	si	no		0.232006	no	no							
+BMD_2042	si	no		0.232006	no	no							
+BMD_2055	si	si	CP001982_1_1973	0.232006	no	no	bm00012;bm00013	0.498308	no	no	rxn00085_c0;rxn05760_c0		
+BMD_2056	si	si	CP001982_1_1974	0.232006	no	no	bm00012;bm00013	0.498308	no	no	rxn00720_c0;rxn01028_c0;rxn11754_c0		
+BMD_2060	si	si	CP001982_1_1978	0.231167	no	no	bm00721;bm00722	0.497524	no	no	rxn00907_c0;rxn01211_c0		
+BMD_2073	si	si	CP001982_1_1992	0.232006	no	no		0.498308	no	no			
+BMD_2078	si	si	CP001982_1_1997	0.232006	no	no	Rt_bm00965;Rt_bm00968	0.498308	no	no			
+BMD_2079	si	si	CP001982_1_1998	0.232006	no	no	Rt_bm00965;Rt_bm00968	0.498308	no	no			
+BMD_2080	si	si	CP001982_1_1999	0.232006	no	no	Rt_bm00965;Rt_bm00968	0.498308	no	no			
+BMD_2081	si	si	CP001982_1_2000	0.232006	no	no	Rt_bm00965;Rt_bm00968	0.498308	no	no			
+BMD_2082	si	si	CP001982_1_2001	0.232006	no	no		0.498308	no	no			
+BMD_2087	si	si	CP001982_1_2006	0.232006	no	no	bm00333	0.498308	no	no	rxn01492_c0		
+BMD_2088	si	si	CP001982_1_2007	0.232006	no	no		0.498308	no	no			
+BMD_2089	si	si	CP001982_1_2008	0.232006	no	no		0.498308	no	no			
+BMD_2092	no	si	CP001982_1_2011					0.498308	no	no	rxn07343_c0		
+BMD_2094	no	si	CP001982_1_2013					0.498308	no	no			
+BMD_2096	si	si	CP001982_1_2015	0.232006	no	no		0.498308	no	no			
+BMD_2097	si	no		0.232006	no	no							
+BMD_2114	no	si	CP001982_1_2033					0.498308	no	no			
+BMD_2115	si	si	CP001982_1_2034	0.232006	no	no	bm00637	0.498308	no	no	rxn03075_c0		
+BMD_2116	si	si	CP001982_1_2035	0.232006	no	no	bm00638;bm00639	-0.0	si	si	rxn02305_c0;rxn23042_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_2126	si	si	CP001982_1_2045	0.232006	no	no		0.498308	no	no			
+BMD_2131	si	no		0.232006	no	no							
+BMD_2134	no	si	CP001982_1_2052					0.498308	no	no	rxn02290_c0;rxn05070_c0;rxn05071_c0		
+BMD_2136	no	si	CP001982_1_2054					0.498308	no	no	rxn23414_c0;rxn26454_c0		
+BMD_2147	no	si	CP001982_1_2065					0.498308	no	no			
+BMD_2148	si	no		0.232006	no	no							
+BMD_2161	si	si	CP001982_1_2080	0.232006	no	no		0.498308	no	no			
+BMD_2162	si	no		0.232006	no	no							
+BMD_2163	si	si	CP001982_1_2082	0.232006	no	no		0.498308	no	no			
+BMD_2166	si	no		0.232006	no	no							
+BMD_2167	si	no		0.229844	no	no	bm00377						
+BMD_2175	no	si	CP001982_1_2094					0.498308	no	no			
+BMD_2180	si	si	CP001982_1_2100	0.232006	no	no	Rt_bm01007	0.498308	no	no			
+BMD_2194	si	si	CP001982_1_2115	0.232006	no	no		0.498308	no	no			
+BMD_2214	si	si	CP001982_1_2133	0.232006	no	no		0.498308	no	no			
+BMD_2215	si	si	CP001982_1_2134	0.232006	no	no		0.498308	no	no			
+BMD_2216	si	no		0.232006	no	no							
+BMD_2219	si	si	CP001982_1_2137	0.0	si	si	bm00786;bm00788	-0.0	si	si	rxn08333_c0;rxn13449_c0		
+BMD_2223	no	si	CP001982_1_2141					0.498308	no	no			
+BMD_2243	si	si	CP001982_1_2161	0.232006	no	no		0.498308	no	no			
+BMD_2244	si	si	CP001982_1_2162	0.232006	no	no		0.498308	no	no			
+BMD_2245	si	si	CP001982_1_2163	0.232006	no	no		0.498308	no	no			
+BMD_2272	si	no		0.232006	no	no							
+BMD_2279	si	si	CP001982_1_2200	0.232006	no	no		0.498308	no	no			
+BMD_2287	no	si	CP001982_1_2208					0.498308	no	no			
+BMD_2294	si	si	CP001982_1_2216	0.232006	no	no		0.498308	no	no			
+BMD_2296	si	si	CP001982_1_2218	0.232006	no	no		0.498308	no	no			
+BMD_2297	si	no		0.232006	no	no							
+BMD_2298	si	si	CP001982_1_2220	0.232006	no	no		0.498308	no	no	rxn00865_c0;rxn01464_c0;rxn08775_c0;rxn12633_c0;rxn12635_c0;rxn12637_c0;rxn12639_c0;rxn12641_c0;rxn12642_c0;rxn12643_c0;rxn12646_c0		
+BMD_2303	no	si	CP001982_1_2225					0.498308	no	no	rxn00596_c0;rxn01426_c0;rxn01838_c0;rxn02088_c0;rxn02367_c0;rxn02994_c0;rxn03258_c0;rxn03260_c0;rxn03334_c0;rxn03339_c0;rxn04432_c0		
+BMD_2307	si	no		0.232006	no	no							
+BMD_2308	si	si	CP001982_1_2230	0.232006	no	no		0.498308	no	no			
+BMD_2311	si	no		0.232006	no	no	bm00192						
+BMD_2315	si	si	CP001982_1_2236	0.225038	no	no	bm00099;bm00103;bm00105;bm00222;bm00474;bm00478;bm00482;bm00486;bm00490;bm00494;bm00498;bm01514;bm01634;bm01635;bm01636;bm01637;bm01638	0.498308	no	no			
+BMD_2316	no	si	CP001982_1_2237					0.498308	no	no			
+BMD_2317	si	si	CP001982_1_2238	0.232006	no	no		0.498308	no	no			
+BMD_2319	si	si	CP001982_1_2240	0.232006	no	no		0.498308	no	no			
+BMD_2320	no	si	CP001982_1_2241					0.498308	no	no			
+BMD_2324	no	si	CP001982_1_2245					0.498308	no	no			
+BMD_2326	si	no		0.232006	no	no	bm01246						
+BMD_2328	si	si	CP001982_1_2249	0.232006	no	no		0.498308	no	no			
+BMD_2331	si	no		0.232006	no	no							
+BMD_2332	si	si	CP001982_1_2253	0.232006	no	no		0.498308	no	no			
+BMD_2333	si	si	CP001982_1_2254	0.232006	no	no		0.498308	no	no			
+BMD_2334	no	si	CP001982_1_2255					0.498308	no	no			
+BMD_2335	si	si	CP001982_1_2256	0.232006	no	no		0.498308	no	no			
+BMD_2336	no	si	CP001982_1_2257					0.498308	no	no	rxn00326_c0		
+BMD_2339	si	si	CP001982_1_2260	0.232006	no	no		0.498308	no	no			
+BMD_2341	si	si	CP001982_1_2262	0.232006	no	no		0.498308	no	no			
+BMD_2345	si	si	CP001982_1_2266	0.232006	no	no		0.498308	no	no			
+BMD_2346	si	no		0.232006	no	no	Rt_bm01037						
+BMD_2348	si	no		0.232006	no	no	bm01483;bm01484;bm01485;bm01486;bm01487;bm01488;bm01489;bm01490;bm01491;bm01492;bm01493;bm01494;bm01495;bm01496;bm01497;bm01498;bm01499						
+BMD_2353	si	si	CP001982_1_2274	0.232006	no	no	bm00090	0.498308	no	no	rxn00904_c0		
+BMD_2362	no	si	CP001982_1_2283					0.498308	no	no			
+BMD_2363	no	si	CP001982_1_2284					0.498308	no	no			
+BMD_2367	si	si	CP001982_1_2288	0.232006	no	no		0.498308	no	no			
+BMD_2369	si	no		0.232006	no	no							
+BMD_2370	si	no		0.232006	no	no							
+BMD_2371	si	no		0.232006	no	no							
+BMD_2377	si	no		0.232006	no	no	bm01232						
+BMD_2382	no	si	CP001982_1_2303					0.498308	no	no			
+BMD_2386	si	no		0.232006	no	no							
+BMD_2406	no	si	CP001982_1_2332					0.498308	no	no			
+BMD_2413	si	si	CP001982_1_2339	0.232006	no	no	bm01553	0.498308	no	no			
+BMD_2429	si	no		0.232006	no	no							
+BMD_2434	no	si	CP001982_1_2362					0.498308	no	no			
+BMD_2437	si	si	CP001982_1_2365	0.232006	no	no		0.498308	no	no	rxn00674_c0;rxn00675_c0;rxn00986_c0		
+BMD_2444	si	si	CP001982_1_2371	0.232006	no	no	bm00008;bm00225	0.498308	no	no	rxn00194_c0		
+BMD_2450	si	no		0.232006	no	no							
+BMD_2461	si	no		0.232006	no	no							
+BMD_2463	si	si	CP001982_1_2392	0.232006	no	no	bm01633	0.498308	no	no			
+BMD_2465	no	si	CP001982_1_2394					0.498308	no	no			
+BMD_2466	no	si	CP001982_1_2395					0.498308	no	no			
+BMD_2468	si	no		0.232006	no	no							
+BMD_2469	si	si	CP001982_1_2398	0.232006	no	no	bm01680	0.498308	no	no			
+BMD_2470	si	si	CP001982_1_2399	0.232006	no	no		0.498308	no	no	rxn06094_c0;rxn08126_c0;rxn08127_c0;rxn08128_c0;rxn08129_c0;rxn15590_c0		
+BMD_2478	si	no		0.232006	no	no							
+BMD_2484	si	si	CP001982_1_2416	0.232006	no	no		0.498308	no	no			
+BMD_2497	si	si	CP001982_1_2429	0.0	si	si	bm00083;bm00084;bm00085	0.0	si	si	rxn00898_c0;rxn01121_c0;rxn01477_c0;rxn01753_c0;rxn01828_c0;rxn02173_c0;rxn03437_c0;rxn09889_c0;rxn15296_c0;rxn15467_c0		
+BMD_2499	si	si	CP001982_1_2431	0.232006	no	no	bm00453	0.498308	no	no			
+BMD_2502	si	si	CP001982_1_2435	0.232006	no	no	bm00086;bm00088;bm00096	-0.0	si	si	rxn00806_c0;rxn00903_c0;rxn01575_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_2504	si	no		0.232006	no	no							
+BMD_2505	si	no		0.232006	no	no							
+BMD_2506	si	no		0.232006	no	no	bm00865						
+BMD_2507	si	no		0.232006	no	no	bm00864						
+BMD_2511	si	no		0.232006	no	no							
+BMD_2513	no	si	CP001982_1_2446					0.498308	no	no			
+BMD_2520	si	si	CP001982_1_2455	0.232006	no	no	bm00628	0.498308	no	no			
+BMD_2521	si	si	CP001982_1_2456	0.232006	no	no	bm00628	0.498308	no	no			
+BMD_2522	si	no		0.232006	no	no	bm00628						
+BMD_2523	si	no		0.232006	no	no	Rt_bm01107						
+BMD_2525	si	si	CP001982_1_2460	0.232006	no	no		0.498308	no	no			
+BMD_2527	si	no		0.232006	no	no	bm01212;bm01213						
+BMD_2531	si	no		0.232006	no	no							
+BMD_2536	si	no		0.232006	no	no							
+BMD_2546	si	si	CP001982_1_2480	0.232006	no	no	bm00284	0.498308	no	no	rxn00973_c0;rxn00974_c0;rxn01388_c0;rxn03061_c0;rxn15171_c0;rxn15172_c0;rxn15280_c0;rxn15281_c0		
+BMD_2556	si	no		0.232006	no	no							
+BMD_2559	si	no		0.232006	no	no	bm01142						
+BMD_2572	si	no		0.0	si	si	bm00534;bm00535;bm00536;bm00537;bm00538;bm00539;bm00622;bm00623;bm00624;bm00625						
+BMD_2574	no	si	CP001982_1_2509					0.498308	no	no	rxn05316_c0;rxn05318_c0;rxn12381_c0;rxn12445_c0		
+BMD_2582	no	si	CP001982_1_2517					0.498308	no	no			
+BMD_2585	si	si	CP001982_1_2520	0.232006	no	no		0.498308	no	no			
+BMD_2586	si	si	CP001982_1_2521	0.232006	no	no		0.498308	no	no			
+BMD_2591	si	si	CP001982_1_2526	0.232006	no	no		0.498308	no	no			
+BMD_2594	si	no		0.232006	no	no							
+BMD_2596	si	si	CP001982_1_2531	0.232006	no	no		0.498308	no	no			
+BMD_2597	si	si	CP001982_1_2532	0.232006	no	no	bm00754;bm00763	0.498308	no	no	rxn06887_c0;rxn06979_c0		
+BMD_2598	si	si	CP001982_1_2533	0.232006	no	no	bm00748	0.498308	no	no	rxn07586_c0		
+BMD_2599	si	no		0.232006	no	no	bm00747;bm00758						
+BMD_2600	si	no		0.232006	no	no	bm00744;bm00755						
+BMD_2601	si	si	CP001982_1_2536	0.232006	no	no	bm00761	0.498308	no	no	rxn07589_c0		
+BMD_2602	si	si	CP001982_1_2537	0.232006	no	no	bm00749	0.498308	no	no	rxn07587_c0		
+BMD_2603	si	no		0.232006	no	no	bm00753;bm00762						
+BMD_2604	si	no		0.232006	no	no	bm00750;bm00760						
+BMD_2605	si	si	CP001982_1_2540	0.232006	no	no	bm00743	0.498308	no	no	rxn04045_c0		
+BMD_2606	si	no		0.232006	no	no	bm00757						
+BMD_2610	si	si	CP001982_1_2545	0.232006	no	no		0.498308	no	no			
+BMD_2611	no	si	CP001982_1_2546					0.498308	no	no			
+BMD_2615	si	no		0.232006	no	no							
+BMD_2620	no	si	CP001982_1_2555					0.498308	no	no			
+BMD_2622	si	no		0.232006	no	no	Rt_bm01033;Rt_bm01034						
+BMD_2626	no	si	CP001982_1_2561					0.498308	no	no	rxn03393_c0;rxn13044_c0		
+BMD_2627	si	si	CP001982_1_2562	0.232006	no	no	bm01235	0.498308	no	no	rxn02324_c0		
+BMD_2634	si	si	CP001982_1_2569	0.232006	no	no		0.498308	no	no			
+BMD_2635	si	si	CP001982_1_2570	0.232006	no	no		0.498308	no	no			
+BMD_2639	si	si	CP001982_1_2574	0.232006	no	no		0.498308	no	no			
+BMD_2640	no	si	CP001982_1_2576					0.498308	no	no			
+BMD_2657	si	no		0.232006	no	no							
+BMD_2661	no	si	CP001982_1_2598					0.498308	no	no			
+BMD_2681	si	no		0.232006	no	no	bm01168						
+BMD_2688	si	si	CP001982_1_2626	0.232002	no	no	bm00664;bm00792;bm00821;bm00822;bm00823;bm00853;bm00856;bm00857;bm00858;bm00909;bm00910;bm00911;bm00912;bm00913;bm00914;bm00915;bm00917;bm00918;bm00919;bm00921	0.498308	no	no			
+BMD_2697	si	si	CP001982_1_2635	0.232006	no	no		0.498308	no	no			
+BMD_2704	si	no		0.232006	no	no							
+BMD_2706	no	si	CP001982_1_2646					0.498308	no	no	rxn09174_c0;rxn25164_c0		
+BMD_2711	no	si	CP001982_1_2651					0.498308	no	no			
+BMD_2718	no	si	CP001982_1_2659					0.498308	no	no			
+BMD_2731	si	si	CP001982_1_2674	0.232006	no	no	bm00446	0.498308	no	no			
+BMD_2737	si	si	CP001982_1_2682	0.232006	no	no		0.498308	no	no			
+BMD_2738	si	no		0.232006	no	no							
+BMD_2739	si	no		0.232006	no	no							
+BMD_2740	si	no		0.232006	no	no							
+BMD_2747	si	si	CP001982_1_2693	0.232006	no	no	bm00383;bm01222	0.498308	no	no	rxn08647_c0		
+BMD_2748	si	no		0.232006	no	no							
+BMD_2750	no	si	CP001982_1_2696					0.498308	no	no			
+BMD_2762	no	si	CP001982_1_2709					0.498308	no	no			
+BMD_2770	si	si	CP001982_1_2719	0.232006	no	no		0.498308	no	no			
+BMD_2774	no	si	CP001982_1_2723					0.498308	no	no	rxn01230_c0;rxn02398_c0;rxn03899_c0;rxn11794_c0		
+BMD_2775	no	si	CP001982_1_2724					0.498308	no	no	rxn08014_c0;rxn08020_c0;rxn08021_c0;rxn08022_c0		
+BMD_2782	no	si	CP001982_1_2731					0.498308	no	no			
+BMD_2783	no	si	CP001982_1_2733					0.498308	no	no			
+BMD_2786	no	si	CP001982_1_2736					0.498308	no	no			
+BMD_2806	si	si	CP001982_1_2762	0.232006	no	no		0.498308	no	no			
+BMD_2807	no	si	CP001982_1_2763					0.498308	no	no	rxn03079_c0		
+BMD_2812	si	no		0.232006	no	no							
+BMD_2813	si	no		0.232006	no	no							
+BMD_2814	si	si	CP001982_1_2771	0.0	si	si	bm00309	0.498287	no	no	rxn00784_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_2815	si	si	CP001982_1_2772	0.232006	no	no	bm00886	0.498308	no	no	rxn01146_c0;rxn01366_c0;rxn01648_c0;rxn01650_c0;rxn11750_c0;rxn11757_c0;rxn11758_c0		
+BMD_2823	si	no		0.232006	no	no							
+BMD_2829	si	no		0.232006	no	no							
+BMD_2830	si	no		0.232006	no	no							
+BMD_2831	si	no		0.232006	no	no							
+BMD_2832	si	no		0.232006	no	no	bm00435						
+BMD_2833	si	si	CP001982_1_2790	0.232006	no	no	Rt_bm01021;Rt_bm01022	0.498308	no	no			
+BMD_2841	si	si	CP001982_1_2798	0.232006	no	no		0.498308	no	no			
+BMD_2852	si	si	CP001982_1_2809	0.232006	no	no	bm01166	0.498308	no	no			
+BMD_2853	no	si	CP001982_1_2810					0.498308	no	no			
+BMD_2858	no	si	CP001982_1_2815					0.498308	no	no			
+BMD_2875	si	no		0.232006	no	no	bm00147						
+BMD_2876	no	si	CP001982_1_2831					0.498308	no	no			
+BMD_2889	no	si	CP001982_1_2844					0.498308	no	no			
+BMD_2890	si	si	CP001982_1_2845	0.232006	no	no	bm00371	0.498308	no	no	rxn00330_c0		
+BMD_2891	si	si	CP001982_1_2846	0.232006	no	no		0.498308	no	no			
+BMD_2892	si	si	CP001982_1_2847	0.232006	no	no		0.498308	no	no			
+BMD_2893	si	no		0.232006	no	no							
+BMD_2894	si	si	CP001982_1_2849	0.232006	no	no		0.498308	no	no			
+BMD_2911	no	si	CP001982_1_2866					0.498308	no	no	rxn00983_c0;rxn00984_c0;rxn05990_c0;rxn15536_c0		
+BMD_2912	no	si	CP001982_1_2867					0.498308	no	no			
+BMD_2914	no	si	CP001982_1_2870					0.498308	no	no	rxn02061_c0		
+BMD_2922	no	si	CP001982_1_2878					0.498308	no	no	rxn14053_c0;rxn14292_c0		
+BMD_2925	si	si	CP001982_1_2881	0.232006	no	no	bm00289;bm01215;bm01688	0.498308	no	no			
+BMD_2926	si	si	CP001982_1_2882	0.232006	no	no	bm00287;bm00288;bm01188;bm01189;bm01688	0.498308	no	no	rxn00441_c0;rxn01243_c0;rxn01424_c0;rxn02376_c0		
+BMD_2938	si	si	CP001982_1_2894	0.232006	no	no	Rt_bm01071;Rt_bm01072;Rt_bm01073	0.498308	no	no			
+BMD_2939	si	si	CP001982_1_2895	0.232006	no	no	Rt_bm01071;Rt_bm01072;Rt_bm01073	0.498308	no	no			
+BMD_2940	si	si	CP001982_1_2896	0.232006	no	no	Rt_bm01071;Rt_bm01072;Rt_bm01073	0.498308	no	no			
+BMD_2941	si	si	CP001982_1_2897	0.232006	no	no	Rt_bm01071;Rt_bm01072;Rt_bm01073	0.498308	no	no			
+BMD_2942	si	no		0.232006	no	no	Rt_bm01071;Rt_bm01072;Rt_bm01073						
+BMD_2944	si	si	CP001982_1_2900	0.232006	no	no		-0.0	si	si	rxn05466_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_2962	si	no		0.232006	no	no							
+BMD_2963	si	no		0.232006	no	no							
+BMD_2964	si	si	CP001982_1_2919	0.232006	no	no	bm00767	0.498308	no	no	rxn03540_c0		
+BMD_2966	si	si	CP001982_1_2921	0.232006	no	no		0.498308	no	no			
+BMD_2968	no	si	CP001982_1_2923					0.498308	no	no			
+BMD_2971	si	no		0.232006	no	no							
+BMD_2973	si	no		0.232006	no	no	bm00155;bm00316;bm00381						
+BMD_2975	si	si	CP001982_1_2930	0.232006	no	no		0.498308	no	no	rxn01123_c0;rxn01921_c0;rxn14220_c0;rxn15220_c0		
+BMD_2989	si	si	CP001982_1_2944	0.232006	no	no	bm00869	0.498295	no	no	rxn00101_c0		
+BMD_2990	si	no		0.232006	no	no	bm00869						
+BMD_2991	si	no		0.232006	no	no	bm00869						
+BMD_2992	si	no		0.232006	no	no							
+BMD_2995	si	si	CP001982_1_2950	0.232006	no	no		0.498308	no	no	rxn03974_c0;rxn03975_c0		
+BMD_3000	no	si	CP001982_1_2955					0.498308	no	no			
+BMD_3007	no	si	CP001982_1_2962					0.498308	no	no			
+BMD_3024	si	no		0.232006	no	no							
+BMD_3027	si	si	CP001982_1_2981	0.232006	no	no		0.498308	no	no			
+BMD_3028	no	si	CP001982_1_2982					0.498308	no	no			
+BMD_3029	si	si	CP001982_1_2983	0.232006	no	no		0.498308	no	no			
+BMD_3030	si	si	CP001982_1_2984	0.232006	no	no		0.498308	no	no			
+BMD_3032	si	no		0.232006	no	no							
+BMD_3033	si	no		0.232006	no	no							
+BMD_3034	si	no		0.232006	no	no							
+BMD_3035	si	si	CP001982_1_2989	0.232006	no	no	bm00210;bm00211;bm00868	0.498308	no	no			
+BMD_3036	si	si	CP001982_1_2990	0.232006	no	no	bm00867	0.498308	no	no	rxn01747_c0;rxn08114_c0		
+BMD_3040	si	si	CP001982_1_2994	0.232006	no	no		0.498308	no	no			
+BMD_3050	no	si	CP001982_1_3006					0.498308	no	no			
+BMD_3051	no	si	CP001982_1_3007					0.498308	no	no			
+BMD_3054	si	si	CP001982_1_3009	-0.0	si	si	bm01554;bm01570	-0.0	si	si	rxn03408_c0;rxn03933_c0		
+BMD_3058	si	no		0.232006	no	no	bm01203						
+BMD_3062	no	si	CP001982_1_3017					0.498308	no	no			
+BMD_3069	si	si	CP001982_1_3024	0.232006	no	no	bm00776	0.0	si	si	rxn02897_c0;rxn10582_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_3077	si	si	CP001982_1_3032	0.232006	no	no		0.498308	no	no			
+BMD_3099	si	si	CP001982_1_3052	0.232006	no	no		0.498308	no	no			
+BMD_3100	si	no		0.232006	no	no							
+BMD_3106	si	no		0.232006	no	no							
+BMD_3107	si	no		0.232006	no	no							
+BMD_3109	no	si	CP001982_1_3062					0.498308	no	no			
+BMD_3115	si	si	CP001982_1_3067	0.232006	no	no		0.498308	no	no			
+BMD_3121	si	si	CP001982_1_3073	0.0	si	si	bm00463	0.0	si	si	rxn00623_c0;rxn02570_c0;rxn05902_c0		
+BMD_3122	si	si	CP001982_1_3074	-0.0	si	si	bm00463	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_3141	no	si	CP001982_1_3093					0.498308	no	no			
+BMD_3146	no	si	CP001982_1_3098					0.498308	no	no			
+BMD_3151	si	si	CP001982_1_3103	0.232006	no	no		0.498308	no	no			
+BMD_3153	si	no		0.232006	no	no	bm00450						
+BMD_3154	si	si	CP001982_1_3106	0.232006	no	no	bm00450	0.498308	no	no	rxn08287_c0;rxn90021_c0		
+BMD_3155	si	si	CP001982_1_3107	0.232006	no	no		0.498308	no	no			
+BMD_3156	si	si	CP001982_1_3108	0.232006	no	no		0.498308	no	no	rxn08287_c0;rxn90021_c0		
+BMD_3164	no	si	CP001982_1_3115					0.498308	no	no			
+BMD_3165	no	si	CP001982_1_3116					0.498308	no	no	rxn05970_c0;rxn06376_c0		
+BMD_3169	si	no		0.232006	no	no							
+BMD_3170	no	si	CP001982_1_3121					0.498308	no	no			
+BMD_3178	no	si	CP001982_1_3129					0.498308	no	no			
+BMD_3215	no	si	CP001982_1_3164					0.498308	no	no			
+BMD_3216	si	no		0.232006	no	no							
+BMD_3217	si	no		0.232006	no	no							
+BMD_3219	si	no		0.232006	no	no							
+BMD_3230	si	si	CP001982_1_3179	0.232006	no	no	bm01140	0.498308	no	no			
+BMD_3231	si	si	CP001982_1_3180	0.232006	no	no	bm01147	0.498308	no	no	rxn00537_c0		
+BMD_3248	si	si	CP001982_1_3197	0.232006	no	no	bm01178;bm01179;bm01180	0.498308	no	no	rxn01340_c0;rxn01691_c0;rxn01694_c0;rxn01695_c0;rxn01696_c0;rxn01811_c0;rxn02214_c0;rxn02215_c0;rxn02216_c0;rxn02448_c0;rxn03572_c0;rxn04807_c0;rxn04808_c0;rxn04828_c0;rxn04829_c0;rxn04848_c0;rxn04849_c0;rxn04850_c0;rxn04851_c0;rxn04852_c0;rxn04854_c0;rxn04856_c0;rxn04857_c0;rxn04858_c0;rxn04860_c0;rxn04861_c0;rxn04862_c0;rxn04869_c0;rxn04871_c0;rxn04878_c0;rxn04882_c0;rxn04883_c0;rxn04884_c0;rxn04888_c0;rxn04890_c0;rxn04891_c0;rxn04892_c0;rxn04893_c0;rxn04901_c0;rxn04902_c0;rxn04915_c0;rxn06176_c0;rxn06427_c0;rxn06596_c0;rxn06597_c0;rxn07729_c0;rxn11795_c0;rxn11798_c0;rxn11799_c0;rxn11802_c0;rxn11803_c0;rxn11813_c0;rxn11822_c0;rxn11831_c0;rxn11832_c0;rxn11840_c0;rxn11841_c0;rxn11852_c0;rxn11853_c0;rxn11854_c0;rxn11900_c0;rxn11901_c0;rxn11902_c0;rxn11954_c0;rxn11958_c0;rxn11975_c0;rxn11992_c0;rxn12000_c0;rxn12001_c0;rxn12024_c0;rxn12029_c0;rxn12031_c0;rxn12032_c0;rxn13961_c0;rxn14289_c0;rxn15653_c0;rxn16241_c0;rxn16242_c0;rxn16243_c0;rxn16244_c0;rxn16245_c0;rxn16253_c0;rxn16255_c0;rxn16258_c0;rxn16278_c0;rxn16279_c0		
+BMD_3255	si	no		0.232006	no	no							
+BMD_3265	no	si	CP001982_1_3214					0.498308	no	no			
+BMD_3266	si	si	CP001982_1_3215	0.232006	no	no		0.498308	no	no			
+BMD_3267	si	si	CP001982_1_3216	0.232006	no	no		0.498308	no	no			
+BMD_3268	si	si	CP001982_1_3217	0.232006	no	no		0.498308	no	no			
+BMD_3269	si	no		0.232006	no	no	Rt_bm01077						
+BMD_3272	si	no		0.232006	no	no							
+BMD_3277	si	no		0.232006	no	no	bm01245						
+BMD_3311	si	si	CP001982_1_3259	0.232006	no	no		0.498308	no	no			
+BMD_3318	si	no		0.232006	no	no							
+BMD_3322	si	no		0.232006	no	no	Rt_bm00960						
+BMD_3323	si	no		0.232006	no	no	Rt_bm00960						
+BMD_3324	si	no		0.232006	no	no	Rt_bm00960						
+BMD_3325	no	si	CP001982_1_3273					0.498308	no	no	rxn03630_c0		
+BMD_3329	no	si	CP001982_1_3277					0.498308	no	no			
+BMD_3340	no	si	CP001982_1_3288					0.498308	no	no			
+BMD_3353	si	si	CP001982_1_3301	0.232006	no	no	bm00688;bm00689;bm01515;bm01516;bm01518;bm01519;bm01520;bm01542;bm01543;bm01544;bm01545;bm01546;bm01547;bm01548;bm01559	0.498308	no	no			
+BMD_3359	si	si	CP001982_1_3308	0.232006	no	no		0.498308	no	no	rxn00020_c0;rxn00222_c0;rxn02332_c0;rxn03402_c0;rxn06403_c0;rxn06823_c0;rxn09978_c0;rxn09979_c0;rxn10852_c0;rxn15007_c0;rxn15033_c0;rxn15501_c0;rxn15502_c0;rxn15505_c0;rxn15506_c0;rxn15575_c0;rxn90112_c0;rxn90114_c0		
+BMD_3361	si	no		0.232006	no	no							
+BMD_3365	si	no		0.232006	no	no							
+BMD_3369	si	no		0.232006	no	no							
+BMD_3370	si	si	CP001982_1_3320	0.232006	no	no		0.498308	no	no			
+BMD_3374	si	si	CP001982_1_3324	0.232006	no	no		0.498308	no	no			
+BMD_3376	si	si	CP001982_1_3326	0.232006	no	no		0.498308	no	no			
+BMD_3389	si	si	CP001982_1_3339	0.232006	no	no	bm01181;bm01182;bm01183	0.498308	no	no	rxn00043_c0;rxn01497_c0;rxn01699_c0;rxn01716_c0;rxn03337_c0;rxn11971_c0		
+BMD_3400	si	si	CP001982_1_3351	0.232006	no	no	bm00262	0.498308	no	no	rxn00549_c0;rxn15494_c0;rxn33589_c0		
+BMD_3405	no	si	CP001982_1_3356					0.498308	no	no			
+BMD_3406	si	no		0.232006	no	no							
+BMD_3407	si	si	CP001982_1_3359	0.232006	no	no		0.498308	no	no			
+BMD_3416	no	si	CP001982_1_3367					0.498308	no	no			
+BMD_3417	si	si	CP001982_1_3368	0.232006	no	no		0.498308	no	no			
+BMD_3418	no	si	CP001982_1_3369					0.498308	no	no	rxn90102_c0		
+BMD_3421	no	si	CP001982_1_3372					0.498308	no	no			
+BMD_3425	si	si	CP001982_1_3376	0.232006	no	no	bm00317;bm00318	0.498308	no	no	rxn01080_c0;rxn01457_c0;rxn15213_c0;rxn15293_c0		
+BMD_3454	si	no		0.232006	no	no							
+BMD_3461	si	si	CP001982_1_3415	0.232006	no	no		0.498308	no	no			
+BMD_3463	no	si	CP001982_1_3417					0.498308	no	no			
+BMD_3464	si	si	CP001982_1_3418	0.232006	no	no		0.498308	no	no			
+BMD_3465	si	si	CP001982_1_3419	0.232006	no	no	bm00411	0.498308	no	no	rxn12146_c0		
+BMD_3466	si	si	CP001982_1_3420	0.232006	no	no	bm00410	0.498308	no	no			
+BMD_3468	si	si	CP001982_1_3422	0.232006	no	no	bm00413	0.498308	no	no			
+BMD_3469	si	no		0.232006	no	no	bm01161						
+BMD_3470	no	si	CP001982_1_3424					0.498308	no	no	rxn05648_c0;rxn12532_c0;rxn12587_c0		
+BMD_3471	si	si	CP001982_1_3425	0.232006	no	no	bm00409	0.498308	no	no			
+BMD_3473	no	si	CP001982_1_3428					0.498308	no	no	rxn01617_c0;rxn03618_c0;rxn15991_c0		
+BMD_3487	no	si	CP001982_1_3440					0.498308	no	no	rxn00897_c0;rxn06208_c0;rxn15161_c0		
+BMD_3490	si	no		0.232006	no	no							
+BMD_3493	no	si	CP001982_1_3446					0.498308	no	no			
+BMD_3497	no	si	CP001982_1_3449					0.498308	no	no			
+BMD_3506	si	no		0.232006	no	no	bm00373						
+BMD_3518	no	si	CP001982_1_3468					0.498308	no	no			
+BMD_3520	si	no		0.232006	no	no							
+BMD_3527	si	si	CP001982_1_3477	0.232006	no	no	bm00056	0.498308	no	no	rxn03052_c0		
+BMD_3529	si	si	CP001982_1_3479	0.232006	no	no		0.498308	no	no			
+BMD_3530	si	si	CP001982_1_3480	0.232006	no	no	bm00326	0.498308	no	no	rxn01292_c0;rxn15244_c0;rxn15245_c0		
+BMD_3531	si	si	CP001982_1_3481	0.232006	no	no	bm00325	0.498308	no	no	rxn04082_c0		
+BMD_3532	no	si	CP001982_1_3482					0.498308	no	no			
+BMD_3536	si	no		0.232006	no	no							
+BMD_3537	si	no		0.232006	no	no							
+BMD_3552	si	no		0.232006	no	no							
+BMD_3566	si	si	CP001982_1_3508	0.232006	no	no	bm00196;bm00197	0.498308	no	no	rxn00728_c0;rxn01930_c0;rxn02767_c0;rxn13182_c0		
+BMD_3567	si	si	CP001982_1_3509	0.232006	no	no		0.498308	no	no			
+BMD_3568	si	si	CP001982_1_3510	0.232006	no	no	bm00195	0.498308	no	no	rxn00478_c0;rxn01949_c0;rxn02082_c0;rxn02592_c0;rxn05090_c0		
+BMD_3569	si	si	CP001982_1_3511	0.232006	no	no	bm01153;bm01154	0.498308	no	no	rxn00729_c0;rxn01437_c0;rxn03362_c0		
+BMD_3570	si	no		0.232006	no	no	bm01159;bm01160						
+BMD_3571	si	si	CP001982_1_3513	0.232006	no	no	bm01157	0.498308	no	no	rxn01894_c0;rxn03675_c0;rxn18926_c0		
+BMD_3572	si	si	CP001982_1_3514	0.232006	no	no		0.498308	no	no	rxn00540_c0;rxn03610_c0		
+BMD_3573	si	si	CP001982_1_3515	0.232006	no	no	bm00016;bm00017	0.498308	no	no	rxn00171_c0;rxn00869_c0		
+BMD_3574	no	si	CP001982_1_3516					0.498308	no	no	rxn01893_c0;rxn03272_c0;rxn03609_c0;rxn04095_c0;rxn12708_c0;rxn17400_c0		
+BMD_3575	si	si	CP001982_1_3517	0.232006	no	no	bm00018;bm00019	0.498308	no	no			
+BMD_3577	no	si	CP001982_1_3519					0.498308	no	no	rxn03003_c0;rxn03678_c0		
+BMD_3578	no	si	CP001982_1_3520					0.498308	no	no	rxn01927_c0		
+BMD_3580	no	si	CP001982_1_3522					0.498308	no	no			
+BMD_3581	no	si	CP001982_1_3523					0.498308	no	no			
+BMD_3584	si	no		0.232006	no	no							
+BMD_3586	si	si	CP001982_1_3528	0.232006	no	no		0.498308	no	no			
+BMD_3587	si	si	CP001982_1_3529	0.232006	no	no	Rt_bm01704	0.498308	no	no			
+BMD_3588	si	si	CP001982_1_3530	0.232006	no	no	bm00335;bm01671	0.498308	no	no			
+BMD_3601	si	no		0.232006	no	no							
+BMD_3602	si	no		0.232006	no	no							
+BMD_3605	si	no		0.232006	no	no							
+BMD_3607	si	no		0.232006	no	no							
+BMD_3609	no	si	CP001982_1_3552					0.498308	no	no			
+BMD_3610	no	si	CP001982_1_3553					0.498308	no	no			
+BMD_3612	si	no		0.232006	no	no							
+BMD_3614	no	si	CP001982_1_3558					0.498308	no	no	rxn00586_c0;rxn02540_c0;rxn02545_c0;rxn02547_c0;rxn02577_c0;rxn02786_c0;rxn02807_c0;rxn03563_c0;rxn03741_c0;rxn11985_c0		
+BMD_3619	no	si	CP001982_1_3564					0.498308	no	no			
+BMD_3623	si	no		0.232006	no	no	bm00409						
+BMD_3630	si	si	CP001982_1_3575	0.232006	no	no		0.498308	no	no			
+BMD_3639	si	no		0.232006	no	no							
+BMD_3656	si	si	CP001982_1_3600	0.232006	no	no		0.498308	no	no			
+BMD_3660	no	si	CP001982_1_3604					0.498308	no	no			
+BMD_3662	no	si	CP001982_1_3606					0.498308	no	no	rxn16140_c0		
+BMD_3664	si	si	CP001982_1_3608	0.232006	no	no	bm00628	0.498308	no	no			
+BMD_3665	si	si	CP001982_1_3609	0.232006	no	no	bm00628	0.498308	no	no			
+BMD_3666	si	no		0.232006	no	no	bm00628						
+BMD_3683	si	si	CP001982_1_3627	0.232006	no	no		0.498308	no	no			
+BMD_3691	si	no		0.232006	no	no							
+BMD_3693	si	si	CP001982_1_3637	0.232006	no	no	bm00691;bm00692	0.498308	no	no			
+BMD_3694	si	no		0.232006	no	no	bm00690						
+BMD_3695	si	no		0.232006	no	no	bm00681						
+BMD_3696	si	si	CP001982_1_3640	0.232006	no	no		0.498308	no	no	rxn05899_c0;rxn06201_c0;rxn06202_c0;rxn06224_c0;rxn06231_c0;rxn06348_c0;rxn06578_c0;rxn06592_c0;rxn06677_c0;rxn06678_c0;rxn06860_c0;rxn06883_c0;rxn06934_c0;rxn06983_c0;rxn07486_c0;rxn11878_c0;rxn11879_c0;rxn11965_c0;rxn14191_c0;rxn15350_c0;rxn15351_c0;rxn15352_c0;rxn15363_c0;rxn15448_c0;rxn15449_c0;rxn15459_c0;rxn15535_c0;rxn15728_c0;rxn15746_c0;rxn15825_c0		
+BMD_3697	si	si	CP001982_1_3641	0.232006	no	no		0.498308	no	no			
+BMD_3700	si	si	CP001982_1_3644	0.232006	no	no		0.498308	no	no			
+BMD_3714	si	si	CP001982_1_3659	0.232006	no	no		0.498308	no	no			
+BMD_3715	no	si	CP001982_1_3660					0.498308	no	no			
+BMD_3718	no	si	CP001982_1_3663					0.498308	no	no			
+BMD_3721	si	si	CP001982_1_3666	0.232006	no	no		0.498308	no	no			
+BMD_3733	si	no		0.232006	no	no							
+BMD_3745	no	si	CP001982_1_3690					0.498308	no	no			
+BMD_3758	si	si	CP001982_1_3706	0.232006	no	no		0.498308	no	no			
+BMD_3759	no	si	CP001982_1_3707					0.498308	no	no			
+BMD_3761	no	si	CP001982_1_3709					0.498308	no	no			
+BMD_3781	si	no		0.232006	no	no	bm01206						
+BMD_3782	si	no		0.232006	no	no	bm01240						
+BMD_3783	si	no		0.232006	no	no	bm01224						
+BMD_3790	no	si	CP001982_1_3739					0.498308	no	no	rxn02204_c0		
+BMD_3792	si	si	CP001982_1_3741	0.232006	no	no		0.498308	no	no			
+BMD_3811	no	si	CP001982_1_3759					0.498308	no	no			
+BMD_3812	si	si	CP001982_1_3760	0.232006	no	no		0.498308	no	no			
+BMD_3813	si	si	CP001982_1_3761	0.232006	no	no		0.498308	no	no			
+BMD_3814	si	si	CP001982_1_3762	0.232006	no	no		0.498308	no	no			
+BMD_3821	no	si	CP001982_1_3769					0.498308	no	no			
+BMD_3824	no	si	CP001982_1_3772					0.498308	no	no			
+BMD_3834	si	si	CP001982_1_3781	0.232006	no	no	bm01164;bm01165	0.498308	no	no	rxn01248_c0;rxn02770_c0;rxn14044_c0		
+BMD_3844	no	si	CP001982_1_3791					0.498308	no	no			
+BMD_3852	si	si	CP001982_1_3799	0.232006	no	no		0.498308	no	no			
+BMD_3864	si	si	CP001982_1_3811	0.232006	no	no	bm01136;bm01137	0.498308	no	no	rxn00498_c0;rxn02062_c0;rxn04147_c0		
+BMD_3870	no	si	CP001982_1_3818					0.498308	no	no			
+BMD_3874	si	si	CP001982_1_3822	0.232006	no	no		0.498308	no	no			
+BMD_3877	no	si	CP001982_1_3825					0.498308	no	no			
+BMD_3890	no	si	CP001982_1_3839					0.498308	no	no			
+BMD_3891	si	si	CP001982_1_3840	0.232006	no	no		0.498308	no	no			
+BMD_3892	si	no		0.232006	no	no							
+BMD_3894	si	si	CP001982_1_3843	0.232006	no	no		0.498308	no	no			
+BMD_3902	si	si	CP001982_1_3851	0.232006	no	no	bm00047	0.498308	no	no	rxn07450_c0		
+BMD_3914	si	no		0.232006	no	no	Rt_bm00971						
+BMD_3915	si	si	CP001982_1_3863	0.232006	no	no	Rt_bm00971	0.498308	no	no			
+BMD_3922	si	si	CP001982_1_3869	0.232006	no	no		0.498308	no	no			
+BMD_3924	no	si	CP001982_1_3871					0.498308	no	no			
+BMD_3933	no	si	CP001982_1_3881					0.498308	no	no			
+BMD_3936	si	si	CP001982_1_3884	0.232006	no	no		0.498308	no	no			
+BMD_3951	no	si	CP001982_1_3899					0.498308	no	no			
+BMD_3961	si	si	CP001982_1_3909	0.232006	no	no		0.498308	no	no			
+BMD_3962	si	si	CP001982_1_3910	0.232006	no	no	bm01170;bm01171;bm01172;bm01173	0.498308	no	no	rxn00587_c0;rxn02861_c0;rxn03607_c0;rxn03704_c0;rxn03706_c0;rxn07602_c0		
+BMD_3966	si	no		0.232006	no	no							
+BMD_3967	si	si	CP001982_1_3915	0.232006	no	no		0.498308	no	no			
+BMD_3977	si	si	CP001982_1_3924	0.232006	no	no	bm00261;bm00416	0.487074	no	no	rxn00545_c0;rxn00551_c0;rxn00554_c0;rxn00556_c0;rxn00557_c0;rxn01343_c0;rxn01346_c0;rxn01347_c0;rxn01348_c0;rxn02314_c0;rxn02315_c0;rxn02316_c0;rxn02317_c0;rxn15063_c0;rxn15065_c0;rxn15066_c0;rxn15298_c0;rxn15493_c0		
+BMD_3984	no	si	CP001982_1_3931					0.498308	no	no			
+BMD_3995	si	si	CP001982_1_3942	0.232006	no	no		0.498308	no	no			
+BMD_4002	si	si	CP001982_1_3949	0.232006	no	no		0.498308	no	no			
+BMD_4004	si	no		0.232006	no	no	Re_bm00265;Rt_bm00988;Rt_bm00992;bm00264						
+BMD_4010	si	si	CP001982_1_3957	0.232006	no	no		0.498308	no	no			
+BMD_4013	si	no		0.232006	no	no							
+BMD_4023	si	si	CP001982_1_3969	0.232006	no	no	bm00154;bm00191	0.498308	no	no	rxn00849_c0;rxn01156_c0;rxn03426_c0;rxn06168_c0;rxn06281_c0;rxn06302_c0;rxn11943_c0;rxn11968_c0		
+BMD_4025	si	si	CP001982_1_3971	0.232006	no	no		0.498308	no	no			
+BMD_4027	si	no		0.232006	no	no	bm00126						
+BMD_4028	no	si	CP001982_1_3974					0.498308	no	no			
+BMD_4029	si	si	CP001982_1_3975	0.232006	no	no	bm00398;bm00433;bm01227	0.498308	no	no			
+BMD_4030	no	si	CP001982_1_3976					0.498308	no	no			
+BMD_4032	no	si	CP001982_1_3978					0.498308	no	no			
+BMD_4043	si	si	CP001982_1_3990	0.232006	no	no	bm00030	0.498308	no	no	rxn00737_c0		
+BMD_4044	si	si	CP001982_1_3992	0.23163	no	no	bm00711;bm00712	0.498308	no	no			
+BMD_4045	si	si	CP001982_1_3993	0.23164	no	no	bm00718	0.0	si	si	rxn01520_c0;rxn11007_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;probable
+BMD_4046	si	si	CP001982_1_3994	0.232006	no	no	bm01155	0.498308	no	no	rxn00691_c0		
+BMD_4050	si	si	CP001982_1_3998	0.232006	no	no		0.498308	no	no			
+BMD_4053	si	si	CP001982_1_4001	0.232006	no	no	bm01237	0.498308	no	no	rxn00322_c0;rxn07465_c0		
+BMD_4054	si	si	CP001982_1_4002	0.232006	no	no	bm00027	0.498308	no	no			
+BMD_4061	si	si	CP001982_1_4011	0.232006	no	no		0.498308	no	no			
+BMD_4063	si	si	CP001982_1_4013	0.232006	no	no	bm00112	0.498308	no	no			
+BMD_4069	no	si	CP001982_1_4019					0.498308	no	no			
+BMD_4070	no	si	CP001982_1_4020					0.498308	no	no			
+BMD_4073	si	si	CP001982_1_4023	0.232006	no	no		0.498308	no	no			
+BMD_4086	si	si	CP001982_1_4036	0.232006	no	no	bm00021	-0.0	si	si	rxn00187_c0;rxn01159_c0;rxn31278_c0;rxn31279_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_4100	si	si	CP001982_1_4050	0.232006	no	no	bm00291;bm01198	0.498308	no	no	rxn31312_c0		
+BMD_4101	si	si	CP001982_1_4051	0.232006	no	no	bm00291;bm01198	0.498308	no	no	rxn31312_c0		
+BMD_4107	si	no		0.232006	no	no	bm01233						
+BMD_4108	si	si	CP001982_1_4058	-0.0	si	si	bm00567;bm00568;bm00569;bm00570;bm00571;bm00572;bm00616;bm00617;bm00618	0.0	si	si	rxn06045_c0;rxn09108_c0;rxn09109_c0;rxn09110_c0;rxn09111_c0;rxn09112_c0;rxn09113_c0;rxn09114_c0;rxn10259_c0;rxn10260_c0;rxn10261_c0;rxn10262_c0;rxn10263_c0;rxn10264_c0		
+BMD_4112	si	no		0.232006	no	no							
+BMD_4115	no	si	CP001982_1_4065					0.498308	no	no			
+BMD_4116	no	si	CP001982_1_4066					0.498308	no	no			
+BMD_4117	no	si	CP001982_1_4067					0.498308	no	no			
+BMD_4118	no	si	CP001982_1_4068					0.498308	no	no			
+BMD_4124	si	si	CP001982_1_4074	0.232006	no	no	bm00113	0.498308	no	no			
+BMD_4125	si	si	CP001982_1_4075	0.232006	no	no		0.498308	no	no			
+BMD_4126	si	si	CP001982_1_4076	0.0	si	si	bm00025	0.0	si	si	rxn01643_c0		
+BMD_4127	no	si	CP001982_1_4077					0.498308	no	no	rxn10061_c0		
+BMD_4128	no	si	CP001982_1_4078					0.498308	no	no	rxn10061_c0		
+BMD_4134	si	si	CP001982_1_4084	0.232006	no	no		0.498308	no	no			
+BMD_4144	no	si	CP001982_1_4094					0.498308	no	no	rxn06445_c0		
+BMD_4146	si	si	CP001982_1_4097	0.0	si	si	bm01121	0.0	si	si	rxn03958_c0		
+BMD_4147	si	si	CP001982_1_4098	0.0	si	si	bm00528;bm00529;bm00530;bm00531;bm00532;bm00533;bm00607;bm00608;bm00609;bm00610;bm01551	0.0	si	si	rxn06043_c0;rxn08306_c0;rxn08307_c0;rxn08308_c0;rxn08309_c0;rxn08310_c0;rxn08311_c0;rxn08312_c0;rxn10220_c0;rxn10221_c0;rxn10222_c0;rxn10223_c0;rxn10224_c0;rxn10225_c0;rxn10457_c0		
+BMD_4148	si	si	CP001982_1_4099	0.232006	no	no	bm01132	-0.0	si	si	rxn04308_c0;rxn09345_c0;rxn16106_c0;rxn32623_c0;rxn32808_c0;rxn33047_c0;rxn33320_c0;rxn33576_c0;rxn33674_c0;rxn33834_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;probable;solo_gapseq
+BMD_4150	si	si	CP001982_1_4101	0.0	si	si	bm00880	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4161	no	si	CP001982_1_4112					0.498308	no	no			
+BMD_4191	si	si	CP001982_1_4142	0.189712	no	no	bm00292	0.498308	no	no	rxn00306_c0;rxn00520_c0;rxn00934_c0;rxn01732_c0;rxn01733_c0		
+BMD_4192	si	si	CP001982_1_4143	0.189712	no	no	bm00292	0.498308	no	no	rxn00306_c0;rxn00520_c0;rxn00934_c0;rxn01732_c0;rxn01733_c0		
+BMD_4207	si	no		-0.0	si	si	bm01410;bm01414;bm01418;bm01422;bm01426;bm01430;bm01435;bm01439;bm01443;bm01447;bm01451;bm01455;bm01460;bm01464;bm01468;bm01472;bm01476;bm01480;bm01510						
+BMD_4208	si	si	CP001982_1_4159	0.0	si	si	bm01408;bm01433;bm01458;bm01500;bm01501;bm01502;bm01503;bm01504;bm01505;bm01506;bm01507;bm01508;bm01630;bm01631	0.498308	no	no		esencial solo en iJA1121: sin_pareja	solo_iJA1121
+BMD_4209	si	si	CP001982_1_4160	-0.0	si	si	bm00473	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4210	si	no		0.232006	no	no							
+BMD_4213	si	si	CP001982_1_4164	0.232006	no	no	bm00042	0.498308	no	no	rxn00165_c0;rxn00426_c0;rxn14245_c0		
+BMD_4214	si	si	CP001982_1_4165	0.232006	no	no	bm00042	0.498308	no	no	rxn00165_c0;rxn00426_c0;rxn14245_c0		
+BMD_4215	si	no		0.232006	no	no							
+BMD_4219	si	si	CP001982_1_4170	0.232006	no	no	bm00642;bm00643	0.0	si	si	rxn00437_c0;rxn00440_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4220	si	si	CP001982_1_4171	0.230955	no	no	bm00304	0.498308	no	no	rxn01116_c0;rxn33862_c0		
+BMD_4221	si	si	CP001982_1_4172	0.232006	no	no	bm00644	0.498308	no	no			
+BMD_4226	si	no		0.232006	no	no	bm01205						
+BMD_4229	si	si	CP001982_1_4180	0.232006	no	no	bm00675;bm00676;bm00678	-0.0	si	si	rxn02341_c0;rxn09177_c0;rxn12512_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4231	si	si	CP001982_1_4182	-0.0	si	si	bm00837;bm00838	-0.0	si	si	rxn00239_c0		
+BMD_4234	si	si	CP001982_1_4185	0.232006	no	no	Rt_bm00983	0.498308	no	no	rxn08762_c0;rxn08924_c0;rxn10558_c0;rxn10578_c0		
+BMD_4236	si	si	CP001982_1_4187	-0.0	si	si	bm00874	0.0	si	si	rxn01362_c0;rxn11759_c0		
+BMD_4237	si	si	CP001982_1_4188	0.0	si	si	bm00875	0.0	si	si	rxn00710_c0		
+BMD_4238	si	si	CP001982_1_4189	0.0	si	si	bm00873	0.498308	no	no	rxn08336_c0;rxn13251_c0;rxn27812_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_4239	si	si	CP001982_1_4190	-0.0	si	si	bm00873	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4240	si	si	CP001982_1_4191	0.232006	no	no		0.498308	no	no			
+BMD_4241	si	si	CP001982_1_4192	0.232006	no	no		0.498308	no	no			
+BMD_4242	si	si	CP001982_1_4193	0.232006	no	no		0.0	si	si	rxn01465_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_4243	si	si	CP001982_1_4194	0.0	si	si	bm00871	-0.0	si	si	rxn01018_c0		
+BMD_4244	si	si	CP001982_1_4195	0.232006	no	no		0.498308	no	no			
+BMD_4245	si	si	CP001982_1_4196	0.232006	no	no		0.498308	no	no			
+BMD_4249	no	si	CP001982_1_4200					0.498308	no	no			
+BMD_4255	no	si	CP001982_1_4206					0.498295	no	no	rxn01022_c0;rxn01137_c0;rxn01858_c0;rxn39250_c0		
+BMD_4263	si	si	CP001982_1_4214	-0.0	si	si	bm00367;bm01199	0.0	si	si	rxn02284_c0;rxn02285_c0		
+BMD_4265	si	si	CP001982_1_4216	0.0	si	si	bm00467	0.0	si	si	rxn02008_c0		
+BMD_4266	si	si	CP001982_1_4217	0.0	si	si	bm01558	0.0	si	si	rxn03903_c0;rxn03904_c0		
+BMD_4267	si	si	CP001982_1_4218	-0.0	si	si	bm00468	-0.0	si	si	rxn02009_c0;rxn02010_c0;rxn02011_c0		
+BMD_4268	no	si	CP001982_1_4219					0.498308	no	no			
+BMD_4269	no	si	CP001982_1_4220					0.498308	no	no			
+BMD_4274	si	si	CP001982_1_4225	0.232006	no	no		0.0	si	si	rxn01790_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_4275	no	si	CP001982_1_4226					0.498308	no	no			
+BMD_4276	si	no		0.232006	no	no							
+BMD_4277	si	si	CP001982_1_4228	0.232006	no	no	bm01633	0.498308	no	no			
+BMD_4280	no	si	CP001982_1_4231					0.498308	no	no			
+BMD_4287	si	si	CP001982_1_4238	0.232006	no	no	bm00679	-0.0	si	si	rxn02175_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4296	si	no		0.232006	no	no	bm00449						
+BMD_4297	si	no		0.232006	no	no	bm00449						
+BMD_4298	si	si	CP001982_1_4250	0.232006	no	no	bm00449	0.498308	no	no			
+BMD_4301	si	no		0.232006	no	no							
+BMD_4302	si	si	CP001982_1_4254	0.232006	no	no		0.498308	no	no			
+BMD_4303	si	si	CP001982_1_4255	-0.0	si	si	bm00189	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4304	si	si	CP001982_1_4256	0.0	si	si	bm00166	-0.0	si	si	rxn02320_c0		
+BMD_4305	si	si	CP001982_1_4257	-0.0	si	si	bm00183;bm00184;bm00185	0.0	si	si	rxn01964_c0		
+BMD_4306	si	si	CP001982_1_4258	0.0	si	si	bm00183;bm00184;bm00185	0.0	si	si	rxn00474_c0;rxn01964_c0		
+BMD_4307	si	si	CP001982_1_4259	-0.0	si	si	bm00181	0.0	si	si	rxn02508_c0		
+BMD_4308	si	si	CP001982_1_4260	-0.0	si	si	bm00182	0.0	si	si	rxn02507_c0		
+BMD_4309	si	si	CP001982_1_4261	0.232006	no	no		-0.0	si	si	rxn00791_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_4310	si	si	CP001982_1_4262	-0.0	si	si	bm00179;bm00213	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4311	si	si	CP001982_1_4263	0.0	si	si	bm00173	-0.0	si	si	rxn02212_c0		
+BMD_4312	si	si	CP001982_1_4264	0.232006	no	no		0.498308	no	no			
+BMD_4314	si	si	CP001982_1_4266	-0.0	si	si	bm00831;bm00834;bm00843;bm00845;bm00850;bm00889;bm00892;bm00895;bm00901;bm00905	-0.0	si	si	rxn00107_c0;rxn00117_c0;rxn00237_c0;rxn00238_c0;rxn00409_c0;rxn00515_c0;rxn00839_c0;rxn01353_c0;rxn01512_c0;rxn01673_c0;rxn01678_c0;rxn02517_c0		
+BMD_4315	si	no		0.232006	no	no							
+BMD_4316	si	si	CP001982_1_4268	0.0	si	si	bm00787;bm00789;bm01622;bm01629	-0.0	si	si	rxn04674_c0;rxn08130_c0;rxn25456_c0		
+BMD_4317	si	no		0.232006	no	no							
+BMD_4319	si	si	CP001982_1_4271	0.232006	no	no		-0.0	si	si	rxn00299_c0;rxn00302_c0;rxn03174_c0;rxn03419_c0;rxn03421_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida;solo_gapseq
+BMD_4324	si	si	CP001982_1_4276	0.232006	no	no	bm00509	0.498308	no	no	rxn00611_c0;rxn00612_c0		
+BMD_4329	si	si	CP001982_1_4281	0.232006	no	no	bm01128	0.498308	no	no	rxn00830_c0;rxn13773_c0		
+BMD_4331	si	no		0.232006	no	no							
+BMD_4332	si	si	CP001982_1_4284	-0.0	si	si	bm00893;bm00896	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4338	si	no		0.232006	no	no							
+BMD_4339	si	no		0.232006	no	no							
+BMD_4340	si	si	CP001982_1_4292	0.232006	no	no		0.498308	no	no			
+BMD_4350	si	no		0.232006	no	no	Rt_bm01102;Rt_bm01106						
+BMD_4351	si	si	CP001982_1_4303	0.232006	no	no		0.498308	no	no	rxn01101_c0;rxn10432_c0;rxn11732_c0;rxn15726_c0		
+BMD_4353	si	no		0.232006	no	no							
+BMD_4357	no	si	CP001982_1_4309					0.498308	no	no	rxn06256_c0;rxn06527_c0;rxn08670_c0		
+BMD_4361	no	si	CP001982_1_4313					0.498308	no	no			
+BMD_4369	si	si	CP001982_1_4320	0.232006	no	no		0.498308	no	no			
+BMD_4380	no	si	CP001982_1_4331					0.498308	no	no			
+BMD_4381	si	si	CP001982_1_4332	0.232006	no	no		0.498308	no	no			
+BMD_4382	si	si	CP001982_1_4333	0.0	si	si	bm00311	0.498287	no	no	rxn01986_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_4387	si	no		0.232006	no	no	bm00797						
+BMD_4391	si	si	CP001982_1_4342	0.232006	no	no		0.498308	no	no	rxn02143_c0		
+BMD_4392	si	si	CP001982_1_4343	0.232006	no	no		0.498308	no	no	rxn00989_c0;rxn00990_c0;rxn00994_c0;rxn02143_c0		
+BMD_4393	si	si	CP001982_1_4344	0.232006	no	no		0.498308	no	no			
+BMD_4394	si	si	CP001982_1_4345	0.232006	no	no		0.498308	no	no			
+BMD_4398	no	si	CP001982_1_4349					0.498308	no	no			
+BMD_4400	si	si	CP001982_1_4351	0.232006	no	no		0.498308	no	no			
+BMD_4401	no	si	CP001982_1_4352					0.498308	no	no	rxn02808_c0;rxn02809_c0		
+BMD_4403	si	si	CP001982_1_4354	0.232006	no	no		0.498308	no	no			
+BMD_4404	si	si	CP001982_1_4355	0.232006	no	no		0.498308	no	no			
+BMD_4408	si	si	CP001982_1_4359	0.232006	no	no	bm00940	0.498308	no	no	rxn01626_c0;rxn02190_c0;rxn11755_c0		
+BMD_4409	si	no		0.232006	no	no							
+BMD_4410	si	si	CP001982_1_4361	0.232006	no	no		0.498308	no	no			
+BMD_4412	si	si	CP001982_1_4363	0.232006	no	no	bm00109	0.498308	no	no			
+BMD_4413	si	no		0.232006	no	no	bm00110						
+BMD_4416	no	si	CP001982_1_4368					0.498308	no	no			
+BMD_4421	si	si	CP001982_1_4373	0.232006	no	no		0.498308	no	no	rxn00602_c0		
+BMD_4422	si	no		0.232006	no	no							
+BMD_4423	si	si	CP001982_1_4375	0.0	si	si	bm01208;bm01209;bm01210;bm01211	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	agrupacion_distinta;probable;solo_iJA1121
+BMD_4424	si	si	CP001982_1_4376	0.232006	no	no	bm01190	0.498308	no	no			
+BMD_4425	si	si	CP001982_1_4377	0.232006	no	no	bm01190	0.498308	no	no			
+BMD_4426	si	si	CP001982_1_4378	0.232006	no	no		0.498308	no	no			
+BMD_4427	si	si	CP001982_1_4379	0.232006	no	no	bm00399	0.498308	no	no	rxn01236_c0;rxn02812_c0		
+BMD_4428	si	no		0.232006	no	no	bm00087;bm00089;bm00097						
+BMD_4429	si	si	CP001982_1_4381	0.232006	no	no	bm00400	0.498308	no	no	rxn00871_c0		
+BMD_4432	si	si	CP001982_1_4384	0.232006	no	no		0.498308	no	no			
+BMD_4441	si	si	CP001982_1_4392	0.0	si	si	bm01120	0.0	si	si	rxn03909_c0		
+BMD_4442	si	si	CP001982_1_4393	-0.0	si	si	bm01129;bm01130;bm01131	-0.0	si	si	rxn01213_c0;rxn01466_c0;rxn01486_c0		
+BMD_4447	si	si	CP001982_1_4398	0.232006	no	no	bm01633	0.498308	no	no			
+BMD_4448	si	no		0.232006	no	no							
+BMD_4460	si	no		0.232006	no	no							
+BMD_4467	si	si	CP001982_1_4419	0.232006	no	no		0.498308	no	no	rxn07580_c0		
+BMD_4469	si	no		0.232006	no	no	bm00039						
+BMD_4470	si	si	CP001982_1_4422	0.232006	no	no	bm00039	0.498308	no	no	rxn00908_c0;rxn06377_c0		
+BMD_4471	si	si	CP001982_1_4423	0.232006	no	no	bm00040;bm00716	0.498308	no	no	rxn01652_c0;rxn06600_c0		
+BMD_4477	si	no		0.232006	no	no							
+BMD_4487	si	si	CP001982_1_4439	0.232006	no	no	bm00270;bm01243	0.498308	no	no	rxn00216_c0;rxn00518_c0;rxn00635_c0;rxn00841_c0;rxn00842_c0;rxn00975_c0;rxn00976_c0;rxn00978_c0;rxn01169_c0;rxn01439_c0;rxn01442_c0;rxn01443_c0;rxn02042_c0;rxn02043_c0;rxn02044_c0;rxn02057_c0;rxn02059_c0;rxn02060_c0;rxn15058_c0;rxn15059_c0;rxn15084_c0;rxn15148_c0;rxn15149_c0;rxn15150_c0;rxn15173_c0;rxn15174_c0;rxn15175_c0;rxn15176_c0;rxn15180_c0;rxn15181_c0;rxn15249_c0;rxn15284_c0;rxn15287_c0;rxn15288_c0		
+BMD_4492	si	no		0.232006	no	no	bm00719						
+BMD_4494	si	no		0.232006	no	no	bm00331;bm00332						
+BMD_4498	si	si	CP001982_1_4450	0.232006	no	no		0.498308	no	no			
+BMD_4500	no	si	CP001982_1_4451					0.498308	no	no			
+BMD_4501	no	si	CP001982_1_4452					0.498308	no	no			
+BMD_4502	no	si	CP001982_1_4453					0.498308	no	no			
+BMD_4513	si	si	CP001982_1_4458	-0.0	si	si	bm01125;bm01184	-0.0	si	si	rxn05293_c0;rxn06991_c0;rxn26477_c0		
+BMD_4517	si	no		0.232006	no	no	Rt_bm00973						
+BMD_4523	si	si	CP001982_1_4468	-0.0	si	si	bm01126;bm01127	-0.0	si	si	rxn04113_c0;rxn04996_c0;rxn08352_c0;rxn08756_c0		
+BMD_4527	no	si	CP001982_1_4472					0.498308	no	no	rxn13787_c0		
+BMD_4535	si	si	CP001982_1_4481	0.232006	no	no	bm00881	0.498308	no	no	rxn01368_c0;rxn01800_c0;rxn11749_c0		
+BMD_4536	si	no		0.232006	no	no	bm01223						
+BMD_4551	no	si	CP001982_1_4497					0.498308	no	no			
+BMD_4554	si	no		0.232006	no	no							
+BMD_4562	si	si	CP001982_1_4508	0.232006	no	no	bm00898	0.498308	no	no	rxn01217_c0;rxn10054_c0		
+BMD_4568	si	si	CP001982_1_4514	0.232006	no	no		-0.0	si	si	rxn00105_c0;rxn02155_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_4570	no	si	CP001982_1_4516					0.498308	no	no			
+BMD_4572	no	si	CP001982_1_4518					0.0	si	si	rxn06080_c0;rxn09101_c0;rxn09102_c0;rxn09103_c0;rxn09104_c0;rxn09105_c0;rxn09106_c0;rxn09107_c0;rxn10107_c0;rxn10265_c0;rxn10266_c0;rxn10267_c0;rxn10268_c0;rxn10269_c0;rxn10270_c0;rxn20527_c0;rxn36936_c0;rxn36937_c0;rxn36938_c0		
+BMD_4574	si	si	CP001982_1_4520	0.0	si	si	bm00540;bm00541;bm00542;bm00543;bm00544;bm00545;bm00619;bm00620;bm00621	0.0	si	si	rxn06090_c0;rxn09197_c0;rxn09198_c0;rxn09199_c0;rxn09200_c0;rxn09201_c0;rxn09202_c0;rxn09203_c0;rxn10110_c0;rxn10232_c0;rxn10233_c0;rxn10234_c0;rxn10235_c0;rxn10236_c0;rxn10237_c0;rxn10440_c0;rxn10553_c0		
+BMD_4575	si	no		0.0	si	si	bm00534;bm00535;bm00536;bm00537;bm00538;bm00539;bm00622;bm00623;bm00624;bm00625						
+BMD_4580	si	si	CP001982_1_4526	0.231303	no	no	bm00207;bm00464;bm01220	0.498308	no	no			
+BMD_4581	si	si	CP001982_1_4527	0.232006	no	no	bm01216	0.498308	no	no			
+BMD_4582	si	si	CP001982_1_4528	0.232006	no	no		0.0	si	si	rxn00143_c0;rxn01021_c0;rxn08013_c0;rxn13649_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida;solo_gapseq
+BMD_4583	si	no		0.232002	no	no	bm00058						
+BMD_4586	no	si	CP001982_1_4532					0.498308	no	no			
+BMD_4589	si	si	CP001982_1_4535	0.232006	no	no	bm00876;bm00877;bm00878;bm00883;bm00884;bm00885;bm00922;bm00923;bm00924;bm00925;bm00926;bm00927;bm00928;bm00929;bm00930;bm00931;bm00932;bm00933	0.498308	no	no	rxn00365_c0;rxn00368_c0;rxn00369_c0;rxn00707_c0;rxn00709_c0;rxn00712_c0;rxn00713_c0;rxn00715_c0;rxn01128_c0;rxn01129_c0;rxn01370_c0;rxn01510_c0;rxn01515_c0;rxn01516_c0;rxn01674_c0;rxn01679_c0;rxn01705_c0;rxn01706_c0;rxn11760_c0		
+BMD_4597	no	si	CP001982_1_4544					0.498308	no	no	rxn06300_c0		
+BMD_4605	si	si	CP001982_1_4551	0.232006	no	no		0.498308	no	no			
+BMD_4608	si	no		0.232006	no	no							
+BMD_4609	si	no		0.232006	no	no							
+BMD_4610	si	no		0.232006	no	no							
+BMD_4612	no	si	CP001982_1_4559					0.498308	no	no	rxn06433_c0;rxn06936_c0		
+BMD_4613	no	si	CP001982_1_4560					0.498308	no	no	rxn06439_c0		
+BMD_4617	si	si	CP001982_1_4564	0.232006	no	no		0.498308	no	no	rxn00242_c0		
+BMD_4618	si	si	CP001982_1_4565	0.228584	no	no	bm00807;bm00827	0.498308	no	no	rxn03039_c0;rxn12778_c0		
+BMD_4626	no	si	CP001982_1_4573					0.498308	no	no	rxn06485_c0		
+BMD_4636	si	si	CP001982_1_4583	-0.0	si	si	bm00658	0.0	si	si	rxn02988_c0		
+BMD_4637	si	si	CP001982_1_4584	0.0	si	si	bm00659	0.0	si	si	rxn02402_c0		
+BMD_4638	si	si	CP001982_1_4585	-0.0	si	si	bm00007;bm00657	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4639	si	si	CP001982_1_4586	0.232006	no	no		0.498308	no	no			
+BMD_4641	si	si	CP001982_1_4588	0.0	si	si	bm00187;bm00214	-0.0	si	si	rxn00490_c0;rxn01000_c0		
+BMD_4642	si	no		0.232006	no	no							
+BMD_4657	no	si	CP001982_1_4604					0.498308	no	no			
+BMD_4662	si	si	CP001982_1_4609	0.0	si	si	bm00710;bm00713;bm00714	0.0	si	si	rxn00689_c0;rxn01210_c0;rxn01603_c0;rxn06882_c0		
+BMD_4663	no	si	CP001982_1_4610					0.498308	no	no			
+BMD_4667	si	si	CP001982_1_4613	0.232006	no	no		0.498308	no	no			
+BMD_4668	si	si	CP001982_1_4614	0.232006	no	no	bm00728	0.0	si	si	rxn00029_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4669	si	no		0.232006	no	no							
+BMD_4670	si	si	CP001982_1_4616	0.232006	no	no	bm00729	0.0	si	si	rxn00060_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4672	si	si	CP001982_1_4618	0.232006	no	no	bm00726	0.0	si	si	rxn06591_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4680	si	si	CP001982_1_4626	0.0	si	si	bm00074;bm00075;bm00092;bm00093	0.0	si	si	rxn02749_c0;rxn02751_c0;rxn02789_c0;rxn02811_c0;rxn12193_c0		
+BMD_4681	si	si	CP001982_1_4627	0.0	si	si	bm00074;bm00075;bm00092;bm00093	-0.0	si	si	rxn02749_c0;rxn02751_c0;rxn02789_c0;rxn02811_c0;rxn12193_c0		
+BMD_4682	si	si	CP001982_1_4628	0.232006	no	no		0.498308	no	no			
+BMD_4683	si	si	CP001982_1_4629	0.0	si	si	bm00091	0.0	si	si	rxn00202_c0;rxn00902_c0;rxn05109_c0		
+BMD_4684	si	si	CP001982_1_4630	-0.0	si	si	bm00079;bm00080;bm00081;bm00082;bm00669	-0.0	si	si	rxn02186_c0;rxn03068_c0;rxn03435_c0;rxn03436_c0;rxn08764_c0;rxn15466_c0;rxn15511_c0		
+BMD_4685	si	si	CP001982_1_4631	0.232006	no	no		0.0	si	si	rxn00003_c0;rxn02185_c0;rxn03194_c0;rxn08043_c0;rxn15021_c0;rxn15491_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida;probable;solo_gapseq
+BMD_4686	si	si	CP001982_1_4632	0.232006	no	no		0.498308	no	no			
+BMD_4689	si	no		0.232006	no	no	bm00851;bm00852						
+BMD_4692	si	si	CP001982_1_4637	-0.0	si	si	bm00465	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4695	si	si	CP001982_1_4640	0.229306	no	no	Rt_bm01014;Rt_bm01015	0.496313	no	no	rxn05210_c0;rxn05312_c0		
+BMD_4697	no	si	CP001982_1_4642					0.498308	no	no			
+BMD_4699	si	si	CP001982_1_4644	0.232006	no	no		0.498308	no	no			
+BMD_4700	si	no		0.232006	no	no							
+BMD_4701	si	no		0.232006	no	no	Rt_bm00976;Rt_bm00977;Rt_bm00978;Rt_bm00979;Rt_bm00980						
+BMD_4702	si	no		0.232006	no	no	Rt_bm00976;Rt_bm00977;Rt_bm00978;Rt_bm00979;Rt_bm00980						
+BMD_4703	si	no		0.232006	no	no	Rt_bm00976;Rt_bm00977;Rt_bm00978;Rt_bm00979;Rt_bm00980						
+BMD_4704	si	no		0.232006	no	no							
+BMD_4709	si	si	CP001982_1_4654	0.188413	no	no	bm00293	0.498308	no	no			
+BMD_4710	si	si	CP001982_1_4655	0.188413	no	no	bm00293	0.498308	no	no			
+BMD_4711	si	si	CP001982_1_4656	0.188413	no	no	bm00293	0.498308	no	no			
+BMD_4713	si	si	CP001982_1_4658	0.232006	no	no		0.498308	no	no			
+BMD_4716	si	si	CP001982_1_4661	0.232006	no	no		0.498308	no	no	rxn90001_c0;rxn90029_c0		
+BMD_4718	si	si	CP001982_1_4663	0.225038	no	no	Rt_bm00973;bm00100;bm00104;bm00223;bm00475;bm00479;bm00483;bm00487;bm00491;bm00495;bm00499;bm01619	0.498308	no	no			
+BMD_4720	si	si	CP001982_1_4665	0.232006	no	no		0.498308	no	no			
+BMD_4728	no	si	CP001982_1_4673					0.498308	no	no	rxn06444_c0		
+BMD_4729	no	si	CP001982_1_4674					0.498308	no	no	rxn06444_c0		
+BMD_4739	no	si	CP001982_1_4684					0.498308	no	no	rxn06447_c0		
+BMD_4745	si	si	CP001982_1_4690	0.232006	no	no	bm00061	0.0	si	si	rxn00127_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4746	si	si	CP001982_1_4691	0.232006	no	no		0.498308	no	no			
+BMD_4747	si	si	CP001982_1_4692	0.232006	no	no	bm00680	0.0	si	si	rxn00100_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4751	si	no		0.232006	no	no							
+BMD_4754	si	si	CP001982_1_4699	0.232006	no	no		0.498308	no	no			
+BMD_4755	si	si	CP001982_1_4700	0.232006	no	no	bm00285;bm00286	0.498308	no	no	rxn00198_c0;rxn00199_c0;rxn01387_c0;rxn15022_c0;rxn15023_c0;rxn15278_c0;rxn15279_c0		
+BMD_4756	si	si	CP001982_1_4701	0.232006	no	no		0.498308	no	no			
+BMD_4760	si	si	CP001982_1_4705	0.232006	no	no		0.498308	no	no	rxn00148_c0;rxn00304_c0;rxn00411_c0;rxn00460_c0;rxn00517_c0;rxn00840_c0;rxn01354_c0;rxn01667_c0		
+BMD_4761	si	si	CP001982_1_4706	0.232006	no	no	bm01633	0.498308	no	no	rxn05321_c0;rxn06673_c0		
+BMD_4762	si	si	CP001982_1_4707	0.232006	no	no	bm01633	0.498308	no	no	rxn05321_c0;rxn06673_c0		
+BMD_4763	si	no		0.232006	no	no							
+BMD_4764	si	si	CP001982_1_4709	0.232006	no	no		0.498308	no	no			
+BMD_4768	si	si	CP001982_1_4713	0.232006	no	no	bm00934	0.0	si	si	rxn00137_c0;rxn00360_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_4773	si	si	CP001982_1_4718	0.232006	no	no		0.498308	no	no			
+BMD_4775	si	si	CP001982_1_4720	0.0	si	si	bm00130	-0.0	si	si	rxn00802_c0		
+BMD_4776	si	si	CP001982_1_4721	0.0	si	si	bm00129	0.0	si	si	rxn01434_c0		
+BMD_4779	si	si	CP001982_1_4724	0.232006	no	no	bm00376;bm00390	0.498308	no	no	rxn00225_c0;rxn00985_c0		
+BMD_4785	no	si	CP001982_1_4730					0.498308	no	no			
+BMD_4786	si	si	CP001982_1_4731	0.232006	no	no		0.498308	no	no			
+BMD_4790	si	si	CP001982_1_4735	0.232006	no	no		0.498308	no	no			
+BMD_4792	si	si	CP001982_1_4737	0.232006	no	no		0.498308	no	no			
+BMD_4794	si	no		0.232006	no	no	bm00201						
+BMD_4797	no	si	CP001982_1_4741					0.498308	no	no	rxn06280_c0		
+BMD_4798	si	no		0.232006	no	no							
+BMD_4799	si	si	CP001982_1_4743	0.232006	no	no	bm00429	0.498308	no	no			
+BMD_4800	si	no		0.232006	no	no	bm00429						
+BMD_4801	si	no		0.232006	no	no	bm00429						
+BMD_4805	si	si	CP001982_1_4749	0.232006	no	no		0.498308	no	no			
+BMD_4809	si	no		0.232006	no	no							
+BMD_4810	si	si	CP001982_1_4754	0.0	si	si	bm00466	0.0	si	si	rxn02286_c0		
+BMD_4822	no	si	CP001982_1_4766					0.498308	no	no	rxn00751_c0;rxn01987_c0		
+BMD_4823	no	si	CP001982_1_4767					0.498308	no	no			
+BMD_4826	si	si	CP001982_1_4770	0.232006	no	no		0.498308	no	no			
+BMD_4827	si	no		0.232006	no	no	bm00117						
+BMD_4831	no	si	CP001982_1_4775					0.498308	no	no			
+BMD_4834	no	si	CP001982_1_4778					0.498308	no	no			
+BMD_4836	no	si	CP001982_1_4780					0.498308	no	no			
+BMD_4841	no	si	CP001982_1_4785					0.498308	no	no	rxn14216_c0		
+BMD_4843	si	no		0.232006	no	no	bm01228;bm01229;bm01230;bm01231						
+BMD_4844	no	si	CP001982_1_4788					0.498308	no	no			
+BMD_4845	si	no		0.232006	no	no							
+BMD_4847	si	si	CP001982_1_4792	0.232006	no	no	bm00057	-0.0	si	si	rxn00126_c0;rxn03264_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_4848	si	si	CP001982_1_4793	0.232006	no	no	bm00282	0.488765	no	no	rxn00247_c0		
+BMD_4858	si	si	CP001982_1_4803	0.232006	no	no	bm00060	-0.0	si	si	rxn00955_c0;rxn05958_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;probable
+BMD_4860	si	si	CP001982_1_4804	0.232006	no	no		0.498308	no	no			
+BMD_4862	si	no		0.232006	no	no	Rt_bm00973						
+BMD_4864	si	no		0.232006	no	no							
+BMD_4865	si	no		0.232006	no	no							
+BMD_4866	si	no		0.232006	no	no	bm00458						
+BMD_4871	si	si	CP001982_1_4814	0.230894	no	no	bm00844;bm00894;bm00902;bm00916	0.0	si	si	rxn05231_c0;rxn05233_c0;rxn06075_c0;rxn06076_c0;rxn06641_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_4872	si	si	CP001982_1_4815	0.230894	no	no	bm00844;bm00894;bm00902;bm00916	-0.0	si	si	rxn05231_c0;rxn05233_c0;rxn06075_c0;rxn06076_c0;rxn06641_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_4873	si	si	CP001982_1_4816	0.232006	no	no		0.498308	no	no			
+BMD_4874	si	si	CP001982_1_4817	-0.0	si	si	bm00783	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4875	si	si	CP001982_1_4818	0.0	si	si	bm00784	0.0	si	si	rxn02898_c0;rxn03871_c0;rxn05024_c0		
+BMD_4876	si	si	CP001982_1_4819	0.0	si	si	bm00781	0.498308	no	no	rxn11703_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_4877	si	si	CP001982_1_4820	0.0	si	si	bm00780	-0.0	si	si	rxn00203_c0;rxn00442_c0;rxn04675_c0;rxn11702_c0		
+BMD_4878	si	si	CP001982_1_4821	0.0	si	si	bm00779	0.0	si	si	rxn01258_c0		
+BMD_4881	si	si	CP001982_1_4824	0.232006	no	no	bm00427	0.498308	no	no	rxn06096_c0;rxn10363_c0;rxn15594_c0		
+BMD_4882	si	si	CP001982_1_4825	0.232006	no	no	bm00353	0.498308	no	no	rxn08615_c0;rxn90051_c0		
+BMD_4883	si	no		0.232006	no	no	bm00418						
+BMD_4884	si	si	CP001982_1_4827	0.232006	no	no	bm00418	0.498308	no	no	rxn00695_c0		
+BMD_4885	si	si	CP001982_1_4828	0.232006	no	no	bm00357	0.498308	no	no	rxn08605_c0;rxn09399_c0		
+BMD_4910	si	si	CP001982_1_4830	0.232006	no	no		0.498308	no	no			
+BMD_4912	si	si	CP001982_1_4832	0.232006	no	no	bm00742;bm00790	-0.0	si	si	rxn02774_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4913	si	si	CP001982_1_4833	0.232006	no	no	bm00790	0.498308	no	no			
+BMD_4914	si	si	CP001982_1_4834	0.232006	no	no		0.498308	no	no			
+BMD_4915	si	si	CP001982_1_4835	0.232006	no	no	bm00461	0.498308	no	no	rxn00361_c0;rxn03372_c0		
+BMD_4916	si	si	CP001982_1_4836	0.232006	no	no	bm00226;bm00460	0.0	si	si	rxn00379_c0;rxn03373_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4917	no	si	CP001982_1_4837					0.498308	no	no			
+BMD_4918	si	si	CP001982_1_4838	0.232006	no	no	bm00462	0.0	si	si	rxn03983_c0;rxn05239_c0;rxn05256_c0;rxn09069_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;probable;solo_gapseq
+BMD_4920	si	no		0.232006	no	no							
+BMD_4921	si	no		0.232006	no	no							
+BMD_4923	si	si	CP001982_1_4843	0.232006	no	no	bm00258;bm00259;bm00260	0.498308	no	no	rxn00558_c0;rxn01977_c0;rxn02380_c0;rxn15364_c0		
+BMD_4924	no	si	CP001982_1_4845					0.498308	no	no			
+BMD_4927	no	si	CP001982_1_4848					0.498308	no	no			
+BMD_4931	no	si	CP001982_1_4852					0.498308	no	no			
+BMD_4934	si	si	CP001982_1_4855	0.232006	no	no		0.498308	no	no			
+BMD_4937	si	si	CP001982_1_4858	0.232006	no	no		0.498308	no	no			
+BMD_4946	no	si	CP001982_1_4867					0.498308	no	no			
+BMD_4947	si	si	CP001982_1_4868	0.232006	no	no		0.498308	no	no	rxn12003_c0		
+BMD_4952	no	si	CP001982_1_4873					0.498308	no	no			
+BMD_4955	si	si	CP001982_1_4876	-0.0	si	si	bm00119	0.0	si	si	rxn01974_c0		
+BMD_4960	si	si	CP001982_1_4881	-0.0	si	si	bm00028	0.0	si	si	rxn01300_c0		
+BMD_4961	si	si	CP001982_1_4882	0.232006	no	no		0.0	si	si	rxn01069_c0;rxn03446_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida;solo_gapseq
+BMD_4962	si	si	CP001982_1_4883	0.0	si	si	bm00026	0.0	si	si	rxn01301_c0;rxn01302_c0		
+BMD_4963	si	si	CP001982_1_4884	0.232006	no	no	bm00430;bm00431	0.498308	no	no			
+BMD_4965	si	no		0.232006	no	no							
+BMD_4966	no	si	CP001982_1_4887					0.498308	no	no			
+BMD_4971	si	no		0.232006	no	no	bm00696;bm01250						
+BMD_4978	si	si	CP001982_1_4899	0.232006	no	no	bm00229	0.498308	no	no			
+BMD_4982	si	si	CP001982_1_4903	0.232006	no	no		0.498308	no	no			
+BMD_4983	si	no		0.232006	no	no							
+BMD_4984	si	si	CP001982_1_4905	0.232006	no	no		0.498308	no	no			
+BMD_4990	no	si	CP001982_1_4911					0.498308	no	no			
+BMD_4991	si	si	CP001982_1_4912	0.231425	no	no	bm00102;bm00477;bm00481;bm00485;bm00489;bm00493;bm01138;bm01621	0.498308	no	no			
+BMD_4992	si	si	CP001982_1_4913	0.225038	no	no	bm00101;bm00107;bm00401;bm00476;bm00480;bm00484;bm00488;bm00492;bm00496	0.498308	no	no	rxn02869_c0;rxn03254_c0;rxn08706_c0;rxn09038_c0;rxn09288_c0		
+BMD_4994	si	si	CP001982_1_4915	0.232006	no	no		0.498308	no	no			
+BMD_4997	si	si	CP001982_1_4918	0.232006	no	no		0.498308	no	no			
+BMD_4998	si	no		0.232006	no	no							
+BMD_4999	si	no		0.232006	no	no							
+BMD_5000	si	no		0.232006	no	no							
+BMD_5002	no	si	CP001982_1_4924					0.498308	no	no			
+BMD_5007	si	no		0.232006	no	no							
+BMD_5011	si	no		0.232006	no	no							
+BMD_5014	si	no		0.232006	no	no							
+BMD_5021	no	si	CP001982_1_4943					0.498308	no	no			
+BMD_5022	si	no		0.232006	no	no	bm01225						
+BMD_5023	no	si	CP001982_1_4945					0.498308	no	no	rxn16231_c0		
+BMD_5026	si	si	CP001982_1_4948	0.232006	no	no	bm00386	0.498228	no	no	rxn00371_c0		
+BMD_5034	si	si	CP001982_1_4956	0.121869	no	no	bm00276	0.436295	no	no	rxn00459_c0;rxn02936_c0		
+BMD_5035	si	si	CP001982_1_4957	0.232006	no	no		0.498308	no	no			
+BMD_5036	si	si	CP001982_1_4958	0.177334	no	no	bm00271	0.476637	no	no	rxn00747_c0		
+BMD_5037	si	si	CP001982_1_4959	0.121869	no	no	bm00273	0.45553	no	no	rxn01100_c0		
+BMD_5038	si	si	CP001982_1_4960	0.232006	no	no		0.498308	no	no			
+BMD_5050	si	si	CP001982_1_4971	0.232006	no	no		0.0	si	si	rxn05289_c0;rxn05910_c0;rxn16213_c0	esencial solo en gapseq: sin_pareja	solo_gapseq
+BMD_5052	si	si	CP001982_1_4973	-0.0	si	si	bm00161;bm00162	-0.0	si	si	rxn02834_c0;rxn02835_c0		
+BMD_5053	si	si	CP001982_1_4974	-0.0	si	si	bm00164	0.0	si	si	rxn03135_c0		
+BMD_5054	si	si	CP001982_1_4975	0.0	si	si	bm00163	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_5055	si	si	CP001982_1_4976	-0.0	si	si	bm00164	0.0	si	si	rxn00189_c0;rxn00342_c0;rxn01153_c0;rxn03135_c0		
+BMD_5056	si	si	CP001982_1_4977	0.0	si	si	bm00165	-0.0	si	si	rxn02473_c0		
+BMD_5057	si	si	CP001982_1_4978	-0.0	si	si	bm00168	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_5058	si	si	CP001982_1_4979	0.0	si	si	bm00160	0.0	si	si	rxn00789_c0		
+BMD_5061	no	si	CP001982_1_4982					0.498308	no	no			
+BMD_5071	si	si	CP001982_1_4992	0.232006	no	no		0.498308	no	no			
+BMD_5082	si	si	CP001982_1_5003	0.232006	no	no		0.498308	no	no	rxn05963_c0;rxn06086_c0;rxn07262_c0		
+BMD_5091	si	si	CP001982_1_5012	0.232006	no	no		0.498308	no	no			
+BMD_5092	si	si	CP001982_1_5013	0.232006	no	no		0.498308	no	no	rxn08213_c0;rxn12380_c0		
+BMD_5093	si	si	CP001982_1_5014	0.232006	no	no		0.498308	no	no			
+BMD_5094	si	si	CP001982_1_5015	0.232006	no	no	bm00631;bm00632	0.498308	no	no			
+BMD_5108	si	no		0.0	si	si	bm01607;bm01608;bm01609;bm01610;bm01611;bm01612;bm01613;bm01614;bm01615						
+BMD_5109	si	no		0.0	si	si	bm01561;bm01598;bm01599;bm01600;bm01601;bm01602;bm01603;bm01604;bm01605;bm01606						
+BMD_5112	si	si	CP001982_1_5033	0.0	si	si	bm01580;bm01581;bm01582;bm01583;bm01584;bm01585;bm01586;bm01587;bm01588	-0.0	si	si	rxn05971_c0;rxn06652_c0;rxn06812_c0;rxn07266_c0;rxn08040_c0		
+BMD_5115	si	no		0.0	si	si	bm01556;bm01589;bm01590;bm01591;bm01592;bm01593;bm01594;bm01595;bm01596;bm01597						
+BMD_5116	si	si	CP001982_1_5037	0.232006	no	no	bm00364	0.498308	no	no	rxn02377_c0		
+BMD_5117	si	si	CP001982_1_5038	0.232006	no	no		0.498308	no	no			
+BMD_5123	si	si	CP001982_1_5046	0.232006	no	no	bm00686;bm00687;bm01521;bm01522;bm01523;bm01524;bm01525;bm01526;bm01527	0.498308	no	no	rxn05329_c0;rxn06698_c0;rxn07976_c0;rxn07977_c0;rxn07978_c0;rxn07979_c0;rxn07980_c0;rxn07981_c0		
+BMD_5130	si	si	CP001982_1_5053	0.232006	no	no		0.498308	no	no			
+BMD_5134	no	si	CP001982_1_5057					0.498308	no	no			
+BMD_5136	no	si	CP001982_1_5059					0.275302	no	no	rxn08173_c0;rxn13766_c0;rxn90055_c0		
+BMD_5144	si	si	CP001982_1_5067	0.0	si	si	bm00363;bm01549	0.0	si	si	rxn00297_c0;rxn01953_c0		
+BMD_5145	si	si	CP001982_1_5068	0.232006	no	no		0.498308	no	no			
+BMD_5146	si	si	CP001982_1_5069	0.232006	no	no	bm00037	0.498308	no	no	rxn00692_c0;rxn15964_c0		
+BMD_5148	si	si	CP001982_1_5071	0.232006	no	no		0.498308	no	no	rxn08113_c0		
+BMD_5156	si	si	CP001982_1_5079	0.232006	no	no	bm00899;bm00904	0.498308	no	no	rxn01143_c0;rxn01518_c0;rxn11761_c0		
+BMD_5159	si	si	CP001982_1_5082	0.232006	no	no		0.498308	no	no			
+BMD_5160	si	si	CP001982_1_5083	0.232006	no	no		0.498308	no	no			
+BMD_5161	si	si	CP001982_1_5084	0.118649	no	no	bm00263;bm00334	0.498308	no	no	rxn42916_c0		
+BMD_5164	no	si	CP001982_1_5087					0.0	si	si	rxn00410_c0;rxn00412_c0		
+BMD_5165	si	no		0.232006	no	no	bm00890;bm00891						
+BMD_5166	si	si	CP001982_1_5089	0.231497	no	no	bm01650	0.498308	no	no			
+BMD_5168	no	si	CP001982_1_5091					0.498308	no	no	rxn09475_c0;rxn09476_c0;rxn09477_c0;rxn09478_c0;rxn09479_c0		
+BMD_5169	no	si	CP001982_1_5092					0.498308	no	no			
+BMD_5170	si	si	CP001982_1_5093	0.232006	no	no		0.498308	no	no			
+BMD_5171	si	si	CP001982_1_5094	0.232006	no	no		0.498308	no	no			
+BMD_5173	si	no		0.232006	no	no							
+BMD_5175	no	si	CP001982_1_5098					0.498308	no	no	rxn06432_c0		
+BMD_5177	si	si	CP001982_1_5100	0.232006	no	no		0.498308	no	no			
+BMD_5178	si	si	CP001982_1_5101	0.232006	no	no		0.498308	no	no			
+BMD_5179	no	si	CP001982_1_5102					0.498308	no	no			
+BMD_5188	si	si	CP001982_1_5111	0.232006	no	no	bm00375;bm00395	0.498308	no	no			
+BMD_5189	no	si	CP001982_1_5112					0.498308	no	no	rxn41718_c0		
+BMD_5196	si	si	CP001982_1_5119	0.232006	no	no		0.498308	no	no			
+BMD_5197	si	si	CP001982_1_5120	0.232006	no	no		0.498308	no	no	rxn01115_c0		
+BMD_5199	si	si	CP001982_1_5122	0.232006	no	no		0.498308	no	no			
+BMD_5201	si	si	CP001982_1_5124	0.232006	no	no	bm00794;bm00795;bm00796	0.498308	no	no			
+BMD_5204	no	si	CP001982_1_5127					0.498308	no	no			
+BMD_5213	si	no		0.232006	no	no							
+BMD_5214	no	si	CP001982_1_5137					0.498308	no	no			
+BMD_5215	no	si	CP001982_1_5138					0.498308	no	no			
+BMD_5216	si	si	CP001982_1_5139	0.232006	no	no		0.498308	no	no	rxn12494_c0		
+BMD_5217	si	si	CP001982_1_5140	0.232006	no	no		0.498308	no	no	rxn12494_c0		
+BMD_5222	si	no		0.232006	no	no							
+BMD_5223	si	si	CP001982_1_5147	0.232006	no	no		0.498308	no	no			
+BMD_5224	si	si	CP001982_1_5148	0.232006	no	no		0.498308	no	no			
+BMD_5225	no	si	CP001982_1_5149					0.498308	no	no			
+BMD_5226	si	si	CP001982_1_5150	0.232006	no	no		0.498308	no	no			
+BMD_5229	si	si	CP001982_1_5153	0.232006	no	no		0.498308	no	no			
+BMD_5230	si	si	CP001982_1_5154	0.232006	no	no	Rt_bm01050	0.498308	no	no			
+BMD_5241	no	si	CP001982_1_5165					0.498308	no	no	rxn46822_c0		
+BMD_5244	si	no		0.232006	no	no							
+BMD_5250	si	si	CP001982_1_5170	-0.0	si	si	bm00817	-0.0	si	si	rxn00838_c0		

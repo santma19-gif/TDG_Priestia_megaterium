@@ -1,0 +1,70 @@
+fuente_carbono	in_vivo	iJA1121_fig3	tabla_S1	estado_traduccion	iJA1121_crecimiento	iJA1121_estado	iJA1121_pred_abs	iJA1121_pred_rel	gapseq_DSM319_crecimiento	gapseq_DSM319_estado	gapseq_DSM319_pred_abs	gapseq_DSM319_pred_rel
+Dextrin	1	1	no	polimero	0.464012	optimal	1	1	0.0	sin_intercambio	0	0
+D-Maltose	1	1	no	intercambio_en_ambos	0.406011	optimal	1	1	1.004166	optimal	1	1
+D-Trehalose	1	1	no	intercambio_en_ambos	0.464012	optimal	1	1	1.004166	optimal	1	1
+D-Cellobiose	1	1	no	intercambio_en_ambos	0.464012	optimal	1	1	1.004166	optimal	1	1
+Gentiobiose	1	1	no	intercambio_solo_iJA1121	0.464012	optimal	1	1	0.0	sin_intercambio	0	0
+Sucrose	1	1	no	intercambio_en_ambos	0.464012	optimal	1	1	1.004166	optimal	1	1
+D-Turanose	1	1	no	intercambio_solo_iJA1121	0.464012	optimal	1	1	0.0	sin_intercambio	0	0
+Stachyose	1	1	no	intercambio_en_ambos	0.928025	optimal	1	1	1.978132	optimal	1	1
+D-Raffinose	1	1	no	intercambio_en_ambos	0.638017	optimal	1	1	1.502474	optimal	1	1
+alpha-D-Lactose	1	1	no	intercambio_en_ambos	0.406011	optimal	1	1	0.996616	optimal	1	1
+D-Melibiose	1	1	no	intercambio_en_ambos	0.406011	optimal	1	1	0.996616	optimal	1	1
+beta-Methyl-D-Glucoside	1	1	si	sin_intercambio_en_ninguno	0.0	sin_intercambio	0	0	0.0	sin_intercambio	0	0
+D-Salicin	1	1	si	intercambio_en_ambos	0.231564	optimal	1	1	0.0	optimal	0	0
+N-Acetyl-D-Glucosamine	1	1	no	intercambio_en_ambos	0.289455	optimal	1	1	0.630012	optimal	1	1
+N-Acetyl-beta-D-Mannosamine	1	1	si	intercambio_solo_iJA1121	0.35617	optimal	1	1	0.0	sin_intercambio	0	0
+N-Acetyl-D-Galactosamine	0	0	no	intercambio_solo_gapseq	0.0	sin_intercambio	0	0	0.607523	optimal	1	1
+N-Acetyl Neuraminic Acid	0	0	no	intercambio_solo_gapseq	0.0	sin_intercambio	0	0	0.8153	optimal	1	1
+alpha-D-Glucose	1	1	no	intercambio_en_ambos	0.232006	optimal	1	1	0.498308	optimal	1	1
+D-Mannose	0	0	no	intercambio_en_ambos	0.0	optimal	0	0	0.0	optimal	0	0
+D-Fructose	1	1	no	intercambio_en_ambos	0.232006	optimal	1	1	0.498308	optimal	1	1
+D-Galactose	1	1	no	intercambio_en_ambos	0.231564	optimal	1	1	0.490758	optimal	1	1
+3-Methyl Glucose	0	0	no	sin_intercambio_en_ninguno	0.0	sin_intercambio	0	0	0.0	sin_intercambio	0	0
+D-Fucose	0	0	no	sin_intercambio_en_ninguno	0.0	sin_intercambio	0	0	0.0	sin_intercambio	0	0
+L-Fucose	0	0	no	intercambio_solo_gapseq	0.0	sin_intercambio	0	0	0.0	optimal	0	0
+L-Rhamnose	0	0	no	sin_intercambio_en_ninguno	0.0	sin_intercambio	0	0	0.0	sin_intercambio	0	0
+Inosine	1	1	no	intercambio_en_ambos	0.255472	optimal	1	1	0.435408	optimal	1	1
+D-Sorbitol	1	1	si	intercambio_en_ambos	0.232006	optimal	1	1	0.532284	optimal	1	1
+D-Mannitol	1	1	no	intercambio_en_ambos	0.231564	optimal	1	1	0.532284	optimal	1	1
+D-Arabitol	0	0	no	sin_intercambio_en_ninguno	0.0	sin_intercambio	0	0	0.0	sin_intercambio	0	0
+myo-Inositol	1	1	no	intercambio_en_ambos	0.171599	optimal	1	1	0.0	optimal	0	0
+Glycerol	1	1	no	intercambio_en_ambos	0.114616	optimal	1	1	0.277057	optimal	1	1
+D-Glucose-6-PO4	0	0	no	sin_intercambio_en_ninguno	0.0	sin_intercambio	0	0	0.0	sin_intercambio	0	0
+D-Fructose-6-PO4	1	1	si	intercambio_solo_iJA1121	0.289455	optimal	1	1	0.0	sin_intercambio	0	0
+D-Aspartic Acid	0	0	no	sin_intercambio_en_ninguno	0.0	sin_intercambio	0	0	0.0	sin_intercambio	0	0
+D-Serine	0	1	no	intercambio_en_ambos	0.0	optimal	0	0	0.174973	optimal	1	1
+Gelatin	0	0	no	polimero	0.0	sin_intercambio	0	0	0.0	sin_intercambio	0	0
+Glycyl-L-Proline	0	0	no	intercambio_solo_iJA1121	0.0	optimal	0	0	0.0	sin_intercambio	0	0
+L-Alanine	1	1	no	intercambio_en_ambos	0.0572	optimal	1	1	0.203046	optimal	1	1
+L-Arginine	1	1	no	intercambio_en_ambos	0.115348	optimal	1	1	0.403809	optimal	1	1
+L-Aspartic Acid	1	1	no	intercambio_en_ambos	0.0572	optimal	1	1	0.220089	optimal	1	1
+L-Glutamic Acid	1	1	no	intercambio_en_ambos	0.1144	optimal	1	1	0.333801	optimal	1	1
+L-Histidine	1	1	no	intercambio_en_ambos	0.115236	optimal	1	1	0.0	optimal	0	0
+L-Pyroglutamic Acid	1	1	si	intercambio_solo_iJA1121	0.0572	optimal	1	1	0.0	sin_intercambio	0	0
+L-Serine	1	1	no	intercambio_en_ambos	0.077767	optimal	1	1	0.174973	optimal	1	1
+Pectin	0	0	no	polimero	0.0	sin_intercambio	0	0	0.0	sin_intercambio	0	0
+D-Galacturonic Acid	1	1	no	intercambio_solo_iJA1121	0.171599	optimal	1	1	0.0	sin_intercambio	0	0
+L-Galactonic Acid Lactone	1	1	no	sin_intercambio_en_ninguno	0.0	sin_intercambio	0	0	0.0	sin_intercambio	0	0
+D-Gluconic Acid	1	1	no	intercambio_en_ambos	0.19297	optimal	1	1	0.449232	optimal	1	1
+D-Glucuronic Acid	1	1	si	intercambio_solo_iJA1121	0.171599	optimal	1	1	0.0	sin_intercambio	0	0
+Mucic Acid	0	0	no	sin_intercambio_en_ninguno	0.0	sin_intercambio	0	0	0.0	sin_intercambio	0	0
+Quinic Acid	1	1	si	intercambio_solo_iJA1121	0.328049	optimal	1	1	0.0	sin_intercambio	0	0
+D-Saccharic Acid	0	0	no	intercambio_en_ambos	0.0	optimal	0	0	0.0	optimal	0	0
+p-Hydroxy-Phenylacetic Acid	0	0	no	intercambio_solo_gapseq	0.0	sin_intercambio	0	0	0.0	optimal	0	0
+Methyl Pyruvate	1	1	si	sin_intercambio_en_ninguno	0.0	sin_intercambio	0	0	0.0	sin_intercambio	0	0
+D-Lactic Acid Methyl Ester	0	0	no	sin_intercambio_en_ninguno	0.0	sin_intercambio	0	0	0.0	sin_intercambio	0	0
+L-Lactic Acid	1	1	no	intercambio_en_ambos	0.0572	optimal	1	1	0.203046	optimal	1	1
+Citric Acid	1	1	no	intercambio_en_ambos	0.1144	optimal	1	1	0.326465	optimal	1	1
+alpha-Keto-Glutaric Acid	0	0	no	intercambio_en_ambos	0.1144	optimal	1	1	0.293452	optimal	1	1
+D-Malic Acid	0	0	no	intercambio_solo_iJA1121	0.0	optimal	0	0	0.0	sin_intercambio	0	0
+L-Malic Acid	1	1	no	intercambio_en_ambos	0.0572	optimal	1	1	0.212753	optimal	1	1
+Bromo-Succinic Acid	1	1	no	sin_intercambio_en_ninguno	0.0	sin_intercambio	0	0	0.0	sin_intercambio	0	0
+gamma-Amino-Butyric Acid	1	1	no	intercambio_en_ambos	0.0572	optimal	1	1	0.326465	optimal	1	1
+alpha-Hydroxy-Butyric Acid	1	1	no	intercambio_en_ambos	0.057511	optimal	1	1	0.0	optimal	0	0
+beta-Hydroxy-D,L-Butyric Acid	1	1	si	intercambio_solo_iJA1121	0.0572	optimal	1	1	0.0	sin_intercambio	0	0
+alpha-Keto-Butyric Acid	1	1	no	intercambio_solo_iJA1121	0.057511	optimal	1	1	0.0	sin_intercambio	0	0
+Acetoacetic Acid	1	1	no	intercambio_solo_iJA1121	0.0572	optimal	1	1	0.0	sin_intercambio	0	0
+Propionic Acid	1	0	si	intercambio_en_ambos	0.0	optimal	0	0	0.22055	optimal	1	1
+Acetic Acid	1	1	si	intercambio_en_ambos	0.0572	optimal	1	1	0.112025	optimal	1	1
+Formic Acid	1	1	si	intercambio_en_ambos	0.038594	optimal	1	1	0.025356	optimal	1	1

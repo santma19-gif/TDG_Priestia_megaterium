@@ -1,0 +1,16 @@
+control	resultado	detalle
+1095 proteínas (733 NBRC, 362 DSM)	OK	
+Mismos protein_id en Parte 1, Parte 2 y presencia-ausencia	OK	
+Todas las candidatas tienen bloque	OK	1095
+KO_en_otra_cepa coincide con integrated_proteins.tsv (2026-11-07)	OK	equivalencia de las categorías sin_KO / alguno / ninguno
+Todas las rutas map de eggNOG tienen nombre en br08901	OK	{}
+Ninguna hipotética NCBI queda asociada a ruta	OK	
+md5 sin cambios: results/genome_comparison/annotation_recovery/tables/master_annotation_table.tsv	OK	7ffda18f497b1c36c688e5077eafa710
+md5 sin cambios: results/genome_comparison/functional_classification/tables/protein_functional_categories.tsv	OK	c162658ece97d98b3bf42b1e157da790
+md5 sin cambios: results/genome_comparison/presence_absence_full/tables/proteins.tsv	OK	30020d56ddb315d4542fae43292abd3d
+md5 sin cambios: results/genome_comparison/eggnog/NBRC_15308.emapper.annotations	OK	f55e6670ca322f2eb53ae795771471cb
+md5 sin cambios: results/genome_comparison/eggnog/DSM_319.emapper.annotations	OK	f427e1981ae818709a1728fd2ca83c83
+md5 sin cambios: results/genome_comparison/eggnog/kegg_br08901.json	OK	4ed3c0c3b6ec110c399b26adf92cdaba
+md5 sin cambios: data/genomes/NBRC_15308/genomic.gff	OK	502d4fd4b75ac93ae8f35199bb537579
+md5 sin cambios: data/genomes/DSM_319/download/ncbi_dataset/data/GCA_000025805.1/genomic.gff	OK	1020ab37ba832b86899566ea5272473f
+md5 sin cambios: results/genome_comparison/functional_presence_absence/tables/integrated_proteins.tsv	OK	7c72e2dc3d3b5e4e9821921573bfe940

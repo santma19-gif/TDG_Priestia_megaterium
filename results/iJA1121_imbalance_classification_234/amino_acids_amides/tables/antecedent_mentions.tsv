@@ -1,0 +1,5 @@
+item	kind	n_tables	blocks	tables
+ALA[c]	metabolito	2	G1;G2	acp_fatty_acid/tables/acp_form_survey.tsv;oxoacid_dehydrogenase/tables/related_reactions.tsv
+LYS[c]	metabolito	3	ATP	atp_amp_ppi/external/tables/metabolite_forms.tsv;atp_amp_ppi/tables/metabolites.tsv;atp_amp_ppi/tables/reaction_table_19.tsv
+NH3[c]	metabolito	2	ATP;G2	atp_amp_ppi/tables/internal_comparators.tsv;oxoacid_dehydrogenase/tables/related_reactions.tsv
+PYR[c]	metabolito	9	G2	oxoacid_dehydrogenase/external/tables/metabolite_evidence.tsv;oxoacid_dehydrogenase/external/tables/reaction_evidence.tsv;oxoacid_dehydrogenase/tables/complex_paths.tsv;oxoacid_dehydrogenase/tables/intermediate_accounting.tsv;oxoacid_dehydrogenase/tables/lumped_reactions.tsv;oxoacid_dehydrogenase/tables/metabolites.tsv;oxoacid_dehydrogenase/tables/reaction_table_13.tsv;oxoacid_dehydrogenase/tables/related_reactions.tsv;oxoacid_dehydrogenase/tables/representative_reactions.tsv

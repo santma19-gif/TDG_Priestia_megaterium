@@ -1,0 +1,6 @@
+locus_tag	gene	product	reactions
+BMD_0696	fabH	3-oxoacyl-(acyl-carrier-protein) synthase III	bm01535
+BMD_0697	fabF	3-oxoacyl-(acyl-carrier-protein) synthase II	bm00682;bm00683;bm01535;bm01536;bm01537;bm01539;bm01540
+BMD_2082		3-oxoacyl-[acyl-carrier-protein] synthase III protein 1	bm01535
+BMD_3353	fabI	enoyl-[acyl-carrier protein] reductase I	bm01516;bm01519;bm01520;bm01559;bm01542;bm01543;bm01545;bm01546;bm01547;bm00688;bm00689
+BMD_4971	lipA	lipoic acid synthetase	bm00696

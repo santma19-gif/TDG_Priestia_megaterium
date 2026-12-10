@@ -1,0 +1,6 @@
+substrate	substrate_name	reactions	cofactors	ec	gpr
+C05751[c]	trans-Oct-2-enoyl-[acp]	bm01517;bm01543	NADH;NADPH	1.3.1.9,2.3.1.86;1.3.1.10	sin GPR;BMD_3353
+C05754[c]	trans-Dec-2-enoyl-[acp]	bm01519;bm01547	NADH;NADPH	1.3.1.9;1.3.1.10	BMD_3353;BMD_3353
+C05758[c]	trans-Dodec-2-enoyl-[acp]	bm01559;bm01546	NADH;NADPH	1.3.1.9;1.3.1.10	BMD_3353;BMD_3353
+C05760[c]	trans-Tetradec-2-enoyl-[acp]	bm01516;bm01542	NADH;NADPH	1.3.1.9;1.3.1.10	BMD_3353;BMD_3353
+C05763[c]	trans-Hexadec-2-enoyl-[acp]	bm01520;bm01545	NADH;NADPH	1.3.1.9;1.3.1.10	BMD_3353;BMD_3353

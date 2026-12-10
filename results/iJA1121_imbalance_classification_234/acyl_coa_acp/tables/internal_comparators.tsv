@@ -1,0 +1,24 @@
+reaction_id	family	status	name	equation	delta_elements	delta_charge	h_coefficient	thioester	ec	gpr	delta_H_predicted	prediction_matches
+bm00102	EC_o_CoA_ACP_relacionada	masa_balanceada	acetyl-CoA acyltransferase (fadA)	COA[c] + MCECOA[c] <=> ACCOA[c] + PROPCOA[c]	0	0	0	ACCOA[c]	2.3.1.16	BMD_4991	no_aplica	
+bm00361	EC_o_CoA_ACP_relacionada	masa_balanceada	bifunctional UDP-N-acetylglucosamine pyrophosphorylase / Glucosamine-1-phosphate N-acetyltransferase	ACCOA[c] + GA1P[c] <=> H[c] + COA[c] + NAGA1P[c]	0	0	1	ACCOA[c]	2.3.1.157	BMD_0067	no_aplica	
+bm00472	ACP_CoA	masa_balanceada	3-oxoacyl-[acyl-carrier-protein] synthase III (fabH)	ACCOA[c] + ACP[c] --> COA[c] + ACACP[c]	0	0	0	ACCOA[c]	2.3.1.180	(BMD_2082 or BMD_0696)	0	True
+bm00473	ACP_CoA	masa_balanceada	[acyl-carrier-protein] S-malonyltransferase (mdcH)	MALCOA[c] + ACP[c] <=> COA[c] + MALACP[c]	0	0	0	MALCOA[c]	2.3.1.39	BMD_4209	0	True
+bm00477	EC_o_CoA_ACP_relacionada	masa_balanceada	acetyl-CoA acyltransferase (fadA)	4 H[c] + COA[c] + C16OCOA[c] <=> ACCOA[c] + TDCOA[c]	0	-1	-4	ACCOA[c];TDCOA[c]	2.3.1.16	BMD_4991	no_aplica	
+bm00481	EC_o_CoA_ACP_relacionada	masa_balanceada	acetyl-CoA acyltransferase (fadA)	COA[c] + C14OCOA[c] <=> ACCOA[c] + C120COA[c]	0	0	0	ACCOA[c]	2.3.1.16	BMD_4991	no_aplica	
+bm00485	EC_o_CoA_ACP_relacionada	masa_balanceada	acetyl-CoA acyltransferase (fadA)	COA[c] + C12OCOA[c] <=> ACCOA[c] + C100COA[c]	0	0	0	ACCOA[c]	2.3.1.16	BMD_4991	no_aplica	
+bm00489	EC_o_CoA_ACP_relacionada	masa_balanceada	acetyl-CoA acyltransferase (fadA)	COA[c] + C10OCOA[c] <=> ACCOA[c] + C80COA[c]	0	0	0	C10OCOA[c];ACCOA[c]	2.3.1.16	BMD_4991	no_aplica	
+bm00493	EC_o_CoA_ACP_relacionada	masa_balanceada	acetyl-CoA acyltransferase (fadA)	COA[c] + C8OCOA[c] <=> ACCOA[c] + C60COA[c]	0	0	0	ACCOA[c]	2.3.1.16	BMD_4991	no_aplica	
+bm00513	GPAT	masa_balanceada	isoheptadecanoyl-glycerol-3-phosphate O-acyltransferase	GL3P[c] + cpd11432[c] --> COA[c] + cpd15671[c]	0	0	0	cpd11432[c]	2.3.1.15	(BMD_2823 or BMD_2536 or BMD_4210)	0	True
+bm00514	GPAT	masa_balanceada	anteisoheptadecanoyl-glycerol-3-phosphate O-acyltransferase	GL3P[c] + cpd11434[c] --> COA[c] + cpd15672[c]	0	0	0	cpd11434[c]	2.3.1.15	(BMD_2823 or BMD_2536 or BMD_4210)	0	True
+bm00515	GPAT	masa_balanceada	isotetradecanoyl-glycerol-3-phosphate O-acyltransferase	GL3P[c] + cpd11435[c] --> COA[c] + cpd15673[c]	0	0	0	cpd11435[c]	2.3.1.15	(BMD_2823 or BMD_2536 or BMD_4210)	0	True
+bm00516	GPAT	masa_balanceada	isopentadecanoyl-glycerol-3-phosphate O-acyltransferase	GL3P[c] + cpd11437[c] --> COA[c] + cpd15674[c]	0	0	0	cpd11437[c]	2.3.1.15	(BMD_2823 or BMD_2536 or BMD_4210)	0	True
+bm00517	GPAT	masa_balanceada	anteisopentadecanoyl-glycerol-3-phosphate O-acyltransferase	GL3P[c] + cpd11439[c] --> COA[c] + cpd15675[c]	0	0	0	cpd11439[c]	2.3.1.15	(BMD_2823 or BMD_2536 or BMD_4210)	0	True
+bm00518	GPAT	masa_balanceada	isohexadecanoyl-glycerol-3-phosphate O-acyltransferase	GL3P[c] + cpd11441[c] --> COA[c] + cpd15676[c]	0	0	0	cpd11441[c]	2.3.1.15	(BMD_2823 or BMD_2536 or BMD_4210)	0	True
+bm00519	AGPAT	masa_balanceada	palmitoyl-1-acylglycerol-3-phosphate O-acyltransferase	PMTCOA[c] + cpd15327[c] --> COA[c] + cpd15524[c]	0	0	0	PMTCOA[c]	2.3.1.51	(BMD_4331 or BMD_2504)	0	True
+bm00629	EC_o_CoA_ACP_relacionada	masa_balanceada	acyl-carrier protein synthase	COA[c] + APOACP[c] --> H[c] + PAP[c] + ACP[c]	0	-1	1		2.7.8.7	BMD_0218	no_aplica	
+bm01138	EC_o_CoA_ACP_relacionada	masa_balanceada	acetyl-CoA acyltransferase (fadA)	ACCOA[c] + SUCCOA[c] <=> COA[c] + 3OACOA[c]	0	-1	0	ACCOA[c];SUCCOA[c]	2.3.1.16	BMD_4991	no_aplica	
+bm01408	ACP_CoA	masa_balanceada	4-methyl-3-oxo-hexanoyl-ACP:NADP+ oxidoreductase	MBCOA[c] + ACP[c] <=> COA[c] + cpd11495[c]	0	0	0	MBCOA[c]	2.3.1.0	BMD_4208	0	True
+bm01433	ACP_CoA	masa_balanceada	5-methyl-3-oxo-hexanoyl-ACP:NADP+ oxidoreductase	MBUTCOA[c] + ACP[c] <=> COA[c] + cpd11520[c]	0	0	0	MBUTCOA[c]	2.3.1.0	BMD_4208	0	True
+bm01458	ACP_CoA	masa_balanceada	4-methyl-3-oxo-pentanoyl-ACP:NADP+ oxidoreductase	IBCOA[c] + ACP[c] <=> COA[c] + cpd11545[c]	0	0	0	IBCOA[c]	2.3.1.0	BMD_4208	0	True
+bm01507	ACP_CoA	masa_balanceada	3-Oxooctodecanoyl-ACP:malonyl-[acyl-carrier-protein] C-acyltransferase (decarboxylating)	COA[c] + cpd11476[c] <=> ACP[c] + PMTCOA[c]	0	0	0	PMTCOA[c]	2.3.1.2	BMD_4208	0	True
+bm01631	ACP_CoA	masa_balanceada	hexadecanoyl-ACP:[acyl-carrier-protein] transferase	COA[c] + C160ACP[c] <=> ACP[c] + PMTCOA[c]	0	0	0	PMTCOA[c]	2.3.1.2	BMD_4208	0	True

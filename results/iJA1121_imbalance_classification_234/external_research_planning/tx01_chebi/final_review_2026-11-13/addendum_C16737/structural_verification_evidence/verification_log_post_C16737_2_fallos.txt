@@ -1,0 +1,17 @@
+OK	01_35_especies_presentes	
+OK	01_todos_los_candidatos_comparados	
+OK	02_preguntas_TX01_intactas	
+OK	03_42_preguntas_intactas	
+OK	04_relaciones_pregunta_reaccion_especie_intactas	
+OK	03_42_preguntas_y_prioridades	
+OK	05_cambios_D2_con_evidencia_y_justificacion	13 cambios de 15 reevaluadas
+OK	05_solo_reevaluadas_las_15	
+OK	06_tres_casos_de_tautomeria_explicitos	
+OK	07_tautomeros_con_el_mismo_par_y_no_confundidos_con_protonacion	
+OK	08_planificacion_sin_cambios_por_la_cifra_41	15
+FALLO	09_registros_y_resultados_de_TX01_intactos	171
+FALLO	10_sin_cambios_fuera_del_alcance	['results/iJA1121_imbalance_classification_234/external_research_planning/tx01_chebi/tx01_chebi_report.md']
+OK	11_git_sin_cambios	
+OK	12_resultados_reproducibles	
+OK	13_sin_niveles_de_reacciones	
+OK	14_documentacion_presente	

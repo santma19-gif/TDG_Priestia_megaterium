@@ -1,0 +1,10 @@
+priority	reaction_id	reason	questions
+1	bm01140	Representa H1 en la ruta de fosfonatos, conectada con bm01147	Q01
+1	bm01200	Caso de 4 protones en H1	Q01
+1	bm01178	Representa H3, que afecta a 3 reacciones	Q02
+2	bm01154	Representa H2	Q03
+2	bm01226	Especie con paridad impar y nombre incoherente (H5)	Q04
+2	bm01205	Representación del tRNA (H4)	Q05
+2	bm01406	Reacción de composición (H6)	Q06
+2	bm00458	Sin hipótesis interna suficiente	Q07
+2	bm00656	Sin hipótesis interna	Q08

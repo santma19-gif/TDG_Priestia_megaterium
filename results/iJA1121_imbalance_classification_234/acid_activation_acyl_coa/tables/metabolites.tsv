@@ -1,0 +1,30 @@
+metabolite	name	formula	charge	compartment	electron_parity	generic_formula	kegg_compound	id_style	currency	n_reactions_in_group	reactions_in_group	same_formula_and_charge	n_internal_reactions_model	n_internal_balanced_model	h_offset_exercise
+ACCOA[c]	Acetyl-CoA	C23H34N7O17P3S	-3	c	impar	False	C00024	otro	False	1	bm00391		40	34	+2:cierra 2, abre 37
+AC[c]	Acetate	C2H3O2	-1	c	par	False	C00033	otro	False	1	bm00392	AC[e]	17	14	
+AMP[c]	AMP	C10H12N5O7P	-2	c	par	False	C00020	otro	True	4	bm00391;bm00393;bm01618;bm01249	3AMP[c];DGMP[c]	57	19	+1:cierra 20, abre 32;+2:cierra 4, abre 32
+AONA[c]	8-Amino-7-oxononanoate	C9H17NO3	0	c	par	False	C01092	otro	False	1	bm01635		5	2	
+ATP[c]	ATP	C10H12N5O13P3	-3	c	impar	False	C00002	otro	True	5	bm00392;bm00394;bm01618;bm01249;bm01251		229	162	-1:cierra 21, abre 197;+2:cierra 4, abre 197;+1:cierra 3, abre 197;-2:cierra 3, abre 197
+BT[c]	Biotin	C10H15N2O3S	-1	c	par	False	C00120	otro	False	1	bm01251	BT[e]	3	2	
+C00249[c]	Hexadecanoicacid	C16H32O2	0	c	par	False	C00249	KEGG_C	False	1	bm01618		1	0	
+C01033[c]	2-Methylbutanoyl-CoA	C26H44N7O17P3S	0	c	par	False	C01033	KEGG_C	False	2	bm01647;bm01648		3	0	
+C05921[c]	Biotinyl-5'-AMP	C20H28N7O9PS	-3	c	impar	False	C05921	KEGG_C	False	1	bm01251		1	0	
+C05983[c]	Propionyladenylate	C13H18N5O8P	-2	c	par	False	C05983	KEGG_C	False	2	bm00393;bm00394		2	0	-2:cierra 2, abre 0
+C05993[c]	Acetyladenylate	C12H16N5O8P	-2	c	par	False	C05993	KEGG_C	False	2	bm00391;bm00392		2	0	-2:cierra 2, abre 0
+C16237[c]	ProteinN6-(lipoyl)lysine	C8H14NOS2R	0	c	no_evaluable	True	C16237	KEGG_C	False	1	bm01249	LIPOYLPROTEIN[c];C15972[c]	2	0	
+C16240[c]	Apoprotein	NH2R	0	c	no_evaluable	True	C16240	KEGG_C	False	1	bm01249		1	0	
+C16241[c]	(R)-Lipoate	C8H14O2S2	0	c	par	False	C16241	KEGG_C	False	1	bm01249		1	0	
+C8DCOA[c]	trans-Oct-2-enoyl-CoA	C29H44N7O17P3S	-4	c	par	False	C05276	otro	False	1	bm01635		3	2	
+COA[c]	CoA	C21H32N7O16P3S	-3	c	impar	False	C00010	otro	True	3	bm00391;bm00393;bm01618		100	56	+1:cierra 12, abre 72;+4:cierra 7, abre 72;-2:cierra 4, abre 72;-1:cierra 2, abre 72;+3:cierra 2, abre 72
+FAD[c]	FAD	C27H31N9O15P2	-2	c	par	False	C00016	otro	True	1	bm01647		18	15	
+H2O[c]	H2O	H2O	0	c	par	False	C00001	otro	True	2	bm00223;bm01647	H2O[e]	445	379	-1:cierra 8, abre 414;+2:cierra 5, abre 414;-2:cierra 3, abre 414;+1:cierra 2, abre 414
+HPCOA[c]	L-Glutamate5-semialdehyde	C5H9NO3	-3	c	impar	False	C05668	otro	False	1	bm00223		1	0	
+H[c]	H+	H	1	c	par	False	C00080	otro	True	2	bm01618;bm01635	H[e]	758	626	
+MCRCOA[c]	2-Methylbut-2-enoyl-CoA	C26H38N7O17P3S	-3	c	impar	False	C03345	otro	False	1	bm01648	MECRCO[c]	3	2	
+NADH[c]	NADH	C21H27N7O14P2	-2	c	par	False	C00004	otro	True	1	bm01635		138	124	+1:cierra 2, abre 126
+NAD[c]	NAD+	C21H26N7O14P2	-1	c	par	False	C00003	otro	True	1	bm01635		141	127	-1:cierra 2, abre 129
+O2[c]	O2	O2	0	c	par	False	C00007	otro	True	1	bm01647	O2[e]	46	31	-1:cierra 3, abre 36
+PMTCOA[c]	palmitoyl-CoA(n-C16:0CoA)	C37H62N7O17P3S	-3	c	impar	False	C00154	otro	False	1	bm01618		7	5	
+PPI[c]	Diphosphate	HO7P2	-2	c	impar	False	C00013	otro	True	5	bm00392;bm00394;bm01618;bm01249;bm01251		110	34	+1:cierra 22, abre 75;-1:cierra 4, abre 75;-2:cierra 3, abre 75;-3:cierra 3, abre 75
+PROPCOA[c]	Propanoyl-CoA	C24H36N7O17P3S	-3	c	impar	False	C00100	otro	False	1	bm00393		8	6	
+PROP[c]	Propanoate	C3H5O2	-1	c	par	False	C00163	otro	False	1	bm00394	PROP[e]	3	1	
+PRPECO[c]	Propenoyl-CoA	C24H34N7O17P3S	-3	c	impar	False	C00894	otro	False	1	bm00223		2	1	

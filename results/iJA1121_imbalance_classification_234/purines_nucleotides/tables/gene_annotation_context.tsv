@@ -1,0 +1,6 @@
+reaction_id	locus_tag	in_gff	gff_gene	gff_product	gpr
+bm00804	BMD_0272	True	purK	phosphoribosylaminoimidazole carboxylase, ATPase subunit	BMD_0272
+bm00803	BMD_0271	True	purE	phosphoribosylaminoimidazole carboxylase, catalytic subunit	BMD_0271
+bm00868	BMD_3035	True		aminotransferase, class V family protein	BMD_3035
+bm00857	BMD_2688	True	yfkN	2',3'-cyclic-nucleotide 2'-phosphodiesterase	BMD_2688
+bm00858	BMD_2688	True	yfkN	2',3'-cyclic-nucleotide 2'-phosphodiesterase	BMD_2688

@@ -1,0 +1,16 @@
+ENTRY       R10137                      Reaction
+NAME        UDP-N-acetyl-alpha-D-glucosamine:trans,octacis-decaprenyl-phosphate N-acetylglucosaminephosphotransferase
+DEFINITION  UDP-N-acetyl-alpha-D-glucosamine + Decaprenol phosphate <=> UMP + N-Acetyl-alpha-D-glucosaminyl-diphospho-trans,octacis-decaprenol
+EQUATION    C00043 + C02970 <=> C00105 + C20390
+REMARK      Same as: R12075
+RCLASS      RC00002  C00043_C00105  C02970_C20390
+ENZYME      2.7.8.35
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.35
+                 R10137  UDP-N-acetyl-alpha-D-glucosamine + Decaprenol phosphate <=> UMP + N-Acetyl-alpha-D-glucosaminyl-diphospho-trans,octacis-decaprenol
+ORTHOLOGY   K02851  UDP-GlcNAc:undecaprenyl-phosphate/decaprenyl-phosphate GlcNAc-1-phosphate transferase [EC:2.7.8.33 2.7.8.35]
+DBLINKS     RHEA: 34074
+///

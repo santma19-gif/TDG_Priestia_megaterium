@@ -1,0 +1,17 @@
+ENTRY       R12898                      Reaction
+DEFINITION  UDP-D-glucose + 1,2-Diacyl-sn-glycerol <=> UDP + beta-Glc-DAG
+EQUATION    G10608 + C00641 <=> G10619 + G13181
+REMARK      Same as: R02689
+ENZYME      2.4.1.315
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.315
+                 R12898  UDP-D-glucose + 1,2-Diacyl-sn-glycerol <=> UDP + beta-Glc-DAG
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R12898
+ORTHOLOGY   K03429  processive 1,2-diacylglycerol beta-glucosyltransferase [EC:2.4.1.315]
+///

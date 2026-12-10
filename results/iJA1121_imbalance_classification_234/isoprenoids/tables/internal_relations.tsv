@@ -1,0 +1,4 @@
+reaction_a	reaction_b	shared_metabolite	relation	producer	consumer	producer_direction	consumer_direction	direction_allowed_by_model	scale	net_equation	net_delta_elements	net_delta_charge	net_equivalent_in_model
+bm01201	bm01202	C03427[c]	consecutiva	bm01201	bm01202	directa	directa	True	1:1	2 GERGDP[c] => 2 PPI[c] + 1 C05421[c]	0	2	
+bm01201	bm01202	C03427[c]	consecutiva	bm01202	bm01201	inversa	inversa	False	1:1	2 PPI[c] + 1 C05421[c] => 2 GERGDP[c]	0	-2	
+bm01201	bm01629	GERGDP[c]	comparten_metabolito										

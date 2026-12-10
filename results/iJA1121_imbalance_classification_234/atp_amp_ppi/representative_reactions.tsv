@@ -1,0 +1,7 @@
+priority	reaction_id	subgroup	justification	what_to_test
+1	bm00588	Lys-PG, acilo lineal	Caso base del subgrupo; ya tiene H[c] como reactivo y producto con ambas aminas protonadas	Reacción externa de Lys-PG y su donante; coeficiente neto de H+; forma de carga del producto
+1	bm01607	D-Ala-LTA	Caso regular de la familia; H[c] ausente y residuo neutro	Si el H+ falta en la ecuación o si la amina debe estar protonada
+1	bm01562	D-Ala-WTA	Otro polímero con n=45; única con EC anotado (6.1.1.13) y sin GPR	Si el EC corresponde a esta reacción agrupada; forma del producto
+2	bm01608	D-Ala-LTA, variante	Producto con 2 H menos y carga -26, compensado con 2 H[c] como producto	Si es un ajuste aislado; uso de cpd15774 en otras reacciones
+2	bm01614	D-Ala-LTA, variante	Producto con 1 H más y carga -23, compensado con H[c] como reactivo	Si es un ajuste aislado; uso de cpd15780 en otras reacciones
+3	bm00591	Lys-PG, acilo ramificado	Permite comprobar si la explicación se extiende a acilos ramificados, que en otros bloques solo tenían referencias de clase	Disponibilidad de referencias específicas para acilos ramificados

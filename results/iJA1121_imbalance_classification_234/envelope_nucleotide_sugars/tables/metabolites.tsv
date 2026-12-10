@@ -1,0 +1,34 @@
+metabolite	name	formula	charge	compartment	electron_parity	generic_formula	kegg_compound	id_style	currency	n_reactions_in_group	reactions_in_group	same_formula_and_charge	n_internal_reactions_model	n_internal_balanced_model	h_offset_exercise
+ADP[c]	ADP	C10H12N5O10P2	-2	c	impar	False	C00008	otro	True	1	bm01223		171	141	+2:cierra 2, abre 165
+ALA[c]	L-Alanine	C3H7NO2	0	c	par	False	C00041	otro	False	1	bm01553	bALA[c];SARC[c];DALA[c];ALA[e];DALA[e]	24	20	-1:cierra 2, abre 21
+ATP[c]	ATP	C10H12N5O13P3	-3	c	impar	False	C00002	otro	True	1	bm01223		229	162	-1:cierra 21, abre 197;+2:cierra 4, abre 197;+1:cierra 3, abre 197;-2:cierra 3, abre 197
+C00348[c]	all-trans-Undecaprenylphosphate	C55H91O4P	-1	c	impar	False	C00348	KEGG_C	False	5	bm01565;bm01566;bm01567;bm01557;bm01558		6	1	-1:cierra 3, abre 1
+C00842[c]	dTDP-glucose	C16H26N2O16P2	-2	c	par	False	C00842	KEGG_C	False	2	bm01552;bm01553		2	0	
+C01289[c]	N-Acetyl-D-glucosaminyldiphosphoundecaprenol	C63H105NO12P2	-2	c	par	False	C01289	KEGG_C	False	1	bm01556		2	1	
+C04256[c]	N-Acetyl-D-glucosamine1-phosphate	C8H16NO9P	-1	c	impar	False	C04256	KEGG_C	False	1	bm01550		2	0	
+C04881[c]	N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol	C71H118N2O17P2	-2	c	par	False	C04881	KEGG_C	False	1	bm01556		2	0	
+C05897[c]	Undecaprenyl-diphospho-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6	C87H143N7O23P2	-4	c	par	False	C05897	KEGG_C	False	1	bm01558		2	0	
+C17558[c]	di-trans,poly-cis-Undecaprenol	C55H90O	0	c	par	False	C17558	KEGG_C	False	1	bm01223		1	0	
+DTTP[c]	dTTP	C10H13N2O14P3	-3	c	impar	False	C00459	otro	False	1	bm01552		4	2	
+G1P[c]	D-Glucose1-phosphate	C6H11O9P	-1	c	impar	False	C00103	otro	False	1	bm01552	F6P[c];GAL1P[c]	6	2	
+H2O[c]	H2O	H2O	0	c	par	False	C00001	otro	True	2	bm01557;bm01553	H2O[e]	445	379	-1:cierra 8, abre 414;+2:cierra 5, abre 414;-2:cierra 3, abre 414;+1:cierra 2, abre 414
+H[c]	H+	H	1	c	par	False	C00080	otro	True	1	bm01557	H[e]	758	626	
+PI[c]	Orthophosphate	HO4P	-2	c	par	False	C00009	otro	True	1	bm01557	PI[e]	180	149	+2:cierra 5, abre 168;-2:cierra 2, abre 168
+PPI[c]	Diphosphate	HO7P2	-2	c	impar	False	C00013	otro	True	2	bm01550;bm01552		110	34	+1:cierra 22, abre 75;-1:cierra 4, abre 75;-2:cierra 3, abre 75;-3:cierra 3, abre 75
+UAAGMDA[c]	Undecaprenyl-diphospho-N-acetylmuramoyl-(N-acetylglucosamine)-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine	C95H152N8O28P2	-4	c	par	False	C05898	otro	False	1	bm01570		2	0	
+UACMAM[c]	UDP-N-acetyl-D-mannosamine	C17H25N3O17P2	-2	c	par	False	C01170	otro	False	1	bm01556	UDPNAG[c];UACMAM[e];UDPNAGA[c]	2	1	
+UDCPDP[c]	di-trans,poly-cis-Undecaprenyldiphosphate	C55H89O7P2	-2	c	impar	False	C04574	otro	False	2	bm01570;bm01557		3	0	
+UDCPP[c]	di-trans,poly-cis-Undecaprenylphosphate	C55H89O4P	-2	c	par	False	C17556	otro	False	1	bm01223		1	0	
+UDPNAG[c]	UDP-N-acetyl-D-glucosamine	C17H25N3O17P2	-2	c	par	False	C00043	otro	False	1	bm01550	UACMAM[c];UACMAM[e];UDPNAGA[c]	17	4	-1:cierra 9, abre 6
+UDP[c]	UDP	C9H11N2O12P2	-2	c	impar	False	C00015	otro	True	1	bm01556		55	1	+1:cierra 47, abre 6
+UGMDA[c]	UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-6-carboxy-L-lysyl-D-alanyl-D-alanine	C41H61N9O28P2	-4	c	par	False	C04882	otro	False	1	bm01558		2	1	
+UMP[c]	UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine	C9H11N2O9P	-1	c	impar	False	C00105	otro	True	1	bm01558		17	4	
+UTP[c]	UTP	C9H11N2O15P3	-4	c	par	False	C00075	otro	True	1	bm01550		9	3	
+cpd15661[c]	45(Phosphoglyceryl)-N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol|Prenol-45nteichoicacid	C206H386N2O242P47	-47	c	par	False		ModelSEED_cpd	False	1	bm01565		4	0	-45:cierra 2, abre 0
+cpd15662[c]	45(Glucosyl-phosphoglyceryl)-N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol|Prenol-45nteichoicacid-glucosesubstituted	C476H836N2O467P47	-47	c	par	False		ModelSEED_cpd	False	1	bm01566		2	0	
+cpd15663[c]	45(Alanyl-phosphoglyceryl)-N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol|Prenol-45nteichoicacid-alaninesubstituted	C341H611N47O287P47	-47	c	par	False		ModelSEED_cpd	False	1	bm01567		2	0	
+cpd15665[c]	Peptidoglycanpolymer(nsubunits)	C80H125N16O42R	-4	c	no_evaluable	True		ModelSEED_cpd	False	1	bm01570		1	0	
+cpd15666[c]	Peptidoglycanpolymer(n-1subunits)	C40H63N8O21R	-2	c	no_evaluable	True		ModelSEED_cpd	False	4	bm01565;bm01566;bm01567;bm01570		4	0	+1:cierra 3, abre 0
+cpd15667[c]	glycerolteichoicacid(n=45),linked,unsubstituted	C191H359N10O259P46R	-48	c	no_evaluable	True		ModelSEED_cpd	False	1	bm01565		1	0	
+cpd15668[c]	glycerolteichoicacid(n=45),linked,D-alasubstituted	C326H584N55O304P46R	-48	c	no_evaluable	True		ModelSEED_cpd	False	1	bm01567		1	0	
+cpd15669[c]	glycerolteichoicacid(n=45),linked,glucosesubstituted	C461H809N10O484P46R	-48	c	no_evaluable	True		ModelSEED_cpd	False	1	bm01566		1	0	

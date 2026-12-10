@@ -1,0 +1,31 @@
+metabolite	name	formula	charge	compartment	electron_parity	generic_formula	kegg_compound	id_style	currency	n_reactions_in_group	reactions_in_group	same_formula_and_charge	n_internal_reactions_model	n_internal_balanced_model	h_offset_exercise
+ADP[c]	ADP	C10H12N5O10P2	-2	c	impar	False	C00008	otro	True	1	bm01680		171	141	+2:cierra 2, abre 165
+AKG[c]	2-Oxoglutarate	C5H4O5	-2	c	par	False	C00026	otro	True	2	bm01221;bm01151	AKG[e]	34	29	
+ALA[c]	L-Alanine	C3H7NO2	0	c	par	False	C00041	otro	False	1	bm01152	bALA[c];SARC[c];DALA[c];ALA[e];DALA[e]	24	20	-1:cierra 2, abre 21
+ASPSA[c]	L-Aspartate4-semialdehyde	C4H7NO3	0	c	par	False	C00441	otro	False	1	bm01158	AM3OXBU[c]	5	4	
+ATP[c]	ATP	C10H12N5O13P3	-3	c	impar	False	C00002	otro	True	1	bm01680		229	162	-1:cierra 21, abre 197;+2:cierra 4, abre 197;+1:cierra 3, abre 197;-2:cierra 3, abre 197
+C00940[c]	2-Oxoglutaramate	C5H7NO4	0	c	par	False	C00940	KEGG_C	False	2	bm01152;bm01151		2	0	-1:cierra 2, abre 0
+C00986[c]	1,3-Diaminopropane	C3H10N2	0	c	par	False	C00986	KEGG_C	False	1	bm01237		1	0	
+C01028[c]	N6-Hydroxy-L-lysine	C6H14N2O3	0	c	par	False	C01028	KEGG_C	False	1	bm01177		1	0	
+C01879[c]	5-Oxoproline	C5H7NO3	0	c	par	False	C01879	KEGG_C	False	1	bm01680	C01879[e]	2	1	
+C02362[c]	2-Oxosuccinamate	C4H5NO4	0	c	par	False	C02362	KEGG_C	False	1	bm01150		1	0	
+C04462[c]	N-Succinyl-2-L-amino-6-oxoheptanedioate	C11H15NO8	0	c	par	False	C04462	KEGG_C	False	1	bm01221		1	0	
+C20258[c]	(2S,4S)-4-Hydroxy-2,3,4,5-tetrahydrodipicolinate	C7H9NO5	-2	c	par	False		KEGG_C	False	3	bm01158;bm00014;bm00015	NAGLU[c]	3	0	-2:cierra 2, abre 0
+CO2[c]	CO2	CO2	0	c	par	False	C00011	otro	True	1	bm01237	CO2[e]	118	88	-4:cierra 6, abre 98;+1:cierra 4, abre 98
+DIAMIBU[c]	L-2,4-Diaminobutanoate	C4H11N2O2	1	c	par	False	C03283	otro	False	1	bm01237		2	1	
+GLN[c]	L-Glutamine	C5H10N2O3	0	c	par	False	C00064	otro	True	1	bm01152	DGLN[c];ALAGLY[c];ALAGLY[e];GLN[e]	22	19	
+GLU[c]	L-Glutamate	C5H8NO4	-1	c	par	False	C00025	otro	True	2	bm01221;bm01680	DGLU[c];GLU[e]	62	58	
+H2O[c]	H2O	H2O	0	c	par	False	C00001	otro	True	7	bm01158;bm00014;bm00015;bm01177;bm01151;bm01150;bm01680	H2O[e]	445	379	-1:cierra 8, abre 414;+2:cierra 5, abre 414;-2:cierra 3, abre 414;+1:cierra 2, abre 414
+H[c]	H+	H	1	c	par	False	C00080	otro	True	3	bm00014;bm00015;bm01177	H[e]	758	626	
+LYS[c]	L-Lysine	C6H15N2O2	1	c	par	False	C00047	otro	False	1	bm01177	bLYS[c];LYS[e]	14	4	-1:cierra 10, abre 4
+NADH[c]	NADH	C21H27N7O14P2	-2	c	par	False	C00004	otro	True	1	bm00014		138	124	+1:cierra 2, abre 126
+NADPH[c]	NADPH	C21H26N7O17P3	-4	c	par	False	C00005	otro	True	2	bm00015;bm01177		109	96	
+NADP[c]	NADP+	C21H25N7O17P3	-3	c	par	False	C00006	otro	True	2	bm00015;bm01177		110	97	
+NAD[c]	NAD+	C21H26N7O14P2	-1	c	par	False	C00003	otro	True	1	bm00014		141	127	-1:cierra 2, abre 129
+NH3[c]	Ammonia	H4N	1	c	par	False	C00014	otro	False	2	bm01151;bm01150	NH3[e]	67	60	+1:cierra 2, abre 62
+O2[c]	O2	O2	0	c	par	False	C00007	otro	True	1	bm01177	O2[e]	46	31	-1:cierra 3, abre 36
+OA[c]	Oxaloacetate	C4H2O5	-2	c	par	False	C00036	otro	False	1	bm01150	OA[e]	12	9	
+PI[c]	Orthophosphate	HO4P	-2	c	par	False	C00009	otro	True	1	bm01680	PI[e]	180	149	+2:cierra 5, abre 168;-2:cierra 2, abre 168
+PYR[c]	Pyruvate	C3H3O3	-1	c	par	False	C00022	otro	False	2	bm01158;bm01152	3OPP[c];PYR[e]	52	32	+1:cierra 5, abre 46
+SDAPIM[c]	N-Succinyl-LL-2,6-diaminoheptanedioate	C11H16N2O7	-2	c	par	False	C04421	otro	False	1	bm01221		2	1	
+TDHDP[c]	2,3,4,5-Tetrahydrodipicolinate	C7H7NO4	-2	c	par	False	C03972	otro	False	2	bm00014;bm00015		4	2	+2:cierra 2, abre 2

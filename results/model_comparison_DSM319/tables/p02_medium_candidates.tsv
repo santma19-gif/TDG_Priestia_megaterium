@@ -1,0 +1,13 @@
+intercambio_iJA1121	met_iJA1121	nombre_iJA1121	candidato_gapseq	nombre_gapseq	criterio
+Re_bm01273	GLC[e]	D-Glucose_e	cpd00027_e0	D-Glucose-e0	kegg+nombre
+Re_bm01276	SLF[e]	Sulfate_e	cpd00048_e0	Sulfate-e0	kegg+nombre
+Re_bm01286	NA[e]	Sodium_e	cpd00971_e0	Na+-e0	kegg
+Re_bm01294	CA[e]	Calcium_e	cpd00063_e0	Ca2+-e0	kegg
+Re_bm01301	H2O[e]	H2O_e	cpd00001_e0	H2O-e0	kegg+nombre
+Re_bm01302	O2[e]	O2_e	cpd00007_e0	O2-e0	kegg+nombre
+Re_bm01306	K[e]	Potassium_e	cpd00205_e0	K+-e0	kegg
+Re_bm01307	MG[e]	Magnesium_e	cpd00254_e0	Mg-e0	kegg
+Re_bm01308	FE2[e]	Fe2+_e	cpd10515_e0	Fe2+-e0	kegg+nombre
+Re_bm01309	H[e]	H+_e	cpd00067_e0	H+-e0	kegg+nombre
+Re_bm01313	PI[e]	Orthophosphate_e	cpd00009_e0	Phosphate-e0	kegg
+Re_bm01675	METHOL[e]	methanol_e	cpd00116_e0	Methanol-e0	nombre

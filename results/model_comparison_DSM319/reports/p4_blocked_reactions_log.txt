@@ -1,0 +1,50 @@
+script: p4_blocked_reactions
+inicio (UTC): 2026-12-10T20:55:31+00:00
+python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
+entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
+entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+entrada: results/model_comparison_DSM319/tables/p1_media.tsv | sha256 f58d96684e5ca6f33fbc847ac7da5d33c4cda099d650683ba892998b2d040276
+entrada: results/model_comparison_DSM319/tables/p6_reaction_classification.tsv | sha256 ca22bd5342f1f739d1e192ec9e2abe8eae6cc594cdd995ae287d347ee68e36c2
+entrada: results/model_comparison_DSM319/tables/p6_reaction_pairs.tsv | sha256 00c50221b1a1bb245fa6df53873e8f3e2dd46aa3c01d750ac6beb6c9172e0f58
+
+iJA1121: tolerancia 1e-07
+   medio (A2): crecimiento 0.232006; bloqueadas 565 de 1709
+   abierto: bloqueadas 325 de 1709
+gapseq_DSM319: tolerancia 1e-07
+   medio (B2): crecimiento 0.498308; bloqueadas 1219 de 2771
+   abierto: bloqueadas 1043 de 2771
+iJA1121        total     todas                      n= 1709 | medio   565 (33.1%) | abierto   325 (19.0%)
+iJA1121        categoria biomasa                    n=    1 | medio     0 (0.0%) | abierto     0 (0.0%)
+iJA1121        categoria demanda                    n=    1 | medio     0 (0.0%) | abierto     0 (0.0%)
+iJA1121        categoria intercambio                n=  182 | medio    95 (52.2%) | abierto    32 (17.6%)
+iJA1121        categoria interna                    n= 1321 | medio   378 (28.6%) | abierto   266 (20.1%)
+iJA1121        categoria transporte                 n=  204 | medio    92 (45.1%) | abierto    27 (13.2%)
+iJA1121        clase_P6  (biomasa)                  n=    1 | medio     0 (0.0%) | abierto     0 (0.0%)
+iJA1121        clase_P6  agrupacion_distinta        n=   56 | medio    21 (37.5%) | abierto    14 (25.0%)
+iJA1121        clase_P6  compartida                 n= 1057 | medio   286 (27.1%) | abierto   172 (16.3%)
+iJA1121        clase_P6  compartida_dif_cofactor    n=   25 | medio     4 (16.0%) | abierto     3 (12.0%)
+iJA1121        clase_P6  probable                   n=   45 | medio    23 (51.1%) | abierto    15 (33.3%)
+iJA1121        clase_P6  sin_firma                  n=    4 | medio     0 (0.0%) | abierto     0 (0.0%)
+iJA1121        clase_P6  solo_iJA1121               n=  521 | medio   231 (44.3%) | abierto   121 (23.2%)
+iJA1121        genes     sin_genes                  n=  146 | medio    48 (32.9%) | abierto    21 (14.4%)
+iJA1121        genes     con_genes                  n= 1379 | medio   422 (30.6%) | abierto   272 (19.7%)
+gapseq_DSM319  total     todas                      n= 2771 | medio  1219 (44.0%) | abierto  1043 (37.6%)
+gapseq_DSM319  categoria biomasa                    n=    1 | medio     0 (0.0%) | abierto     0 (0.0%)
+gapseq_DSM319  categoria demanda                    n=    1 | medio     1 (100.0%) | abierto     1 (100.0%)
+gapseq_DSM319  categoria intercambio                n=  194 | medio    94 (48.5%) | abierto    40 (20.6%)
+gapseq_DSM319  categoria interna                    n= 2249 | medio  1032 (45.9%) | abierto   948 (42.2%)
+gapseq_DSM319  categoria transporte                 n=  326 | medio    92 (28.2%) | abierto    54 (16.6%)
+gapseq_DSM319  clase_P6  (biomasa)                  n=    1 | medio     0 (0.0%) | abierto     0 (0.0%)
+gapseq_DSM319  clase_P6  agrupacion_distinta        n=   68 | medio    27 (39.7%) | abierto    27 (39.7%)
+gapseq_DSM319  clase_P6  compartida                 n= 1111 | medio   284 (25.6%) | abierto   228 (20.5%)
+gapseq_DSM319  clase_P6  compartida_dif_cofactor    n=   83 | medio     6 (7.2%) | abierto     6 (7.2%)
+gapseq_DSM319  clase_P6  probable                   n=  118 | medio    40 (33.9%) | abierto    24 (20.3%)
+gapseq_DSM319  clase_P6  sin_firma                  n=    3 | medio     0 (0.0%) | abierto     0 (0.0%)
+gapseq_DSM319  clase_P6  solo_gapseq                n= 1387 | medio   862 (62.1%) | abierto   758 (54.7%)
+gapseq_DSM319  gapfill   si                         n=  108 | medio    20 (18.5%) | abierto     8 (7.4%)
+gapseq_DSM319  gapfill   no                         n= 2662 | medio  1199 (45.0%) | abierto  1035 (38.9%)
+gapseq_DSM319  genes     sin_genes                  n=  266 | medio    92 (34.6%) | abierto    75 (28.2%)
+gapseq_DSM319  genes     con_genes                  n= 2309 | medio  1032 (44.7%) | abierto   927 (40.1%)
+parejas compartidas (capas 1, 2 e intercambio), condición medio: ninguna bloqueada 826, ambas 190, solo iJA1121 135, solo gapseq 112
+parejas compartidas (capas 1, 2 e intercambio), condición abierto: ninguna bloqueada 925, ambas 92, solo iJA1121 95, solo gapseq 151
+fin (UTC): 2026-12-10T20:57:43+00:00

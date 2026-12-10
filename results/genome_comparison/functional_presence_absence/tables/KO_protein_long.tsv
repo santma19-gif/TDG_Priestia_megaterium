@@ -1,0 +1,234 @@
+KO	cepa	grupo	clase_pa	protein_id	nombre	desc
+K02406	NBRC	cand_NBRC_cromosoma	1a	QCY24071.1	fliC	Flagellin is the subunit protein which polymerizes to form the filaments of bacterial flagella
+K13002	NBRC	cand_NBRC_cromosoma	1a	QCY24116.1		Glycosyl transferase family 2
+K02844	NBRC	cand_NBRC_cromosoma	1a	QCY24119.1		transferase activity, transferring glycosyl groups
+K02919	NBRC	cand_NBRC_cromosoma	1b	QCY23232.1	rpmJ	Belongs to the bacterial ribosomal protein bL36 family
+K07497	NBRC	cand_NBRC_cromosoma	1b	QCY28203.1		PFAM Integrase catalytic region
+K06376	NBRC	cand_NBRC_cromosoma	1b	QCY24799.1		Spo0E like sporulation regulatory protein
+K22044	NBRC	cand_NBRC_cromosoma	1b	QCY25866.1	XK27_10220	Mechanosensitive ion channel
+K02755	NBRC	cand_NBRC_cromosoma	1b	QCY26305.1	bglP	phosphotransferase system
+K02756	NBRC	cand_NBRC_cromosoma	1b	QCY26305.1	bglP	phosphotransferase system
+K02757	NBRC	cand_NBRC_cromosoma	1b	QCY26305.1	bglP	phosphotransferase system
+K06327	NBRC	cand_NBRC_cromosoma	1b	QCY26655.1	cotD	Inner spore coat protein D
+K06414	NBRC	cand_NBRC_cromosoma	1b	QCY28285.1		Stage V sporulation protein family
+K03307	NBRC	cand_NBRC_cromosoma	1c	QCY24391.1	putP	Belongs to the sodium solute symporter (SSF) (TC 2.A.21) family
+K11928	NBRC	cand_NBRC_cromosoma	1c	QCY24391.1	putP	Belongs to the sodium solute symporter (SSF) (TC 2.A.21) family
+K06296	NBRC	cand_NBRC_cromosoma	1c	QCY25184.1		Spore germination protein
+K16238	NBRC	cand_NBRC_cromosoma	1c	QCY25517.1		Amino acid permease
+K05995	NBRC	cand_NBRC_cromosoma	1c	QCY25710.1	ygaJ	Belongs to the peptidase S51 family
+K12942	NBRC	cand_NBRC_cromosoma	1c	QCY28252.1		AbgT putative transporter family
+K03781	NBRC	cand_NBRC_cromosoma	1c	QCY26824.1	katE	serves to protect cells from the toxic effects of hydrogen peroxide
+K00525	NBRC	cand_NBRC_cromosoma	1c	QCY27346.1	nrdA	Catalyzes the reduction of ribonucleotides to deoxyribonucleotides. May function to provide a pool of deoxyribonucleotide precursors for DNA repair during oxygen limitation and or for immediate growth after restoration of oxygen
+K00525	NBRC	cand_NBRC_cromosoma	1c	QCY27347.1	nrdA	Catalyzes the reduction of ribonucleotides to deoxyribonucleotides. May function to provide a pool of deoxyribonucleotide precursors for DNA repair during oxygen limitation and or for immediate growth after restoration of oxygen
+K22024	NBRC	cand_NBRC_cromosoma	2	QCY23315.1	pdxA	Belongs to the PdxA family
+K13274	NBRC	cand_NBRC_cromosoma	2	QCY24077.1	wprA	Belongs to the peptidase S8 family
+K01784	NBRC	cand_NBRC_cromosoma	2	QCY24091.1		GDP-mannose 4,6 dehydratase
+K16698	NBRC	cand_NBRC_cromosoma	2	QCY24094.1	tuaG	Glycosyltransferase like family 2
+K03406	NBRC	cand_NBRC_cromosoma	2	QCY24097.1		histidine kinase HAMP region domain protein
+K09692	NBRC	cand_NBRC_cromosoma	2	QCY24104.1	tagG	Transport permease protein
+K09693	NBRC	cand_NBRC_cromosoma	2	QCY24105.1	tagH	Part of the ABC transporter complex TagGH involved in teichoic acids export. Responsible for energy coupling to the transport system
+K02377	NBRC	cand_NBRC_cromosoma	2	QCY24109.1	fcl	Catalyzes the two-step NADP-dependent conversion of GDP- 4-dehydro-6-deoxy-D-mannose to GDP-fucose, involving an epimerase and a reductase reaction
+K01711	NBRC	cand_NBRC_cromosoma	2	QCY24110.1	gmd	Catalyzes the conversion of GDP-D-mannose to GDP-4- dehydro-6-deoxy-D-mannose
+K00971	NBRC	cand_NBRC_cromosoma	2	QCY24122.1		mannose-1-phosphate guanylyltransferase
+K01809	NBRC	cand_NBRC_cromosoma	2	QCY24124.1	manA	mannose-6-phosphate isomerase
+K13653	NBRC	cand_NBRC_cromosoma	2	QCY24610.1		Bacterial transcription activator, effector binding domain
+K18013	NBRC	cand_NBRC_cromosoma	2	QCY24660.1		beta-keto acid cleavage enzyme
+K14259	NBRC	cand_NBRC_cromosoma	2	QCY24679.1		Fumarylacetoacetate (FAA) hydrolase family
+K22396	NBRC	cand_NBRC_cromosoma	2	QCY24683.1		Dehydratase family
+K07002	NBRC	cand_NBRC_cromosoma	2	QCY24710.1		Serine hydrolase
+K02346	NBRC	cand_NBRC_cromosoma	2	QCY24790.1	polYB	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged DNA at stalled replication forks, which arise in vivo from mismatched or misaligned primer ends. These misaligned primers can be extended by PolIV. Exhibits no 3'-5' exonuclease (proofreading) activity. May be involved in translesional synthesis, in conjunction with the beta clamp from PolIII
+K03502	NBRC	cand_NBRC_cromosoma	2	QCY24790.1	polYB	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged DNA at stalled replication forks, which arise in vivo from mismatched or misaligned primer ends. These misaligned primers can be extended by PolIV. Exhibits no 3'-5' exonuclease (proofreading) activity. May be involved in translesional synthesis, in conjunction with the beta clamp from PolIII
+K22278	NBRC	cand_NBRC_cromosoma	2	QCY24849.1		Polysaccharide deacetylase
+K20460	NBRC	cand_NBRC_cromosoma	2	QCY25037.1	bcrB1	Permease
+K20461	NBRC	cand_NBRC_cromosoma	2	QCY25038.1	mrsE1	Protein conserved in bacteria
+K19423	NBRC	cand_NBRC_cromosoma	2	QCY25204.1		COG0463, glycosyltransferases involved in cell wall biogenesis
+K02004	NBRC	cand_NBRC_cromosoma	2	QCY25381.1		FtsX-like permease family
+K07497	NBRC	cand_NBRC_cromosoma	2	QCY25546.1		Molecular Function DNA binding, Biological Process DNA recombination
+K21488	NBRC	cand_NBRC_cromosoma	2	QCY25717.1		SMI1-KNR4 cell-wall
+K20276	NBRC	cand_NBRC_cromosoma	2	QCY25736.1		self proteolysis
+K13075	NBRC	cand_NBRC_cromosoma	2	QCY25756.1		Metallo-beta-lactamase superfamily
+K05595	NBRC	cand_NBRC_cromosoma	2	QCY25767.1	yvbG	UPF0056 membrane protein
+K06342	NBRC	cand_NBRC_cromosoma	2	QCY28249.1	cotX	Spore Coat Protein X and V domain
+K02775	NBRC	cand_NBRC_cromosoma	2	QCY26171.1	gatC	COG3775 Phosphotransferase system, galactitol-specific IIC component
+K02774	NBRC	cand_NBRC_cromosoma	2	QCY26172.1		COG3414 Phosphotransferase system, galactitol-specific IIB component
+K02774	NBRC	cand_NBRC_cromosoma	2	QCY26173.1		COG3414 Phosphotransferase system, galactitol-specific IIB component
+K02773	NBRC	cand_NBRC_cromosoma	2	QCY26174.1		Phosphoenolpyruvate-dependent sugar phosphotransferase system, EIIA 2
+K01126	NBRC	cand_NBRC_cromosoma	2	QCY26214.1		Glycerophosphoryl diester phosphodiesterase family
+K07052	NBRC	cand_NBRC_cromosoma	2	QCY26354.1		CAAX protease self-immunity
+K07052	NBRC	cand_NBRC_cromosoma	2	QCY26355.1		infection protein
+K03406	NBRC	cand_NBRC_cromosoma	2	QCY26396.1		PFAM chemotaxis sensory transducer, histidine kinase HAMP region domain protein
+K20989	NBRC	cand_NBRC_cromosoma	2	QCY26413.1		Sodium:solute symporter family
+K03733	NBRC	cand_NBRC_cromosoma	2	QCY26460.1		Belongs to the 'phage' integrase family
+K04763	NBRC	cand_NBRC_cromosoma	2	QCY26460.1		Belongs to the 'phage' integrase family
+K07045	NBRC	cand_NBRC_cromosoma	2	QCY26500.1		Amidohydrolase
+K01779	NBRC	cand_NBRC_cromosoma	2	QCY26504.1	racD	Belongs to the aspartate glutamate racemases family
+K07483	NBRC	cand_NBRC_cromosoma	2	QCY26691.1		leucine-zipper of insertion element IS481
+K01834	NBRC	cand_NBRC_cromosoma	2	QCY26716.1	gpmA1	Phosphoglycerate mutase
+K02027	NBRC	cand_NBRC_cromosoma	2	QCY26816.1		Bacterial extracellular solute-binding protein
+K03466	NBRC	cand_NBRC_cromosoma	2	QCY27365.1		FtsK/SpoIIIE family
+K07729	NBRC	cand_NBRC_cromosoma	2	QCY27366.1		sequence-specific DNA binding
+K10804	NBRC	cand_NBRC_cromosoma	2	QCY27374.1		lipolytic protein G-D-S-L family
+K09960	NBRC	cand_NBRC_cromosoma	2	QCY27392.1		Uncharacterized protein conserved in bacteria (DUF2213)
+K09961	NBRC	cand_NBRC_cromosoma	2	QCY27394.1		Protein of unknown function (DUF1073)
+K07474	NBRC	cand_NBRC_cromosoma	2	QCY27396.1		Terminase small subunit
+K07741	NBRC	cand_NBRC_cromosoma	2	QCY27406.1		Phage regulatory protein Rha (Phage_pRha)
+K02315	NBRC	cand_NBRC_cromosoma	2	QCY27411.1		Bacterial dnaA  protein
+K06400	NBRC	cand_NBRC_cromosoma	2	QCY27425.1		Recombinase
+K00786	NBRC	cand_NBRC_cromosoma	2	QCY28308.1	ycbB	Glycosyl transferase family 2
+K01501	NBRC	cand_NBRC_cromosoma	3	QCY24763.1		Carbon-nitrogen hydrolase
+K01684	NBRC	cand_NBRC_cromosoma	3	QCY26580.1	dgoD	Belongs to the mandelate racemase muconate lactonizing enzyme family
+K00433	NBRC	cand_NBRC_cromosoma	3	QCY26630.1	yvaM	Serine aminopeptidase, S33
+K07497	NBRC	cand_NBRC_cromosoma	4	QCY24753.1		COG2801 Transposase and inactivated derivatives
+K06376	NBRC	cand_NBRC_cromosoma	4	QCY24786.1		Spo0E like sporulation regulatory protein
+K01358	NBRC	cand_NBRC_cromosoma	4	QCY25140.1	clpP	Serine dehydrogenase proteinase
+K19267	NBRC	cand_NBRC_cromosoma	4	QCY25438.1		NmrA-like family
+K00876	NBRC	cand_NBRC_cromosoma	4	QCY25449.1		Phosphoribulokinase / Uridine kinase family
+K05802	NBRC	cand_NBRC_cromosoma	4	QCY26570.1		Mechanosensitive ion channel
+K22051	NBRC	cand_NBRC_cromosoma	4	QCY26570.1		Mechanosensitive ion channel
+K01992	NBRC	cand_NBRC_cromosoma	4	QCY26584.1	drrB	Transport permease protein
+K19449	NBRC	cand_NBRC_plasmido	0	QCY28313.1	sinR	transcriptional
+K06911	NBRC	cand_NBRC_plasmido	0	QCY28314.1		Belongs to the pirin family
+K13993	NBRC	cand_NBRC_plasmido	0	QCY28317.1	hsp	Hsp20/alpha crystallin family
+K07448	NBRC	cand_NBRC_plasmido	0	QCY28335.1		Restriction endonuclease
+K21471	NBRC	cand_NBRC_plasmido	0	QCY28347.1		lytic transglycosylase activity
+K03205	NBRC	cand_NBRC_plasmido	0	QCY28352.1		TraM recognition site of TraD and TraG
+K03205	NBRC	cand_NBRC_plasmido	0	QCY28354.1		TraM recognition site of TraD and TraG
+K03466	NBRC	cand_NBRC_plasmido	0	QCY28372.1		FtsK/SpoIIIE family
+K02346	NBRC	cand_NBRC_plasmido	0	QCY28377.1	polYB	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged DNA at stalled replication forks, which arise in vivo from mismatched or misaligned primer ends. These misaligned primers can be extended by PolIV. Exhibits no 3'-5' exonuclease (proofreading) activity. May be involved in translesional synthesis, in conjunction with the beta clamp from PolIII
+K03502	NBRC	cand_NBRC_plasmido	0	QCY28377.1	polYB	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged DNA at stalled replication forks, which arise in vivo from mismatched or misaligned primer ends. These misaligned primers can be extended by PolIV. Exhibits no 3'-5' exonuclease (proofreading) activity. May be involved in translesional synthesis, in conjunction with the beta clamp from PolIII
+K03763	NBRC	cand_NBRC_plasmido	0	QCY28379.1	polC	Required for replicative DNA synthesis. This DNA polymerase also exhibits 3' to 5' exonuclease activity
+K03657	NBRC	cand_NBRC_plasmido	0	QCY28381.1		UvrD-like helicase C-terminal domain
+K07448	NBRC	cand_NBRC_plasmido	0	QCY28384.1		Restriction endonuclease
+K21977	NBRC	cand_NBRC_plasmido	0	QCY28388.1	coaB	DNA / pantothenate metabolism flavoprotein
+K13653	NBRC	cand_NBRC_plasmido	0	QCY28391.1	ybfP	Transcriptional regulator
+K01992	NBRC	cand_NBRC_plasmido	0	QCY28392.1		ABC-2 type transporter
+K01990	NBRC	cand_NBRC_plasmido	0	QCY28394.1		LytTr DNA-binding domain
+K20385	NBRC	cand_NBRC_plasmido	0	QCY28401.1	salB	Domain of unknown function (DUF4135)
+K11004	NBRC	cand_NBRC_plasmido	0	QCY28402.1		ABC transporter transmembrane region
+K00986	NBRC	cand_NBRC_plasmido	0	QCY28412.1		N-terminal domain of reverse transcriptase
+K01524	NBRC	cand_NBRC_plasmido	0	QCY28415.1	ppx	Ppx/GppA phosphatase family
+K01524	NBRC	cand_NBRC_plasmido	0	QCY28416.1	ppx	Ppx/GppA phosphatase family
+K07483	NBRC	cand_NBRC_plasmido	0	QCY28420.1		leucine-zipper of insertion element IS481
+K06977	NBRC	cand_NBRC_plasmido	0	QCY28422.1	yqjY	acetyltransferase
+K01489	NBRC	cand_NBRC_plasmido	0	QCY28425.1		Reclaims exogenous and endogenous cytidine and 2'-deoxycytidine molecules for UMP synthesis
+K01455	NBRC	cand_NBRC_plasmido	0	QCY28431.1	amiF	Is an aliphatic amidase with a restricted substrate specificity, as it only hydrolyzes formamide
+K07497	NBRC	cand_NBRC_plasmido	0	QCY28436.1		Molecular Function DNA binding, Biological Process DNA recombination
+K06385	NBRC	cand_NBRC_plasmido	0	QCY28437.1		Stage II sporulation protein P (SpoIIP)
+K03088	NBRC	cand_NBRC_plasmido	0	QCY28438.1		Sigma-70 region 2
+K19449	NBRC	cand_NBRC_plasmido	0	QCY28451.1	sinR	transcriptional
+K06911	NBRC	cand_NBRC_plasmido	0	QCY28452.1		Belongs to the pirin family
+K13993	NBRC	cand_NBRC_plasmido	0	QCY28455.1	hsp	Hsp20/alpha crystallin family
+K07497	NBRC	cand_NBRC_plasmido	0	QCY28474.1		Molecular Function DNA binding, Biological Process DNA recombination
+K07497	NBRC	cand_NBRC_plasmido	0	QCY28481.1		COG2801 Transposase and inactivated derivatives
+K03624	NBRC	cand_NBRC_plasmido	0	QCY28486.1		Transcription elongation factor, GreA/GreB, C-term
+K01714	NBRC	cand_NBRC_plasmido	0	QCY28489.1		Dihydrodipicolinate synthetase family
+K08369	NBRC	cand_NBRC_plasmido	0	QCY28607.1	yceI	Uncharacterised MFS-type transporter YbfB
+K03466	NBRC	cand_NBRC_plasmido	0	QCY28496.1		FtsK/SpoIIIE family
+K03406	NBRC	cand_NBRC_plasmido	0	QCY28500.1		chemotaxis protein
+K19449	NBRC	cand_NBRC_plasmido	0	QCY28501.1	sinR	Anti-repressor SinI
+K09682	NBRC	cand_NBRC_plasmido	0	QCY28504.1	hpr	Negative regulator of protease production and sporulation
+K05020	NBRC	cand_NBRC_plasmido	0	QCY28509.1		Belongs to the BCCT transporter (TC 2.A.15) family
+K07727	NBRC	cand_NBRC_plasmido	0	QCY28608.1	yozG	Cro/C1-type HTH DNA-binding domain
+K06296	NBRC	cand_NBRC_plasmido	0	QCY28610.1	gerKB	Spore germination protein
+K06897	NBRC	cand_NBRC_plasmido	0	QCY28517.1		Metallo-beta-lactamase superfamily
+K06878	NBRC	cand_NBRC_plasmido	0	QCY28518.1	csaA	tRNA-binding protein
+K07448	NBRC	cand_NBRC_plasmido	0	QCY28563.1		Restriction endonuclease
+K01777	NBRC	cand_NBRC_plasmido	0	QCY28579.1		Belongs to the proline racemase family
+K00302	NBRC	cand_NBRC_plasmido	0	QCY28583.1		2Fe-2S iron-sulfur cluster binding domain
+K00302	NBRC	cand_NBRC_plasmido	0	QCY28584.1		HI0933-like protein
+K01992	NBRC	cand_NBRC_plasmido	0	QCY28619.1		Exporter of polyketide antibiotics
+K19449	NBRC	cand_NBRC_plasmido	0	QCY28620.1	sinR	transcriptional regulator
+K19449	NBRC	cand_NBRC_plasmido	0	QCY28621.1	sinR	transcriptional
+K02016	NBRC	cand_NBRC_plasmido	0	QCY28625.1	fhuD9	Periplasmic binding protein
+K09684	NBRC	cand_NBRC_plasmido	0	QCY28628.1	pucR	COG2508 Regulator of polyketide synthase expression
+K01754	NBRC	cand_NBRC_plasmido	0	QCY28629.1	eutB	Pyridoxal-phosphate dependent enzyme
+K01271	NBRC	cand_NBRC_plasmido	0	QCY28631.1		Creatinase/Prolidase N-terminal domain
+K01750	NBRC	cand_NBRC_plasmido	0	QCY28632.1		Ornithine cyclodeaminase/mu-crystallin family
+K00003	NBRC	cand_NBRC_plasmido	0	QCY28635.1		Homoserine dehydrogenase
+K00563	NBRC	cand_NBRC_plasmido	0	QCY28640.1	rrmA	Methyltransferase domain
+K10947	NBRC	cand_NBRC_plasmido	0	QCY28640.1	rrmA	Methyltransferase domain
+K07497	NBRC	cand_NBRC_plasmido	0	QCY28644.1		Molecular Function DNA binding, Biological Process DNA recombination
+K01652	NBRC	cand_NBRC_plasmido	0	QCY28656.1		Belongs to the TPP enzyme family
+K03466	NBRC	cand_NBRC_plasmido	0	QCY28667.1		FtsK/SpoIIIE family
+K07483	NBRC	cand_NBRC_plasmido	0	QCY28670.1		leucine-zipper of insertion element IS481
+K02406	DSM	cand_DSM	1a	ADF37959.1	flaA	Flagellin is the subunit protein which polymerizes to form the filaments of bacterial flagella
+K16789	DSM	cand_DSM	1a	ADF39369.1	thiT	Proton-coupled thiamine transporter YuaJ
+K03704	DSM	cand_DSM	1a	ADF39635.1		Cold shock
+K04763	DSM	cand_DSM	1b	ADF39286.1		Phage integrase family
+K06296	DSM	cand_DSM	1c	ADF38115.1		amino acid
+K06295	DSM	cand_DSM	1c	ADF39048.1	gerKA	Spore germination protein
+K18220	DSM	cand_DSM	1c	ADF39293.1	tet3	Elongation factor G, domain IV
+K12941	DSM	cand_DSM	1c	ADF39466.1		amidohydrolase
+K21613	DSM	cand_DSM	1c	ADF39466.1		amidohydrolase
+K07238	DSM	cand_DSM	1c	ADF39621.1		Zinc uptake transporter
+K01448	DSM	cand_DSM	1c	ADF39902.1	lytC_3	COG3103 SH3 domain protein
+K06296	DSM	cand_DSM	1c	ADF39973.1		Spore germination protein
+K06296	DSM	cand_DSM	1c	ADF39974.1		Spore germination protein
+K06296	DSM	cand_DSM	1c	ADF40343.1	gerKB	Spore germination protein
+K00014	DSM	cand_DSM	1c	ADF40443.1	aroE	Involved in the biosynthesis of the chorismate, which leads to the biosynthesis of aromatic amino acids. Catalyzes the reversible NADPH linked reduction of 3-dehydroshikimate (DHSA) to yield shikimate (SA)
+K03741	DSM	cand_DSM	1c	ADF40460.1	arsC	Catalyzes the reduction of arsenate As(V) to arsenite As(III)
+K17763	DSM	cand_DSM	1c	ADF40467.1		STAS domain
+K17763	DSM	cand_DSM	1c	ADF40468.1		STAS domain
+K11936	DSM	cand_DSM	1c	ADF40657.1	icaA	Glycosyl transferase family 2
+K06296	DSM	cand_DSM	1c	ADF40720.1	gerKB	Spore germination protein
+K04096	DSM	cand_DSM	1c	ADF41020.1	dprA	Rossmann fold nucleotide-binding protein involved in DNA uptake
+K02243	DSM	cand_DSM	1c	ADF41310.1	comGA	COG2804 Type II secretory pathway, ATPase PulE Tfp pilus assembly pathway, ATPase PilB
+K01953	DSM	cand_DSM	2	ADF37970.1	asnB	Asparagine synthase
+K06148	DSM	cand_DSM	2	ADF37971.1	hetA	ABC-type multidrug transport system, ATPase and permease
+K16708	DSM	cand_DSM	2	ADF37977.1		Psort location CytoplasmicMembrane, score
+K19419	DSM	cand_DSM	2	ADF37977.1		Psort location CytoplasmicMembrane, score
+K00873	DSM	cand_DSM	2	ADF38385.1		Belongs to the pyruvate kinase family
+K01447	DSM	cand_DSM	2	ADF38532.1		N-acetylmuramoyl-L-alanine amidase
+K14166	DSM	cand_DSM	2	ADF38660.1	ycnJ	protein, homolog of Cu resistance protein CopC
+K08986	DSM	cand_DSM	2	ADF38662.1	ycgQ	membrane
+K07089	DSM	cand_DSM	2	ADF38663.1	ycgR	permeases
+K08986	DSM	cand_DSM	2	ADF38665.1		membrane
+K07089	DSM	cand_DSM	2	ADF38666.1		permeases
+K03828	DSM	cand_DSM	2	ADF39319.1		Acetyltransferase (GNAT) domain
+K00355	DSM	cand_DSM	2	ADF39324.1		Flavodoxin-like fold
+K07454	DSM	cand_DSM	2	ADF39566.1		HNH endonuclease
+K01998	DSM	cand_DSM	2	ADF39781.1	livM	COG4177 ABC-type branched-chain amino acid transport system, permease component
+K01997	DSM	cand_DSM	2	ADF39782.1		Belongs to the binding-protein-dependent transport system permease family
+K01999	DSM	cand_DSM	2	ADF39783.1		COG0683 ABC-type branched-chain amino acid transport systems, periplasmic component
+K03430	DSM	cand_DSM	2	ADF40070.1	phnW	Belongs to the class-V pyridoxal-phosphate-dependent aminotransferase family. PhnW subfamily
+K05306	DSM	cand_DSM	2	ADF40071.1	phnX	Belongs to the HAD-like hydrolase superfamily. PhnX family
+K15551	DSM	cand_DSM	2	ADF40163.1		NMT1-like family
+K03119	DSM	cand_DSM	2	ADF40165.1		Taurine catabolism dioxygenase TauD, TfdA family
+K01187	DSM	cand_DSM	2	ADF40257.1		Belongs to the glycosyl hydrolase 31 family
+K09121	DSM	cand_DSM	2	ADF40259.1		Protein of unknown function DUF111
+K09121	DSM	cand_DSM	2	ADF40260.1	larC	Protein of unknown function DUF111
+K06898	DSM	cand_DSM	2	ADF40261.1	larB	AIR carboxylase
+K06864	DSM	cand_DSM	2	ADF40262.1		NAD synthase
+K01812	DSM	cand_DSM	2	ADF40265.1	uxaC	glucuronate isomerase
+K01990	DSM	cand_DSM	2	ADF40270.1		ATPases associated with a variety of cellular activities
+K02099	DSM	cand_DSM	2	ADF40297.1		AraC-like ligand binding domain
+K06605	DSM	cand_DSM	2	ADF40300.1	iolH	Xylose isomerase-like TIM barrel
+K00010	DSM	cand_DSM	2	ADF40301.1	iolG	Involved in the oxidation of myo-inositol (MI) and D- chiro-inositol (DCI) to 2-keto-myo-inositol (2KMI or 2-inosose) and 1-keto-D-chiro-inositol (1KDCI), respectively
+K03337	DSM	cand_DSM	2	ADF40305.1	iolB	Involved in the isomerization of 5-deoxy-glucuronate (5DG) to 5-dehydro-2-deoxy-D-gluconate (DKG or 2-deoxy-5-keto-D- gluconate)
+K06606	DSM	cand_DSM	2	ADF40309.1	iolI	Involved in the reversible interconverion of 2-keto-myo- inositol (2KMI, inosose or 2,4,6 3,5-pentahydroxycyclohexanone) to 1-keto-D-chiro-inositol (1KDCI or 2,3,5 4,6- pentahydroxycyclohexanone)
+K01007	DSM	cand_DSM	2	ADF40346.1	yvkC	Phosphotransferase
+K01007	DSM	cand_DSM	2	ADF40347.1		phosphoenolpyruvate synthase
+K01607	DSM	cand_DSM	2	ADF40472.1		Carboxymuconolactone decarboxylase family
+K21960	DSM	cand_DSM	2	ADF40474.1		LysR substrate binding domain
+K04027	DSM	cand_DSM	2	ADF40490.1		BMC
+K04028	DSM	cand_DSM	2	ADF40491.1	eutN	Ethanolamine utilisation protein EutN/carboxysome
+K15024	DSM	cand_DSM	2	ADF40493.1		Involved in 1,2-propanediol (1,2-PD) degradation by catalyzing the conversion of propanoyl-CoA to propanoyl-phosphate
+K04027	DSM	cand_DSM	2	ADF40494.1		BMC domain
+K04026	DSM	cand_DSM	2	ADF40496.1	eutL	BMC
+K03736	DSM	cand_DSM	2	ADF40497.1	eutC	Ethanolamine ammonia-lyase light chain (EutC)
+K04029	DSM	cand_DSM	2	ADF40500.1		Ethanolamine utilisation - propanediol utilisation
+K04031	DSM	cand_DSM	2	ADF40501.1		BMC
+K04023	DSM	cand_DSM	2	ADF40502.1	eutH	Ethanolamine utilisation protein, EutH
+K22010	DSM	cand_DSM	2	ADF40503.1		ANTAR
+K00936	DSM	cand_DSM	2	ADF40504.1	pdtaS	Histidine kinase
+K10218	DSM	cand_DSM	2	ADF40514.1		Methyltransferase
+K02035	DSM	cand_DSM	2	ADF40663.1		Bacterial extracellular solute-binding proteins, family 5 Middle
+K12962	DSM	cand_DSM	2	ADF42009.1		EamA-like transporter family
+K02484	DSM	cand_DSM	2	ADF42033.1		COG0642 Signal transduction histidine kinase
+K10716	DSM	cand_DSM	3	ADF38610.1	yugO	COG1226 Kef-type K transport systems
+K02035	DSM	cand_DSM	3	ADF38685.1		Bacterial extracellular solute-binding proteins, family 5 Middle
+K12555	DSM	cand_DSM	3	ADF39596.1	pbpF	penicillin-binding protein
+K00355	DSM	cand_DSM	3	ADF39607.1		Flavodoxin-like fold
+K08151	DSM	cand_DSM	4	ADF38597.1		COG0477 Permeases of the major facilitator superfamily
+K07010	DSM	cand_DSM	4	ADF38684.1	puuD	Peptidase C26
+K07243	DSM	cand_DSM	4	ADF39603.1		Iron permease FTR1 family

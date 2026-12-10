@@ -1,0 +1,10 @@
+reacciones 19
+subgrupos {'PS_ramificada': 6, 'PS_lineal': 3, 'WTA_TagB_TagF': 1, 'LTA_CDPglicerol': 9}
+estado {'Respaldado': 19}
+funcional {'No evaluada': 9, 'Coherente con Rhea; no validada en DSM 319': 1, 'Discrepancia de donante: no validada': 9}
+polimero_cpd15661_coincide_chebi_n 44.0 True
+carga_polimero_sbml -47 esperada -47
+controles 42
+controles_CMP_balanceados 23
+controles_con_PS 9
+pg_synthase 9 offset_H {1: 9}

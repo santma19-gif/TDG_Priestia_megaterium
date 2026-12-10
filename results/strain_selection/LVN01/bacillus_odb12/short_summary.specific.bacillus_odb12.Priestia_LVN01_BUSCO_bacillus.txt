@@ -1,0 +1,29 @@
+# BUSCO version is: 6.0.0 
+# The lineage dataset is: bacillus_odb12 (Creation date: 2026-05-22, number of genomes: 335, number of BUSCOs: 778)
+# Summarized benchmarking in BUSCO notation for file /Users/mattew/ncbi_dataset/data/GCA_003312255.1/GCA_003312255.1_ASM331225v1_genomic.fna
+# BUSCO was run in mode: prok_genome_prod
+# Gene predictor used: prodigal
+
+	***** Results: *****
+
+	C:71.7%[S:71.0%,D:0.8%],F:21.6%,M:6.7%,n:778	   
+	558	Complete BUSCOs (C)			   
+	552	Complete and single-copy BUSCOs (S)	   
+	6	Complete and duplicated BUSCOs (D)	   
+	168	Fragmented BUSCOs (F)			   
+	52	Missing BUSCOs (M)			   
+	778	Total BUSCO groups searched		   
+
+Assembly Statistics:
+	3818	Number of scaffolds
+	3818	Number of contigs
+	5165713	Total length
+	0.000%	Percent gaps
+	2 kbp	Scaffold N50
+	2 kbp	Contigs N50
+
+
+Dependencies and versions:
+	hmmsearch: 3.4
+	bbtools: None
+	prodigal: 2.6.3

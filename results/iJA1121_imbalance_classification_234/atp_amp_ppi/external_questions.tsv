@@ -1,0 +1,14 @@
+id	question	type	reactions	planned_sources	already_archived	note
+Q01	¿Qué formas de ATP y AMP usa ChEBI y coinciden con las del SBML?	balance	todas	ChEBI	Parcial: BiGG atp y amp; ChEBI PPI 33019	Falta ChEBI de ATP y AMP
+Q02	¿Existe una reacción de referencia que forme Lys-PG y cuál es su donante?	balance y función	bm00588-bm00596	Rhea; KEGG; BiGG; MetaCyc	No	Comprobar si existe una ruta directa con ATP o si el donante es lisil-tRNA
+Q03	¿Qué coeficiente neto de H+ tiene la reacción de referencia de Lys-PG?	balance	bm00588-bm00596	Rhea; ChEBI	No	El SBML tiene H[c] neto -1
+Q04	¿Qué forma de carga de Lys-PG usa ChEBI o BiGG?	balance	bm00588-bm00596	ChEBI; BiGG	No	El SBML protona ambas aminas
+Q05	¿Hay referencias específicas para Lys-PG con acilos ramificados?	balance	bm00591-bm00596	ChEBI; BiGG	No	Probar con bm00591
+Q06	¿Qué reacción de referencia describe la D-alanilación de LTA y WTA?	balance y función	bm01562; bm01607-bm01615	Rhea; KEGG; BiGG; MetaCyc	Parcial: BiGG LIPO3S24_BS y TECA2S	Las reacciones de BiGG archivadas combinan varios pasos
+Q07	¿La amina del residuo D-alanilo debe representarse protonada, o falta un H+ en la ecuación?	balance	bm01562; bm01607-bm01615	Rhea; ChEBI	No	Las dos opciones cierran aritméticamente
+Q08	¿Corresponde EC 6.1.1.13 a la reacción agrupada bm01562?	función	bm01562	Rhea; KEGG	No	Reacción agrupada: comprobar el EC paso a paso
+Q09	¿Por qué se apartan de su familia los productos cpd15774 y cpd15780?	balance	bm01608; bm01614	SBML; KEGG; ChEBI	No	Revisar primero su uso interno
+Q10	¿Es plausible BMD_5108 como GPR de D-Ala-LTA?	función	bm01607-bm01615	UniProt; bibliografía	No	El GFF lo anota como DegU
+Q11	¿Tiene DSM 319 homólogos de mprF y dltA-dltD?	función	bm00588-bm00596; bm01562; bm01607-bm01615	Búsqueda de homología; UniProt	No	El GFF solo anota dltE
+Q12	¿Debe existir un paso con lisil-tRNA, dado que lysS está anotado y el modelo no tiene ese metabolito?	función	bm00588-bm00596	Bibliografía; Rhea	No	Comprobar si la ruta requiere un paso previo con tRNA
+Q13	¿Es accesible MetaCyc para este bloque?	limitación	todas	MetaCyc	No	En bloques anteriores agotó el tiempo de espera

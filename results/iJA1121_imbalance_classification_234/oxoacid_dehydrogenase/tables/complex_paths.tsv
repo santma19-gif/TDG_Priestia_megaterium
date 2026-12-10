@@ -1,0 +1,7 @@
+oxoacid	reactions	e2_direction_allowed	e2_in_234	e2_delta	net_equation	net_delta_elements	net_delta_charge
+AKG[c]	bm00288;bm00287;bm00289(inversa);bm00290	False	True	H+1	AKG[c] + COA[c] + NAD[c] => CO2[c] + SUCCOA[c] + NADH[c] + H[c]	H+1	1
+PYR[c]	bm01186;bm01187;bm01207(inversa);bm00290	True	False	0	PYR[c] + COA[c] + NAD[c] => CO2[c] + ACCOA[c] + NADH[c] + H[c]	H+1	1
+OBUT[c]	bm01190;bm01191;bm01211;bm00290	True	False	0	OBUT[c] + COA[c] + NAD[c] => CO2[c] + PROPCOA[c] + NADH[c] + H[c]	H+1	1
+3MOP[c]	bm01192;bm01193;bm01209;bm00290	True	False	0	3MOP[c] + COA[c] + NAD[c] => CO2[c] + MBCOA[c] + NADH[c] + H[c]	H+1	1
+OMVAL[c]	bm01194;bm01195;bm01208;bm00290	True	False	0	OMVAL[c] + COA[c] + NAD[c] => CO2[c] + IBCOA[c] + NADH[c] + H[c]	H+1	1
+4MOP[c]	bm01196;bm01197;bm01210;bm00290	True	False	0	4MOP[c] + COA[c] + NAD[c] => CO2[c] + MBUTCOA[c] + NADH[c] + H[c]	H+1	1

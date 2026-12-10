@@ -1,0 +1,12 @@
+item	kind	n_tables	blocks	tables
+CDPGL[c]	metabolito	4	CDP	cdp/tables_final/control_reactions.tsv;cdp/tables_final/exceptions.tsv;cdp/tables_final/metabolite_contrast.tsv;cdp/tables_final/reaction_table_19.tsv
+GL3P[c]	metabolito	16	Acil;CDP	acyl_coa_acp/external/tables/comparator_evidence.tsv;acyl_coa_acp/external/tables/metabolite_evidence.tsv;acyl_coa_acp/external/tables/net_pathway_balance.tsv;acyl_coa_acp/external/tables/open_questions.tsv;acyl_coa_acp/external/tables/reaction_evidence.tsv;acyl_coa_acp/external/tables/reference_form_impact.tsv;acyl_coa_acp/tables/arithmetic_scenarios.tsv;acyl_coa_acp/tables/internal_comparators.tsv;acyl_coa_acp/tables/open_questions.tsv;acyl_coa_acp/tables/reaction_table_24.tsv;acyl_coa_acp/tables/representative_reactions.tsv;acyl_coa_acp/tables/species_accounting.tsv;cdp/tables_final/control_reactions.tsv;cdp/tables_final/exceptions.tsv;cdp/tables_final/metabolite_contrast.tsv;cdp/tables_final/pg_synthase_control.tsv
+cpd15536[c]	metabolito	3	ATP	atp_amp_ppi/external/tables/lys_pg_class_contrast.tsv;atp_amp_ppi/tables/metabolites.tsv;atp_amp_ppi/tables/reaction_table_19.tsv
+cpd15538[c]	metabolito	3	ATP	atp_amp_ppi/external/tables/lys_pg_class_contrast.tsv;atp_amp_ppi/tables/metabolites.tsv;atp_amp_ppi/tables/reaction_table_19.tsv
+cpd15540[c]	metabolito	3	ATP	atp_amp_ppi/external/tables/lys_pg_class_contrast.tsv;atp_amp_ppi/tables/metabolites.tsv;atp_amp_ppi/tables/reaction_table_19.tsv
+cpd15722[c]	metabolito	3	ATP	atp_amp_ppi/external/tables/lys_pg_class_contrast.tsv;atp_amp_ppi/tables/metabolites.tsv;atp_amp_ppi/tables/reaction_table_19.tsv
+cpd15723[c]	metabolito	3	ATP	atp_amp_ppi/external/tables/lys_pg_class_contrast.tsv;atp_amp_ppi/tables/metabolites.tsv;atp_amp_ppi/tables/reaction_table_19.tsv
+cpd15725[c]	metabolito	3	ATP	atp_amp_ppi/external/tables/lys_pg_class_contrast.tsv;atp_amp_ppi/tables/metabolites.tsv;atp_amp_ppi/tables/reaction_table_19.tsv
+cpd15726[c]	metabolito	3	ATP	atp_amp_ppi/external/tables/lys_pg_class_contrast.tsv;atp_amp_ppi/tables/metabolites.tsv;atp_amp_ppi/tables/reaction_table_19.tsv
+cpd15727[c]	metabolito	3	ATP	atp_amp_ppi/external/tables/lys_pg_class_contrast.tsv;atp_amp_ppi/tables/metabolites.tsv;atp_amp_ppi/tables/reaction_table_19.tsv
+bm01551	reaccion	4	Acil;CDP	acyl_coa_acp/tables/arithmetic_scenarios.tsv;acyl_coa_acp/tables/open_questions.tsv;cdp/tables_final/control_reactions.tsv;cdp/tables_final/exceptions.tsv

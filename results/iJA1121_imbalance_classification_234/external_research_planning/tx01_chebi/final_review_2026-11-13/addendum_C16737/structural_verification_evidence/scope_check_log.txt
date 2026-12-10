@@ -1,0 +1,13 @@
+OK	01_solo_modificados_los_autorizados	['results/iJA1121_imbalance_classification_234/external_research_planning/tx01_chebi/final_review_2026-11-13/decision_log.tsv', 'results/iJA1121_imbalance_classification_234/external_research_planning/tx01_chebi/final_review_2026-11-13/final_review_report.md']
+OK	02_ningun_archivo_eliminado	
+OK	03_archivos_nuevos_solo_en_la_adenda	16
+OK	04_fase_estructural_igual_que_antes_de_la_adenda	9
+OK	05_registro_estructural_actual_es_la_ejecucion_retrospectiva	
+OK	06_evidencias_con_los_hashes_registrados	
+OK	07_registro_con_dos_fallos_identificados	
+OK	08_linea_base_ajustada_solo_cambia_el_informe	
+OK	09_retrospectiva_17_OK	
+OK	10_planificacion_D1_D4_y_criterio_intactos	17
+OK	11_TX01_final_26_4_3_2	
+OK	12_git_status_igual	
+OK	13_obsidian_intacto	68

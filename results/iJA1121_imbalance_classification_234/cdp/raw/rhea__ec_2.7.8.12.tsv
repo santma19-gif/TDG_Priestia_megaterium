@@ -1,0 +1,2 @@
+Reaction identifier	Equation	ChEBI identifier	EC number	Enzymes	PubMed
+RHEA:13565	4-O-[(2R)-glycerylphospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl di-trans,octa-cis-undecaprenyl diphosphate + n CDP-glycerol = 4-O-{[(2R)-1-glycerylphospho](n)-(2R)-1-glycerylphospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl undecaprenyl diphosphate + n CMP + n H(+)	CHEBI:132211;CHEBI:58311;CHEBI:132224;CHEBI:60377;CHEBI:15378	EC:2.7.8.12	3	1309530;12637499;16141206;21035733;18465758;20400947;19520862

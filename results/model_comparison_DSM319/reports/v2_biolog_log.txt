@@ -1,0 +1,92 @@
+script: v2_biolog
+inicio (UTC): 2026-12-10T03:55:25+00:00
+python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
+entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
+entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+entrada: results/model_comparison_DSM319/tables/p1_media.tsv | sha256 f58d96684e5ca6f33fbc847ac7da5d33c4cda099d650683ba892998b2d040276
+entrada: results/model_comparison_DSM319/tables/v0_biolog_compound_mapping_candidates.tsv | sha256 90dd695a988435e8292ec6af6514a20f1cacddb1ba12e62076822e4ef1f2a4e7
+entrada: data/experimental/iJA1121_Aminian-Dehkordi_2019/tableS1_gapfilling_carbon_sources.tsv | sha256 8a6ad859d578039a2b3106a8f73fabdc16a807594b73b45f045fb403d8687f54
+entrada: data/experimental/iJA1121_Aminian-Dehkordi_2019/fig3_biolog_69_carbon_sources.tsv | sha256 8882bb3f6773a59a2af1146a739975a3fa29de19cec256254557da4b8f0adb38
+
+iJA1121: crecimiento con glucosa (consumo máx. 5.0) = 0.232006; umbral relativo = 0.002320
+gapseq_DSM319: crecimiento con glucosa (consumo máx. 5.0) = 0.498308; umbral relativo = 0.004983
+   Dextrin                        in vivo 1 | iJA fig3 1 iJA 0.4640 | gapseq 0.0000
+   D-Maltose                      in vivo 1 | iJA fig3 1 iJA 0.4060 | gapseq 1.0042
+   D-Trehalose                    in vivo 1 | iJA fig3 1 iJA 0.4640 | gapseq 1.0042
+   D-Cellobiose                   in vivo 1 | iJA fig3 1 iJA 0.4640 | gapseq 1.0042
+   Gentiobiose                    in vivo 1 | iJA fig3 1 iJA 0.4640 | gapseq 0.0000
+   Sucrose                        in vivo 1 | iJA fig3 1 iJA 0.4640 | gapseq 1.0042
+   D-Turanose                     in vivo 1 | iJA fig3 1 iJA 0.4640 | gapseq 0.0000
+   Stachyose                      in vivo 1 | iJA fig3 1 iJA 0.9280 | gapseq 1.9781
+   D-Raffinose                    in vivo 1 | iJA fig3 1 iJA 0.6380 | gapseq 1.5025
+   alpha-D-Lactose                in vivo 1 | iJA fig3 1 iJA 0.4060 | gapseq 0.9966
+   D-Melibiose                    in vivo 1 | iJA fig3 1 iJA 0.4060 | gapseq 0.9966
+   beta-Methyl-D-Glucoside        in vivo 1 | iJA fig3 1 iJA 0.0000 | gapseq 0.0000
+   D-Salicin                      in vivo 1 | iJA fig3 1 iJA 0.2316 | gapseq 0.0000
+   N-Acetyl-D-Glucosamine         in vivo 1 | iJA fig3 1 iJA 0.2895 | gapseq 0.6300
+   N-Acetyl-beta-D-Mannosamine    in vivo 1 | iJA fig3 1 iJA 0.3562 | gapseq 0.0000
+   N-Acetyl-D-Galactosamine       in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.6075
+   N-Acetyl Neuraminic Acid       in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.8153
+   alpha-D-Glucose                in vivo 1 | iJA fig3 1 iJA 0.2320 | gapseq 0.4983
+   D-Mannose                      in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   D-Fructose                     in vivo 1 | iJA fig3 1 iJA 0.2320 | gapseq 0.4983
+   D-Galactose                    in vivo 1 | iJA fig3 1 iJA 0.2316 | gapseq 0.4908
+   3-Methyl Glucose               in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   D-Fucose                       in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   L-Fucose                       in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   L-Rhamnose                     in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   Inosine                        in vivo 1 | iJA fig3 1 iJA 0.2555 | gapseq 0.4354
+   D-Sorbitol                     in vivo 1 | iJA fig3 1 iJA 0.2320 | gapseq 0.5323
+   D-Mannitol                     in vivo 1 | iJA fig3 1 iJA 0.2316 | gapseq 0.5323
+   D-Arabitol                     in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   myo-Inositol                   in vivo 1 | iJA fig3 1 iJA 0.1716 | gapseq 0.0000
+   Glycerol                       in vivo 1 | iJA fig3 1 iJA 0.1146 | gapseq 0.2771
+   D-Glucose-6-PO4                in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   D-Fructose-6-PO4               in vivo 1 | iJA fig3 1 iJA 0.2895 | gapseq 0.0000
+   D-Aspartic Acid                in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   D-Serine                       in vivo 0 | iJA fig3 1 iJA 0.0000 | gapseq 0.1750
+   Gelatin                        in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   Glycyl-L-Proline               in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   L-Alanine                      in vivo 1 | iJA fig3 1 iJA 0.0572 | gapseq 0.2030
+   L-Arginine                     in vivo 1 | iJA fig3 1 iJA 0.1153 | gapseq 0.4038
+   L-Aspartic Acid                in vivo 1 | iJA fig3 1 iJA 0.0572 | gapseq 0.2201
+   L-Glutamic Acid                in vivo 1 | iJA fig3 1 iJA 0.1144 | gapseq 0.3338
+   L-Histidine                    in vivo 1 | iJA fig3 1 iJA 0.1152 | gapseq 0.0000
+   L-Pyroglutamic Acid            in vivo 1 | iJA fig3 1 iJA 0.0572 | gapseq 0.0000
+   L-Serine                       in vivo 1 | iJA fig3 1 iJA 0.0778 | gapseq 0.1750
+   Pectin                         in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   D-Galacturonic Acid            in vivo 1 | iJA fig3 1 iJA 0.1716 | gapseq 0.0000
+   L-Galactonic Acid Lactone      in vivo 1 | iJA fig3 1 iJA 0.0000 | gapseq 0.0000
+   D-Gluconic Acid                in vivo 1 | iJA fig3 1 iJA 0.1930 | gapseq 0.4492
+   D-Glucuronic Acid              in vivo 1 | iJA fig3 1 iJA 0.1716 | gapseq 0.0000
+   Mucic Acid                     in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   Quinic Acid                    in vivo 1 | iJA fig3 1 iJA 0.3280 | gapseq 0.0000
+   D-Saccharic Acid               in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   p-Hydroxy-Phenylacetic Acid    in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   Methyl Pyruvate                in vivo 1 | iJA fig3 1 iJA 0.0000 | gapseq 0.0000
+   D-Lactic Acid Methyl Ester     in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   L-Lactic Acid                  in vivo 1 | iJA fig3 1 iJA 0.0572 | gapseq 0.2030
+   Citric Acid                    in vivo 1 | iJA fig3 1 iJA 0.1144 | gapseq 0.3265
+   alpha-Keto-Glutaric Acid       in vivo 0 | iJA fig3 0 iJA 0.1144 | gapseq 0.2935
+   D-Malic Acid                   in vivo 0 | iJA fig3 0 iJA 0.0000 | gapseq 0.0000
+   L-Malic Acid                   in vivo 1 | iJA fig3 1 iJA 0.0572 | gapseq 0.2128
+   Bromo-Succinic Acid            in vivo 1 | iJA fig3 1 iJA 0.0000 | gapseq 0.0000
+   gamma-Amino-Butyric Acid       in vivo 1 | iJA fig3 1 iJA 0.0572 | gapseq 0.3265
+   alpha-Hydroxy-Butyric Acid     in vivo 1 | iJA fig3 1 iJA 0.0575 | gapseq 0.0000
+   beta-Hydroxy-D,L-Butyric Acid  in vivo 1 | iJA fig3 1 iJA 0.0572 | gapseq 0.0000
+   alpha-Keto-Butyric Acid        in vivo 1 | iJA fig3 1 iJA 0.0575 | gapseq 0.0000
+   Acetoacetic Acid               in vivo 1 | iJA fig3 1 iJA 0.0572 | gapseq 0.0000
+   Propionic Acid                 in vivo 1 | iJA fig3 0 iJA 0.0000 | gapseq 0.2205
+   Acetic Acid                    in vivo 1 | iJA fig3 1 iJA 0.0572 | gapseq 0.1120
+   Formic Acid                    in vivo 1 | iJA fig3 1 iJA 0.0386 | gapseq 0.0254
+== iJA1121 umbral abs 69_fuentes: {'n': 69, 'VP': 44, 'VN': 19, 'FP': 1, 'FN': 5, 'exactitud': 0.913, 'sensibilidad': 0.898, 'especificidad': 0.95, 'MCC': 0.808}
+== iJA1121 umbral abs 56_no_TablaS1: {'n': 56, 'VP': 34, 'VN': 19, 'FP': 1, 'FN': 2, 'exactitud': 0.946, 'sensibilidad': 0.944, 'especificidad': 0.95, 'MCC': 0.885}
+== iJA1121 umbral rel 69_fuentes: {'n': 69, 'VP': 44, 'VN': 19, 'FP': 1, 'FN': 5, 'exactitud': 0.913, 'sensibilidad': 0.898, 'especificidad': 0.95, 'MCC': 0.808}
+== iJA1121 umbral rel 56_no_TablaS1: {'n': 56, 'VP': 34, 'VN': 19, 'FP': 1, 'FN': 2, 'exactitud': 0.946, 'sensibilidad': 0.944, 'especificidad': 0.95, 'MCC': 0.885}
+== gapseq_DSM319 umbral abs 69_fuentes: {'n': 69, 'VP': 29, 'VN': 16, 'FP': 4, 'FN': 20, 'exactitud': 0.652, 'sensibilidad': 0.592, 'especificidad': 0.8, 'MCC': 0.356}
+== gapseq_DSM319 umbral abs 56_no_TablaS1: {'n': 56, 'VP': 25, 'VN': 16, 'FP': 4, 'FN': 11, 'exactitud': 0.732, 'sensibilidad': 0.694, 'especificidad': 0.8, 'MCC': 0.474}
+== gapseq_DSM319 umbral rel 69_fuentes: {'n': 69, 'VP': 29, 'VN': 16, 'FP': 4, 'FN': 20, 'exactitud': 0.652, 'sensibilidad': 0.592, 'especificidad': 0.8, 'MCC': 0.356}
+== gapseq_DSM319 umbral rel 56_no_TablaS1: {'n': 56, 'VP': 25, 'VN': 16, 'FP': 4, 'FN': 11, 'exactitud': 0.732, 'sensibilidad': 0.694, 'especificidad': 0.8, 'MCC': 0.474}
+
+control: iJA1121 (SBML, umbral abs) difiere de la Fig. 3 en 6 fuentes: ['beta-Methyl-D-Glucoside', 'D-Serine', 'L-Galactonic Acid Lactone', 'Methyl Pyruvate', 'alpha-Keto-Glutaric Acid', 'Bromo-Succinic Acid']
+fin (UTC): 2026-12-10T03:55:31+00:00

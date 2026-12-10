@@ -1,0 +1,6 @@
+reaction	equation	chebi	elemental_delta	charge_delta
+RHEA:16913	a CDP-1,2-diacyl-sn-glycerol + L-serine = a 1,2-diacyl-sn-glycero-3-phospho-L-serine + CMP + H(+)	CHEBI:58332;CHEBI:33384;CHEBI:57262;CHEBI:60377;CHEBI:15378	0	0
+RHEA:33815	N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl di-trans,octa-cis-undecaprenyl diphosphate + CDP-glycerol = 4-O-[(2R)-glycerylphospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl di-trans,octa-cis-undecaprenyl diphosphate + CMP + H(+)	CHEBI:132210;CHEBI:58311;CHEBI:132211;CHEBI:60377;CHEBI:15378	0	0
+RHEA:12593	a CDP-1,2-diacyl-sn-glycerol + sn-glycerol 3-phosphate = a 1,2-diacyl-sn-glycero-3-phospho-(1'-sn-glycero-3'-phosphate) + CMP + H(+)	CHEBI:58332;CHEBI:57597;CHEBI:60110;CHEBI:60377;CHEBI:15378	0	0
+RHEA:13361	sn-glycerol 3-phosphate + CTP + H(+) = CDP-glycerol + diphosphate	CHEBI:57597;CHEBI:37563;CHEBI:15378;CHEBI:58311;CHEBI:33019	0	0
+RHEA:13565 (unidad)	CDP-glycerol = CMP + residuo GroP + H+	CHEBI:58311;CHEBI:60377;CHEBI:15378	0	0

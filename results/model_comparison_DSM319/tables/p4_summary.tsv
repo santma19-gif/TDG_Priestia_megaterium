@@ -1,0 +1,41 @@
+modelo	grupo	valor	n	bloqueadas_medio	pct_medio	bloqueadas_abierto	pct_abierto
+iJA1121	total	todas	1709	565	33.1	325	19.0
+iJA1121	categoria	biomasa	1	0	0.0	0	0.0
+iJA1121	categoria	demanda	1	0	0.0	0	0.0
+iJA1121	categoria	intercambio	182	95	52.2	32	17.6
+iJA1121	categoria	interna	1321	378	28.6	266	20.1
+iJA1121	categoria	transporte	204	92	45.1	27	13.2
+iJA1121	clase_P6	(biomasa)	1	0	0.0	0	0.0
+iJA1121	clase_P6	agrupacion_distinta	56	21	37.5	14	25.0
+iJA1121	clase_P6	compartida	1057	286	27.1	172	16.3
+iJA1121	clase_P6	compartida_dif_cofactor	25	4	16.0	3	12.0
+iJA1121	clase_P6	probable	45	23	51.1	15	33.3
+iJA1121	clase_P6	sin_firma	4	0	0.0	0	0.0
+iJA1121	clase_P6	solo_iJA1121	521	231	44.3	121	23.2
+iJA1121	genes	sin_genes	146	48	32.9	21	14.4
+iJA1121	genes	con_genes	1379	422	30.6	272	19.7
+gapseq_DSM319	total	todas	2771	1219	44.0	1043	37.6
+gapseq_DSM319	categoria	biomasa	1	0	0.0	0	0.0
+gapseq_DSM319	categoria	demanda	1	1	100.0	1	100.0
+gapseq_DSM319	categoria	intercambio	194	94	48.5	40	20.6
+gapseq_DSM319	categoria	interna	2249	1032	45.9	948	42.2
+gapseq_DSM319	categoria	transporte	326	92	28.2	54	16.6
+gapseq_DSM319	clase_P6	(biomasa)	1	0	0.0	0	0.0
+gapseq_DSM319	clase_P6	agrupacion_distinta	68	27	39.7	27	39.7
+gapseq_DSM319	clase_P6	compartida	1111	284	25.6	228	20.5
+gapseq_DSM319	clase_P6	compartida_dif_cofactor	83	6	7.2	6	7.2
+gapseq_DSM319	clase_P6	probable	118	40	33.9	24	20.3
+gapseq_DSM319	clase_P6	sin_firma	3	0	0.0	0	0.0
+gapseq_DSM319	clase_P6	solo_gapseq	1387	862	62.1	758	54.7
+gapseq_DSM319	gapfill	si	108	20	18.5	8	7.4
+gapseq_DSM319	gapfill	no	2662	1199	45.0	1035	38.9
+gapseq_DSM319	genes	sin_genes	266	92	34.6	75	28.2
+gapseq_DSM319	genes	con_genes	2309	1032	44.7	927	40.1
+parejas_compartidas	medio	iJA_si|gapseq_si	190				
+parejas_compartidas	medio	iJA_no|gapseq_no	826				
+parejas_compartidas	medio	iJA_si|gapseq_no	135				
+parejas_compartidas	medio	iJA_no|gapseq_si	112				
+parejas_compartidas	abierto	iJA_no|gapseq_si	151				
+parejas_compartidas	abierto	iJA_si|gapseq_no	95				
+parejas_compartidas	abierto	iJA_no|gapseq_no	925				
+parejas_compartidas	abierto	iJA_si|gapseq_si	92				

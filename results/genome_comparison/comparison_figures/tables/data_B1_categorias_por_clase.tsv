@@ -1,0 +1,253 @@
+grupo	categoria	clase	n_proteinas
+NBRC_cromosoma	TR_CARB	Clase 2	6
+NBRC_cromosoma	TR_CARB	Clases 1 y 3	1
+NBRC_cromosoma	TR_CARB	Clase 4	0
+NBRC_cromosoma	TR_CARB	Clase 0 (plásmido)	0
+NBRC_cromosoma	TR_SOLUT	Clase 2	5
+NBRC_cromosoma	TR_SOLUT	Clases 1 y 3	2
+NBRC_cromosoma	TR_SOLUT	Clase 4	0
+NBRC_cromosoma	TR_SOLUT	Clase 0 (plásmido)	0
+NBRC_cromosoma	TR_GEN	Clase 2	10
+NBRC_cromosoma	TR_GEN	Clases 1 y 3	2
+NBRC_cromosoma	TR_GEN	Clase 4	1
+NBRC_cromosoma	TR_GEN	Clase 0 (plásmido)	0
+NBRC_cromosoma	MET_CARB	Clase 2	9
+NBRC_cromosoma	MET_CARB	Clases 1 y 3	1
+NBRC_cromosoma	MET_CARB	Clase 4	0
+NBRC_cromosoma	MET_CARB	Clase 0 (plásmido)	0
+NBRC_cromosoma	MET_LIP	Clase 2	1
+NBRC_cromosoma	MET_LIP	Clases 1 y 3	2
+NBRC_cromosoma	MET_LIP	Clase 4	1
+NBRC_cromosoma	MET_LIP	Clase 0 (plásmido)	0
+NBRC_cromosoma	MET_AA	Clase 2	4
+NBRC_cromosoma	MET_AA	Clases 1 y 3	2
+NBRC_cromosoma	MET_AA	Clase 4	0
+NBRC_cromosoma	MET_AA	Clase 0 (plásmido)	0
+NBRC_cromosoma	MET_NUC	Clase 2	0
+NBRC_cromosoma	MET_NUC	Clases 1 y 3	2
+NBRC_cromosoma	MET_NUC	Clase 4	1
+NBRC_cromosoma	MET_NUC	Clase 0 (plásmido)	0
+NBRC_cromosoma	MET_ENER	Clase 2	0
+NBRC_cromosoma	MET_ENER	Clases 1 y 3	1
+NBRC_cromosoma	MET_ENER	Clase 4	0
+NBRC_cromosoma	MET_ENER	Clase 0 (plásmido)	0
+NBRC_cromosoma	MET_COF	Clase 2	1
+NBRC_cromosoma	MET_COF	Clases 1 y 3	0
+NBRC_cromosoma	MET_COF	Clase 4	0
+NBRC_cromosoma	MET_COF	Clase 0 (plásmido)	0
+NBRC_cromosoma	MET_INORG	Clase 2	1
+NBRC_cromosoma	MET_INORG	Clases 1 y 3	0
+NBRC_cromosoma	MET_INORG	Clase 4	0
+NBRC_cromosoma	MET_INORG	Clase 0 (plásmido)	0
+NBRC_cromosoma	ENVOLT	Clase 2	15
+NBRC_cromosoma	ENVOLT	Clases 1 y 3	2
+NBRC_cromosoma	ENVOLT	Clase 4	0
+NBRC_cromosoma	ENVOLT	Clase 0 (plásmido)	0
+NBRC_cromosoma	REG_TRANS	Clase 2	13
+NBRC_cromosoma	REG_TRANS	Clases 1 y 3	5
+NBRC_cromosoma	REG_TRANS	Clase 4	5
+NBRC_cromosoma	REG_TRANS	Clase 0 (plásmido)	0
+NBRC_cromosoma	SENAL	Clase 2	4
+NBRC_cromosoma	SENAL	Clases 1 y 3	1
+NBRC_cromosoma	SENAL	Clase 4	0
+NBRC_cromosoma	SENAL	Clase 0 (plásmido)	0
+NBRC_cromosoma	ADN	Clase 2	4
+NBRC_cromosoma	ADN	Clases 1 y 3	0
+NBRC_cromosoma	ADN	Clase 4	0
+NBRC_cromosoma	ADN	Clase 0 (plásmido)	0
+NBRC_cromosoma	TRANSC_TRAD	Clase 2	0
+NBRC_cromosoma	TRANSC_TRAD	Clases 1 y 3	1
+NBRC_cromosoma	TRANSC_TRAD	Clase 4	0
+NBRC_cromosoma	TRANSC_TRAD	Clase 0 (plásmido)	0
+NBRC_cromosoma	PROT	Clase 2	6
+NBRC_cromosoma	PROT	Clases 1 y 3	4
+NBRC_cromosoma	PROT	Clase 4	2
+NBRC_cromosoma	PROT	Clase 0 (plásmido)	0
+NBRC_cromosoma	ESTRES	Clase 2	7
+NBRC_cromosoma	ESTRES	Clases 1 y 3	4
+NBRC_cromosoma	ESTRES	Clase 4	2
+NBRC_cromosoma	ESTRES	Clase 0 (plásmido)	0
+NBRC_cromosoma	MOTIL	Clase 2	2
+NBRC_cromosoma	MOTIL	Clases 1 y 3	1
+NBRC_cromosoma	MOTIL	Clase 4	1
+NBRC_cromosoma	MOTIL	Clase 0 (plásmido)	0
+NBRC_cromosoma	ESPOR	Clase 2	2
+NBRC_cromosoma	ESPOR	Clases 1 y 3	10
+NBRC_cromosoma	ESPOR	Clase 4	3
+NBRC_cromosoma	ESPOR	Clase 0 (plásmido)	0
+NBRC_cromosoma	MOVIL	Clase 2	20
+NBRC_cromosoma	MOVIL	Clases 1 y 3	3
+NBRC_cromosoma	MOVIL	Clase 4	16
+NBRC_cromosoma	MOVIL	Clase 0 (plásmido)	0
+NBRC_cromosoma	DIVERSAS	Clase 2	1
+NBRC_cromosoma	DIVERSAS	Clases 1 y 3	1
+NBRC_cromosoma	DIVERSAS	Clase 4	0
+NBRC_cromosoma	DIVERSAS	Clase 0 (plásmido)	0
+NBRC_plasmidos	TR_CARB	Clase 2	0
+NBRC_plasmidos	TR_CARB	Clases 1 y 3	0
+NBRC_plasmidos	TR_CARB	Clase 4	0
+NBRC_plasmidos	TR_CARB	Clase 0 (plásmido)	0
+NBRC_plasmidos	TR_SOLUT	Clase 2	0
+NBRC_plasmidos	TR_SOLUT	Clases 1 y 3	0
+NBRC_plasmidos	TR_SOLUT	Clase 4	0
+NBRC_plasmidos	TR_SOLUT	Clase 0 (plásmido)	2
+NBRC_plasmidos	TR_GEN	Clase 2	0
+NBRC_plasmidos	TR_GEN	Clases 1 y 3	0
+NBRC_plasmidos	TR_GEN	Clase 4	0
+NBRC_plasmidos	TR_GEN	Clase 0 (plásmido)	5
+NBRC_plasmidos	MET_CARB	Clase 2	0
+NBRC_plasmidos	MET_CARB	Clases 1 y 3	0
+NBRC_plasmidos	MET_CARB	Clase 4	0
+NBRC_plasmidos	MET_CARB	Clase 0 (plásmido)	0
+NBRC_plasmidos	MET_LIP	Clase 2	0
+NBRC_plasmidos	MET_LIP	Clases 1 y 3	0
+NBRC_plasmidos	MET_LIP	Clase 4	0
+NBRC_plasmidos	MET_LIP	Clase 0 (plásmido)	1
+NBRC_plasmidos	MET_AA	Clase 2	0
+NBRC_plasmidos	MET_AA	Clases 1 y 3	0
+NBRC_plasmidos	MET_AA	Clase 4	0
+NBRC_plasmidos	MET_AA	Clase 0 (plásmido)	7
+NBRC_plasmidos	MET_NUC	Clase 2	0
+NBRC_plasmidos	MET_NUC	Clases 1 y 3	0
+NBRC_plasmidos	MET_NUC	Clase 4	0
+NBRC_plasmidos	MET_NUC	Clase 0 (plásmido)	3
+NBRC_plasmidos	MET_ENER	Clase 2	0
+NBRC_plasmidos	MET_ENER	Clases 1 y 3	0
+NBRC_plasmidos	MET_ENER	Clase 4	0
+NBRC_plasmidos	MET_ENER	Clase 0 (plásmido)	3
+NBRC_plasmidos	MET_COF	Clase 2	0
+NBRC_plasmidos	MET_COF	Clases 1 y 3	0
+NBRC_plasmidos	MET_COF	Clase 4	0
+NBRC_plasmidos	MET_COF	Clase 0 (plásmido)	1
+NBRC_plasmidos	MET_INORG	Clase 2	0
+NBRC_plasmidos	MET_INORG	Clases 1 y 3	0
+NBRC_plasmidos	MET_INORG	Clase 4	0
+NBRC_plasmidos	MET_INORG	Clase 0 (plásmido)	0
+NBRC_plasmidos	ENVOLT	Clase 2	0
+NBRC_plasmidos	ENVOLT	Clases 1 y 3	0
+NBRC_plasmidos	ENVOLT	Clase 4	0
+NBRC_plasmidos	ENVOLT	Clase 0 (plásmido)	2
+NBRC_plasmidos	REG_TRANS	Clase 2	0
+NBRC_plasmidos	REG_TRANS	Clases 1 y 3	0
+NBRC_plasmidos	REG_TRANS	Clase 4	0
+NBRC_plasmidos	REG_TRANS	Clase 0 (plásmido)	31
+NBRC_plasmidos	SENAL	Clase 2	0
+NBRC_plasmidos	SENAL	Clases 1 y 3	0
+NBRC_plasmidos	SENAL	Clase 4	0
+NBRC_plasmidos	SENAL	Clase 0 (plásmido)	3
+NBRC_plasmidos	ADN	Clase 2	0
+NBRC_plasmidos	ADN	Clases 1 y 3	0
+NBRC_plasmidos	ADN	Clase 4	0
+NBRC_plasmidos	ADN	Clase 0 (plásmido)	10
+NBRC_plasmidos	TRANSC_TRAD	Clase 2	0
+NBRC_plasmidos	TRANSC_TRAD	Clases 1 y 3	0
+NBRC_plasmidos	TRANSC_TRAD	Clase 4	0
+NBRC_plasmidos	TRANSC_TRAD	Clase 0 (plásmido)	1
+NBRC_plasmidos	PROT	Clase 2	0
+NBRC_plasmidos	PROT	Clases 1 y 3	0
+NBRC_plasmidos	PROT	Clase 4	0
+NBRC_plasmidos	PROT	Clase 0 (plásmido)	6
+NBRC_plasmidos	ESTRES	Clase 2	0
+NBRC_plasmidos	ESTRES	Clases 1 y 3	0
+NBRC_plasmidos	ESTRES	Clase 4	0
+NBRC_plasmidos	ESTRES	Clase 0 (plásmido)	14
+NBRC_plasmidos	MOTIL	Clase 2	0
+NBRC_plasmidos	MOTIL	Clases 1 y 3	0
+NBRC_plasmidos	MOTIL	Clase 4	0
+NBRC_plasmidos	MOTIL	Clase 0 (plásmido)	1
+NBRC_plasmidos	ESPOR	Clase 2	0
+NBRC_plasmidos	ESPOR	Clases 1 y 3	0
+NBRC_plasmidos	ESPOR	Clase 4	0
+NBRC_plasmidos	ESPOR	Clase 0 (plásmido)	7
+NBRC_plasmidos	MOVIL	Clase 2	0
+NBRC_plasmidos	MOVIL	Clases 1 y 3	0
+NBRC_plasmidos	MOVIL	Clase 4	0
+NBRC_plasmidos	MOVIL	Clase 0 (plásmido)	41
+NBRC_plasmidos	DIVERSAS	Clase 2	0
+NBRC_plasmidos	DIVERSAS	Clases 1 y 3	0
+NBRC_plasmidos	DIVERSAS	Clase 4	0
+NBRC_plasmidos	DIVERSAS	Clase 0 (plásmido)	3
+DSM_cromosoma	TR_CARB	Clase 2	0
+DSM_cromosoma	TR_CARB	Clases 1 y 3	0
+DSM_cromosoma	TR_CARB	Clase 4	0
+DSM_cromosoma	TR_CARB	Clase 0 (plásmido)	0
+DSM_cromosoma	TR_SOLUT	Clase 2	6
+DSM_cromosoma	TR_SOLUT	Clases 1 y 3	5
+DSM_cromosoma	TR_SOLUT	Clase 4	1
+DSM_cromosoma	TR_SOLUT	Clase 0 (plásmido)	0
+DSM_cromosoma	TR_GEN	Clase 2	8
+DSM_cromosoma	TR_GEN	Clases 1 y 3	1
+DSM_cromosoma	TR_GEN	Clase 4	1
+DSM_cromosoma	TR_GEN	Clase 0 (plásmido)	0
+DSM_cromosoma	MET_CARB	Clase 2	12
+DSM_cromosoma	MET_CARB	Clases 1 y 3	0
+DSM_cromosoma	MET_CARB	Clase 4	0
+DSM_cromosoma	MET_CARB	Clase 0 (plásmido)	0
+DSM_cromosoma	MET_LIP	Clase 2	0
+DSM_cromosoma	MET_LIP	Clases 1 y 3	0
+DSM_cromosoma	MET_LIP	Clase 4	0
+DSM_cromosoma	MET_LIP	Clase 0 (plásmido)	0
+DSM_cromosoma	MET_AA	Clase 2	10
+DSM_cromosoma	MET_AA	Clases 1 y 3	2
+DSM_cromosoma	MET_AA	Clase 4	0
+DSM_cromosoma	MET_AA	Clase 0 (plásmido)	0
+DSM_cromosoma	MET_NUC	Clase 2	1
+DSM_cromosoma	MET_NUC	Clases 1 y 3	1
+DSM_cromosoma	MET_NUC	Clase 4	0
+DSM_cromosoma	MET_NUC	Clase 0 (plásmido)	0
+DSM_cromosoma	MET_ENER	Clase 2	1
+DSM_cromosoma	MET_ENER	Clases 1 y 3	1
+DSM_cromosoma	MET_ENER	Clase 4	0
+DSM_cromosoma	MET_ENER	Clase 0 (plásmido)	0
+DSM_cromosoma	MET_COF	Clase 2	4
+DSM_cromosoma	MET_COF	Clases 1 y 3	0
+DSM_cromosoma	MET_COF	Clase 4	0
+DSM_cromosoma	MET_COF	Clase 0 (plásmido)	0
+DSM_cromosoma	MET_INORG	Clase 2	3
+DSM_cromosoma	MET_INORG	Clases 1 y 3	2
+DSM_cromosoma	MET_INORG	Clase 4	1
+DSM_cromosoma	MET_INORG	Clase 0 (plásmido)	0
+DSM_cromosoma	ENVOLT	Clase 2	3
+DSM_cromosoma	ENVOLT	Clases 1 y 3	3
+DSM_cromosoma	ENVOLT	Clase 4	2
+DSM_cromosoma	ENVOLT	Clase 0 (plásmido)	0
+DSM_cromosoma	REG_TRANS	Clase 2	6
+DSM_cromosoma	REG_TRANS	Clases 1 y 3	5
+DSM_cromosoma	REG_TRANS	Clase 4	1
+DSM_cromosoma	REG_TRANS	Clase 0 (plásmido)	0
+DSM_cromosoma	SENAL	Clase 2	4
+DSM_cromosoma	SENAL	Clases 1 y 3	2
+DSM_cromosoma	SENAL	Clase 4	0
+DSM_cromosoma	SENAL	Clase 0 (plásmido)	0
+DSM_cromosoma	ADN	Clase 2	0
+DSM_cromosoma	ADN	Clases 1 y 3	0
+DSM_cromosoma	ADN	Clase 4	2
+DSM_cromosoma	ADN	Clase 0 (plásmido)	0
+DSM_cromosoma	TRANSC_TRAD	Clase 2	1
+DSM_cromosoma	TRANSC_TRAD	Clases 1 y 3	1
+DSM_cromosoma	TRANSC_TRAD	Clase 4	0
+DSM_cromosoma	TRANSC_TRAD	Clase 0 (plásmido)	0
+DSM_cromosoma	PROT	Clase 2	2
+DSM_cromosoma	PROT	Clases 1 y 3	1
+DSM_cromosoma	PROT	Clase 4	0
+DSM_cromosoma	PROT	Clase 0 (plásmido)	0
+DSM_cromosoma	ESTRES	Clase 2	4
+DSM_cromosoma	ESTRES	Clases 1 y 3	2
+DSM_cromosoma	ESTRES	Clase 4	2
+DSM_cromosoma	ESTRES	Clase 0 (plásmido)	0
+DSM_cromosoma	MOTIL	Clase 2	0
+DSM_cromosoma	MOTIL	Clases 1 y 3	3
+DSM_cromosoma	MOTIL	Clase 4	0
+DSM_cromosoma	MOTIL	Clase 0 (plásmido)	0
+DSM_cromosoma	ESPOR	Clase 2	1
+DSM_cromosoma	ESPOR	Clases 1 y 3	6
+DSM_cromosoma	ESPOR	Clase 4	0
+DSM_cromosoma	ESPOR	Clase 0 (plásmido)	0
+DSM_cromosoma	MOVIL	Clase 2	1
+DSM_cromosoma	MOVIL	Clases 1 y 3	1
+DSM_cromosoma	MOVIL	Clase 4	1
+DSM_cromosoma	MOVIL	Clase 0 (plásmido)	0
+DSM_cromosoma	DIVERSAS	Clase 2	0
+DSM_cromosoma	DIVERSAS	Clases 1 y 3	2
+DSM_cromosoma	DIVERSAS	Clase 4	0
+DSM_cromosoma	DIVERSAS	Clase 0 (plásmido)	0

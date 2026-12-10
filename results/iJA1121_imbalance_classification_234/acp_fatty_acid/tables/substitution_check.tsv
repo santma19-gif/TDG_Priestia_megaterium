@@ -1,0 +1,15 @@
+reaction_id	replaced	candidate	replaced_name	candidate_name	same_formula_after_fragment	candidate_is_branched	replaced_is_branched
+bm01535	C05753[c]	cpd11554[c]	3-Oxodecanoyl-[acp]	8-methyl-3-oxo-nonanoyl-ACP	True	True	False
+bm01536	C05762[c]	cpd11566[c]	3-Oxohexadecanoyl-[acp]	14-methyl-3-oxo-pentadecanoyl-ACP	True	True	False
+bm01537	C05759[c]	cpd11562[c]	3-Oxotetradecanoyl-[acp]	12-methyl-3-oxo-tridecanoyl-ACP	True	True	False
+bm01540	C05756[c]	cpd11558[c]	3-Oxododecanoyl-[acp]	10-methyl-3-oxo-undecanoyl-ACP	True	True	False
+bm01516	C05760[c]	cpd11564[c]	trans-Tetradec-2-enoyl-[acp]	12-methyl-trans-tridec-2-enoyl-ACP	True	True	False
+bm01517	C05751[c]	cpd11552[c]	trans-Oct-2-enoyl-[acp]	6-methyl-trans-hept-2-enoyl-ACP	True	True	False
+bm01519	C05754[c]	cpd11556[c]	trans-Dec-2-enoyl-[acp]	8-methyl-trans-non-2-enoyl-ACP	True	True	False
+bm01520	C05763[c]	cpd11568[c]	trans-Hexadec-2-enoyl-[acp]	14-methyl-trans-pentadec-2-enoyl-ACP	True	True	False
+bm01559	C05758[c]	cpd11560[c]	trans-Dodec-2-enoyl-[acp]	10-methyl-trans-undec-2-enoyl-ACP	True	True	False
+bm01542	C05760[c]	cpd11564[c]	trans-Tetradec-2-enoyl-[acp]	12-methyl-trans-tridec-2-enoyl-ACP	True	True	False
+bm01543	C05751[c]	cpd11552[c]	trans-Oct-2-enoyl-[acp]	6-methyl-trans-hept-2-enoyl-ACP	True	True	False
+bm01545	C05763[c]	cpd11568[c]	trans-Hexadec-2-enoyl-[acp]	14-methyl-trans-pentadec-2-enoyl-ACP	True	True	False
+bm01546	C05758[c]	cpd11560[c]	trans-Dodec-2-enoyl-[acp]	10-methyl-trans-undec-2-enoyl-ACP	True	True	False
+bm01547	C05754[c]	cpd11556[c]	trans-Dec-2-enoyl-[acp]	8-methyl-trans-non-2-enoyl-ACP	True	True	False

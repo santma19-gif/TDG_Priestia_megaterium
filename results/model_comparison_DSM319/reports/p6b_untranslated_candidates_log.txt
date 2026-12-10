@@ -1,0 +1,15 @@
+script: p6b_untranslated_candidates
+inicio (UTC): 2026-12-10T20:42:25+00:00
+python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
+entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
+entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+entrada: results/model_comparison_DSM319/tables/p6_metabolite_mapping.tsv | sha256 80c00303871e93c9a36ea20b40fa73a62a2d01aa73733e20a7a8822e8c17bbe4
+entrada: results/model_comparison_DSM319/tables/p6_reaction_classification.tsv | sha256 ca22bd5342f1f739d1e192ec9e2abe8eae6cc594cdd995ae287d347ee68e36c2
+
+metabolitos sin traducir: 231
+   nivel propuesto: {'probable': 37, 'posible': 41, 'sin_candidato': 153}
+   probable: 37 metabolitos; tipos {'otro': 27, 'acil-ACP': 9, 'dipeptido': 1}
+   posible: 41 metabolitos; tipos {'otro': 30, 'dipeptido': 3, 'acil-ACP': 5, 'acil-CoA': 2, 'lipido': 1}
+   sin_candidato: 153 metabolitos; tipos {'otro': 65, 'lipido': 40, 'dipeptido': 1, 'acil-ACP': 37, 'grupo_R': 10}
+reacciones exclusivas de iJA1121 con algún metabolito sin traducir: 280; según el mejor nivel de sus metabolitos: {'posible': 50, 'probable': 58, 'sin_candidato': 172}
+fin (UTC): 2026-12-10T20:42:28+00:00

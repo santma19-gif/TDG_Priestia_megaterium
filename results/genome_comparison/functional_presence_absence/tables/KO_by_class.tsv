@@ -1,0 +1,184 @@
+KO	nombres_eggnog	descripcion_ejemplo	n_prot_NBRC	clases_NBRC	proteinas_NBRC	n_prot_DSM	clases_DSM	proteinas_DSM	en_candidatas	en_proteoma_NBRC	en_proteoma_DSM
+K01990		LytTr DNA-binding domain	1	0:1	QCY28394.1	1	2:1	ADF40270.1	ambas	True	True
+K02406	flaA; fliC	Flagellin is the subunit protein which polymerizes to form the filaments of bacterial flagella	1	1a:1	QCY24071.1	1	1a:1	ADF37959.1	ambas	True	True
+K04763		Belongs to the 'phage' integrase family	1	2:1	QCY26460.1	1	1b:1	ADF39286.1	ambas	True	True
+K06296	gerKB	Spore germination protein	2	0:1; 1c:1	QCY25184.1, QCY28610.1	5	1c:5	ADF38115.1, ADF39973.1, ADF39974.1, ADF40343.1, ADF40720.1	ambas	True	True
+K00010	iolG	Involved in the oxidation of myo-inositol (MI) and D- chiro-inositol (DCI) to 2-keto-myo-inositol (2KMI or 2-inosose) an	0			1	2:1	ADF40301.1	solo_DSM	True	True
+K00014	aroE	Involved in the biosynthesis of the chorismate, which leads to the biosynthesis of aromatic amino acids. Catalyzes the r	0			1	1c:1	ADF40443.1	solo_DSM	True	True
+K00355		Flavodoxin-like fold	0			2	2:1; 3:1	ADF39324.1, ADF39607.1	solo_DSM	False	True
+K00873		Belongs to the pyruvate kinase family	0			1	2:1	ADF38385.1	solo_DSM	True	True
+K00936	pdtaS	Histidine kinase	0			1	2:1	ADF40504.1	solo_DSM	False	True
+K01007	yvkC	Phosphotransferase	0			2	2:2	ADF40346.1, ADF40347.1	solo_DSM	True	True
+K01187		Belongs to the glycosyl hydrolase 31 family	0			1	2:1	ADF40257.1	solo_DSM	True	True
+K01447		N-acetylmuramoyl-L-alanine amidase	0			1	2:1	ADF38532.1	solo_DSM	False	True
+K01448	lytC_3	COG3103 SH3 domain protein	0			1	1c:1	ADF39902.1	solo_DSM	True	True
+K01607		Carboxymuconolactone decarboxylase family	0			1	2:1	ADF40472.1	solo_DSM	True	True
+K01812	uxaC	glucuronate isomerase	0			1	2:1	ADF40265.1	solo_DSM	False	True
+K01953	asnB	Asparagine synthase	0			1	2:1	ADF37970.1	solo_DSM	True	True
+K01997		Belongs to the binding-protein-dependent transport system permease family	0			1	2:1	ADF39782.1	solo_DSM	False	True
+K01998	livM	COG4177 ABC-type branched-chain amino acid transport system, permease component	0			1	2:1	ADF39781.1	solo_DSM	False	True
+K01999		COG0683 ABC-type branched-chain amino acid transport systems, periplasmic component	0			1	2:1	ADF39783.1	solo_DSM	False	True
+K02035		Bacterial extracellular solute-binding proteins, family 5 Middle	0			2	2:1; 3:1	ADF38685.1, ADF40663.1	solo_DSM	True	True
+K02099		AraC-like ligand binding domain	0			1	2:1	ADF40297.1	solo_DSM	False	True
+K02243	comGA	COG2804 Type II secretory pathway, ATPase PulE Tfp pilus assembly pathway, ATPase PilB	0			1	1c:1	ADF41310.1	solo_DSM	False	True
+K02484		COG0642 Signal transduction histidine kinase	0			1	2:1	ADF42033.1	solo_DSM	False	True
+K03119		Taurine catabolism dioxygenase TauD, TfdA family	0			1	2:1	ADF40165.1	solo_DSM	False	True
+K03337	iolB	Involved in the isomerization of 5-deoxy-glucuronate (5DG) to 5-dehydro-2-deoxy-D-gluconate (DKG or 2-deoxy-5-keto-D- gl	0			1	2:1	ADF40305.1	solo_DSM	True	True
+K03430	phnW	Belongs to the class-V pyridoxal-phosphate-dependent aminotransferase family. PhnW subfamily	0			1	2:1	ADF40070.1	solo_DSM	False	True
+K03704		Cold shock	0			1	1a:1	ADF39635.1	solo_DSM	True	True
+K03736	eutC	Ethanolamine ammonia-lyase light chain (EutC)	0			1	2:1	ADF40497.1	solo_DSM	True	True
+K03741	arsC	Catalyzes the reduction of arsenate As(V) to arsenite As(III)	0			1	1c:1	ADF40460.1	solo_DSM	True	True
+K03828		Acetyltransferase (GNAT) domain	0			1	2:1	ADF39319.1	solo_DSM	False	True
+K04023	eutH	Ethanolamine utilisation protein, EutH	0			1	2:1	ADF40502.1	solo_DSM	False	True
+K04026	eutL	BMC	0			1	2:1	ADF40496.1	solo_DSM	False	True
+K04027		BMC	0			2	2:2	ADF40490.1, ADF40494.1	solo_DSM	False	True
+K04028	eutN	Ethanolamine utilisation protein EutN/carboxysome	0			1	2:1	ADF40491.1	solo_DSM	False	True
+K04029		Ethanolamine utilisation - propanediol utilisation	0			1	2:1	ADF40500.1	solo_DSM	False	True
+K04031		BMC	0			1	2:1	ADF40501.1	solo_DSM	False	True
+K04096	dprA	Rossmann fold nucleotide-binding protein involved in DNA uptake	0			1	1c:1	ADF41020.1	solo_DSM	False	True
+K05306	phnX	Belongs to the HAD-like hydrolase superfamily. PhnX family	0			1	2:1	ADF40071.1	solo_DSM	False	True
+K06148	hetA	ABC-type multidrug transport system, ATPase and permease	0			1	2:1	ADF37971.1	solo_DSM	True	True
+K06295	gerKA	Spore germination protein	0			1	1c:1	ADF39048.1	solo_DSM	True	True
+K06605	iolH	Xylose isomerase-like TIM barrel	0			1	2:1	ADF40300.1	solo_DSM	False	True
+K06606	iolI	Involved in the reversible interconverion of 2-keto-myo- inositol (2KMI, inosose or 2,4,6 3,5-pentahydroxycyclohexanone)	0			1	2:1	ADF40309.1	solo_DSM	False	True
+K06864		NAD synthase	0			1	2:1	ADF40262.1	solo_DSM	False	True
+K06898	larB	AIR carboxylase	0			1	2:1	ADF40261.1	solo_DSM	False	True
+K07010	puuD	Peptidase C26	0			1	4:1	ADF38684.1	solo_DSM	False	True
+K07089	ycgR	permeases	0			2	2:2	ADF38663.1, ADF38666.1	solo_DSM	False	True
+K07238		Zinc uptake transporter	0			1	1c:1	ADF39621.1	solo_DSM	True	True
+K07243		Iron permease FTR1 family	0			1	4:1	ADF39603.1	solo_DSM	False	True
+K07454		HNH endonuclease	0			1	2:1	ADF39566.1	solo_DSM	False	True
+K08151		COG0477 Permeases of the major facilitator superfamily	0			1	4:1	ADF38597.1	solo_DSM	False	True
+K08986	ycgQ	membrane	0			2	2:2	ADF38662.1, ADF38665.1	solo_DSM	False	True
+K09121	larC	Protein of unknown function DUF111	0			2	2:2	ADF40259.1, ADF40260.1	solo_DSM	False	True
+K10218		Methyltransferase	0			1	2:1	ADF40514.1	solo_DSM	True	True
+K10716	yugO	COG1226 Kef-type K transport systems	0			1	3:1	ADF38610.1	solo_DSM	True	True
+K11936	icaA	Glycosyl transferase family 2	0			1	1c:1	ADF40657.1	solo_DSM	True	True
+K12555	pbpF	penicillin-binding protein	0			1	3:1	ADF39596.1	solo_DSM	True	True
+K12941		amidohydrolase	0			1	1c:1	ADF39466.1	solo_DSM	True	True
+K12962		EamA-like transporter family	0			1	2:1	ADF42009.1	solo_DSM	False	True
+K14166	ycnJ	protein, homolog of Cu resistance protein CopC	0			1	2:1	ADF38660.1	solo_DSM	False	True
+K15024		Involved in 1,2-propanediol (1,2-PD) degradation by catalyzing the conversion of propanoyl-CoA to propanoyl-phosphate	0			1	2:1	ADF40493.1	solo_DSM	False	True
+K15551		NMT1-like family	0			1	2:1	ADF40163.1	solo_DSM	False	True
+K16708		Psort location CytoplasmicMembrane, score	0			1	2:1	ADF37977.1	solo_DSM	False	True
+K16789	thiT	Proton-coupled thiamine transporter YuaJ	0			1	1a:1	ADF39369.1	solo_DSM	True	True
+K17763		STAS domain	0			2	1c:2	ADF40467.1, ADF40468.1	solo_DSM	True	True
+K18220	tet3	Elongation factor G, domain IV	0			1	1c:1	ADF39293.1	solo_DSM	False	True
+K19419		Psort location CytoplasmicMembrane, score	0			1	2:1	ADF37977.1	solo_DSM	False	True
+K21613		amidohydrolase	0			1	1c:1	ADF39466.1	solo_DSM	True	True
+K21960		LysR substrate binding domain	0			1	2:1	ADF40474.1	solo_DSM	True	True
+K22010		ANTAR	0			1	2:1	ADF40503.1	solo_DSM	False	True
+K00003		Homoserine dehydrogenase	1	0:1	QCY28635.1	0			solo_NBRC	True	True
+K00302		2Fe-2S iron-sulfur cluster binding domain	2	0:2	QCY28583.1, QCY28584.1	0			solo_NBRC	True	False
+K00433	yvaM	Serine aminopeptidase, S33	1	3:1	QCY26630.1	0			solo_NBRC	True	True
+K00525	nrdA	Catalyzes the reduction of ribonucleotides to deoxyribonucleotides. May function to provide a pool of deoxyribonucleotid	2	1c:2	QCY27346.1, QCY27347.1	0			solo_NBRC	True	True
+K00563	rrmA	Methyltransferase domain	1	0:1	QCY28640.1	0			solo_NBRC	True	False
+K00786	ycbB	Glycosyl transferase family 2	1	2:1	QCY28308.1	0			solo_NBRC	True	False
+K00876		Phosphoribulokinase / Uridine kinase family	1	4:1	QCY25449.1	0			solo_NBRC	True	True
+K00971		mannose-1-phosphate guanylyltransferase	1	2:1	QCY24122.1	0			solo_NBRC	True	False
+K00986		N-terminal domain of reverse transcriptase	1	0:1	QCY28412.1	0			solo_NBRC	True	False
+K01126		Glycerophosphoryl diester phosphodiesterase family	1	2:1	QCY26214.1	0			solo_NBRC	True	True
+K01271		Creatinase/Prolidase N-terminal domain	1	0:1	QCY28631.1	0			solo_NBRC	True	True
+K01358	clpP	Serine dehydrogenase proteinase	1	4:1	QCY25140.1	0			solo_NBRC	True	True
+K01455	amiF	Is an aliphatic amidase with a restricted substrate specificity, as it only hydrolyzes formamide	1	0:1	QCY28431.1	0			solo_NBRC	True	False
+K01489		Reclaims exogenous and endogenous cytidine and 2'-deoxycytidine molecules for UMP synthesis	1	0:1	QCY28425.1	0			solo_NBRC	True	True
+K01501		Carbon-nitrogen hydrolase	1	3:1	QCY24763.1	0			solo_NBRC	True	False
+K01524	ppx	Ppx/GppA phosphatase family	2	0:2	QCY28415.1, QCY28416.1	0			solo_NBRC	True	True
+K01652		Belongs to the TPP enzyme family	1	0:1	QCY28656.1	0			solo_NBRC	True	True
+K01684	dgoD	Belongs to the mandelate racemase muconate lactonizing enzyme family	1	3:1	QCY26580.1	0			solo_NBRC	True	False
+K01711	gmd	Catalyzes the conversion of GDP-D-mannose to GDP-4- dehydro-6-deoxy-D-mannose	1	2:1	QCY24110.1	0			solo_NBRC	True	False
+K01714		Dihydrodipicolinate synthetase family	1	0:1	QCY28489.1	0			solo_NBRC	True	True
+K01750		Ornithine cyclodeaminase/mu-crystallin family	1	0:1	QCY28632.1	0			solo_NBRC	True	False
+K01754	eutB	Pyridoxal-phosphate dependent enzyme	1	0:1	QCY28629.1	0			solo_NBRC	True	True
+K01777		Belongs to the proline racemase family	1	0:1	QCY28579.1	0			solo_NBRC	True	False
+K01779	racD	Belongs to the aspartate glutamate racemases family	1	2:1	QCY26504.1	0			solo_NBRC	True	False
+K01784		GDP-mannose 4,6 dehydratase	1	2:1	QCY24091.1	0			solo_NBRC	True	True
+K01809	manA	mannose-6-phosphate isomerase	1	2:1	QCY24124.1	0			solo_NBRC	True	False
+K01834	gpmA1	Phosphoglycerate mutase	1	2:1	QCY26716.1	0			solo_NBRC	True	True
+K01992	drrB	Transport permease protein	3	0:2; 4:1	QCY26584.1, QCY28392.1, QCY28619.1	0			solo_NBRC	True	True
+K02004		FtsX-like permease family	1	2:1	QCY25381.1	0			solo_NBRC	True	True
+K02016	fhuD9	Periplasmic binding protein	1	0:1	QCY28625.1	0			solo_NBRC	True	True
+K02027		Bacterial extracellular solute-binding protein	1	2:1	QCY26816.1	0			solo_NBRC	True	False
+K02315		Bacterial dnaA  protein	1	2:1	QCY27411.1	0			solo_NBRC	True	False
+K02346	polYB	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged DNA at stalled replic	2	0:1; 2:1	QCY24790.1, QCY28377.1	0			solo_NBRC	True	True
+K02377	fcl	Catalyzes the two-step NADP-dependent conversion of GDP- 4-dehydro-6-deoxy-D-mannose to GDP-fucose, involving an epimera	1	2:1	QCY24109.1	0			solo_NBRC	True	False
+K02755	bglP	phosphotransferase system	1	1b:1	QCY26305.1	0			solo_NBRC	True	False
+K02756	bglP	phosphotransferase system	1	1b:1	QCY26305.1	0			solo_NBRC	True	False
+K02757	bglP	phosphotransferase system	1	1b:1	QCY26305.1	0			solo_NBRC	True	False
+K02773		Phosphoenolpyruvate-dependent sugar phosphotransferase system, EIIA 2	1	2:1	QCY26174.1	0			solo_NBRC	True	False
+K02774		COG3414 Phosphotransferase system, galactitol-specific IIB component	2	2:2	QCY26172.1, QCY26173.1	0			solo_NBRC	True	False
+K02775	gatC	COG3775 Phosphotransferase system, galactitol-specific IIC component	1	2:1	QCY26171.1	0			solo_NBRC	True	False
+K02844		transferase activity, transferring glycosyl groups	1	1a:1	QCY24119.1	0			solo_NBRC	True	False
+K02919	rpmJ	Belongs to the bacterial ribosomal protein bL36 family	1	1b:1	QCY23232.1	0			solo_NBRC	True	False
+K03088		Sigma-70 region 2	1	0:1	QCY28438.1	0			solo_NBRC	True	True
+K03205		TraM recognition site of TraD and TraG	2	0:2	QCY28352.1, QCY28354.1	0			solo_NBRC	True	False
+K03307	putP	Belongs to the sodium solute symporter (SSF) (TC 2.A.21) family	1	1c:1	QCY24391.1	0			solo_NBRC	True	True
+K03406		histidine kinase HAMP region domain protein	3	0:1; 2:2	QCY24097.1, QCY26396.1, QCY28500.1	0			solo_NBRC	True	True
+K03466		FtsK/SpoIIIE family	4	0:3; 2:1	QCY27365.1, QCY28372.1, QCY28496.1, QCY28667.1	0			solo_NBRC	True	True
+K03502	polYB	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged DNA at stalled replic	2	0:1; 2:1	QCY24790.1, QCY28377.1	0			solo_NBRC	True	False
+K03624		Transcription elongation factor, GreA/GreB, C-term	1	0:1	QCY28486.1	0			solo_NBRC	True	True
+K03657		UvrD-like helicase C-terminal domain	1	0:1	QCY28381.1	0			solo_NBRC	True	True
+K03733		Belongs to the 'phage' integrase family	1	2:1	QCY26460.1	0			solo_NBRC	True	True
+K03763	polC	Required for replicative DNA synthesis. This DNA polymerase also exhibits 3' to 5' exonuclease activity	1	0:1	QCY28379.1	0			solo_NBRC	True	True
+K03781	katE	serves to protect cells from the toxic effects of hydrogen peroxide	1	1c:1	QCY26824.1	0			solo_NBRC	True	True
+K05020		Belongs to the BCCT transporter (TC 2.A.15) family	1	0:1	QCY28509.1	0			solo_NBRC	True	True
+K05595	yvbG	UPF0056 membrane protein	1	2:1	QCY25767.1	0			solo_NBRC	True	False
+K05802		Mechanosensitive ion channel	1	4:1	QCY26570.1	0			solo_NBRC	True	False
+K05995	ygaJ	Belongs to the peptidase S51 family	1	1c:1	QCY25710.1	0			solo_NBRC	True	False
+K06327	cotD	Inner spore coat protein D	1	1b:1	QCY26655.1	0			solo_NBRC	True	True
+K06342	cotX	Spore Coat Protein X and V domain	1	2:1	QCY28249.1	0			solo_NBRC	True	False
+K06376		Spo0E like sporulation regulatory protein	2	1b:1; 4:1	QCY24786.1, QCY24799.1	0			solo_NBRC	True	False
+K06385		Stage II sporulation protein P (SpoIIP)	1	0:1	QCY28437.1	0			solo_NBRC	True	True
+K06400		Recombinase	1	2:1	QCY27425.1	0			solo_NBRC	True	False
+K06414		Stage V sporulation protein family	1	1b:1	QCY28285.1	0			solo_NBRC	True	False
+K06878	csaA	tRNA-binding protein	1	0:1	QCY28518.1	0			solo_NBRC	True	True
+K06897		Metallo-beta-lactamase superfamily	1	0:1	QCY28517.1	0			solo_NBRC	True	False
+K06911		Belongs to the pirin family	2	0:2	QCY28314.1, QCY28452.1	0			solo_NBRC	True	False
+K06977	yqjY	acetyltransferase	1	0:1	QCY28422.1	0			solo_NBRC	True	False
+K07002		Serine hydrolase	1	2:1	QCY24710.1	0			solo_NBRC	True	False
+K07045		Amidohydrolase	1	2:1	QCY26500.1	0			solo_NBRC	True	False
+K07052		CAAX protease self-immunity	2	2:2	QCY26354.1, QCY26355.1	0			solo_NBRC	True	True
+K07448		Restriction endonuclease	3	0:3	QCY28335.1, QCY28384.1, QCY28563.1	0			solo_NBRC	True	False
+K07474		Terminase small subunit	1	2:1	QCY27396.1	0			solo_NBRC	True	False
+K07483		leucine-zipper of insertion element IS481	3	0:2; 2:1	QCY26691.1, QCY28420.1, QCY28670.1	0			solo_NBRC	True	False
+K07497		PFAM Integrase catalytic region	7	0:4; 1b:1; 2:1; 4:1	QCY24753.1, QCY25546.1, QCY28203.1, QCY28436.1, QCY28474.1, QCY28481.1, QCY28644.1	0			solo_NBRC	True	False
+K07727	yozG	Cro/C1-type HTH DNA-binding domain	1	0:1	QCY28608.1	0			solo_NBRC	True	True
+K07729		sequence-specific DNA binding	1	2:1	QCY27366.1	0			solo_NBRC	True	True
+K07741		Phage regulatory protein Rha (Phage_pRha)	1	2:1	QCY27406.1	0			solo_NBRC	True	False
+K08369	yceI	Uncharacterised MFS-type transporter YbfB	1	0:1	QCY28607.1	0			solo_NBRC	True	True
+K09682	hpr	Negative regulator of protease production and sporulation	1	0:1	QCY28504.1	0			solo_NBRC	True	True
+K09684	pucR	COG2508 Regulator of polyketide synthase expression	1	0:1	QCY28628.1	0			solo_NBRC	True	True
+K09692	tagG	Transport permease protein	1	2:1	QCY24104.1	0			solo_NBRC	True	False
+K09693	tagH	Part of the ABC transporter complex TagGH involved in teichoic acids export. Responsible for energy coupling to the tran	1	2:1	QCY24105.1	0			solo_NBRC	True	False
+K09960		Uncharacterized protein conserved in bacteria (DUF2213)	1	2:1	QCY27392.1	0			solo_NBRC	True	False
+K09961		Protein of unknown function (DUF1073)	1	2:1	QCY27394.1	0			solo_NBRC	True	False
+K10804		lipolytic protein G-D-S-L family	1	2:1	QCY27374.1	0			solo_NBRC	True	False
+K10947	rrmA	Methyltransferase domain	1	0:1	QCY28640.1	0			solo_NBRC	True	True
+K11004		ABC transporter transmembrane region	1	0:1	QCY28402.1	0			solo_NBRC	True	False
+K11928	putP	Belongs to the sodium solute symporter (SSF) (TC 2.A.21) family	1	1c:1	QCY24391.1	0			solo_NBRC	True	False
+K12942		AbgT putative transporter family	1	1c:1	QCY28252.1	0			solo_NBRC	True	False
+K13002		Glycosyl transferase family 2	1	1a:1	QCY24116.1	0			solo_NBRC	True	False
+K13075		Metallo-beta-lactamase superfamily	1	2:1	QCY25756.1	0			solo_NBRC	True	False
+K13274	wprA	Belongs to the peptidase S8 family	1	2:1	QCY24077.1	0			solo_NBRC	True	True
+K13653	ybfP	Bacterial transcription activator, effector binding domain	2	0:1; 2:1	QCY24610.1, QCY28391.1	0			solo_NBRC	True	True
+K13993	hsp	Hsp20/alpha crystallin family	2	0:2	QCY28317.1, QCY28455.1	0			solo_NBRC	True	True
+K14259		Fumarylacetoacetate (FAA) hydrolase family	1	2:1	QCY24679.1	0			solo_NBRC	True	False
+K16238		Amino acid permease	1	1c:1	QCY25517.1	0			solo_NBRC	True	False
+K16698	tuaG	Glycosyltransferase like family 2	1	2:1	QCY24094.1	0			solo_NBRC	True	False
+K18013		beta-keto acid cleavage enzyme	1	2:1	QCY24660.1	0			solo_NBRC	True	False
+K19267		NmrA-like family	1	4:1	QCY25438.1	0			solo_NBRC	True	False
+K19423		COG0463, glycosyltransferases involved in cell wall biogenesis	1	2:1	QCY25204.1	0			solo_NBRC	True	False
+K19449	sinR	transcriptional	5	0:5	QCY28313.1, QCY28451.1, QCY28501.1, QCY28620.1, QCY28621.1	0			solo_NBRC	True	True
+K20276		self proteolysis	1	2:1	QCY25736.1	0			solo_NBRC	True	False
+K20385	salB	Domain of unknown function (DUF4135)	1	0:1	QCY28401.1	0			solo_NBRC	True	False
+K20460	bcrB1	Permease	1	2:1	QCY25037.1	0			solo_NBRC	True	False
+K20461	mrsE1	Protein conserved in bacteria	1	2:1	QCY25038.1	0			solo_NBRC	True	False
+K20989		Sodium:solute symporter family	1	2:1	QCY26413.1	0			solo_NBRC	True	False
+K21471		lytic transglycosylase activity	1	0:1	QCY28347.1	0			solo_NBRC	True	True
+K21488		SMI1-KNR4 cell-wall	1	2:1	QCY25717.1	0			solo_NBRC	True	False
+K21977	coaB	DNA / pantothenate metabolism flavoprotein	1	0:1	QCY28388.1	0			solo_NBRC	True	False
+K22024	pdxA	Belongs to the PdxA family	1	2:1	QCY23315.1	0			solo_NBRC	True	False
+K22044	XK27_10220	Mechanosensitive ion channel	1	1b:1	QCY25866.1	0			solo_NBRC	True	True
+K22051		Mechanosensitive ion channel	1	4:1	QCY26570.1	0			solo_NBRC	True	False
+K22278		Polysaccharide deacetylase	1	2:1	QCY24849.1	0			solo_NBRC	True	True
+K22396		Dehydratase family	1	2:1	QCY24683.1	0			solo_NBRC	True	False

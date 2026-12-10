@@ -1,0 +1,7 @@
+oxoacid	oxoacid_formula	oxoacid_charge	decarboxylation	adduct	adduct_formula	adduct_charge	adduct_parity	adduct_excess_vs_ThDP_plus_acid_minus_CO2	adduct_charge_excess	transfer	acyl_dihydrolipoyl	acyl_dihydrolipoyl_formula	acyl_dihydrolipoyl_charge	pair_delta_elements	pair_delta_charge	acid_deprotonation	pair_residual_equals_acid_deprotonation
+AKG[c]	C5H4O5	-2	bm00288	C05381[c]	C16H25N4O10P2S	-2	impar	H+5	2	bm00287	C16254[c]	C12H20NO4S2R	0	H+2	2	2	True
+PYR[c]	C3H3O3	-1	bm01186	C05125[c]	C14H23N4O8P2S	0	impar	H+4	3	bm01187	C16255[c]	C10H18NO2S2R	0	H+1	1	1	True
+OBUT[c]	C4H5O3	-1	bm01190	C21017[c]	C15H25N4O8P2S	0	impar	H+4	3	bm01191	C21018[c]	C11H20NO2S2R	0	H+1	1	1	True
+3MOP[c]	C6H9O3	-1	bm01192	C15978[c]	C17H29N4O8P2S	0	impar	H+4	3	bm01193	C15979[c]	C13H24NO2S2R	0	H+1	1	1	True
+OMVAL[c]	C5H7O3	-1	bm01194	C15976[c]	C16H27N4O8P2S	0	impar	H+4	3	bm01195	C15977[c]	C12H22NO2S2R	0	H+1	1	1	True
+4MOP[c]	C6H9O3	-1	bm01196	C15974[c]	C17H29N4O8P2S	0	impar	H+4	3	bm01197	C15975[c]	C13H24NO2S2R	0	H+1	1	1	True

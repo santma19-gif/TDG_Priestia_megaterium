@@ -1,0 +1,4 @@
+oxoacid	reaction_id	in_g2	name	equation	delta_elements	delta_charge	gpr
+C00322[c]	bm01188	True	oxoglutarate dehydrogenase (succinyl-transferring)	NAD[c] + COA[c] + C00322[c] --> NADH[c] + H[c] + CO2[c] + C00527[c]	H+4	+3	BMD_2926
+AKG[c]	bm01688	False	2-oxoglutarate dehydrogenase	NAD[c] + AKG[c] + COA[c] --> NADH[c] + CO2[c] + SUCCOA[c]	0	0	((BMD_2386 or BMD_4351) and BMD_2925 and BMD_2926)
+PYR[c]	bm01693	False	pyruvate dehydrogenase	NAD[c] + PYR[c] + COA[c] --> NADH[c] + CO2[c] + ACCOA[c]	0	0	(BMD_1221 and BMD_1326 and BMD_1327 and (BMD_1328 or BMD_1874) and BMD_1329)

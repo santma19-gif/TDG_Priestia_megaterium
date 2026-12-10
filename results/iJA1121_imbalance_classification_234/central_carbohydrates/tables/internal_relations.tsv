@@ -1,0 +1,16 @@
+reaction_a	reaction_b	shared_metabolite	relation	producer	consumer	producer_direction	consumer_direction	direction_allowed_by_model	scale	net_equation	net_delta_elements	net_delta_charge	net_equivalent_in_model
+bm00258	bm00260	C01172[c]	consecutiva	bm00258	bm00260	directa	directa	False	1:1	1 G6P[c] => 1 F6P[c]	0	1	bm00259(desbalanceada)
+bm00258	bm00260	C01172[c]	consecutiva	bm00260	bm00258	inversa	inversa	True	1:1	1 F6P[c] => 1 G6P[c]	0	-1	bm00259(desbalanceada)
+bm00258	bm00268	G6P[c]	consecutiva	bm00268	bm00258	directa	directa	False	1:1	1 H2O[c] + 1 C04534[c] => 1 GLC[c] + 1 C01172[c]	0	0	
+bm00258	bm00268	G6P[c]	consecutiva	bm00258	bm00268	inversa	inversa	False	1:1	1 C01172[c] + 1 GLC[c] => 1 H2O[c] + 1 C04534[c]	0	0	
+bm00258	bm00296	C01172[c]	consecutiva	bm00258	bm00296	directa	directa	False	1:1	1 G6P[c] + 1 NADP[c] => 1 H[c] + 1 NADPH[c] + 1 D6PGL[c]	0	0	
+bm00258	bm00296	C01172[c]	consecutiva	bm00296	bm00258	inversa	inversa	False	1:1	1 H[c] + 1 NADPH[c] + 1 D6PGL[c] => 1 NADP[c] + 1 G6P[c]	0	0	
+bm00258	bm01243	C01172[c]	comparten_metabolito										
+bm00260	bm00296	C01172[c]	comparten_metabolito										
+bm00260	bm01243	C01172[c]	consecutiva	bm01243	bm00260	directa	directa	True	1:1	1 ATP[c] + 1 C00221[c] => 1 ADP[c] + 1 F6P[c]	H-1	0	
+bm00260	bm01243	C01172[c]	consecutiva	bm00260	bm01243	inversa	inversa	False	1:1	1 F6P[c] + 1 ADP[c] => 1 ATP[c] + 1 C00221[c]	H+1	0	
+bm00268	bm01148	GLC[c]	comparten_metabolito										
+bm00296	bm01243	C01172[c]	consecutiva	bm01243	bm00296	directa	directa	True	1:1	1 ATP[c] + 1 C00221[c] + 1 NADP[c] => 1 ADP[c] + 1 H[c] + 1 NADPH[c] + 1 D6PGL[c]	H-1	-1	
+bm00296	bm01243	C01172[c]	consecutiva	bm00296	bm01243	inversa	inversa	False	1:1	1 H[c] + 1 NADPH[c] + 1 D6PGL[c] + 1 ADP[c] => 1 NADP[c] + 1 ATP[c] + 1 C00221[c]	H+1	1	
+bm00285	bm00286	C05379[c]	consecutiva	bm00286	bm00285	directa	directa	True	1:1	1 NADP[c] + 1 ICIT[c] => 1 H[c] + 1 NADPH[c] + 1 AKG[c] + 1 CO2[c]	H+1	1	
+bm00285	bm00286	C05379[c]	consecutiva	bm00285	bm00286	inversa	inversa	True	1:1	1 AKG[c] + 1 CO2[c] + 1 H[c] + 1 NADPH[c] => 1 NADP[c] + 1 ICIT[c]	H-1	-1	

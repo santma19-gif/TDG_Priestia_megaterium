@@ -1,0 +1,17 @@
+ENTRY       R12902                      Reaction
+DEFINITION  UDP-D-glucose + 1,2-Diacyl-sn-glycerol <=> UDP + alpha-Glc-DAG
+EQUATION    G10608 + C00641 <=> G10619 + G13187
+REMARK      Same as: R10850
+ENZYME      2.4.1.337
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.337
+                 R12902  UDP-D-glucose + 1,2-Diacyl-sn-glycerol <=> UDP + alpha-Glc-DAG
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R12902
+ORTHOLOGY   K19002  1,2-diacylglycerol 3-alpha-glucosyltransferase [EC:2.4.1.337]
+///

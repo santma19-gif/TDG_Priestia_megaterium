@@ -1,0 +1,11 @@
+reacciones_grupo 48
+subgrupos {'glucolipido_tri': 9, 'glucolipido_mono': 9, 'MurG_lipido_II': 1, 'poliglicerolP_Glc_n45': 1, 'teicoico_menor_n30': 1, 'glucolipido_di': 9, 'LTA_Glc_n24': 9, 'LTA_GlcNAc_n24': 9}
+estado {'E1_equivalente_Rhea': 28, 'E1_equivalente_Rhea_con_formula_adicional': 1, 'E2_equivalente_BiGG': 1, 'E3_sin_reaccion_externa_exacta': 18}
+residuo_correcto_con_SBML 47
+residuo_correcto_con_formulas_ChEBI 48
+cierran_tras_chebi_y_n_protones 48
+exceso_H {'0': 47, '-4': 1}
+controles_total 17
+controles_con_UDP 7
+controles_balanceados_con_UDP_rotos_si_H12 6
+controles_balanceados_con_UDP 6

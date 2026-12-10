@@ -1,0 +1,1172 @@
+met_iJA1121	nombre_iJA1121	formula_iJA1121	kegg_iJA1121	ruta	candidatos_gapseq	nombres_gapseq	formula_sin_H_coincide	clase
+13PDG	3-Phospho-D-glyceroylphosphate	C3H4O10P2	C00236	kegg	cpd00203	1,3-Bisphospho-D-glycerate	si	g:cpd00203
+23CGMP	2,3-CyclicGMP	C10H11N5O7P	C06194	sin_traduccion				i:23CGMP
+2MAHMP	2-Methyl-4-amino-5-hydroxymethylpyrimidinediphosphate	C6H8N3O7P2	C04752	kegg	cpd02894	4-Amino-2-methyl-5-diphosphomethylpyrimidine	si	g:cpd02894
+2ME4P	2-C-Methyl-D-erythritol4-phosphate	C5H11O7P	C11434	kegg	cpd08286	2-C-methyl-D-erythritol4-phosphate	si	g:cpd08286
+2MECDP	2-C-Methyl-D-erythritol2,4-cyclodiphosphate	C5H10O9P2	C11453	kegg	cpd08301	2-C-methyl-D-erythritol2-4-cyclodiphosphate	si	g:cpd08301
+2MOP	2-Methyl-3-oxopropanoate	C4H5O3	C00349	kegg	cpd00287	3-Oxo-2-methylpropanoate	si	g:cpd00287
+2P14NQ	2-Phytyl-1,4-naphthoquinone	C30H44O2	C13309	kegg	cpd09410	Demethylphylloquinone	si	g:cpd09410
+2P4C2ME	4-CDP-2-C-methyl-D-erythritol2-phosphate	C14H22N3O17P3	C11436	kegg	cpd08288	2-phospho-4--cytidine5-diphospho-2-C-methyl-D-erythritol	si	g:cpd08288
+2PG	2-Phospho-D-glycerate	C3H4O7P	C00631	kegg	cpd00482	2-Phospho-D-glycerate	si	g:cpd00482
+33HMEOXOBUT	3-Hydroxy-3-methyl-2-oxobutanoicacid	C5H7O4	C04181	kegg	cpd02569	2-Oxo-3-hydroxyisovalerate	si	g:cpd02569
+3AMP	3-AMP	C10H12N5O7P	C01367	sin_traduccion				i:3AMP
+3DDAH7P	2-Dehydro-3-deoxy-D-arabino-heptonate7-phosphate	C7H10O10P	C04691	kegg	cpd02857	DAHP	si	g:cpd02857
+3GMP	Guanosine3-phosphate	C10H12N5O8P	C06193	sin_traduccion				i:3GMP
+3HBCOA	(S)-3-Hydroxybutanoyl-CoA	C25H38N7O18P3S	C01144	kegg	cpd00842	(S)-3-Hydroxybutyryl-CoA	si	g:cpd00842
+3MOP	(S)-3-Methyl-2-oxopentanoicacid	C6H9O3	C00671	kegg	cpd00508	3MOP	si	g:cpd00508
+3OACOA	3-oxoadipyl-CoA	C27H37N7O20P3S	C02232	kegg	cpd01507	3-Oxoadipyl-CoA	si	g:cpd01507
+3OPP	3-Oxopropanoate	C3H3O3	C00222	kegg	cpd00191	3-Oxopropanoate	si	g:cpd00191
+3PG	3-Phospho-D-glycerate	C3H4O7P	C00197	kegg	cpd00169	3-Phosphoglycerate	si	g:cpd00169
+3PSER	O-Phospho-L-serine	C3H6NO6P	C01005	kegg	cpd00738	phosphoserine	si	g:cpd00738
+3PSME	5-O-(1-Carboxyvinyl)-3-phosphoshikimate	C10H9O10P	C01269	kegg	cpd00932	5-O--1-Carboxyvinyl-3-phosphoshikimate	si	g:cpd00932
+4C2ME	4-(Cytidine5-diphospho)-2-C-methyl-D-erythritol	C14H23N3O14P2	C11435	kegg	cpd08287	4--cytidine5-diphospho-2-C-methyl-D-erythritol	si	g:cpd08287
+4HGLUSA	L-4-Hydroxyglutamatesemialdehyde	C5H9NO4	C05938	kegg	cpd03530	L-4-Hydroxyglutamatesemialdehyde	si	g:cpd03530
+4HPP	3-(4-Hydroxyphenyl)pyruvate	C9H7O4	C01179	kegg	cpd00868	p-hydroxyphenylpyruvate	si	g:cpd00868
+4MOP	4-Methyl-2-oxopentanoate	C6H9O3	C00233	kegg	cpd00200	4MOP	si	g:cpd00200
+4PPNCYS	(R)-4-Phosphopantothenoyl-L-cysteine	C12H20N2O9PS	C04352	kegg	cpd02666	(R)-4'-Phosphopantothenoyl-L-cysteine	si	g:cpd02666
+4PPNTE	Pantetheine4-phosphate	C11H21N2O7PS	C01134	kegg	cpd00834	Phosphopantetheine	si	g:cpd00834
+4PPNTO	D-4-Phosphopantothenate	C9H15NO8P	C03492	kegg	cpd02201	4-phosphopantothenate	si	g:cpd02201
+4R5AU	4-(1-D-Ribitylamino)-5-amino-2,6-dihydroxypyrimidine	C9H16N4O6	C04732	kegg	cpd02882	4--1-D-Ribitylamino-5-aminouracil	si	g:cpd02882
+56DTHM	dihydrothymine	C5H8N2O2	C00906	kegg	cpd00673	Dihydrothymine	si	g:cpd00673
+5FTHF	5-Formyltetrahydrofolate	C20H21N7O7	C03479	kegg	cpd02197	5-Formyltetrahydrofolate	si	g:cpd02197
+5MC	5-Methylcytosine	C5H7N3O	C02376	sin_traduccion				i:5MC
+5MTA	5-Methylthioadenosine	C11H15N5O3S	C00170	kegg	cpd00147	5-Methylthioadenosine	si	g:cpd00147
+5ODHF2A	5-oxo-4,5-dihydro-2-furylacetate	C6H5O4	C03586	sin_traduccion				i:5ODHF2A
+A6RP5P	5-Amino-6-(5-phosphoribosylamino)uracil	C9H13N4O9P	C01268	kegg	cpd00931	5-Amino-6--5-phosphoribosylaminouracil	si	g:cpd00931
+A6RP5P2	5-Amino-6-(5-phosphoribitylamino)uracil	C9H15N4O9P	C04454	kegg	cpd02720	5-Amino-6--5-phosphoribitylaminouracil	si	g:cpd02720
+AACCOA	Acetoacetyl-CoA	C25H36N7O18P3S	C00332	kegg	cpd00279	Acetoacetyl-CoA	si	g:cpd00279
+ABAL	4-Aminobutanal	C4H10NO	C00555	kegg	cpd00434;cpd12219	4-Aminobutanal | omega-Aminoaldehyde	si	g:cpd00434
+ABUT	(S)-2-Aceto-2-hydroxybutanoate	C6H9O4	C06006	manual	cpd00498	2-Aceto-2-hydroxybutanoate	si	g:cpd00498
+AC	Acetate	C2H3O2	C00033	kegg	cpd00029	Acetate	si	g:cpd00029
+ACACP	Acetyl-[ACP]	C13H23O8N2PRS	C03939	kegg	cpd11494	Acetyl-ACP	si	g:cpd11494
+ACAL	Acetaldehyde	C2H4O	C00084	kegg	cpd00071	Acetaldehyde	si	g:cpd00071
+ACAMOXM	N-Acetyl-L-2-amino-6-oxopimelate	C9H11NO6	C05539	kegg	cpd03289	L-2-Acetamido-6-oxopimelate	si	g:cpd03289
+ACCOA	Acetyl-CoA	C23H34N7O17P3S	C00024	kegg	cpd00022	Acetyl-CoA	si	g:cpd00022
+ACLAC	(S)-2-Acetolactate	C5H7O4	C06010	kegg	cpd19047	(S)-2-Acetolactate	si	g:cpd19047
+ACMUM	N-Acetylmuramate	C11H18NO8	C02713	kegg	cpd01757	N-Acetylmuramate	si	g:cpd01757
+ACP	Acyl-carrierprotein	C11H21N2O7PRS	C00229	kegg	cpd11493	ACP	si	g:cpd11493
+ACTAC	Acetoacetate	C4H5O3	C00164	kegg	cpd00142	Acetoacetate	si	g:cpd00142
+ACTN	(R)-Acetoin	C4H8O2	C00810	kegg	cpd19008	(R)-Acetoin	si	g:cpd19008
+ACTP	Acetylphosphate	C2H3O5P	C00227	kegg	cpd00196	Acetylphosphate	si	g:cpd00196
+AD	Adenine	C5H5N5	C00147	kegg	cpd00128	Adenine	si	g:cpd00128
+ADCHOR	4-Amino-4-deoxychorismate	C10H10NO5	C11355	kegg	cpd08210	ADC	si	g:cpd08210
+ADCODIE	Adenosylcobyrinatea,cdiamide	C55H68CoN11O15	C06506	manual	cpd03916	Adenosyl cobyrinate diamide	si	g:cpd03916
+ADCOHEX	Adenosylcobyrinatehexaamide	C55H76CoN15O11	C06507	kegg	cpd03917	Adenosylcobyric acid	si	g:cpd03917
+ADN	Adenosine	C10H13N5O4	C00212	kegg	cpd00182	Adenosine	si	g:cpd00182
+ADOCBI	Adenosylcobinamide	C58H84CoN16O11	C06508	kegg	cpd03918	Adenosyl cobinamide	si	g:cpd03918
+ADOCBIP	Adenosylcobinamidephosphate	C58H83CoN16O14P	C06509	kegg	cpd03919	Adenosyl cobinamide phosphate	si	g:cpd03919
+ADP	ADP	C10H12N5O10P2	C00008	kegg	cpd00008	ADP	si	g:cpd00008
+ADPGLC	ADP-glucose	C16H23N5O15P2	C00498	kegg	cpd00387	ADPglucose	si	g:cpd00387
+ADPR	ADP-ribose	C15H21N5O14P2	C00301	sin_traduccion				i:ADPR
+AG	L-Arogenate	C10H12NO5	C00826	kegg	cpd00616	Pretyrosine	si	g:cpd00616
+AGDPCBI	adenosine-GDP-cobinamide	C68H95CoN21O21P2	C06510	kegg	cpd03920	Adenosylcobinamide-GDP	si	g:cpd03920
+AGMT	Agmatine	C5H16N4	C00179	kegg	cpd00152	Agmatine	si	g:cpd00152
+AHDT	2-Amino-4-hydroxy-6-(erythro-1,2,3-trihydroxypropyl)dihydropteridinetriphosphate	C9H12N5O13P3	C04895	kegg	cpd02978	7,8-Dihydroneopterin 3'-triphosphate	si	g:cpd02978
+AHHMD	2-Amino-7,8-dihydro-4-hydroxy-6-(diphosphooxymethyl)pteridine	C7H8N5O8P2	C04807	manual	cpd02920	2-Amino-4-hydroxy-6-hydroxymethyl-7-8-dihydropteridinediphosphate	si	g:cpd02920
+AHHMP	2-Amino-4-hydroxy-6-hydroxymethyl-7,8-dihydropteridine	C7H9N5O2	C01300	kegg	cpd00954	6-hydroxymethyl dihydropterin	si	g:cpd00954
+AHM	4-Amino-5-hydroxymethyl-2-methylpyrimidine	C6H9N3O	C01279	kegg	cpd00939	Toxopyrimidine	si	g:cpd00939
+AHMP	4-Amino-2-methyl-5-phosphomethylpyrimidine	C6H8N3O4P	C04556	manual	cpd02775	4-Amino-5-phosphomethyl-2-methylpyrimidine	si	g:cpd02775
+AIBUT	L-3-Amino-isobutanoate	C4H9NO2	C03284	kegg	cpd02096	L-3-Amino-isobutyrate	si	g:cpd02096
+AICAD	5-Amino-4-imidazolecarboxyamide	C4H6N4O	C04051	kegg	cpd02506;cpd16736	5-Amino-4-imidazolecarboxyamide | C04051	si	g:cpd02506
+AICAR	1-(5-Phosphoribosyl)-5-amino-4-imidazolecarboxamide	C9H13N4O8P	C04677	kegg	cpd02851	AICAR	si	g:cpd02851
+AIR	Aminoimidazoleribotide	C8H13N3O7P	C03373	kegg	cpd02140	AIR	si	g:cpd02140
+AKG	2-Oxoglutarate	C5H4O5	C00026	kegg	cpd00024	2-Oxoglutarate	si	g:cpd00024
+AKP	2-Dehydropantoate	C6H9O4	C00966	kegg	cpd00712	2-Dehydropantoate	si	g:cpd00712
+AL26DA	N6-Acetyl-LL-2,6-diaminoheptanedioate	C9H15N2O5	C04390	kegg	cpd02685	N-acetyl-LL-2,6-diaminopimelate	si	g:cpd02685
+ALA	L-Alanine	C3H7NO2	C00041	kegg	cpd00035	L-Alanine	si	g:cpd00035
+ALAALA	D-Alanyl-D-alanine	C6H12N2O3	C00993	kegg	cpd00731	Ala-Ala	si	g:cpd00731
+ALAASP	ala-L-asp-L	C7H11N2O5		nombre+formula	cpd11593	ala-L-asp-L	si	g:cpd11593
+ALAGLN	Ala-Gln	C8H15N3O4		nombre+formula	cpd11587	Ala-Gln	si	g:cpd11587
+ALAGLU	ala-L-glu-L	C8H13N2O5		manual	cpd15388	L-alanine-L-glutamate	si	g:cpd15388
+ALAGLY	L-alanylglycine	C5H10N2O3		nombre+formula	cpd11585	L-alanylglycine	si	g:cpd11585
+ALAHIS	Ala-His	C9H14N4O3		nombre+formula	cpd11584	Ala-His	si	g:cpd11584
+ALALEU	Ala-Leu	C9H18N2O3		nombre+formula	cpd11583	Ala-Leu	si	g:cpd11583
+ALATHR	ala-L-Thr-L	C7H14N2O4		sin_traduccion				i:ALATHR
+ALLOIN	Allantoin	C4H5N4O3	C02350	kegg	cpd19020	(S)(+)-Allantoin	si	g:cpd19020
+ALTRN	D-Altronate	C6H11O7	C00817	sin_traduccion				i:ALTRN
+AM3OXBU	L-2-Amino-3-oxobutanoicacid	C4H7NO3	C03508	kegg	cpd02211	L-2-Amino-acetoacetate	si	g:cpd02211
+AMACR	2-Aminoacrylate	C3H5NO2	C02218	kegg	cpd01495	Dehydroalanine	si	g:cpd01495
+AMIEVUL	5-Aminolevulinate	C5H9NO3	C00430	kegg	cpd00338	5-Aminolevulinate	si	g:cpd00338
+AMIP	D-1-Aminopropan-2-olO-phosphate	C3H9NO4P	C04122	kegg	cpd02547	(R)-1-Aminopropan-2-yl phosphate	si	g:cpd02547
+AMOB	S-Adenosyl-4-methylthio-2-oxobutanoate	C15H19N5O6S	C04425	kegg	cpd02701	S-Adenosyl-4-methylthio-2-oxobutanoate	si	g:cpd02701
+AMP	AMP	C10H12N5O7P	C00020	kegg	cpd00018	AMP	si	g:cpd00018
+AMPROTR	beta-Aminopropionitrile	C3H7N2	C05670	sin_traduccion				i:AMPROTR
+AMYLS1	Amylose(n)	C42H70O35	C00718	kegg	cpd11976	Maltodextrin	no	g:cpd11976
+AMYLS2	Amylose(n+1)	C48H80O40	C00718	kegg	cpd11976	Maltodextrin	no	g:cpd11976
+AN	Anthranilate	C7H6NO2	C00108	kegg	cpd00093	Anthranilate	si	g:cpd00093
+ANIL	Aniline	C6H7N	C00292	sin_traduccion				i:ANIL
+AONA	8-Amino-7-oxononanoate	C9H17NO3	C01092	kegg	cpd00800	8-Amino-7-oxononanoate	si	g:cpd00800
+APOACP	apoprotein[acylcarrierprotein]	RHO		bigg+formula	cpd12370	apo-ACP	si	g:cpd12370
+APS	Adenylylsulfate	C10H12N5O10PS	C00224	kegg	cpd00193	APS	si	g:cpd00193
+ARAHE6P	D-arabino-3-Hexulose6-phosphate	C6H11O9P	C06019	kegg	cpd03583	D-arabino-6-Phospho-hex-3-ulose	si	g:cpd03583
+ARBT6P	Arbutin6-phosphate	C12H15O10P	C06187	kegg	cpd03697	Arbutin-6P	si	g:cpd03697
+ARBUTIN	Arbutin	C12H16O7	C06186	kegg	cpd03696	Ursin	si	g:cpd03696
+ARG	L-Arginine	C6H15N4O2	C00062	kegg	cpd00051	L-Arginine	si	g:cpd00051
+ARGSUCC	N-(L-Arginino)succinate	C10H17N4O6	C03406	kegg	cpd02152	L-Argininosuccinate	si	g:cpd02152
+ASELNT	adenosinephosphoselenate	C10H13N5O10PSe	C05686	kegg	cpd03388	Adenylylselenate	si	g:cpd03388
+ASENI	arsenite	H3AsO3		nombre+formula	cpd04098	Arsenite	si	g:cpd04098
+ASER	O-Acetyl-L-serine	C5H9NO4	C00979	kegg	cpd00722	O-Acetyl-L-serine	si	g:cpd00722
+ASN	L-Asparagine	C4H8N2O3	C00152	kegg	cpd00132	L-Asparagine	si	g:cpd00132
+ASP	L-Aspartate	C4H6NO4	C00049	kegg	cpd00041	L-Aspartate	si	g:cpd00041
+ASPRM	N-Acetylspermidine	C9H23N3O	C02714	sin_traduccion				i:ASPRM
+ASPSA	L-Aspartate4-semialdehyde	C4H7NO3	C00441	kegg	cpd00346	L-Aspartate4-semialdehyde	si	g:cpd00346
+ASUC	N6-(1,2-Dicarboxyethyl)-AMP	C14H14N5O11P	C03794	kegg	cpd02375	Adenylosuccinate	si	g:cpd02375
+ATHEDI	all-trans-Heptaprenyldiphosphate	C35H57O7P2	C04216	sin_traduccion				i:ATHEDI
+ATP	ATP	C10H12N5O13P3	C00002	kegg	cpd00002	ATP	si	g:cpd00002
+ATT	Allantoate	C4H7N4O4	C00499	kegg	cpd00388	Allantoate	si	g:cpd00388
+BA	benzoate	C7H5O2	C00180	kegg	cpd00153	Benzoate	si	g:cpd00153
+BASP	4-Phospho-L-aspartate	C4H6NO7P	C03082	kegg	cpd01977	4-Phospho-L-aspartate	si	g:cpd01977
+BDOH	(R,R)-2,3-Butanediol	C4H10O2	C03044	kegg	cpd01947	BDOH	si	g:cpd01947
+BENDL	p-Benzenediol	C6H6O2	C00530	kegg	cpd00415	Quinol	si	g:cpd00415
+BETALD	Betainealdehyde	C5H12NO	C00576	kegg	cpd00447	Betaine aldehyde	si	g:cpd00447
+BGAL	BGAL[c]	C6H12O6		sin_traduccion				i:BGAL
+BT	Biotin	C10H15N2O3S	C00120	kegg	cpd00104	BIOT	si	g:cpd00104
+BUAC	Butanoicacid	C4H7O2	C00246	kegg	cpd00211	Butyrate	si	g:cpd00211
+BUTAL	Butanal	C4H8O	C01412	kegg	cpd01011	Butanal	si	g:cpd01011
+BUTL	1-Butanol	C4H10O	C06142	kegg	cpd03662	n-Butanol	si	g:cpd03662
+BUTP	Butanoylphosphate	C4H7O5P	C02527	kegg	cpd01662	Butanoylphosphate	si	g:cpd01662
+BUTSUL	butanesulfonate	C4H8O3S		sin_traduccion				i:BUTSUL
+C00146	Phenol 	C6H6O	C00146	kegg	cpd00127	Phenol	si	g:cpd00127
+C00156	4-Hydroxybenzoate 	C7H6O3	C00156	kegg	cpd00136	4-Hydroxybenzoate	si	g:cpd00136
+C00162	Fattyacid 	CHO2R	C00162	kegg	cpd00049;cpd12094	Carboxylic acid | Alkanate	si	g:cpd00049
+C00177	Cyanideion 	CN	C00177	kegg	cpd00150	HCN	si	g:cpd00150
+C00221	beta-D-Glucose 	C6H12O6	C00221	kegg	cpd00190	beta-D-Glucose	si	g:cpd00027
+C00237	Carbonmonoxide 	CO	C00237	kegg	cpd00204	CO	si	g:cpd00204
+C00249	Hexadecanoicacid 	C16H32O2	C00249	kegg	cpd00214	Palmitate	si	g:cpd00214
+C00252	Isomaltose 	C12H22O11	C00252	sin_traduccion				i:C00252
+C00296	Quinate	C7H12O6	C00296	kegg	cpd00248	Quinate	si	g:cpd00248
+C00322	2-Oxoadipate 	C6H8O5	C00322	kegg	cpd00269	2-Oxoadipate	si	g:cpd00269
+C00348	all-trans-Undecaprenylphosphate 	C55H91O4P	C00348	kegg	cpd00286	Undecaprenylphosphate	si	g:cpd00286
+C00355	3,4-Dihydroxy-L-phenylalanine 	C9H11NO4	C00355	kegg	cpd00291	L-Dopa	si	g:cpd00291
+C00412	Stearoyl-CoA 	C39H70N7O17P3S	C00412	kegg	cpd00327	strcoa	si	g:cpd00327
+C00463	Indole	C8H7N	C00463	kegg	cpd00359	indol	si	g:cpd00359
+C00489	Glutarate 	C5H8O4	C00489	kegg	cpd00379	Glutarate	si	g:cpd00379
+C00497	(R)-Malate 	C4H6O5	C00497	kegg	cpd00386	D-Malate	si	g:cpd00386
+C00527	Glutaryl-CoA 	C26H42N7O19P3S	C00527	kegg	cpd00413	Glutaryl-CoA	si	g:cpd00413
+C00615	Proteinhistidine 	C7H8N4O2R2	C00615	kegg	cpd11712	Protein histidine	si	g:cpd11712
+C00682	2-Hydroxymuconatesemialdehyde	C6H6O4	C00682	kegg	cpd00518	2-Hydroxymuconic semialdehyde	si	g:cpd00518
+C00802	Oxalureate 	C3H4N2O4	C00802	sin_traduccion				i:C00802
+C00822	Dopaquinone 	C9H9NO4	C00822	kegg	cpd00612	Dopaquinone	si	g:cpd00612
+C00842	dTDP-glucose 	C16H26N2O16P2	C00842	kegg	cpd00626	dTDPglucose	si	g:cpd00626
+C00940	2-Oxoglutaramate 	C5H7NO4	C00940	kegg	cpd00695	2-Oxoglutaramate	si	g:cpd00695
+C00984	alpha-D-Galactose 	C6H12O6	C00984	kegg	cpd00108;cpd00724	Galactose | alpha-D-Galactose	si	g:cpd00108
+C00986	1,3-Diaminopropane 	C3H10N2	C00986	kegg	cpd00726	1,3-Propanediamine	si	g:cpd00726
+C01019	L-Fucose 	C6H12O5	C01019	kegg	cpd00751	L-Fucose	si	g:cpd00751
+C01028	N6-Hydroxy-L-lysine 	C6H14N2O3	C01028	kegg	cpd00757	N6-Hydroxy-L-lysine	si	g:cpd00757
+C01033	2-Methylbutanoyl-CoA 	C26H44N7O17P3S	C01033	kegg	cpd00760	2-Methylbutyryl-CoA	si	g:cpd00760
+C01151	D-Ribose1,5-bisphosphate 	C5H12O11P2	C01151	kegg	cpd00847	Ribose 1,5-bisphosphate	si	g:cpd00847
+C01172	beta-D-Glucose6-phosphate 	C6H13O9P	C01172	kegg	cpd00863	beta-D-Glucose 6-phosphate	si	g:cpd00079
+C01230	all-trans-Hexaprenyldiphosphate 	C30H52O7P2	C01230	kegg	cpd00906	all-trans-Hexaprenyl diphosphate	si	g:cpd00906
+C01278	2-Carboxy-2,5-dihydro-5-oxofuran-2-acetate 	C7H6O6	C01278	sin_traduccion				i:C01278
+C01289	N-Acetyl-D-glucosaminyldiphosphoundecaprenol 	C63H105NO12P2	C01289	kegg	cpd00946	Undecaprenyl diphospho N-acetyl-glucosamine	si	g:cpd00946
+C01368	3'-UMP 	C9H13N2O9P	C01368	sin_traduccion				i:C01368
+C01598	Melatonin 	C13H16N2O2	C01598	kegg	cpd01124	Melatonin	si	g:cpd01124
+C01755	Thiocyanate 	CHNS	C01755	kegg	cpd01211	Thiocyanate	si	g:cpd01211
+C01825	L-Galactose 	C6H12O6	C01825	sin_traduccion				i:C01825
+C01879	5-Oxoproline	C5H7NO3	C01879	kegg	cpd01293	5-Oxoproline	si	g:cpd01293
+C02291	L-Cystathionine 	C7H14N2O4S	C02291	kegg	cpd19019	L-Cystathionine	si	g:cpd19019
+C02354	2',3'-CyclicCMP 	C9H12N3O7P	C02354	sin_traduccion				i:C02354
+C02355	2',3'-CyclicUMP 	C9H11N2O8P	C02355	sin_traduccion				i:C02355
+C02362	2-Oxosuccinamate 	C4H5NO4	C02362	kegg	cpd01577	2-Oxosuccinamate	si	g:cpd01577
+C02375	4-Chlorocatechol 	C6H5ClO2	C02375	kegg	cpd01586	4-Chlorocatechol	si	g:cpd01586
+C02501	2-Hydroxymuconate 	C6H6O5	C02501	kegg	cpd01644	2-Hydroxymuconate	si	g:cpd01644
+C02798	3-Phosphonopyruvate 	C3H5O6P	C02798	kegg	cpd01807	3-Phosphonopyruvate	si	g:cpd01807
+C03024	Reduced flavoprotein	H2R	C03024	kegg	cpd12238	Reduced flavoprotein	si	g:cpd12238
+C03161	Oxidized flavoprotein	PR	C03161	kegg	cpd12264	Oxidized flavoprotein	no	g:cpd12264
+C03167	Phosphonoacetaldehyde	C2H5O4P	C03167	kegg	cpd02024	Phosphonoacetaldehyde	si	g:cpd02024
+C03273	5-Oxopentanoate 	C5H8O3	C03273	kegg	cpd02089	5-Oxopentanoate	si	g:cpd02089
+C03294	N-Formylmethionyl-tRNA 	C21H30N6O12PSRC5H8O6PR	C03294	sin_traduccion				i:C03294
+C03427	Prephytoenediphosphate 	C40H68O7P2	C03427	sin_traduccion				i:C03427
+C03453	gamma-Oxalocrotonate 	C6H6O5	C03453	kegg	cpd02183;cpd24380	4-Oxalocrotonate | (2Z)-5-oxohex-2-enedioate	si	g:cpd02183
+C03557	2-Aminoethylphosphonate 	C2H8NO3P	C03557	kegg	cpd02233	Ciliatine	si	g:cpd02233
+C03589	4-Hydroxy-2-oxopentanoate 	C5H8O4	C03589	kegg	cpd02258	4-Hydroxy-2-oxovalerate	si	g:cpd02258
+C03619	Methyl beta-D-galactoside	C7H14O6	C03619	sin_traduccion				i:C03619
+C04217	all-trans-Pentaprenyldiphosphate 	C25H44O7P2	C04217	sin_traduccion				i:C04217
+C04230	1-Acyl-sn-glycero-3-phosphocholine 	C9H20NO7PR	C04230	sin_traduccion				i:C04230
+C04233	2-Acyl-sn-glycero-3-phosphocholine 	C9H20NO7PR	C04233	sin_traduccion				i:C04233
+C04246	But-2-enoyl-[acyl-carrierprotein] 	C4H5OSR	C04246	kegg	cpd11465	But-2-enoyl-[acyl-carrier protein]	no	g:cpd11465
+C04256	N-Acetyl-D-glucosamine1-phosphate 	C8H16NO9P	C04256	kegg	cpd02611	N-Acetyl-D-glucosamine1-phosphate	si	g:cpd02611
+C04261	ProteinN(pi)-phospho-L-histidine 	C7H9N4O5PR2	C04261	kegg	cpd12508	Protein N-pros-phosphohistidine	si	g:cpd12508
+C04349	(4S)-4,6-Dihydroxy-2,5-dioxohexanoate 	C6H8O6	C04349	kegg	cpd02663	2,5-Diketo-3-deoxy-D-gluconate	si	g:cpd02663
+C04438	1-Acyl-sn-glycero-3-phosphoethanolamine 	C6H13NO7PR	C04438	sin_traduccion				i:C04438
+C04462	N-Succinyl-2-L-amino-6-oxoheptanedioate 	C11H15NO8	C04462	kegg	cpd02724	N-Succinyl-L-2-amino-6-oxopimelate	si	g:cpd02724
+C04534	Cellobiose6-phosphate 	C12H23O14P	C04534	kegg	cpd02760	cellobiose 6-phoshate	si	g:cpd02760
+C04618	(3R)-3-Hydroxybutanoyl-[acyl-carrierprotein] 	C4H7O2SR	C04618	kegg	cpd11478	(R)-3-Hydroxybutanoyl-[acyl-carrier protein]	no	g:cpd11478
+C04619	(3R)-3-Hydroxydecanoyl-[acyl-carrierprotein] 	C10H19O2SR	C04619	kegg	cpd11482	(R)-3-Hydroxydecanoyl-[acyl-carrier protein]	no	g:cpd11482
+C04620	(3R)-3-Hydroxyoctanoyl-[acyl-carrierprotein] 	C8H15O2SR	C04620	kegg	cpd11483	(R)-3-Hydroxyoctanoyl-[acyl-carrier protein]	no	g:cpd11483
+C04633	(3R)-3-Hydroxypalmitoyl-[acyl-carrierprotein] 	C16H31O2SR	C04633	kegg	cpd11481	R-3-hydroxypalmitoyl-acyl-carrierprotein-	no	g:cpd11481
+C04650	L-Phosphinothricin 	C5H12NO4P	C04650	sin_traduccion				i:C04650
+C04688	(3R)-3-Hydroxytetradecanoyl-[acyl-carrierprotein] 	C14H27O2SR	C04688	kegg	cpd11484	(R)-3-Hydroxytetradecanoyl-[acyl-carrier-protein]	no	g:cpd11484
+C04881	N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol 	C71H118N2O17P2	C04881	kegg	cpd02967	N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D- glucosaminyldiphosphoundecaprenol	si	g:cpd02967
+C05102	alpha-Hydroxyfattyacid 	C2H3O3R	C05102	kegg	cpd12660	alpha-Hydroxy fatty acid	no	g:cpd12660
+C05125	2-(alpha-Hydroxyethyl)thiaminediphosphate 	C14H23N4O8P2S	C05125	kegg	cpd03049	2-Hydroxyethyl-ThPP	si	g:cpd03049
+C05172	Selenophosphoricacid 	H3PO3Se	C05172	sin_traduccion				i:C05172
+C05379	Oxalosuccinate 	C6H6O7	C05379	kegg	cpd03187	Oxalosuccinate	si	g:cpd03187
+C05381	3-Carboxy-1-hydroxypropyl-ThPP 	C16H25N4O10P2S	C05381	kegg	cpd03189	3-Carboxy-1-hydroxypropyl-ThPP	si	g:cpd03189
+C05421	15-cis-Phytoene 	C40H64	C05421	sin_traduccion				i:C05421
+C05643	6-Hydroxymelatonin 	C13H16N2O3	C05643	kegg	cpd03354	6-Hydroxymelatonin	si	g:cpd03354
+C05648	5-Hydroxy-N-formyl-L-kynurenine 	C11H12N2O5	C05648	kegg	cpd03359	5-Hydroxy-N-formylkynurenine	si	g:cpd03359
+C05651	5-Hydroxykynurenine 	C10H12N2O4	C05651	kegg	cpd03362	5-Hydroxykynurenine	si	g:cpd03362
+C05665	3-Aminopropanal 	C3H7NO	C05665	kegg	cpd01504	3-Aminopropanal	si	g:cpd01504
+C05744	Acetoacetyl-[acp] 	C4H5O2SR	C05744	kegg	cpd11488	Acetoacetyl-ACP	no	g:cpd11488
+C05745	Butyryl-[acp] 	C4H7OSR	C05745	kegg	cpd11464	Butyryl-ACP	no	g:cpd11464
+C05746	3-Oxohexanoyl-[acp] 	C6H9O2SR	C05746	kegg	cpd11486	3-Oxohexanoyl-[acp]	no	g:cpd11486
+C05747	(R)-3-Hydroxyhexanoyl-[acp] 	C6H11O2SR	C05747	kegg	cpd11479	D-3-Hydroxyhexanoyl-[acp]	no	g:cpd11479
+C05748	trans-Hex-2-enoyl-[acp] 	C6H9OSR	C05748	kegg	cpd11473	(2E)-Hexenoyl-[acp]	no	g:cpd11473
+C05749	Hexanoyl-[acp] 	C6H11OSR	C05749	kegg	cpd11472	Hexanoyl-ACP	no	g:cpd11472
+C05750	3-Oxooctanoyl-[acp] 	C8H13O2SR	C05750	kegg	cpd11490	3-oxooctanoyl-acp	no	g:cpd11490
+C05751	trans-Oct-2-enoyl-[acp] 	C8H13OSR	C05751	kegg	cpd11471	(2E)-Octenoyl-[acp]	no	g:cpd11471
+C05753	3-Oxodecanoyl-[acp] 	C10H17O2SR	C05753	kegg	cpd11487	3-oxodecanoyl-acp	no	g:cpd11487
+C05754	trans-Dec-2-enoyl-[acp] 	C10H17OSR	C05754	kegg	cpd11475	(2E)-Decenoyl-[acp]	no	g:cpd11475
+C05756	3-Oxododecanoyl-[acp] 	C12H21O2SR	C05756	kegg	cpd11489	3-oxododecanoyl-acp	no	g:cpd11489
+C05757	(R)-3-Hydroxydodecanoyl-[acp] 	C12H23O2SR	C05757	kegg	cpd11480	D-3-Hydroxydodecanoyl-[acp]	no	g:cpd11480
+C05758	trans-Dodec-2-enoyl-[acp] 	C12H21OSR	C05758	kegg	cpd11469	(2E)-Dodecenoyl-[acp]	no	g:cpd11469
+C05759	3-Oxotetradecanoyl-[acp] 	C14H25O2SR	C05759	kegg	cpd11491	3-oxotetradecanoyl-acp	no	g:cpd11491
+C05760	trans-Tetradec-2-enoyl-[acp] 	C14H25OSR	C05760	kegg	cpd11467	(2E)-Tetradecenoyl-[acp]	no	g:cpd11467
+C05762	3-Oxohexadecanoyl-[acp] 	C16H29O2SR	C05762	kegg	cpd11485	3-oxohexadecanoyl-acp	no	g:cpd11485
+C05763	trans-Hexadec-2-enoyl-[acp] 	C16H29OSR	C05763	kegg	cpd11477	(2E)-Hexadecenoyl-[acp]	no	g:cpd11477
+C05770	CoproporphyrinIII 	C36H38N4O8	C05770	nombre+formula	cpd03418	Coproporphyrin III	si	g:cpd03418
+C05822	3'-CMP 	C9H14N3O8P	C05822	sin_traduccion				i:C05822
+C05897	Undecaprenyl-diphospho-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6	C87H143N7O23P2	C05897	kegg	cpd03494	Undecaprenyl-diphospho-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2-6-diaminopimeloyl-D-alanyl-D-alanine	si	g:cpd03494
+C05921	Biotinyl-5'-AMP 	C20H28N7O9PS	C05921	nombre+formula	cpd03517	Biotinyl-5-AMP	si	g:cpd03517
+C05924	Molybdopterin 	C10H14N5O6PS2	C05924	sin_traduccion				i:C05924
+C05973	2-Acyl-sn-glycero-3-phosphoethanolamine 	C6H13NO7PR	C05973	sin_traduccion				i:C05973
+C05983	Propionyladenylate 	C13H18N5O8P	C05983	kegg	cpd03560	Propionyladenylate	si	g:cpd03560
+C05993	Acetyladenylate	C12H16N5O8P	C05993	kegg	cpd03566	Acetyl adenylate	si	g:cpd03566
+C06153	scyllo-Inositol 	C6H12O6	C06153	sin_traduccion				i:C06153
+C06157	[Dihydrolipoyllysine-residuesuccinyltransferase]S-glutaryldihydrolipoyllysine 	C13H22NO4S2R	C06157	kegg	cpd03672	S-Glutaryldihydrolipoamide	no	g:cpd03672
+C06232	Molybdate 	H2MoO4	C06232	kegg	cpd11574	Molybdate	si	g:cpd11574
+C06481	L-Seryl-tRNA(Sec) 	C13H22NO12PR2C5H8O6PR	C06481	sin_traduccion				i:C06481
+C06482	L-Selenocysteinyl-tRNA(Sec) 	C13H22NO11PSeR2C5H8O6PR	C06482	sin_traduccion				i:C06482
+C06604	Parathion 	C10H14NO5PS	C06604	kegg	cpd04008	DNTP	si	g:cpd04008
+C06606	Paraoxon 	C10H14NO6P	C06606	kegg	cpd04010	Paraoxon	si	g:cpd04010
+C06730	4-Methylcatechol 	C7H8O2	C06730	kegg	cpd04117	4-Methylcatechol	si	g:cpd04117
+C06760	2-Hydroxy-5-methyl-cis,cis-muconicsemialdehyde	C7H8O4	C06760	kegg	cpd04139	2-Hydroxy-5-methyl-cis,cis-muconic semialdehyde	si	g:cpd04139
+C07085	3-Vinylcatechol 	C8H8O2	C07085	kegg	cpd04360	3-Vinylcatechol	si	g:cpd04360
+C07087	2-Hydroxy-6-oxoocta-2,4,7-trienoate 	C8H8O4	C07087	kegg	cpd04362	2-Hydroxy-6-oxoocta-2,4,7-trienoate	si	g:cpd04362
+C07089	5-Chloro-2-hydroxymuconicsemialdehyde 	C6H5ClO4	C07089	kegg	cpd04364	5-Chloro-2-hydroxymuconic semialdehyde	si	g:cpd04364
+C07478	2-Hydroxy-5-methyl-cis,cis-muconate 	C7H8O5	C07478	kegg	cpd04651	2-Hydroxy-5-methyl-cis,cis-muconate	si	g:cpd04651
+C07479	2-Oxo-5-methyl-cis-muconate 	C7H8O5	C07479	kegg	cpd04652	2-Oxo-5-methyl-cis-muconate	si	g:cpd04652
+C08276	3-(Methylthio)propanoate 	C4H8O2S	C08276	kegg	cpd05191	3-Methylthiopropionate	si	g:cpd05191
+C09815	Benzamide 	C7H7NO	C09815	kegg	cpd06707	Benzamide	si	g:cpd06707
+C100ACP	Decanoyl-[acp]	C21H39N2O8PRS	C05755	kegg	cpd11474	Decanoyl-ACP	si	g:cpd11474
+C100COA	Decanoyl-CoA	C31H50N7O17P3S	C05274	kegg	cpd03128	Decanoyl-CoA	si	g:cpd03128
+C10DCOA	trans-Dec-2-enoyl-CoA	C31H48N7O17P3S	C05275	kegg	cpd03129	(2E)-Decenoyl-CoA	si	g:cpd03129
+C10OCOA	3-Oxodecanoyl-CoA	C31H48N7O18P3S	C05265	kegg	cpd03119	3-Oxodecanoyl-CoA	si	g:cpd03119
+C11354	2-Hydroxy-cis-hex-2,4-dienoate 	C6H8O3	C11354	kegg	cpd08209	2-Hydroxy-cis-hex-2,4-dienoate	si	g:cpd08209
+C120ACP	Dodecanoyl-[acyl-carrierprotein]	C23H43N2O8PRS	C05223	kegg	cpd11468	Dodecanoyl-ACP	si	g:cpd11468
+C120COA	Lauroyl-CoA	C33H54N7O17P3S	C01832	kegg	cpd01260	Lauroyl-CoA	si	g:cpd01260
+C12OCOA	3-Oxododecanoyl-CoA	C33H52N7O18P3S	C05263	kegg	cpd03117	3-Oxododecanoyl-CoA	si	g:cpd03117
+C140ACP	Tetradecanoyl-[acp]	C25H47N2O8PRS	C05761	kegg	cpd11466	Myristoyl-ACP	si	g:cpd11466
+C14DCOA	trans-Tetradec-2-enoyl-CoA	C35H56N7O17P3S	C05273	kegg	cpd03127	(2E)-Tetradecenoyl-CoA	si	g:cpd03127
+C14OCOA	3-Oxotetradecanoyl-CoA	C35H56N7O18P3S	C05261	kegg	cpd12689	3-Oxotetradecanoyl-CoA	si	g:cpd12689
+C15667	5-Carboxyamino-1-(5-phospho-D-ribosyl)imidazole 	C9H14N3O9P	C15667	kegg	cpd11310	5-phosphoribosyl-5-carboxyaminoimidazole	si	g:cpd11310
+C15811	[Enzyme]-cysteine 	C4H6N2O2SR2	C15811	sin_traduccion				i:C15811
+C15812	[Enzyme]-S-sulfanylcysteine 	C4H6N2O2S2R2	C15812	sin_traduccion				i:C15812
+C15972	EnzymeN6-(lipoyl)lysine 	C8H14NOS2R	C15972	kegg	cpd19171	Enzyme N6-(lipoyl)lysine	si	g:cpd19171
+C15973	EnzymeN6-(dihydrolipoyl)lysine 	C8H16NOS2R	C15973	kegg	cpd19172	Enzyme N6-(dihydrolipoyl)lysine	si	g:cpd19172
+C15974	3-Methyl-1-hydroxybutyl-ThPP 	C17H29N4O8P2S	C15974	manual	cpd14698	3-Methyl-1-hydroxybutyl-TPP	si	g:cpd14698
+C15975	[Dihydrolipoyllysine-residue(2-methylpropanoyl)transferase]S-(3-methylbutanoyl)dihydrolipoyllysine 	C13H24NO2S2R	C15975	sin_traduccion				i:C15975
+C15976	2-Methyl-1-hydroxypropyl-ThPP 	C16H27N4O8P2S	C15976	manual	cpd14700	2-Methyl-1-hydroxypropyl-TPP	si	g:cpd14700
+C15977	[Dihydrolipoyllysine-residue(2-methylpropanoyl)transferase]S-(2-methylpropanoyl)dihydrolipoyllysine 	C12H22NO2S2R	C15977	sin_traduccion				i:C15977
+C15978	2-Methyl-1-hydroxybutyl-ThPP 	C17H29N4O8P2S	C15978	manual	cpd14702	2-Methyl-1-hydroxybutyl-TPP	si	g:cpd14702
+C15979	[Dihydrolipoyllysine-residue(2-methylpropanoyl)transferase]S-(2-methylbutanoyl)dihydrolipoyllysine 	C13H24NO2S2R	C15979	kegg	cpd14703	S-(2-Methylbutanoyl)-dihydrolipoamide-E	no	g:cpd14703
+C15996	7-Cyano-7-carbaguanine 	C7H5N5O	C15996	sin_traduccion				i:C15996
+C160ACP	Hexadecanoyl-[acp]	C27H51N2O8PRS	C05764	kegg	cpd11476	hexadecanoyl-acp	si	g:cpd11476
+C16236	ProteinN6-(octanoyl)lysine 	C8H16NOR	C16236	kegg	cpd14953	Protein N6-(octanoyl)lysine	si	g:cpd14953
+C16237	ProteinN6-(lipoyl)lysine 	C8H14NOS2R	C16237	kegg	cpd14954	Protein N6-(lipoyl)lysine	si	g:cpd14954
+C16240	Apoprotein 	NH2R	C16240	kegg	cpd14957	Apoprotein	si	g:cpd14957
+C16241	(R)-Lipoate 	C8H14O2S2	C16241	kegg	cpd00541;cpd14958	Lipoate | (R)-Lipoic acid	si	g:cpd00541
+C16254	[Dihydrolipoyllysine-residuesuccinyltransferase]S-succinyldihydrolipoyllysine 	C12H20NO4S2R	C16254	sin_traduccion				i:C16254
+C16255	[Dihydrolipoyllysine-residueacetyltransferase]S-acetyldihydrolipoyllysine 	C10H18NO2S2R	C16255	sin_traduccion				i:C16255
+C16675	7-Aminomethyl-7-carbaguanine 	C7H9N5O	C16675	sin_traduccion				i:C16675
+C16737	5-Deoxy-D-glucuronate 	C6H10O6	C16737	kegg	cpd16540	5-Deoxy glucuronic acid	si	g:cpd16540
+C16DCOA	trans-Hexadec-2-enoyl-CoA	C37H60N7O17P3S	C05272	kegg	cpd03126	(2E)-Hexadecenoyl-CoA	si	g:cpd03126
+C16OCOA	3-Oxopalmitoyl-CoA	C37H60N7O18P3S	C05259	kegg	cpd03114	3-Oxopalmitoyl-CoA	si	g:cpd03114
+C17558	di-trans,poly-cis-Undecaprenol	C55H90O	C17558	sin_traduccion				i:C17558
+C17949	N-Acetyldemethylphosphinothricin 	C6H12NO5P	C17949	sin_traduccion				i:C17949
+C17952	N-Acetylphosphinothricin 	C7H14NO5P	C17952	sin_traduccion				i:C17952
+C17962	Demethylphosphinothricin 	C4H10NO4P	C17962	sin_traduccion				i:C17962
+C18028	L-Fucono-1,5-lactone 	C6H10O5	C18028	kegg	cpd18011	L-Fucono-1,5-lactone	si	g:cpd18011
+C18091	Ethylnitronate 	C2H4NO2	C18091	sin_traduccion				i:C18091
+C18237	Molybdoenzymemolybdenumcofactor 	C10H12MoN5O8PS2	C18237	sin_traduccion				i:C18237
+C19830	(5S,6S)-6-Amino-5-hydroxycyclohexa-1,3-diene-1-carboxylate 	C7H9NO3	C19830	kegg	cpd17077	trans-2,3-dihydro-3-hydroxyanthranilic acid	si	g:cpd17077
+C19831	(1R,6S)-6-Amino-5-oxocyclohex-2-ene-1-carboxylate 	C7H9NO3	C19831	sin_traduccion				i:C19831
+C19848	Adenylatedmolybdopterin 	C20H26N10O12P2S2	C19848	sin_traduccion				i:C19848
+C19871	Guanylylmolybdenumcofactor 	C20H24MoN10O15P2S2	C19871	sin_traduccion				i:C19871
+C19891	1D-chiro-Inositol  	C6H12O6	C19891	kegg	cpd00121	L-Inositol	si	g:cpd00121
+C19975	2-Oxepin-2(3H)-ylideneacetyl-CoA 	C29H42N7O18P3S	C19975	sin_traduccion				i:C19975
+C20062	2-(1,2-Epoxy-1,2-dihydrophenyl)acetyl-CoA 	C29H42N7O18P3S	C20062	sin_traduccion				i:C20062
+C20239	6-Carboxy-5,6,7,8-tetrahydropterin 	C7H9N5O3	C20239	sin_traduccion				i:C20239
+C20246	2-[(2R,5Z)-2-Carboxy-4-methylthiazol-5(2H)-ylidene]ethylphosphate 	C7H10NO6PS	C20246	kegg	cpd21479	2-[(2R,5Z)-2-Carboxy-4-methylthiazol-5(2H)-ylidene]ethyl phosphate	si	g:cpd21479
+C20247	2-(2-Carboxy-4-methylthiazol-5-yl)ethylphosphate 	C7H10NO6PS	C20247	kegg	cpd21480	2-(2-Carboxy-4-methylthiazol-5-yl)ethyl phosphate	si	g:cpd21480
+C20248	7-Carboxy-7-carbaguanine 	C7H6N4O3	C20248	sin_traduccion				i:C20248
+C20251	1-Keto-D-chiro-inositol 	C6H10O6	C20251	sin_traduccion				i:C20251
+C20258	(2S,4S)-4-Hydroxy-2,3,4,5-tetrahydrodipicolinate	C7H9NO5	C20258	kegg	cpd21488	(2S,4S)-4-Hydroxy-2,3,4,5-tetrahydrodipicolinate	si	g:cpd21488
+C20372	3-Ketoglutaryl-[acp]methylester 	C6H7O4SR	C20372	sin_traduccion				i:C20372
+C20373	3-Hydroxyglutaryl-[acp]methylester 	C6H9O4SR	C20373	sin_traduccion				i:C20373
+C20374	Enoylglutaryl-[acp]methylester 	C6H7O3SR	C20374	sin_traduccion				i:C20374
+C20376	3-Ketopimeloyl-[acp]methylester 	C8H11O4SR	C20376	sin_traduccion				i:C20376
+C20377	3-Hydroxypimeloyl-[acp]methylester 	C8H13O4SR	C20377	sin_traduccion				i:C20377
+C20378	Enoylpimeloyl-[acp]methylester 	C8H11O3SR	C20378	sin_traduccion				i:C20378
+C20440	alpha-D-Ribose1,2-cyclicphosphate5-phosphate 	C5H10O10P2	C20440	sin_traduccion				i:C20440
+C21008	7,8-Dihydromonapterin 	C9H13N5O4	C21008	sin_traduccion				i:C21008
+C21017	2-(alpha-Hydroxypropyl)thiaminediphosphate 	C15H25N4O8P2S	C21017	sin_traduccion				i:C21017
+C21018	EnzymeN6-(S-propyldihydrolipoyl)lysine 	C11H20NO2S2R	C21018	sin_traduccion				i:C21018
+C21065	7,8-Dihydroxanthopterin 	C6H7N5O2	C21065	sin_traduccion				i:C21065
+C21284	Fe-coproporphyrinIII 	C36H36FeN4O8	C21284	nombre+formula	cpd32319	Fe-coproporphyrin III	si	g:cpd32319
+C21310	(8S)-3',8-Cyclo-7,8-dihydroguanosine5'-triphosphate 	C10H16N5O14P3	C21310	sin_traduccion				i:C21310
+C21485	Cytidylylmolybdenumcofactor 	C19H24MoN8O15P2S2	C21485	sin_traduccion				i:C21485
+C40COA	Butanoyl-CoA	C25H38N7O17P3S	C00136	kegg	cpd00120	Butyryl-CoA	si	g:cpd00120
+C60COA	Hexanoyl-CoA	C27H42N7O17P3S	C05270	kegg	cpd03124	Hexanoyl-CoA	si	g:cpd03124
+C6DCOA	trans-Hex-2-enoyl-CoA	C27H40N7O17P3S	C05271	kegg	cpd03125	(2E)-Hexenoyl-CoA	si	g:cpd03125
+C80ACP	octanoyl-[acyl-carrierprotein]	C19H35N2O8PRS	C05752	kegg	cpd11470	Octanoyl-ACP	si	g:cpd11470
+C80COA	Octanoyl-CoA	C29H46N7O17P3S	C01944	kegg	cpd01335	Octanoyl-CoA	si	g:cpd01335
+C8DCOA	trans-Oct-2-enoyl-CoA	C29H44N7O17P3S	C05276	kegg	cpd03130	(2E)-Octenoyl-CoA	si	g:cpd03130
+C8OCOA	3-Oxooctanoyl-CoA	C29H44N7O18P3S	C05267	kegg	cpd03121	3-Oxooctanoyl-CoA	si	g:cpd03121
+CA	Calcium	Ca	C00076	kegg	cpd00063	Ca2+	si	g:cpd00063
+CAALA	3-Ureidopropionate	C4H7N2O3	C02642	kegg	cpd01720	3-Ureidopropanoate	si	g:cpd01720
+CAASP	N-Carbamoyl-L-aspartate	C5H6N2O5	C00438	kegg	cpd00343	N-Carbamoyl-L-aspartate	si	g:cpd00343
+CAIR	1-(5-Phospho-D-ribosyl)-5-amino-4-imidazolecarboxylate	C9H11N3O9P	C04751	kegg	cpd02893	5'-Phosphoribosyl-4-carboxy-5-aminoimidazole	si	g:cpd02893
+CAP	Carbamoylphosphate	CH2NO5P	C00169	kegg	cpd00146	Carbamoylphosphate	si	g:cpd00146
+CBHCAP	(2R,3S)-3-Isopropylmalate	C7H10O5	C04411	kegg	cpd02693	3-Isopropylmalate	si	g:cpd02693
+CBI	cobinamide	C48H72N11O8Co	C05774	nombre+formula	cpd03422	Cobinamide	si	g:cpd03422
+CCL	Catechol	C6H6O2	C00090	kegg	cpd00077	Catechol	si	g:cpd00077
+CD2	Cadmium	Cd2	C01413	kegg	cpd01012	Cd2+	no	g:cpd01012
+CDP	CDP	C9H12N3O11P2	C00112	kegg	cpd00096	CDP	si	g:cpd00096
+CDPGL	CDP-glycerol	C12H19N3O13P2	C00513	kegg	cpd00402	CDPglycerol	si	g:cpd00402
+CELLOB	cellobiose	C12H22O11	C00185	kegg	cpd03845	beta-Cellobiose	si	g:cpd03845
+CELLOT	cellotriose	C18H32O16	C06219	sin_traduccion				i:CELLOT
+CGLY	Cys-Gly	C5H10N2O3S	C01419	kegg	cpd01017	Cys-Gly	si	g:cpd01017
+CHO	Choline	C5H14NO	C00114	kegg	cpd00098	Choline	si	g:cpd00098
+CHOR	Chorismate	C10H8O6	C00251	kegg	cpd00216	Chorismate	si	g:cpd00216
+CIT	Citrate	C6H5O7	C00158	kegg	cpd00137	Citrate	si	g:cpd00137
+CITR	L-Citrulline	C6H13N3O3	C00327	kegg	cpd00274	Citrulline	si	g:cpd00274
+CMP	CMP	C9H12N3O8P	C00055	kegg	cpd00046	CMP	si	g:cpd00046
+CO2	CO2	CO2	C00011	kegg	cpd00011	CO2	si	g:cpd00011
+COA	CoA	C21H32N7O16P3S	C00010	kegg	cpd00010	CoA	si	g:cpd00010
+COB1DIDE	Cob(I)yrinatea,cdiamide	C45H57CoN6O12	C06505	manual	cpd03915	Cob(I)yrinate diamide	si	g:cpd03915
+COB2DIDE	Cob(II)yrinatea,cdiamide	C45H56CoN6O12	C06504	manual	cpd03914	Cob(II)yrinate diamide	si	g:cpd03914
+COBALT2	Co2+	Co	C00175	kegg	cpd00149	Co2+	si	g:cpd00149
+COBCE	Cobamidecoenzyme	C72H100CoN18O17P	C00194	kegg	cpd00166	Calomide	si	g:cpd00166
+COBFIII	Cobalt-factorIII	C43H38CoN4O16	C17401	kegg	cpd17535	Cobalt-factor III	si	g:cpd17535
+COBY	Cobyrinate	C45H52CoN4O14	C05773	nombre+formula	cpd03421	Cobyrinate	si	g:cpd03421
+COHYP6	Cobalt-dihydro-precorrin6	C44H47CoN4O16	C11543	sin_traduccion				i:COHYP6
+COPR3	Cobalt-precorrin3	C43H41CoN4O16	C11539	kegg	cpd08369	Cobalt-precorrin 3	si	g:cpd08369
+COPR4	Cobalt-precorrin4	C44H45CoN4O16	C11540	kegg	cpd08370	Cobalt-precorrin 4	si	g:cpd08370
+COPR5A	Cobalt-precorrin5A	C45H45CoN4O16	C16242	sin_traduccion				i:COPR5A
+COPR5B	Cobalt-precorrin5B	C43H43CoN4O16	C16243	kegg	cpd14960	Cobalt-precorrin 5B	si	g:cpd14960
+COPR6	Cobalt-precorrin6	C44H45CoN4O16	C11542	kegg	cpd08372	Cobalt-precorrin 6	si	g:cpd08372
+COPR7	Cobalt-precorrin7	C45H49CoN4O16	C16244	kegg	cpd14961	Cobalt-precorrin 7	no	g:cpd14961
+COPR8	Cobalt-precorrin8	C45H52CoN4O14	C11545	kegg	cpd08375	Cobalt-precorrin 8	si	g:cpd08375
+COSIR	Cobalt-sirohydrochlorin	C42H36CoN4O16	C11538	sin_traduccion				i:COSIR
+CPAD5P	1-(2-Carboxyphenylamino)-1-deoxy-D-ribulose5-phosphate	C12H13NO9P	C01302	kegg	cpd00956	1-(2-carboxyphenylamino)-1-deoxyribulose 5-phosphate	si	g:cpd00956
+CPGI	coproporphyrinogenI	C36H40N4O8		nombre+formula	cpd03416	CoproporphyrinogenI	si	g:cpd03416
+CPGIII	CoproporphyrinogenIII	C36H40N4O8	C03263	kegg	cpd02083	CoproporphyrinogenIII	si	g:cpd02083
+CRO4	chromate	O4Cr		sin_traduccion				i:CRO4
+CRONYLCOA	Crotonoyl-CoA	C25H36N7O17P3S	C00877	kegg	cpd00650	Crotonyl-CoA	si	g:cpd00650
+CTETRAOSE	cellotetraose	C24H42O21		sin_traduccion				i:CTETRAOSE
+CTP	CTP	C9H12N3O14P3	C00063	kegg	cpd00052	CTP	si	g:cpd00052
+CYAL	L-3-cyanoalanine	C4H6N2O2	C02512	sin_traduccion				i:CYAL
+CYS	L-Cysteine	C3H7NO2S	C00097	kegg	cpd00084	L-Cysteine	si	g:cpd00084
+CYSD	D-Cysteine	C3H7NO2S	C00793	kegg	cpd00587	D-Cysteine	si	g:cpd00587
+CYSTE	L-Cysteate	C3H6NO5S	C00506	kegg	cpd00395	L-Cysteate	si	g:cpd00395
+CYTD	Cytidine	C9H13N3O5	C00475	kegg	cpd00367	Cytidine	si	g:cpd00367
+CYTS	Cytosine	C4H5N3O	C00380	kegg	cpd00307	Cytosine	si	g:cpd00307
+D5MPO	1,2-Dihydroxy-5-(methylthio)pent-1-en-3-one	C6H10O3S	C15606	kegg	cpd11255	1,2-dihydroxy-3-keto-5-methylthiopentene	si	g:cpd11255
+D6PGC	6-Phospho-D-gluconate	C6H10O10P	C00345	kegg	cpd00284	6-Phospho-D-gluconate	si	g:cpd00284
+D6PGL	D-Glucono-1,5-lactone6-phosphate	C6H9O9P	C01236	kegg	cpd00911	6-phospho-D-glucono-1-5-lactone	si	g:cpd00911
+D6RP5P	2,5-Diamino-6-(5-phospho-D-ribosylamino)pyrimidin-4(3H)-one	C9H14N5O8P	C01304	manual	cpd00957	2,5-Diamino-6-(5'-phosphoribosylamino)-4-pyrimidineone	si	g:cpd00957
+D8RL	6,7-Dimethyl-8-(D-ribityl)lumazine	C13H17N4O6	C04332	kegg	cpd02656	6-7-Dimethyl-8--1-D-ribityllumazine	si	g:cpd02656
+DA	Deoxyadenosine	C10H13N5O3	C00559	kegg	cpd00438	Deoxyadenosine	si	g:cpd00438
+DAD5	5-Deoxyadenosine	C10H13N5O3	C05198	kegg	cpd03091	5'-Deoxyadenosine	si	g:cpd03091
+DADP	dADP	C10H12N5O9P2	C00206	kegg	cpd00177	dADP	si	g:cpd00177
+DALA	D-Alanine	C3H7NO2	C00133	kegg	cpd00117	D-Alanine	si	g:cpd00117
+DAMP	dAMP	C10H12N5O6P	C00360	kegg	cpd00294	dAMP	si	g:cpd00294
+DANNA	7,8-Diaminononanoate	C9H21N2O2	C01037	kegg	cpd00764	7-8-Diaminononanoate	si	g:cpd00764
+DAPIM	LL-2,6-Diaminoheptanedioate	C7H14N2O4	C00666	kegg	cpd00504	LL-2,6-Diaminopimelate	si	g:cpd00504
+DASP	D-Aspartate	C4H6NO4	C00402	kegg	cpd00320	D-Aspartate	si	g:cpd00320
+DATP	dATP	C10H12N5O12P3	C00131	kegg	cpd00115	dATP	si	g:cpd00115
+DB4P	3,4-Dihydroxy-2-butanone4-phosphate	C4H7O6P	C15556	kegg	cpd11225	3-4-dihydroxy-2-butanone4-phosphate	si	g:cpd11225
+DC	Deoxycytidine	C9H13N3O4	C00881	kegg	cpd00654	Deoxycytidine	si	g:cpd00654
+DCDP	dCDP	C9H12N3O10P2	C00705	kegg	cpd00533	dCDP	si	g:cpd00533
+DCMP	dCMP	C9H12N3O7P	C00239	kegg	cpd00206	dCMP	si	g:cpd00206
+DCTP	dCTP	C9H12N3O13P3	C00458	kegg	cpd00356	dCTP	si	g:cpd00356
+DEKEGLU	2-Deoxy-5-keto-D-gluconicacid	C6H9O6	C06892	kegg	cpd02446;cpd04242	5-Dehydro-2-deoxy-D-gluconate | DKH	si	g:cpd02446
+DEKG6P	2-Deoxy-5-keto-D-gluconicacid6-phosphate	C6H8O9P	C06893	sin_traduccion				i:DEKG6P
+DEX	Dextrin(n)	C24H40O20	C00721	kegg	cpd11657;cpd90003;cpd90004	Starch | starch (n=27, 3xalpha1-6, 23xalpha1-4) | starch (n=19, 3xalpha1-6, 15xalpha1-4)	no	g:cpd11657
+DG	Deoxyguanosine	C10H13N5O4	C00330	kegg	cpd00277	Deoxyguanosine	si	g:cpd00277
+DGALAC	D-Galactonate	C6H11O7	C00880	kegg	cpd00653	D-Galactonate	si	g:cpd00653
+DGALGLY	3-beta-D-Galactosyl-sn-glycerol	C9H18O8	C05401	kegg	cpd03197	Galactosylglycerol	si	g:cpd03197
+DGDP	dGDP	C10H12N5O10P2	C00361	kegg	cpd00295	dGDP	si	g:cpd00295
+DGLCNT	2-dehydro-D-gluconate	C6H9O7		nombre+formula	cpd00480	2-Dehydro-D-gluconate	si	g:cpd00480
+DGLN	D-Glutamine	C5H10N2O3	C00819	kegg	cpd00610	D-Glutamine	si	g:cpd00610
+DGLU	D-Glutamate	C5H8NO4	C00217	kegg	cpd00186	D-Glutamate	si	g:cpd00186
+DGMP	dGMP	C10H12N5O7P	C00362	kegg	cpd00296	dGMP	si	g:cpd00296
+DGTP	dGTP	C10H12N5O13P3	C00286	kegg	cpd00241	dGTP	si	g:cpd00241
+DH3MVA	2,3-dihydroxy-3-methylbutanoicacid	C5H9O4	C04039	kegg	cpd02498	2,3-Dihydroxy-isovalerate	si	g:cpd02498
+DHDP	L-2,3-Dihydrodipicolinate	C7H5NO4	C03340	kegg	cpd02120	Dihydrodipicolinate	si	g:cpd02120
+DHF	Dihydrofolate	C19H19N7O6	C00415	kegg	cpd00330	Dihydrofolate	si	g:cpd00330
+DHMP	(R)-2,3-Dihydroxy-3-methylpentanoate	C6H11O4	C06007	sin_traduccion				i:DHMP
+DHMVA	(R)-2,3-Dihydroxy-3-methylbutanoate	C5H9O4	C04272	kegg	cpd19030	(R)-2,3-Dihydroxy-3-methylbutanoate	si	g:cpd19030
+DHN	1,4-Dihydroxy-2-naphthoate	C11H7O4	C03657	kegg	cpd02295	1-4-Dihydroxy-2-naphthoate	si	g:cpd02295
+DHNTCOA	1,4-Dihydroxy-2-naphthoyl-CoA	C32H38N7O19P3S	C15547	kegg	cpd11217	1,4-Dihydroxy-2-naphthoyl-CoA	si	g:cpd11217
+DHP	7,8-Dihydroneopterin	C9H13N5O4	C04874	kegg	cpd02961	Dihydroneopterin	si	g:cpd02961
+DHPT	Dihydropteroate	C14H13N6O3	C00921	kegg	cpd00683	Dihydropteroate	si	g:cpd00683
+DHSK	3-Dehydroshikimate	C7H7O5	C02637	kegg	cpd01716	3-Dehydroshikimate	si	g:cpd01716
+DIAMIBU	L-2,4-Diaminobutanoate	C4H11N2O2	C03283	kegg	cpd02095	L-2,4-Diaminobutyrate	si	g:cpd02095
+DIANTP	2,5-Diaminopyrimidinenucleosidetriphosphate	C9H14N5O14P3	C05923	kegg	cpd03519	2,5-Diaminopyrimidine nucleoside triphosphate	si	g:cpd03519
+DIATRPAO	2,5-Diamino-6-(5-triphosphoryl-3,4-trihydroxy-2-oxopentyl)-amino-4-oxopyrimidine	C9H14N5O14P3	C06148	kegg	cpd03666	2,5-Diamino-6-(5'-triphosphoryl-3',4'-trihydroxy-2'-oxopentyl)- amino-4-oxopyrimidine	si	g:cpd03666
+DIDP	dIDP	C10H11N4O10P2	C01344	kegg	cpd00976	dIDP	si	g:cpd00976
+DIHURA	5,6-Dihydrouracil	C4H6N2O2	C00429	kegg	cpd00337	Hydrouracil	si	g:cpd00337
+DIHY23DIO	(4S)-4,5-Dihydroxypentan-2,3-dione	C5H8O4	C11838	kegg	cpd08636	4-5-dihydroxy-2-3-pentanedione	si	g:cpd08636
+DIHYDROLIPOYLPROTEIN	Dihydrolipoylprotein	C8H16NOS2R	C02972	kegg	cpd12225	Dihydrolipolprotein	no	g:cpd12225
+DIMBEN	Dimethylbenzimidazole	C9H10N2	C03114	kegg	cpd01997	Dimethylbenzimidazole	si	g:cpd01997
+DIMGP	D-erythro-1-(Imidazol-4-yl)glycerol3-phosphate	C6H9N2O6P	C04666	kegg	cpd02843	D-erythro-imidazol-glycerol-phosphate	si	g:cpd02843
+DIMP	2-Deoxyinosine5-phosphate	C10H11N4O7P	C06196	kegg	cpd03704	dIMP	si	g:cpd03704
+DIN	Deoxyinosine	C10H12N4O4	C05512	kegg	cpd03279	Deoxyinosine	si	g:cpd03279
+DIPYRCAR	3,4-Dihydro-2H-Pyrrole-2-carboxylate	C5H6NO2	C04322	kegg	cpd02431;cpd02651	1-Pyrroline-5-carboxylate | 3,4-Dihydro-2H-Pyrrole-2-carboxylate	si	g:cpd02431
+DITP	dITP	C10H11N4O13P3	C01345	kegg	cpd00977	dITP	si	g:cpd00977
+DMET	D-Methionine	C5H11NO2S	C00855	sin_traduccion				i:DMET
+DMKH	2-demethylmenaquinol-8	C50H72O2		nombre+formula	cpd15353	2-Demethylmenaquinol 8	si	g:cpd15353
+DMPP	Dimethylallyldiphosphate	C5H9O7P2	C00235	kegg	cpd00202	DMAPP	si	g:cpd00202
+DMTP1P	2,3-Diketo-5-methylthiopentyl-1-phosphate	C6H9O6PS	C15650	kegg	cpd11295	2,3-diketo5-methylthio-1-phosphopentane	si	g:cpd11295
+DNAD	Deamino-NAD+	C21H24N6O15P2	C00857	kegg	cpd00638	Deamido-NAD	si	g:cpd00638
+DOROA	(S)-Dihydroorotate	C5H5N2O4	C00337	kegg	cpd00282	S-Dihydroorotate	si	g:cpd00282
+DPCOA	Dephospho-CoA	C21H33N7O13P2S	C00882	kegg	cpd00655	Dephospho-CoA	si	g:cpd00655
+DPHE	D-Phenylalanine	C9H11NO2	C02265	kegg	cpd01526	D-Phenylalanine	si	g:cpd01526
+DQT	3-Dehydroquinate	C7H9O6	C00944	kegg	cpd00699	5-Dehydroquinate	si	g:cpd00699
+DR1P	2-Deoxy-D-ribose1-phosphate	C5H9O7P	C00672	kegg	cpd00509	deoxyribose-1-phosphate	si	g:cpd00509
+DR5P	2-Deoxy-D-ribose5-phosphate	C5H9O7P	C00673	kegg	cpd00510	deoxyribose-5-phosphate	si	g:cpd00510
+DRIB	Deoxyribose	C5H10O4	C01801	kegg	cpd01242	Thyminose	si	g:cpd01242
+DSAM	S-Adenosylmethioninamine	C14H24N6O3S	C01137	kegg	cpd00837	S-Adenosylmethioninamine	si	g:cpd00837
+DSER	D-Serine	C3H7NO3	C00740	kegg	cpd00550	D-Serine	si	g:cpd00550
+DT	Thymidine	C10H14N2O5	C00214	kegg	cpd00184	Thymidine	si	g:cpd00184
+DTB	Dethiobiotin	C10H17N2O3	C01909	kegg	cpd01311	Dethiobiotin	si	g:cpd01311
+DTDP	dTDP	C10H13N2O11P2	C00363	kegg	cpd00297	dTDP	si	g:cpd00297
+DTMP	dTMP	C10H13N2O8P	C00364	kegg	cpd00298	dTMP	si	g:cpd00298
+DTTP	dTTP	C10H13N2O14P3	C00459	kegg	cpd00357	TTP	si	g:cpd00357
+DU	Deoxyuridine	C9H12N2O5	C00526	kegg	cpd00412	Deoxyuridine	si	g:cpd00412
+DUDP	dUDP	C9H11N2O11P2	C01346	kegg	cpd00978	dUDP	si	g:cpd00978
+DUMP	dUMP	C9H11N2O8P	C00365	kegg	cpd00299	dUMP	si	g:cpd00299
+DUTP	dUTP	C9H11N2O14P3	C00460	kegg	cpd00358	dUTP	si	g:cpd00358
+DX5P	1-Deoxy-D-xylulose5-phosphate	C5H9O7P	C11437	kegg	cpd08289	1-deoxy-D-xylulose5-phosphate	si	g:cpd08289
+E4HGLU	L-erythro-4-Hydroxyglutamate	C5H8NO5	C05947	kegg	cpd19042	L-erythro-4-Hydroxyglutamate	si	g:cpd19042
+E4P	D-Erythrose4-phosphate	C4H7O7P	C00279	kegg	cpd00236	D-Erythrose4-phosphate	si	g:cpd00236
+EPIBIO	Epimelibiose	C12H22O11	C05400	kegg	cpd03196	Epimelibiose	si	g:cpd03196
+ERY	D-erythrose	C4H8O4		sin_traduccion				i:ERY
+ERY3MEM	D-erythro-3-Methylmalate	C5H6O5	C06032	kegg	cpd03593	D-erythro-3-Methylmalate	si	g:cpd03593
+ETHAM	Ethanolamine	C2H8NO	C00189	kegg	cpd00162	Aminoethanol	si	g:cpd00162
+ETOL	Ethanol	C2H6O	C00469	kegg	cpd00363	Ethanol	si	g:cpd00363
+ETRNA	tRNA(Glu)	C20H29N5O16P2R2	C01641	kegg	cpd11912	tRNA-Glu	no	g:cpd11912
+ETSUL	ethanesulfonate	C2H4O3S		sin_traduccion				i:ETSUL
+F1P	D-Fructose1-phosphate	C6H11O9P	C01094	kegg	cpd00802	D-fructose-1-phosphate	si	g:cpd00802
+F6P	D-Fructose6-phosphate	C6H11O9P	C00085	kegg	cpd00072	D-fructose-6-phosphate	si	g:cpd00072
+FAD	FAD	C27H31N9O15P2	C00016	kegg	cpd00015	FAD	si	g:cpd00015
+FADH2	FADH2	C27H33N9O15P2	C01352	kegg	cpd00982	FADH2	si	g:cpd00982
+FALD	Formaldehyde	CH2O	C00067	kegg	cpd00055	Formaldehyde	si	g:cpd00055
+FDP	D-Fructose1,6-bisphosphate	C6H10O12P2	C00354	kegg	cpd00290	D-fructose-1,6-bisphosphate	si	g:cpd00290
+FE2	Fe2+	Fe	C14818	kegg	cpd10515	Fe2+	si	g:cpd10515
+FE3	Fe3+	Fe	C14819	kegg	cpd10516	fe3	si	g:cpd10516
+FERCH	Ferrichrome	C27H45FeN9O12	C06228	kegg	cpd03724	Ferrichrome	si	g:cpd03724
+FERI	ferricytochromec	C42H44FeN8O8S2R4	C00125	kegg	cpd00109;cpd19010	Cytochrome c3+ | Ferricytochrome c-553	no	g:cpd00109
+FERO	ferrocytochromec	C42H44FeN8O8S2R4	C00126	kegg	cpd00110;cpd19011	Cytochrome c2+ | Ferrocytochrome c-553	no	g:cpd00110
+FGAM	2-(Formamido)-N1-(5-phosphoribosyl)acetamidine	C8H15N3O8P	C04640	manual	cpd02826	5'-Phosphoribosylformylglycinamidine	si	g:cpd02826
+FGAR	5-Phosphoribosyl-N-formylglycinamide	C8H13N2O9P	C04376	kegg	cpd02678	N-Formyl-GAR	si	g:cpd02678
+FKYN	L-Formylkynurenine	C11H12N2O4	C02700	kegg	cpd01749;cpd11254	N-Formylkynurenine | N-Formyl-D-kynurenine	si	g:cpd01749
+FMN	FMN	C17H19N4O9P	C00061	kegg	cpd00050	FMN	si	g:cpd00050
+FMNH2	FMNH2	C17H21N4O9P	C01847	kegg	cpd01270	FMNH2	si	g:cpd01270
+FOL	Folate	C19H17N7O6	C00504	kegg	cpd00393	Folate	si	g:cpd00393
+FOR	Formate	CHO2	C00058	kegg	cpd00047	Formate	si	g:cpd00047
+FORGLU	N-Formimino-L-glutamate	C6H9N2O4	C00439	kegg	cpd00344	N-Formimino-L-glutamate	si	g:cpd00344
+FORL	Formylanthranilate	C8H6NO3	C05653	kegg	cpd03364	Formylanthranilate	si	g:cpd03364
+FORMIE	Formamide	CH3NO	C00488	kegg	cpd00378	Formamide	si	g:cpd00378
+FPYNTP	Formamidopyrimidinenucleosidetriphosphate	C10H15N5O15P3	C05922	kegg	cpd03518	Formamidopyrimidine nucleoside triphosphate	si	g:cpd03518
+FRDP	trans,trans-Farnesyldiphosphate	C15H25O7P2	C00448	kegg	cpd00350	Farnesyldiphosphate	si	g:cpd00350
+FRU	D-Fructose	C6H12O6	C00095	kegg	cpd00082	D-Fructose	si	g:cpd00082
+FRUTN	D-Fructuronate	C6H9O7	C00905	kegg	cpd00672	D-Fructuronate	si	g:cpd00672
+FTHF	10-Formyltetrahydrofolate	C20H21N7O7	C00234	kegg	cpd00201	10-Formyltetrahydrofolate	si	g:cpd00201
+FUM	Fumarate	C4H2O4	C00122	kegg	cpd00106	Fumarate	si	g:cpd00106
+G	D-Glycerate	C3H5O4	C00258	kegg	cpd00223	Glycerate	si	g:cpd00223
+G1P	D-Glucose1-phosphate	C6H11O9P	C00103	kegg	cpd00089	Glucose-1-phosphate	si	g:cpd00089
+G6P	D-Glucose6-phosphate	C6H11O9P	C00092	kegg	cpd00079	D-glucose-6-phosphate	si	g:cpd00079
+GA1P	alpha-D-Glucosamine1-phosphate	C6H13NO8P	C06156	kegg	cpd03671	D-Glucosamine1-phosphate	si	g:cpd03671
+GA6P	D-Glucosamine6-phosphate	C6H13NO8P	C00352	kegg	cpd00288	D-Glucosamine phosphate	si	g:cpd00288
+GABA	4-Aminobutanoate	C4H9NO2	C00334	kegg	cpd00281	GABA	si	g:cpd00281
+GAL	D-Galactose	C6H12O6	C00124	kegg	cpd00108;cpd00724	Galactose | alpha-D-Galactose	si	g:cpd00108
+GAL1P	alpha-D-Galactose1-phosphate	C6H11O9P	C00446	kegg	cpd00348	D-Galactose 1-phosphate	si	g:cpd00348
+GALAC	L-Galactono-1,4-lactone	C6H10O6	C01115	sin_traduccion				i:GALAC
+GALOL	alpha-D-galactosyl-(1->3)-1D-myo-inositol	C12H22O11	C01235	kegg	cpd00910	Galactinol	si	g:cpd00910
+GALUNT	D-Galacturonate	C6H9O7	C00333	kegg	cpd00280	D-Galacturonate	si	g:cpd00280
+GAPPN	gamma-glutamyl-beta-aminopropiononitrile	C8H13N3O3	C06114	sin_traduccion				i:GAPPN
+GAR	5-Phosphoribosylglycinamide	C7H14N2O8P	C03838	kegg	cpd02394	GAR	si	g:cpd02394
+GCALA	gamma-Glutamyl-beta-cyanoalanine	C9H12N3O5	C05711	sin_traduccion				i:GCALA
+GDP	GDP	C10H12N5O11P2	C00035	kegg	cpd00031	GDP	si	g:cpd00031
+GDPMAN	GDP-mannose	C16H23N5O16P2	C00096	kegg	cpd00083	GDP-mannose	si	g:cpd00083
+GENTB	gentiobiose	C12H22O11	C08240	sin_traduccion				i:GENTB
+GERGDP	Geranylgeranyldiphosphate	C20H33O7P2	C00353	kegg	cpd00289	Geranylgeranyl diphosphate	si	g:cpd00289
+GL	Glycerol	C3H8O3	C00116	kegg	cpd00100	Glycerol	si	g:cpd00100
+GL3P	sn-Glycerol3-phosphate	C3H7O6P	C00093	kegg	cpd00080	Glycerol-3-phosphate	si	g:cpd00080
+GLAL	Glycolaldehyde	C2H4O2	C00266	kegg	cpd00229	Glycolaldehyde	si	g:cpd00229
+GLC	D-Glucose	C6H12O6	C00031	kegg	cpd00027	D-Glucose	si	g:cpd00027
+GLCN15LAC	D-Glucono-1,5-lactone	C6H10O6	C00198	kegg	cpd00170	Gluconolactone	si	g:cpd00170
+GLCNT	D-Gluconicacid	C6H11O7	C00257	kegg	cpd00222	GLCN	si	g:cpd00222
+GLCUNT	D-Glucuronate	C6H9O7	C00191	kegg	cpd00164	Glucuronate	si	g:cpd00164
+GLN	L-Glutamine	C5H10N2O3	C00064	kegg	cpd00053	L-Glutamine	si	g:cpd00053
+GLU	L-Glutamate	C5H8NO4	C00025	kegg	cpd00023	L-Glutamate	si	g:cpd00023
+GLU5P	L-Glutamyl5-phosphate	C5H8NO7P	C03287	kegg	cpd02097	L-Glutamyl 5-phosphate	si	g:cpd02097
+GLUAC	D-Glucuronolactone	C6H8O6	C02670	kegg	cpd01735	Glucurone	si	g:cpd01735
+GLUCARATE	D-glucarate	C6H8O8	C00818	kegg	cpd00609	D-Glucarate	si	g:cpd00609
+GLUGSAL	L-Glutamate 5-semialdehyde	C5H9NO3	C01165	kegg	cpd00858	L-Glutamate5-semialdehyde	si	g:cpd00858
+GLX	Glyoxylate	C2HO3	C00048	kegg	cpd00040	Glyoxalate	si	g:cpd00040
+GLY	Glycine	C2H5NO2	C00037	kegg	cpd00033	Glycine	si	g:cpd00033
+GLYA	Glycolate	C2H3O3	C00160	kegg	cpd00139	Glycolate	si	g:cpd00139
+GLYAL	D-Glyceraldehyde	C3H6O3	C00577	kegg	cpd00448	D-Glyceraldehyde	si	g:cpd00448
+GLYASN	gly-asn-L	C6H11N3O4		sin_traduccion				i:GLYASN
+GLYASP	gly-asp-L	C6H9N2O5		nombre+formula	cpd11589	gly-asp-L	si	g:cpd11589
+GLYB	Glycinebetaine	C5H11NO2	C00719	kegg	cpd00540	BET	si	g:cpd00540
+GLYCEROCHO	sn-glycero-3-Phosphocholine	C8H20NO6P	C00670	kegg	cpd00507	Glycerophosphocholine	si	g:cpd00507
+GLYCEROPE	sn-Glycero-3-phosphoethanolamine	C5H14NO6P	C01233	kegg	cpd00908	Glycerophosphoethanolamine	si	g:cpd00908
+GLYGLN	Gly-Gln	C7H13N3O4		nombre+formula	cpd11580	Gly-Gln	si	g:cpd11580
+GLYGLU	gly-glu-L	C7H11N2O5		sin_traduccion				i:GLYGLU
+GLYLEU	Gly-Leu	C8H16N2O3		sin_traduccion				i:GLYLEU
+GLYMET	Gly-Met	C7H14N2O3S		nombre+formula	cpd11591	Gly-Met	si	g:cpd11591
+GLYN	Glycerone	C3H6O3	C00184	kegg	cpd00157	Glycerone	si	g:cpd00157
+GLYPHE	Gly-Phe	C11H14N2O3		sin_traduccion				i:GLYPHE
+GLYPRO	gly-pro-L	C7H12N2O3		sin_traduccion				i:GLYPRO
+GLYTYR	Gly-Tyr	C11H14N2O4		sin_traduccion				i:GLYTYR
+GMEACP	Glutaryl-[acyl-carrierprotein]methylester	C17H29N2O10PRS	C20375	sin_traduccion				i:GMEACP
+GMP	GMP	C10H12N5O8P	C00144	kegg	cpd00126	GMP	si	g:cpd00126
+GN	Guanine	C5H5N5O	C00242	kegg	cpd00207	Guanine	si	g:cpd00207
+GRDP	Geranyldiphosphate	C10H17O7P2	C00341	kegg	cpd00283	Geranyldiphosphate	si	g:cpd00283
+GSN	Guanosine	C10H13N5O5	C00387	kegg	cpd00311	Guanosine	si	g:cpd00311
+GTP	GTP	C10H12N5O14P3	C00044	kegg	cpd00038	GTP	si	g:cpd00038
+H	H+	H	C00080	kegg	cpd00067	H+	si	g:cpd00067
+H2MB4P	1-Hydroxy-2-methyl-2-butenyl4-diphosphate	C5H9O8P2	C11811	kegg	cpd08615	1-Hydroxy-2-methyl-2-butenyl 4-diphosphate	si	g:cpd08615
+H2O	H2O	H2O	C00001	kegg	cpd00001	H2O	si	g:cpd00001
+H2O2	H2O2	H2O2	C00027	kegg	cpd00025	H2O2	si	g:cpd00025
+H2S	Hydrogensulfide	H2S	C00283	kegg	cpd00239	H2S	si	g:cpd00239
+H2SO3	Sulfite	HO3S	C00094	kegg	cpd00081	Sulfite	si	g:cpd00081
+H3MCOA	(S)-3-Hydroxy-3-methylglutaryl-CoA	C27H39N7O20P3S	C00356	kegg	cpd00292	HMG-CoA	si	g:cpd00292
+HBUT	2-Hydroxybutyrate	C4H7O3	C05984	kegg	cpd03561	2-Hydroxybutyrate	si	g:cpd03561
+HCN	hydrogencyanide	CHN	C01326	kegg	cpd00150	HCN	si	g:cpd00150
+HCO3	HCO3-	CHO3	C00288	kegg	cpd00242	H2CO3	si	g:cpd00242
+HCYS	L-Homocysteine	C4H9NO2S	C00155	kegg	cpd00135	Homocysteine	si	g:cpd00135
+HDBUT	(R)-3-Hydroxybutanoate	C4H7O3	C01089	sin_traduccion				i:HDBUT
+HEME	Heme	C34H30FeN4O4	C00032	kegg	cpd00028	Heme	si	g:cpd00028
+HEMEA	HemeA	C49H54FeN4O6	C15670	sin_traduccion				i:HEMEA
+HEMEO	HemeO	C49H56FeN4O5	C15672	sin_traduccion				i:HEMEO
+HEXSUL	hexanesulfonate	C6H13O3S		sin_traduccion				i:HEXSUL
+HHDCOA	(S)-3-Hydroxyhexadecanoyl-CoA	C37H62N7O18P3S	C05258	kegg	cpd03113	(S)-3-Hydroxyhexadecanoyl-CoA	si	g:cpd03113
+HIBUTCOA	(S)-3-Hydroxyisobutyryl-CoA	C25H38N7O18P3S	C06000	kegg	cpd03572	(S)-3-Hydroxyisobutyryl-CoA	si	g:cpd03572
+HIS	L-Histidine	C6H9N3O2	C00135	kegg	cpd00119	L-Histidine	si	g:cpd00119
+HISOL	L-Histidinol	C6H12N3O	C00860	kegg	cpd00641	L-Histidinol	si	g:cpd00641
+HISOLP	L-Histidinolphosphate	C6H11N3O4P	C01100	kegg	cpd00807	L-histidinol-phosphate	si	g:cpd00807
+HIUR	5-Hydroxyisourate	C5H4N4O4	C11821	kegg	cpd08625	5-Hydroxyisourate	si	g:cpd08625
+HMBUTCOA	(2S,3S)-3-Hydroxy-2-methylbutanoyl-CoA	C26H40N7O18P3S	C04405	kegg	cpd02691	2-methyl-3-hydroxy-butyryl-CoA	si	g:cpd02691
+HMOP	(R)-3-Hydroxy-3-methyl-2-oxopentanoate	C6H9O4	C14463	kegg	cpd10162	(R)-3-Hydroxy-3-methyl-2-oxopentanoate	si	g:cpd10162
+HMTB	Hydroxymethylbilane	C40H38N4O17	C01024	kegg	cpd00755	Hydroxymethylbilane	si	g:cpd00755
+HNO2	Nitrite	NO2	C00088	kegg	cpd00075	Nitrite	si	g:cpd00075
+HNO3	Nitrate	NO3	C00244	kegg	cpd00209	Nitrate	si	g:cpd00209
+HOPP	2-Hydroxy-3-oxopropanoate	C3H3O4	C01146	kegg	cpd00843	Tartronate semialdehyde	si	g:cpd00843
+HPCOA	L-Glutamate5-semialdehyde	C5H9NO3	C05668	kegg	cpd03375	3-Hydroxypropanoyl-CoA	no	g:cpd03375
+HPRO	trans-4-Hydroxy-L-proline	C5H9NO3	C01157	kegg	cpd00851	trans-4-Hydroxy-L-proline	si	g:cpd00851
+HPYR	Hydroxypyruvate	C3H3O4	C00168	kegg	cpd00145	Hydroxypyruvate	si	g:cpd00145
+HSER	L-Homoserine	C4H9NO3	C00263	kegg	cpd00227	L-Homoserine	si	g:cpd00227
+HYBY	Hydrogenobyrinate	C45H54N4O14	C06399	kegg	cpd03832	Hydrogenobyrinate	si	g:cpd03832
+HYBYDA	Hydrogenobyrinatea,cdiamide	C45H58N6O12	C06503	kegg	cpd03913	Hydrogenobyrinate diamide	si	g:cpd03913
+HYDEC	(S)-Hydroxydecanoyl-CoA	C31H50N7O18P3S	C05264	kegg	cpd03118	(S)-Hydroxydecanoyl-CoA	si	g:cpd03118
+HYDOCOA	(S)-3-Hydroxydodecanoyl-CoA	C33H54N7O18P3S	C05262	kegg	cpd03116	(S)-3-Hydroxydodecanoyl-CoA	si	g:cpd03116
+HYDROXYAKG	D-4-Hydroxy-2-oxoglutarate	C5H4O6	C05946	kegg	cpd19041	D-4-Hydroxy-2-oxoglutarate	si	g:cpd19041
+HYHECOA	(S)-Hydroxyhexanoyl-CoA	C27H42N7O18P3S	C05268	kegg	cpd03122	(S)-Hydroxyhexanoyl-CoA	si	g:cpd03122
+HYISORATE	3-Hydroxy-2-methylpropanoate	C4H7O3	C01188	kegg	cpd00876	3-Hydroxyisobutyrate	si	g:cpd00876
+HYKEMEP	2-Hydroxy-3-keto-5-methylthiopentenyl-1-phosphate	C6H9O6PS	C15651	kegg	cpd11296	2-Hydroxy-3-keto-5-methylthiopentenyl-1-phosphate	si	g:cpd11296
+HYOXGLU	4-Hydroxy-2-oxoglutarate	C5H4O6	C01127	kegg	cpd00830	4-Hydroxy-2-oxoglutarate	si	g:cpd00830
+HYTACOA	(S)-Hydroxyoctanoyl-CoA	C29H46N7O18P3S	C05266	kegg	cpd03120	(S)-Hydroxyoctanoyl-CoA	si	g:cpd03120
+HYTECOA	(S)-3-Hydroxytetradecanoyl-CoA	C35H58N7O18P3S	C05260	kegg	cpd03115	(S)-3-Hydroxytetradecanoyl-CoA	si	g:cpd03115
+HYURCAR	5-Hydroxy-2-oxo-4-ureido-2,5-dihydro-1H-imidazole-5-carboxylate	C5H5N4O5	C12248	sin_traduccion				i:HYURCAR
+HYXN	Hypoxanthine	C5H4N4O	C00262	kegg	cpd00226	HYXN	si	g:cpd00226
+IBCOA	Isobutyryl-CoA	C25H38N7O17P3S	C00630	kegg	cpd00481	Isobutyryl-CoA	si	g:cpd00481
+ICHOR	Isochorismate	C10H8O6	C00885	kegg	cpd00658	Isochorismate	si	g:cpd00658
+ICIT	Isocitrate	C6H5O7	C00311	kegg	cpd00260	Isocitrate	si	g:cpd00260
+IDP	IDP	C10H11N4O11P2	C00104	kegg	cpd00090	IDP	si	g:cpd00090
+IGP	Indoleglycerolphosphate	C11H12NO6P	C03506	kegg	cpd02210	Indoleglycerol phosphate	si	g:cpd02210
+ILE	L-Isoleucine	C6H13NO2	C00407	kegg	cpd00322	L-Isoleucine	si	g:cpd00322
+IMACP	3-(Imidazol-4-yl)-2-oxopropylphosphate	C6H7N2O5P	C01267	kegg	cpd00930	imidazole acetol-phosphate	si	g:cpd00930
+IMASP	Iminoaspartate	C4H3NO4	C05840	kegg	cpd03470	Iminoaspartate	si	g:cpd03470
+IMGLY	Iminoglycine	C2H2NO2	C15809	kegg	cpd14545	Iminoglycine	si	g:cpd14545
+IMIPR	4-Imidazolone-5-propanoate	C6H6N2O3	C03680	kegg	cpd02311	4-Imidazolone-5-propanoate	si	g:cpd02311
+IMP	IMP	C10H11N4O8P	C00130	kegg	cpd00114	IMP	si	g:cpd00114
+INOSOSE	2,4,6/3,5-Pentahydroxycyclohexanone	C6H10O6	C00691	kegg	cpd00524	2-Inosose	si	g:cpd00524
+INS	Inosine	C10H12N4O5	C00294	kegg	cpd00246	Inosine	si	g:cpd00246
+IPP	Isopentenyldiphosphate	C5H9O7P2	C00129	kegg	cpd00113	Isopentenyldiphosphate	si	g:cpd00113
+IPPMAL	(2S)-2-Isopropylmalate	C7H10O5	C02504	kegg	cpd01646	2-Isopropylmalate	si	g:cpd01646
+ITP	ITP	C10H11N4O14P3	C00081	kegg	cpd00068	ITP	si	g:cpd00068
+K	Potassium	K	C00238	kegg	cpd00205	K+	si	g:cpd00205
+KDG	2-Dehydro-3-deoxy-D-gluconate	C6H9O6	C00204	kegg	cpd00176	2-keto-3-deoxygluconate	si	g:cpd00176
+KDPG	2-Dehydro-3-deoxy-6-phospho-D-gluconate	C6H8O9P	C04442	kegg	cpd02711	2-Keto-3-deoxy-6-phosphogluconate	si	g:cpd02711
+KYN	L-Kynurenine	C10H12N2O3	C00328	kegg	cpd00275	L-Kynurenine	si	g:cpd00275
+LAC	L-Lactate	C3H5O3	C00256	kegg	cpd00221	D-Lactate	si	g:cpd00221
+LAC6P	Lactose6-phosphate	C12H21O14P	C05396	kegg	cpd03194	Lactose-6-phosphate	si	g:cpd03194
+LACTOSE	Lactose	C12H22O11	C00243	kegg	cpd00208;cpd01354	LACT | beta-Lactose	si	g:cpd00208
+LARAB	L-Arabinose	C5H10O5	C00259	kegg	cpd00224	L-Arabinose	si	g:cpd00224
+LEU	L-Leucine	C6H13NO2	C00123	kegg	cpd00107	L-Leucine	si	g:cpd00107
+LEVM	Levan(m)	C18H32O16	C06215	sin_traduccion				i:LEVM
+LEVMN	Levan(m+n)	C42H72O36	C06215	sin_traduccion				i:LEVMN
+LEVN	Levan(n)	C24H42O21	C06215	sin_traduccion				i:LEVN
+LEVN1	Levan(n-1)	C18H32O16	C06215	sin_traduccion				i:LEVN1
+LGALNT	L-Galactonate	C6H11O7	C15930	sin_traduccion				i:LGALNT
+LGLUTRNA	L-Glutamyl-tRNA(Glu)	C25H36N6O19P2R2	C02987	kegg	cpd12227	L-Glutamyl-tRNA-Glu	no	g:cpd12227
+LGT	(R)-S-Lactoylglutathione	C13H20N3O8S	C03451	sin_traduccion				i:LGT
+LIPOYLPROTEIN	Lipoylprotein	C8H14NOS2R	C02051	kegg	cpd12005	Lipoylprotein	no	g:cpd12005
+LLCT	Cystathionine	C7H14N2O4S	C00542	kegg	cpd00424	Cystathionine	si	g:cpd00424
+LMETTRNA	L-Methionyl-tRNA(Met)	C5H11NO2SX	C02430	kegg	cpd12105	L-Methionyl-tRNA	no	g:cpd12105
+LPACP	Lipoyl-[acp]	C8H13OS3R	C16239	sin_traduccion				i:LPACP
+LRL	L-Ribulose	C5H10O5	C00508	kegg	cpd00397	L-Ribulose	si	g:cpd00397
+LRL5P	L-Ribulose5-phosphate	C5H9O8P	C01101	kegg	cpd00808	L-ribulose-5-phosphate	si	g:cpd00808
+LYS	L-Lysine	C6H15N2O2	C00047	kegg	cpd00039	L-Lysine	si	g:cpd00039
+MAL	(S)-Malate	C4H4O5	C00149	kegg	cpd00130	L-Malate	si	g:cpd00130
+MALACP	Malonyl-[ACP]	C14H22N2O10PRS	C01209	kegg	cpd11492	Malonyl-acyl-carrierprotein-	si	g:cpd11492
+MALCOA	Malonyl-CoA	C24H33N7O19P3S	C00083	kegg	cpd00070	Malonyl-CoA	si	g:cpd00070
+MALN	Malonate	C3H2O4	C00383	kegg	cpd00308;cpd12000	Malonate | Dicarboxylate	si	g:cpd00308
+MAN	D-Mannose	C6H12O6	C00159	kegg	cpd00138	D-Mannose	si	g:cpd00138
+MAN1P	D-Mannose1-phosphate	C6H11O9P	C00636	kegg	cpd00485	D-Mannose1-phosphate	si	g:cpd00485
+MAN6P	D-Mannose6-phosphate	C6H11O9P	C00275	kegg	cpd00235	D-mannose-6-phosphate	si	g:cpd00235
+MANOE	D-Mannonate	C6H11O7	C00514	sin_traduccion				i:MANOE
+MATR	Manninotriose	C18H32O16	C05404	kegg	cpd03200	Manninotriose	si	g:cpd03200
+MBCOA	(S)-2-Methylbutanoyl-CoA	C26H40N7O17P3S	C15980	manual	cpd00760	2-Methylbutyryl-CoA	si	g:cpd00760
+MBUTCOA	3-Methylbutanoyl-CoA	C26H40N7O17P3S	C02939	kegg	cpd01882	Isovaleryl-CoA	si	g:cpd01882
+MCECOA	2-Methylacetoacetyl-CoA	C26H38N7O18P3S	C03344	kegg	cpd02124	2-Methylacetoacetyl-CoA	si	g:cpd02124
+MCRCOA	2-Methylbut-2-enoyl-CoA	C26H38N7O17P3S	C03345	kegg	cpd02125	Tiglyl-CoA	si	g:cpd02125
+MDAPIM	meso-2,6-Diaminoheptanedioate	C7H14N2O4	C00680	kegg	cpd00516	meso-2,6-Diaminopimelate	si	g:cpd00516
+MECRCO	3-Methylcrotonyl-CoA	C26H38N7O17P3S	C03069	kegg	cpd01966	Dimethylacryloyl-CoA	si	g:cpd01966
+MEENCO	2-Methylprop-2-enoyl-CoA	C25H36N7O17P3S	C03460	kegg	cpd02187	Methacrylyl-CoA	si	g:cpd02187
+MELI	Melibiose	C12H22O11	C05402	kegg	cpd03198	Melibiose	si	g:cpd03198
+MELT	Melibiitol	C12H24O11	C05399	kegg	cpd03195	Melibiitol	si	g:cpd03195
+MEMA	2-Methylmaleate	C5H4O4	C02226	kegg	cpd01502	Citraconate	si	g:cpd01502
+MERLAC	3-Mercaptolactate	C3H5O3S	C05823	kegg	cpd03455	3-Mercaptolactate	si	g:cpd03455
+MET	L-Methionine	C5H11NO2S	C00073	kegg	cpd00060	L-Methionine	si	g:cpd00060
+METALA	met-L-ala-L	C8H16N2O3S		sin_traduccion				i:METALA
+METH	Methanethiol	CH4S	C00409	kegg	cpd00324	MTTL	si	g:cpd00324
+METHF	5,10-Methenyltetrahydrofolate	C20H20N7O6	C00445	kegg	cpd00347	5-10-Methenyltetrahydrofolate	si	g:cpd00347
+METHOL	methanol	CH4O	C00132	kegg	cpd00116	Methanol	si	g:cpd00116
+METOBU	4-Methylthio-2-oxobutanoicacid	C5H7O3S	C01180	kegg	cpd00869	4-methylthio 2-oxobutyrate	si	g:cpd00869
+METOX	L-methionineS-oxide	C5H11NO3S	C02989	sin_traduccion				i:METOX
+METSA	Methanesulfonicacid	CH3SO3	C11145	sin_traduccion				i:METSA
+METTHF	5,10-Methylenetetrahydrofolate	C20H21N7O6	C00143	nombre+formula	cpd00125	5-10-Methylenetetrahydrofolate	si	g:cpd00125
+MG	Magnesium	Mg	C00305	kegg	cpd00254	Mg	si	g:cpd00254
+MLT	Maltose	C12H22O11	C00208	kegg	cpd00179;cpd00665	Maltose | alpha-Maltose	si	g:cpd00179
+MMALN	Methylmalonate	C4H4O4	C02170	kegg	cpd01468	Methylmalonate	si	g:cpd01468
+MMCOA	(S)-Methylmalonyl-CoA	C25H35N7O19P3S	C00683	kegg	cpd00519	D-methylmalonyl-CoA	si	g:cpd00519
+MMEACP	Malonyl-[acyl-carrierprotein]methylester	C15H25N2O10PRS	C19673	sin_traduccion				i:MMEACP
+MMSA	(S)-Methylmalonatesemialdehyde	C4H5O3	C06002	kegg	cpd19044	(S)-Methylmalonate semialdehyde	si	g:cpd19044
+MN2	manganese	Mn		bigg+formula	cpd00030	Mn2+	si	g:cpd00030
+MNT	Mannitol	C6H14O6	C00392	kegg	cpd00314	D-Mannitol	si	g:cpd00314
+MNT1P	D-Mannitol1-phosphate	C6H13O9P	C00644	kegg	cpd00491	D-mannitol-1-phosphate	si	g:cpd00491
+MPYR	Mercaptopyruvate	C3H3O3S	C00957	kegg	cpd00706	Mercaptopyruvate	si	g:cpd00706
+MQL8	Menaquinol8	C51H74O2	C05819	bigg+formula	cpd15499	Menaquinol 8	si	g:cpd15499
+MQN8	Menaquinone8	C51H72O2	C00828	bigg+formula	cpd15500	Menaquinone 8	si	g:cpd15500
+MSEL	Methylselenol	CH4Se	C05703	kegg	cpd03401	Methaneselenol	si	g:cpd03401
+MTART	meso-Tartaricacid	C4H4O6	C00552	sin_traduccion				i:MTART
+MTHF	5-Methyltetrahydrofolate	C20H23N7O6	C00440	kegg	cpd00345	5-Methyltetrahydrofolate	si	g:cpd00345
+MTHGXL	Methylglyoxal	C3H4O2	C00546	kegg	cpd00428	2-Oxopropanal	si	g:cpd00428
+MTHPTGLU	5-methyltetrahydropteroyltri-L-glutamicacid	C30H39N9O12	C04489	kegg	cpd02738	5-Methyltetrahydropteroyltri-L-glutamate	si	g:cpd02738
+MTR	5-Methylthio-D-ribose	C6H12O4S	C03089	kegg	cpd01981	5-Methylthio-D-ribose	si	g:cpd01981
+MTR1P	S-Methyl-5-thio-D-ribose1-phosphate	C6H11O7PS	C04188	kegg	cpd02574	methylthioribose-1-phosphate	si	g:cpd02574
+MTRL1P	S-Methyl-5-thio-D-ribulose1-phosphate	C6H11O7PS	C04582	kegg	cpd02791	methylthioribulose-1-phosphate	si	g:cpd02791
+MTRNA	tRNA(Met)	HOX	C01647	kegg	cpd11918	tRNA(Met)	no	g:cpd11918
+MURNAC6P	N-Acetylmuramicacid6-phosphate	C11H17NO11P	C16698	kegg	cpd15391	MurNAc 6-phosphate	si	g:cpd15391
+MYOI	myo-Inositol	C6H12O6	C00137	kegg	cpd00121	L-Inositol	si	g:cpd00121
+MYOIP	myo-Inositolphosphate	C6H11O9P	C15585	kegg	cpd14496	myo-Inositol phosphate	si	g:cpd14496
+N2	nitrogen	N2		bigg+formula	cpd00528	N2	si	g:cpd00528
+NA	Sodium	Na	C01330	kegg	cpd00971	Na+	si	g:cpd00971
+NAD	NAD+	C21H26N7O14P2	C00003	kegg	cpd00003	NAD	si	g:cpd00003
+NADH	NADH	C21H27N7O14P2	C00004	kegg	cpd00004	NADH	si	g:cpd00004
+NADP	NADP+	C21H25N7O17P3	C00006	kegg	cpd00006	NADP	si	g:cpd00006
+NADPH	NADPH	C21H26N7O17P3	C00005	kegg	cpd00005	NADPH	si	g:cpd00005
+NAG	N-Acetyl-D-glucosamine	C8H15NO6	C00140	kegg	cpd00122	N-Acetyl-D-glucosamine	si	g:cpd00122
+NAGA1P	N-Acetyl-alpha-D-glucosamine1-phosphate	C8H14NO9P	C04501	manual	cpd02611	N-Acetyl-D-glucosamine1-phosphate	si	g:cpd02611
+NAGA6P	N-Acetyl-D-glucosamine6-phosphate	C8H14NO9P	C00357	kegg	cpd00293	N-Acetyl-D-glucosamine 6-phosphate	si	g:cpd00293
+NAGLU	N-Acetyl-L-glutamate	C7H9NO5	C00624	kegg	cpd00477	N-Acetyl-L-glutamate	si	g:cpd00477
+NAGLUP	N-Acetyl-L-glutamate5-phosphate	C7H9NO8P	C04133	kegg	cpd02552	n-acetylglutamyl-phosphate	si	g:cpd02552
+NAGLUS	N-Acetyl-L-glutamate5-semialdehyde	C7H10NO4	C01250	kegg	cpd00918	2-Acetamido-5-oxopentanoate	si	g:cpd00918
+NAMA	N-Acetyl-D-mannosamine	C8H15NO6	C00645	kegg	cpd00492	N-Acetyl-D-mannosamine	si	g:cpd00492
+NAMD	N-Ribosylnicotinamide	C11H15N2O5	C03150	kegg	cpd02016	N-Ribosylnicotinamide	si	g:cpd02016
+NAMN	NicotinateD-ribonucleotide	C11H12NO9P	C01185	kegg	cpd00873	Nicotinate ribonucleotide	si	g:cpd00873
+NAORN	N-Acetylornithine	C7H14N2O3	C00437	kegg	cpd00342	N-Acetylornithine	si	g:cpd00342
+NAR	NicotinateD-ribonucleoside	C11H13NO6	C05841	kegg	cpd03471	Nicotinate D-ribonucleoside	si	g:cpd03471
+NH3	Ammonia	H4N	C00014	bigg+formula	cpd00013	NH3	si	g:cpd00013
+NICA	Nicotinate	C6H4NO2	C00253	kegg	cpd00218	Niacin	si	g:cpd00218
+NICD	Nicotinamide	C6H6N2O	C00153	kegg	cpd00133	Nicotinamide	si	g:cpd00133
+NMN	NicotinamideD-ribonucleotide	C11H14N2O8P	C00455	kegg	cpd00355	Nicotinamide ribonucleotide	si	g:cpd00355
+NO	Nitricoxide	NO	C00533	manual	cpd00418	NO	si	g:cpd00418
+NPRAN	N-(5-Phospho-D-ribosyl)anthranilate	C12H13NO9P	C04302	kegg	cpd02642	N-5-phosphoribosyl-anthranilate	si	g:cpd02642
+O2	O2	O2	C00007	kegg	cpd00007	O2	si	g:cpd00007
+OA	Oxaloacetate	C4H2O5	C00036	kegg	cpd00032	Oxaloacetate	si	g:cpd00032
+OAHSER	O-Acetyl-L-homoserine	C6H11NO4	C01077	kegg	cpd00790	O-Acetyl-L-homoserine	si	g:cpd00790
+OBUT	2-Oxobutanoate	C4H5O3	C00109	kegg	cpd00094	2-Oxobutyrate	si	g:cpd00094
+OFER	Oxidizedferredoxin	X	C00139	kegg	cpd11621	Oxidizedferredoxin	no	g:cpd11621
+OGT	Glutathionedisulfide	C20H30N6O12S2	C00127	kegg	cpd00111	Oxidized glutathione	si	g:cpd00111
+OHEXCOA	3-Oxohexanoyl-CoA	C27H40N7O18P3S	C05269	kegg	cpd03123	3-Oxohexanoyl-CoA	si	g:cpd03123
+OICAP	(2S)-2-Isopropyl-3-oxosuccinate	C7H8O5	C04236	kegg	cpd02605	2-isopropyl-3-oxosuccinate	si	g:cpd02605
+OMP	Orotidine5-phosphate	C10H10N2O11P	C01103	kegg	cpd00810	Orotidylic acid	si	g:cpd00810
+OMVAL	3-Methyl-2-oxobutanoicacid	C5H7O3	C00141	kegg	cpd00123	3-Methyl-2-oxobutanoate	si	g:cpd00123
+OPP	all-trans-Octaprenyldiphosphate	C40H65O7P2	C04146	kegg	cpd02557	Farnesylfarnesylgeraniol	si	g:cpd02557
+ORN	L-Ornithine	C5H13N2O2	C00077	kegg	cpd00064	Ornithine	si	g:cpd00064
+OROA	Orotate	C5H3N2O4	C00295	kegg	cpd00247	Orotate	si	g:cpd00247
+OSLHSER	O-Succinyl-L-homoserine	C8H12NO6	C01118	kegg	cpd00822	O-Succinyl-L-homoserine	si	g:cpd00822
+OXGLY	Oxaloglycolate	C4H2O6	C03459	sin_traduccion				i:OXGLY
+P5C	(S)-1-Pyrroline-5-carboxylate	C5H6NO2	C03912	kegg	cpd02431;cpd02651	1-Pyrroline-5-carboxylate | 3,4-Dihydro-2H-Pyrrole-2-carboxylate	si	g:cpd02431
+P5P	pyridoxine5-phosphate	C8H10NO6P	C00627	kegg	cpd00478	Pyridoxine phosphate	si	g:cpd00478
+PABA	4-Aminobenzoate	C7H6NO2	C00568	kegg	cpd00443	ABEE	si	g:cpd00443
+PAC	Phenylaceticacid	C8H7O2	C07086	kegg	cpd00430	PACT	si	g:cpd00430
+PANT	(R)-Pantoate	C6H11O4	C00522	kegg	cpd00408	Pantoate	si	g:cpd00408
+PAP	Adenosine3,5-bisphosphate	C10H11N5O10P2	C00054	kegg	cpd00045	Adenosine 3-5-bisphosphate	si	g:cpd00045
+PAPS	3-Phosphoadenylylsulfate	C10H11N5O13P2S	C00053	kegg	cpd00044	3-phosphoadenylylsulfate	si	g:cpd00044
+PDXAL	pyridoxal	C8H9NO3	C00250	kegg	cpd00215	Pyridoxal	si	g:cpd00215
+PDXAM	pyridoxamine	C8H13N2O2	C00534	kegg	cpd00419	PM	si	g:cpd00419
+PDXAM5PI	pyridoxamine5-phosphate	C8H12N2O5P	C00647	kegg	cpd00493	Pyridoxamine phosphate	si	g:cpd00493
+PDXI	pyridoxine	C8H11NO3	C00314	kegg	cpd00263	Pyridoxol	si	g:cpd00263
+PDXL5PI	Pyridoxalphosphate	C8H8NO6P	C00018	kegg	cpd00016	Pyridoxal phosphate	si	g:cpd00016
+PEP	Phosphoenolpyruvate	C3H2O6P	C00074	kegg	cpd00061	Phosphoenolpyruvate	si	g:cpd00061
+PHACAL	Phenylacetaldehyde	C8H8O	C00601	kegg	cpd00464	alpha-Tolualdehyde	si	g:cpd00464
+PHC	L-1-Pyrroline-3-hydroxy-5-carboxylate	C5H6NO3	C04281	kegg	cpd02625	3-Hydroxy-L-1-pyrroline-5-carboxylate	si	g:cpd02625
+PHE	L-Phenylalanine	C9H11NO2	C00079	kegg	cpd00066	L-Phenylalanine	si	g:cpd00066
+PHEN	Prephenate	C10H8O6	C00254	kegg	cpd00219	Prephenate	si	g:cpd00219
+PHP	3-Phosphonooxypyruvate	C3H2O7P	C03232	kegg	cpd02069	3-Phosphonooxypyruvate	si	g:cpd02069
+PHPYR	Phenylpyruvate	C9H7O3	C00166	kegg	cpd00143	Phenylpyruvate	si	g:cpd00143
+PHSER	O-Phospho-L-homoserine	C4H8NO6P	C01102	kegg	cpd00809	O-Phospho-L-homoserine	si	g:cpd00809
+PHYDP	Phytyldiphosphate	C20H39O7P2	C05427	sin_traduccion				i:PHYDP
+PI	Orthophosphate	HO4P	C00009	kegg	cpd00009	Phosphate	si	g:cpd00009
+PIMACP	Pimeloyl-[acyl-carrierprotein]	C18H31N2O10PRS	C19845	sin_traduccion				i:PIMACP
+PMCOA	Pimeloyl-CoA	C28H41N7O19P3S	C01063	kegg	cpd00782	Pimeloyl-CoA	si	g:cpd00782
+PMEACP	Pimeloyl-[acyl-carrierprotein]methylester	C19H33N2O10PRS	C19846	sin_traduccion				i:PMEACP
+PMTCOA	palmitoyl-CoA(n-C16:0CoA)	C37H62N7O17P3S	C00154	kegg	cpd00134	Palmitoyl-CoA	si	g:cpd00134
+PNTO	Pantothenate	C9H16NO5	C00864	kegg	cpd00644	PAN	si	g:cpd00644
+POLHYBU	Poly-beta-hydroxybutyrate	C12H18O6	C06143	sin_traduccion				i:POLHYBU
+PPAP	Propanoylphosphate	C3H5O5P	C02876	kegg	cpd01844	Propionyl phosphate	si	g:cpd01844
+PPBG	Porphobilinogen	C10H13N2O4	C00931	kegg	cpd00689	Porphobilinogen	si	g:cpd00689
+PPGIX	ProtoporphyrinogenIX	C34H38N4O4	C01079	kegg	cpd00791	ProtoporphyrinogenIX	si	g:cpd00791
+PPI	Diphosphate	HO7P2	C00013	kegg	cpd00012	PPi	si	g:cpd00012
+PPMAL	2-Isopropylmaleate	C7H8O4	C02631	kegg	cpd01710	2-Isopropylmaleate	si	g:cpd01710
+PPPI	Triphosphate	H1O10P3	C00536	kegg	cpd00421	Triphosphate	si	g:cpd00421
+PPRIX	Protoporphyrin	C34H32N4O4	C02191	kegg	cpd01476	Protoporphyrin	si	g:cpd01476
+PQ	Phylloquinone	C31H46O2	C02059	kegg	cpd01401	Vitamin K1	si	g:cpd01401
+PRAM	5-Phosphoribosylamine	C5H11NO7P	C03090	kegg	cpd01982	5-Phosphoribosylamine	si	g:cpd01982
+PRBAMP	Phosphoribosyl-AMP	C15H19N5O14P2	C02741	kegg	cpd01777	Phosphoribosyl-AMP	si	g:cpd01777
+PRBATP	Phosphoribosyl-ATP	C15H19N5O20P4	C02739	kegg	cpd01775	Phosphoribosyl-ATP	si	g:cpd01775
+PRE2	Precorrin2	C42H41N4O16	C02463	kegg	cpd01620	Precorrin 2	si	g:cpd01620
+PRE3A	precorrin3A	C43H43N4O16	C05772	sin_traduccion				i:PRE3A
+PRE3B	Precorrin3B	C43H43N4O17	C06406	kegg	cpd03833	Precorrin 3B	si	g:cpd03833
+PRE4	Precorrin4	C44H44N4O17	C06407	kegg	cpd03834	Precorrin 4	si	g:cpd03834
+PRE5	precorrin5	C45H46N4O17	C06416	sin_traduccion				i:PRE5
+PRE6X	Precorrin6X	C44H46N4O16	C06320	sin_traduccion				i:PRE6X
+PRE6Y	Precorrin6Y	C44H49N4O16	C06319	sin_traduccion				i:PRE6Y
+PRE8X	Precorrin8X	C45H53N4O14	C06408	sin_traduccion				i:PRE8X
+PRECZ	PrecursorZ	C10H12N5O8P	C18239	nombre+formula	cpd19505	Precursor Z	si	g:cpd19505
+PREQ2P	Presqualenediphosphate	C30H49O7P2	C03428	kegg	cpd02169	Presqualene diphosphate	si	g:cpd02169
+PRFICA	1-(5-Phosphoribosyl)-5-formamido-4-imidazolecarboxamide	C10H13N4O9P	C04734	kegg	cpd02884	FAICAR	si	g:cpd02884
+PRFP	5-(5-Phospho-D-ribosylaminoformimino)-1-(5-phosphoribosyl)-imidazole-4-carboxamide	C15H21N5O15P2	C04896	kegg	cpd02979	phosphoribosylformiminoaicar-phosphate	si	g:cpd02979
+PRLP	N-(5-Phospho-D-1-ribulosylformimino)-5-amino-1-(5-phospho-D-ribosyl)-4-imidazolecarboxamide	C15H21N5O15P2	C04916	kegg	cpd02991	phosphoribulosylformimino-AICAR-phosphate	si	g:cpd02991
+PRO	L-Proline	C5H9NO2	C00148	kegg	cpd00129	L-Proline	si	g:cpd00129
+PROP	Propanoate	C3H5O2	C00163	kegg	cpd00141	Propionate	si	g:cpd00141
+PROPCOA	Propanoyl-CoA	C24H36N7O17P3S	C00100	kegg	cpd00086	Propionyl-CoA	si	g:cpd00086
+PRPECO	Propenoyl-CoA	C24H34N7O17P3S	C00894	kegg	cpd00663	Acrylyl-CoA	si	g:cpd00663
+PRPP	5-Phospho-alpha-D-ribose1-diphosphate	C5H8O14P3	C00119	kegg	cpd00103	PRPP	si	g:cpd00103
+PTRSC	Putrescine	C4H14N2	C00134	kegg	cpd00118;cpd12215	Putrescine | alpha,omega-Diamine	si	g:cpd00118
+PTT	Pantetheine	C11H22N2O4S	C00831	kegg	cpd00620	Pantetheine	si	g:cpd00620
+PYR	Pyruvate	C3H3O3	C00022	kegg	cpd00020	Pyruvate	si	g:cpd00020
+PYR2CAR	Pyridine-2,3-dicarboxylate	C7H3NO4	C03722	kegg	cpd02333	Quinolinate	si	g:cpd02333
+PYRTETR	6-Pyruvoyltetrahydropterin	C9H11N5O3	C03684	sin_traduccion				i:PYRTETR
+R1P	D-Ribose1-phosphate	C5H9O8P	C00620	kegg	cpd00475	Ribose 1-phosphate	si	g:cpd00475
+R2MMAL	(R)-2-Methylmalate	C5H6O5	C02612	kegg	cpd01700	D-Citramalate	si	g:cpd01700
+R5P	D-Ribose5-phosphate	C5H9O8P	C00117	kegg	cpd00101	ribose-5-phosphate	si	g:cpd00101
+RAF	Raffinose	C18H32O16	C00492	kegg	cpd00382	Melitose	si	g:cpd00382
+RAMOL	(R)-1-aminopropan-2-ol	C3H10NO	C03194	kegg	cpd02039	1-Aminopropan-2-ol	si	g:cpd02039
+RFER	Reducedferredoxin	XH2	C00138	kegg	cpd11620	Reducedferredoxin	no	g:cpd11620
+RGT	Glutathione	C10H16N3O6S	C00051	kegg	cpd00042	GSH	si	g:cpd00042
+RHCYS	S-Ribosyl-L-homocysteine	C9H17NO6S	C03539	kegg	cpd02227	S-Ribosylhomocysteine	si	g:cpd02227
+RHYBC	(R)-3-Hydroxybutanoyl-CoA	C25H38N7O18P3S	C03561	kegg	cpd02234;cpd16898	(R)-3-Hydroxybutanoyl-CoA | 3-Hydroxybutyryl-CoA	si	g:cpd02234
+RI5P	alpha-ribazole5-phosphate	C14H17N2O7P	C04778	kegg	cpd02904	alpha-Ribazole 5'-phosphate	si	g:cpd02904
+RIB	D-Ribose	C5H10O5	C00121	kegg	cpd00105	D-Ribose	si	g:cpd00105
+RIBAZ	alpha-Ribazole	C14H18N2O4	C05775	kegg	cpd03423	alpha-Ribazole	si	g:cpd03423
+RIBFLAV	Riboflavin	C17H20N4O6	C00255	kegg	cpd00220	Riboflavin	si	g:cpd00220
+RL5P	D-Ribulose5-phosphate	C5H9O8P	C00199	kegg	cpd00171	D-Ribulose5-phosphate	si	g:cpd00171
+RMMCOA	(R)-Methylmalonyl-CoA	C25H35N7O19P3S	C01213	kegg	cpd00891	L-methylmalonyl-CoA	si	g:cpd00891
+S	Sulfur	S	C00087	manual	cpd00074	S	si	g:cpd00074
+S4AMOXOPE	(S)-4-Amino-5-oxopentanoate	C5H9NO3	C03741	kegg	cpd02345	L-Glutamate1-semialdehyde	si	g:cpd02345
+S7P	Sedoheptulose7-phosphate	C7H13O10P	C05382	kegg	cpd00238	Sedoheptulose7-phosphate	si	g:cpd00238
+SAH	S-Adenosyl-L-homocysteine	C14H20N6O5S	C00021	kegg	cpd00019	S-Adenosyl-homocysteine	si	g:cpd00019
+SAICAR	1-(5-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imidazole	C13H15N4O12P	C04823	manual	cpd02921	SAICAR	si	g:cpd02921
+SALAL	Salicyl alcohol	C7H8O2	C02323	sin_traduccion				i:SALAL
+SALCN6P	Salicin6-phosphate	C13H17O10P	C06188	kegg	cpd03698	Salicin-6P	si	g:cpd03698
+SALI	Salicin	C13H18O7	C01451	kegg	cpd01030	Salicin	si	g:cpd01030
+SAM	S-Adenosyl-L-methionine	C15H23N6O5S	C00019	kegg	cpd00017	S-Adenosyl-L-methionine	si	g:cpd00017
+SAP	S-Aminomethyldihydrolipoylprotein	C9H20N2OS2R	C01242	kegg	cpd11830	S-Aminomethyldihydrolipoylprotein	no	g:cpd11830
+SARC	Sarcosine	C3H7NO2	C00213	kegg	cpd00183	Sarcosine	si	g:cpd00183
+SCYS	selenocysteine	C3H7NO2Se	C05688	kegg	cpd01608;cpd03389	L-Selenocysteine | Selenocysteine	si	g:cpd01608
+SCYST	L-selenocystathionine	C7H14N2O4Se	C05699	kegg	cpd03398	Selenocystathionine	si	g:cpd03398
+SDAPIM	N-Succinyl-LL-2,6-diaminoheptanedioate	C11H16N2O7	C04421	kegg	cpd02698	N-Succinyl-L-2,6-diaminopimelate	si	g:cpd02698
+SELD	selane	HSe	C01528	kegg	cpd01078	Selenide	si	g:cpd01078
+SELNT	selenate	O4Se	C05697	kegg	cpd03396	Selenate	si	g:cpd03396
+SELT	selenite	SeO3	C05684	kegg	cpd03387	Selenite	si	g:cpd03387
+SEMET	selenomethionine	C5H11NO2Se	C05335	kegg	cpd03163	Selenomethionine	si	g:cpd03163
+SER	L-Serine	C3H7NO3	C00065	kegg	cpd00054	L-Serine	si	g:cpd00054
+SHCHC	(1R,6R)-6-Hydroxy-2-succinylcyclohexa-2,4-diene-1-carboxylate	C11H10O6	C05817	kegg	cpd03451	SHCHC	si	g:cpd03451
+SHCR	sirohydrochlorin	C42H38N4O16	C05778	kegg	cpd03426	Sirohydrochlorin	si	g:cpd03426
+SHSYS	selenohomocysteine	C4H8NO2Se	C05698	kegg	cpd03397	Selenohomocysteine	si	g:cpd03397
+SIHM	Siroheme	C42H36FeN4O16	C00748	kegg	cpd00557	Siroheme	si	g:cpd00557
+SLF	Sulfate	O4S	C00059	kegg	cpd00048	Sulfate	si	g:cpd00048
+SME	Shikimate	C7H9O5	C00493	kegg	cpd00383	Shikimate	si	g:cpd00383
+SME3P	Shikimate3-phosphate	C7H8O8P	C03175	kegg	cpd02030	3-phosphoshikimate	si	g:cpd02030
+SOR	L-sorbose	C6H12O6	C00247	kegg	cpd00212	L-Sorbose	si	g:cpd00212
+SOT	D-Sorbitol	C6H14O6	C00794	kegg	cpd00588	Sorbitol	si	g:cpd00588
+SPRM	Spermine	C10H30N4	C00750	kegg	cpd00558	Spermine	si	g:cpd00558
+SPRMD	Spermidine	C7H22N3	C00315	kegg	cpd00264	Spermidine	si	g:cpd00264
+SQL	Squalene	C30H50	C00751	kegg	cpd00559	Supraene	si	g:cpd00559
+STAC	Stachyose	C24H42O21	C01613	kegg	cpd01133	Stachyose	si	g:cpd01133
+STAR	Starch(n)	C48H80O40	C00369	kegg	cpd11657;cpd90003;cpd90004	Starch | starch (n=27, 3xalpha1-6, 23xalpha1-4) | starch (n=19, 3xalpha1-6, 15xalpha1-4)	no	g:cpd11657
+SUC	Sucrose	C12H22O11	C00089	kegg	cpd00076	Sucrose	si	g:cpd00076
+SUC6P	Sucrose6-phosphate	C12H21O14P	C16688	kegg	cpd01693	6-Phosphosucrose	si	g:cpd01693
+SUCBEN	2-Succinylbenzoate	C11H8O5	C02730	kegg	cpd01772	Succinylbenzoate	si	g:cpd01772
+SUCBENCO	2-Succinylbenzoyl-CoA	C32H39N7O20P3S	C03160	kegg	cpd02021	Succinylbenzoyl-CoA	si	g:cpd02021
+SUCC	Succinate	C4H4O4	C00042	kegg	cpd00036	Succinate	si	g:cpd00036
+SUCCOA	Succinyl-CoA	C25H35N7O19P3S	C00091	kegg	cpd00078	Succinyl-CoA	si	g:cpd00078
+SUCCSAL	Succinatesemialdehyde	C4H5O3	C00232	kegg	cpd00199	4-Oxobutanoate	si	g:cpd00199
+SUCCYCA	2-Succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate	C14H13O9	C16519	kegg	cpd16335	2-Succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate	si	g:cpd16335
+SULA	Sulfoacetate	C2H2O5S	C14179	kegg	cpd09878	Sulfoacetate	si	g:cpd09878
+SULDO	Sulfurdonor	S	C17023	sin_traduccion				i:SULDO
+T3P1	D-Glyceraldehyde3-phosphate	C3H5O6P	C00118	kegg	cpd00102	Glyceraldehyde3-phosphate	si	g:cpd00102
+T3P2	Dihydroxyacetonephosphate	C3H5O6P	C00111	kegg	cpd00095	Glycerone-phosphate	si	g:cpd00095
+T6P	D-Tagatose6-phosphate	C6H11O9P	C01097	kegg	cpd00805	D-Tagatose 6-phosphate	si	g:cpd00805
+TAGBP	D-Tagatose1,6-bisphosphate	C6H10O12P2	C03785	kegg	cpd02371	D-Tagatose 1,6-biphosphate	si	g:cpd02371
+TAGUR	D-Tagaturonate	C6H9O7	C00558	kegg	cpd00437	D-Tagaturonate	si	g:cpd00437
+TART	L-tartarate	C4H4O6	C00898	sin_traduccion				i:TART
+TAUR	Taurine	C2H7NO3S	C00245	kegg	cpd00210	Taurine	si	g:cpd00210
+TCHDIONE	3D-(3,5/4)-Trihydroxycyclohexane-1,2-dione	C6H8O5	C04287	kegg	cpd02631	DKDI	si	g:cpd02631
+TDCOA	tetradecanoyl-CoA(C14:0CoA)	C35H62N7O17P3S		bigg+formula	cpd01695	Myristoyl-CoA	si	g:cpd01695
+TDHDP	2,3,4,5-Tetrahydrodipicolinate	C7H7NO4	C03972	kegg	cpd02465	tetrahydrodipicolinate	si	g:cpd02465
+THDP	Thiamindiphosphate	C12H16N4O7P2S	C00068	kegg	cpd00056	TPP	si	g:cpd00056
+THF	Tetrahydrofolate	C19H21N7O6	C00101	nombre+formula	cpd00087	Tetrahydrofolate	si	g:cpd00087
+THFGLU	Tetrahydrofolyl-[Glu](2)	C24H30N8O9	C03541	bigg+formula	cpd06227	THF-L-glutamate	si	g:cpd06227
+THFGLU3	Tetrahydrofolyl-[Glu](3)	C29H37N9O12	C03541	manual	cpd02555	Tetrahydropteroyltri-L-glutamate	si	g:cpd02555
+THJ	Thiosulfate	HO3S2	C00320	kegg	cpd00268	H2S2O3	si	g:cpd00268
+THME	Thiamine	C12H17N4OS	C00378	manual	cpd00305	Thiamin	si	g:cpd00305
+THMP	Thiaminmonophosphate	C12H16N4O4PS	C01081	kegg	cpd00793	Thiamine phosphate	si	g:cpd00793
+THPTGLU	tetrahydropteroyltri-L-glutamicacid	C29H37N9O12	C04144	kegg	cpd02555	Tetrahydropteroyltri-L-glutamate	si	g:cpd02555
+THR	L-Threonine	C4H9NO3	C00188	kegg	cpd00161	L-Threonine	si	g:cpd00161
+THR3P	L-ThreonineO-3-phosphate	C4H8NO6P	C12147	kegg	cpd08928	L-Threonine phosphate	si	g:cpd08928
+THTP	Thiamintriphosphate	C12H16N4O10P3S	C03028	kegg	cpd01937	Thiamin triphosphate	si	g:cpd01937
+THY	Thymine	C5H6N2O2	C00178	kegg	cpd00151	Thymine	si	g:cpd00151
+THZ	5-(2-Hydroxyethyl)-4-methylthiazole	C6H9NOS	C04294	kegg	cpd02636	4-Methyl-5--2-hydroxyethyl-thiazole	si	g:cpd02636
+THZP	4-Methyl-5-(2-phosphoethyl)-thiazole	C6H8NO4PS	C04327	kegg	cpd02654	4-Methyl-5--2-phosphoethyl-thiazole	si	g:cpd02654
+TRADOCO	2-trans-Dodecenoyl-CoA	C33H52N7O17P3S	C03221	kegg	cpd02060	(2E)-Dodecenoyl-CoA	si	g:cpd02060
+TRDOX	thioredoxindisulfide	C6H7NO2S2R2	C00343	kegg	cpd11420	trdox	si	g:cpd11420
+TRDRD	thioredoxindithiol	C6H9NO2S2R2	C00342	kegg	cpd11421	trdrd	si	g:cpd11421
+TRE	alpha,alpha-Trehalose	C12H22O11	C01083	kegg	cpd00794	TRHL	si	g:cpd00794
+TRE6P	Trehalose6-phosphate	C12H21O14P	C00689	kegg	cpd00523	Trehalose 6-phosphate	si	g:cpd00523
+TRP	L-Tryptophan	C11H12N2O2	C00078	kegg	cpd00065	L-Tryptophan	si	g:cpd00065
+TUR	turanose	C12H22O11		sin_traduccion				i:TUR
+TYR	L-Tyrosine	C9H11NO3	C00082	kegg	cpd00069	L-Tyrosine	si	g:cpd00069
+UAAGMDA	Undecaprenyl-diphospho-N-acetylmuramoyl-(N-acetylglucosamine)-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine	C95H152N8O28P2	C05898	kegg	cpd03495	Undecaprenyl-diphospho-N-acetylmuramoyl--N-acetylglucosamine-L-ala-D-glu-meso-2-6-diaminopimeloyl-D-ala-D-ala	si	g:cpd03495
+UACCG	UDP-N-acetyl-3-(1-carboxyvinyl)-D-glucosamine	C20H26N3O19P2	C04631	kegg	cpd02820	UDP-N-acetylglucosamine enolpyruvate	si	g:cpd02820
+UACMAM	UDP-N-acetyl-D-mannosamine	C17H25N3O17P2	C01170	kegg	cpd00861	UDP-N-acetyl-D-mannosamine	si	g:cpd00861
+UACMAMU	UDP-N-acetyl-D-mannosaminouronate	C17H22N3O18P2	C06240	kegg	cpd03732	UDP-N-acetyl-D-mannosaminouronate	si	g:cpd03732
+UDCPDP	di-trans,poly-cis-Undecaprenyldiphosphate	C55H89O7P2	C04574	kegg	cpd02229	Bactoprenyl diphosphate	si	g:cpd02229
+UDCPP	di-trans,poly-cis-Undecaprenylphosphate	C55H89O4P	C17556	bigg+formula	cpd00286	Undecaprenylphosphate	si	g:cpd00286
+UDP	UDP	C9H11N2O12P2	C00015	kegg	cpd00014	UDP	si	g:cpd00014
+UDPG	UDP-glucose	C15H22N2O17P2	C00029	kegg	cpd00026	UDP-glucose	si	g:cpd00026
+UDPGAL	UDP-D-galactose	C15H22N2O17P2	C00052	kegg	cpd00043	UDP-galactose	si	g:cpd00043
+UDPGI	uroporphyrinogenI	C40H44N4O16	C05766	kegg	cpd03414	UroporphyrinogenI	si	g:cpd03414
+UDPGTE	UDP-glucuronate	C15H19N2O18P2	C00167	kegg	cpd00144	UDPglucuronate	si	g:cpd00144
+UDPNAG	UDP-N-acetyl-D-glucosamine	C17H25N3O17P2	C00043	kegg	cpd00037	UDP-N-acetylglucosamine	si	g:cpd00037
+UDPNAGA	UDP-N-acetyl-D-galactosamine	C17H25N3O17P2	C00203	kegg	cpd00175	UDP-N-acetyl-D-galactosamine	si	g:cpd00175
+UDPNAM	UDP-N-acetylmuramate	C20H28N3O19P2	C01050	kegg	cpd00773	UDP-MurNAc	si	g:cpd00773
+UDPNAMA	UDP-N-acetylmuramoyl-L-alanine	C23H33N4O20P2	C01212	kegg	cpd00890	UDP-N-acetylmuramoyl-L-alanine	si	g:cpd00890
+UDPNAMAG	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate	C28H39N5O23P2	C00692	kegg	cpd00525	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate	si	g:cpd00525
+UGLYC	ureidoglycolate	C3H5N2O4	C00603	kegg	cpd00465	Ureidoglycolate	si	g:cpd00465
+UGMD	UDP-N-acetylmuramoyl-L-alanyl-D-gamma-glutamyl-meso-2,6-diaminopimelate	C35H51N7O26P2	C04877	kegg	cpd02964	UDP-N-acetylmuramoyl-L-alanyl-D-gamma-glutamyl-meso-2-6-diaminopimelate	si	g:cpd02964
+UGMDA	UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-6-carboxy-L-lysyl-D-alanyl-D-alanine	C41H61N9O28P2	C04882	kegg	cpd02968	UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-6-carboxy-L-lysyl-D-alanyl- D-alanine	si	g:cpd02968
+UMP	UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine	C9H11N2O9P	C00105	kegg	cpd00091	UMP	si	g:cpd00091
+UPGIII	UroporphyrinogenIII	C40H36N4O16	C01051	kegg	cpd00774	UroporphyrinogenIII	si	g:cpd00774
+UR	Ureidoglycine	C3H7N3O3	C02091	kegg	cpd01419	Ureidoglycine	si	g:cpd01419
+URA	Uracil	C4H4N2O2	C00106	kegg	cpd00092	Uracil	si	g:cpd00092
+URATE	Urate	C5H4N4O3	C00366	kegg	cpd00300	Urate	si	g:cpd00300
+UREA	Urea	CH4N2O	C00086	kegg	cpd00073	Urea	si	g:cpd00073
+UREACAR	Urea-1-carboxylate	C2H3N2O3	C01010	kegg	cpd00742	Allophanate	si	g:cpd00742
+URI	Uridine	C9H12N2O6	C00299	kegg	cpd00249	Uridine	si	g:cpd00249
+UROCA	Urocanate	C6H5N2O2	C00785	kegg	cpd00581	Urocanate	si	g:cpd00581
+UTP	UTP	C9H11N2O15P3	C00075	kegg	cpd00062	UTP	si	g:cpd00062
+VAL	L-Valine	C5H11NO2	C00183	kegg	cpd00156	L-Valine	si	g:cpd00156
+XAN	Xanthine	C5H4N4O2	C00385	kegg	cpd00309	XAN	si	g:cpd00309
+XMP	Xanthosine5-phosphate	C10H11N4O9P	C00655	kegg	cpd00497	XMP	si	g:cpd00497
+XOL	Xylitol	C5H12O5	C00379	kegg	cpd00306	Xylitol	si	g:cpd00306
+XTP	XTP	C10H11N4O15P3	C00700	kegg	cpd00530	XTP	si	g:cpd00530
+XTSINE	Xanthosine	C10H12N4O6	C01762	kegg	cpd01217	Xanthosine	si	g:cpd01217
+XUL	D-xylulose	C5H10O5	C00310	kegg	cpd00259	D-Lyxulose	si	g:cpd00259
+XUL5P	D-Xylulose5-phosphate	C5H9O8P	C00231	kegg	cpd00198	D-Xylulose5-phosphate	si	g:cpd00198
+XYL	D-Xylose	C5H10O5	C00181	kegg	cpd00154	Xylose	si	g:cpd00154
+ZN	Zinc	Zn	C00038	kegg	cpd00034	Zn2+	si	g:cpd00034
+bALA	beta-Alanine	C3H7NO2	C00099	kegg	cpd00085	beta-Alanine	si	g:cpd00085
+bLYS	(3S)-3,6-Diaminohexanoate	C6H15N2O2	C01142	kegg	cpd00840	L-beta-Lysine	si	g:cpd00840
+cpd11430	fa1|Fattyacid(Iso-C14:0)	C14H27O2		id_modelseed	cpd11430	fa1	si	g:cpd11430
+cpd11431	fa11|Fattyacid(Iso-C17:0)	C17H33O2		id_modelseed	cpd11431	fa11	si	g:cpd11431
+cpd11432	fa11coa|Iso-C17:0CoAIsoheptadecanoyl-CoA	C38H65N7O17P3S		id_modelseed	cpd11432	fa11coa	si	g:cpd11432
+cpd11433	fa12|Fattyacid(Anteiso-C17:0)	C17H33O2		id_modelseed	cpd11433	fa12	si	g:cpd11433
+cpd11434	fa12coa|Anteiso-C17:0CoAAnteisoheptadecanoyl-CoA	C38H65N7O17P3S		id_modelseed	cpd11434	fa12coa	si	g:cpd11434
+cpd11435	fa1coa|Iso-C14:0CoAIsotetradecanoyl-CoA	C35H59N7O17P3S		id_modelseed	cpd11435	fa1coa	si	g:cpd11435
+cpd11436	fa3|Fattyacid(Iso-C15:0)	C15H29O2		id_modelseed	cpd11436	fa3	si	g:cpd11436
+cpd11437	fa3coa|Iso-C15:0CoAIsopentadecanoyl-CoA	C36H61N7O17P3S		id_modelseed	cpd11437	fa3coa	si	g:cpd11437
+cpd11438	fa4|Fattyacid(Anteiso-C15:0)	C15H29O2		id_modelseed	cpd11438	fa4	si	g:cpd11438
+cpd11439	fa4coa|Anteiso-C15:0CoAAnteisopentadecanoyl-CoA	C36H61N7O17P3S		id_modelseed	cpd11439	fa4coa	si	g:cpd11439
+cpd11440	fa6|Fattyacid(iso-C16:0)	C16H31O2		id_modelseed	cpd11440	fa6	si	g:cpd11440
+cpd11441	fa6coa|Iso-C16:0CoAIsohexadecanoyl-CoA	C37H63N7O17P3S		id_modelseed	cpd11441	fa6coa	si	g:cpd11441
+cpd11459	tcam|minorteichoicacid(acetylgalactosamineglucosephosphate,n=30)	C420H692N30O391P30		id_modelseed	cpd11459	tcam	si	g:cpd11459
+cpd11476	Hexadecanoyl-[acp]	C27H51N2O8PRS	C05764	id_modelseed	cpd11476	hexadecanoyl-acp	si	g:cpd11476
+cpd11495	2-methylbutanoyl-ACP|2-methylbutyryl-ACP	C16H29N2O8PRS		sin_traduccion				i:cpd11495
+cpd11496	4-methyl-3-oxo-hexanoyl-ACP	C18H31N2O9PRS		id_modelseed	cpd11496	4-methyl-3-oxo-hexanoyl-ACP	si	g:cpd11496
+cpd11497	4-methyl-3-hydroxy-hexanoyl-ACP	C18H33N2O9PRS		id_modelseed	cpd11497	4-methyl-3-hydroxy-hexanoyl-ACP	si	g:cpd11497
+cpd11498	4-methyl-trans-hex-2-enoyl-ACP	C18H31N2O8PRS		sin_traduccion				i:cpd11498
+cpd11499	4-methyl-hexanoyl-ACP	C18H33N2O8PRS		sin_traduccion				i:cpd11499
+cpd11500	6-methyl-3-oxo-octanoyl-ACP	C20H35N2O9PRS		id_modelseed	cpd11500	6-methyl-3-oxo-octanoyl-ACP	si	g:cpd11500
+cpd11501	6-methyl-3-hydroxy-octanoyl-ACP	C20H37N2O9PRS		id_modelseed	cpd11501	6-methyl-3-hydroxy-octanoyl-ACP	si	g:cpd11501
+cpd11502	6-methyl-trans-oct-2-enoyl-ACP	C20H35N2O8PRS		sin_traduccion				i:cpd11502
+cpd11503	6-methyl-octanoyl-ACP	C20H37N2O8PRS		sin_traduccion				i:cpd11503
+cpd11504	8-methyl-3-oxo-decanoyl-ACP	C22H39N2O9PRS		id_modelseed	cpd11504	8-methyl-3-oxo-decanoyl-ACP	si	g:cpd11504
+cpd11505	8-methyl-3-hydroxy-decanoyl-ACP	C22H41N2O9PRS		id_modelseed	cpd11505	8-methyl-3-hydroxy-decanoyl-ACP	si	g:cpd11505
+cpd11506	8-methyl-trans-dec-2-enoyl-ACP	C22H39N2O8PRS		sin_traduccion				i:cpd11506
+cpd11507	8-methyl-decanoyl-ACP	C22H41N2O8PRS		sin_traduccion				i:cpd11507
+cpd11508	10-methyl-3-oxo-dodecanoyl-ACP	C24H43N2O9PRS		id_modelseed	cpd11508	10-methyl-3-oxo-dodecanoyl-ACP	si	g:cpd11508
+cpd11509	10-methyl-3-hydroxy-dodecanoyl-ACP	C24H45N2O9PRS		id_modelseed	cpd11509	10-methyl-3-hydroxy-dodecanoyl-ACP	si	g:cpd11509
+cpd11510	10-methyl-trans-dodec-2-enoyl-ACP	C24H43N2O8PRS		sin_traduccion				i:cpd11510
+cpd11511	10-methyl-dodecanoyl-ACP	C24H45N2O8PRS		sin_traduccion				i:cpd11511
+cpd11512	12-methyl-3-oxo-tetra-decanoyl-ACP	C26H47N2O9PRS		id_modelseed	cpd11512	12-methyl-3-oxo-tetra-decanoyl-ACP	si	g:cpd11512
+cpd11513	12-methyl-3-hydroxy-tetra-decanoyl-ACP	C26H49N2O9PRS		id_modelseed	cpd11513	12-methyl-3-hydroxy-tetra-decanoyl-ACP	si	g:cpd11513
+cpd11514	12-methyl-trans-tetra-dec-2-enoyl-ACP	C26H47N2O8PRS		sin_traduccion				i:cpd11514
+cpd11515	12-methyl-tetra-decanoyl-ACP	C26H49N2O8PRS		sin_traduccion				i:cpd11515
+cpd11516	14-methyl-3-oxo-hexa-decanoyl-ACP	C28H51N2O9PRS		id_modelseed	cpd11516	14-methyl-3-oxo-hexa-decanoyl-ACP	si	g:cpd11516
+cpd11517	14-methyl-3-hydroxy-hexa-decanoyl-ACP	C28H53N2O9PRS		id_modelseed	cpd11517	14-methyl-3-hydroxy-hexa-decanoyl-ACP	si	g:cpd11517
+cpd11518	14-methyl-trans-hexa-dec-2-enoyl-ACP	C28H51N2O8PRS		sin_traduccion				i:cpd11518
+cpd11519	14-methyl-hexa-decanoyl-ACP	C28H53N2O8PRS		sin_traduccion				i:cpd11519
+cpd11520	3-methylbutanoyl-ACP|isovaleryl-ACP	C16H29N2O8PRS		sin_traduccion				i:cpd11520
+cpd11521	5-methyl-3-oxo-hexanoyl-ACP	C18H31N2O9PRS		id_modelseed	cpd11521	5-methyl-3-oxo-hexanoyl-ACP	si	g:cpd11521
+cpd11522	5-methyl-3-hydroxy-hexanoyl-ACP	C18H33N2O9PRS		id_modelseed	cpd11522	5-methyl-3-hydroxy-hexanoyl-ACP	si	g:cpd11522
+cpd11523	5-methyl-trans-hex-2-enoyl-ACP	C18H31N2O8PRS		sin_traduccion				i:cpd11523
+cpd11524	5-methyl-hexanoyl-ACP	C18H33N2O8PRS		sin_traduccion				i:cpd11524
+cpd11525	7-methyl-3-oxo-octanoyl-ACP	C20H35N2O9PRS		id_modelseed	cpd11525	7-methyl-3-oxo-octanoyl-ACP	si	g:cpd11525
+cpd11526	7-methyl-3-hydroxy-octanoyl-ACP	C20H37N2O9PRS		id_modelseed	cpd11526	7-methyl-3-hydroxy-octanoyl-ACP	si	g:cpd11526
+cpd11527	7-methyl-trans-oct-2-enoyl-ACP	C20H35N2O8PRS		sin_traduccion				i:cpd11527
+cpd11528	7-methyl-octanoyl-ACP	C20H37N2O8PRS		sin_traduccion				i:cpd11528
+cpd11529	9-methyl-3-oxo-decanoyl-ACP	C22H39N2O9PRS		id_modelseed	cpd11529	9-methyl-3-oxo-decanoyl-ACP	si	g:cpd11529
+cpd11530	9-methyl-3-hydroxy-decanoyl-ACP	C22H41N2O9PRS		id_modelseed	cpd11530	9-methyl-3-hydroxy-decanoyl-ACP	si	g:cpd11530
+cpd11531	9-methyl-trans-dec-2-enoyl-ACP	C22H39N2O8PRS		sin_traduccion				i:cpd11531
+cpd11532	9-methyl-decanoyl-ACP	C22H41N2O8PRS		sin_traduccion				i:cpd11532
+cpd11533	11-methyl-3-oxo-dodecanoyl-ACP	C24H43N2O9PRS		id_modelseed	cpd11533	11-methyl-3-oxo-dodecanoyl-ACP	si	g:cpd11533
+cpd11534	11-methyl-3-hydroxy-dodecanoyl-ACP	C24H45N2O9PRS		id_modelseed	cpd11534	11-methyl-3-hydroxy-dodecanoyl-ACP	si	g:cpd11534
+cpd11535	11-methyl-trans-dodec-2-enoyl-ACP	C24H43N2O8PRS		sin_traduccion				i:cpd11535
+cpd11536	11-methyl-dodecanoyl-ACP	C24H45N2O8PRS		sin_traduccion				i:cpd11536
+cpd11537	13-methyl-3-oxo-tetra-decanoyl-ACP	C26H47N2O9PRS		id_modelseed	cpd11537	13-methyl-3-oxo-tetra-decanoyl-ACP	si	g:cpd11537
+cpd11538	13-methyl-3-hydroxy-tetra-decanoyl-ACP	C26H49N2O9PRS		id_modelseed	cpd11538	13-methyl-3-hydroxy-tetra-decanoyl-ACP	si	g:cpd11538
+cpd11539	13-methyl-trans-tetra-dec-2-enoyl-ACP	C26H47N2O8PRS		sin_traduccion				i:cpd11539
+cpd11540	13-methyl-tetra-decanoyl-ACP	C26H49N2O8PRS		sin_traduccion				i:cpd11540
+cpd11541	15-methyl-3-oxo-hexa-decanoyl-ACP	C28H51N2O9PRS		id_modelseed	cpd11541	15-methyl-3-oxo-hexa-decanoyl-ACP	si	g:cpd11541
+cpd11542	15-methyl-3-hydroxy-hexa-decanoyl-ACP	C28H53N2O9PRS		id_modelseed	cpd11542	15-methyl-3-hydroxy-hexa-decanoyl-ACP	si	g:cpd11542
+cpd11543	15-methyl-trans-hexa-dec-2-enoyl-ACP	C28H51N2O8PRS		sin_traduccion				i:cpd11543
+cpd11544	15-methyl-hexa-decanoyl-ACP	C28H53N2O8PRS		sin_traduccion				i:cpd11544
+cpd11545	2-methylpropionyl-ACP|isobutyryl-ACP	C15H27N2O8PRS		sin_traduccion				i:cpd11545
+cpd11546	4-methyl-3-oxo-pentanoyl-ACP	C17H29N2O9PRS		id_modelseed	cpd11546	4-methyl-3-oxo-pentanoyl-ACP	si	g:cpd11546
+cpd11547	4-methyl-3-hydroxy-pentanoyl-ACP	C17H31N2O9PRS		id_modelseed	cpd11547	4-methyl-3-hydroxy-pentanoyl-ACP	si	g:cpd11547
+cpd11548	4-methyl-trans-pent-2-enoyl-ACP	C17H29N2O8PRS		sin_traduccion				i:cpd11548
+cpd11549	4-methyl-pentanoyl-ACP	C17H31N2O8PRS		sin_traduccion				i:cpd11549
+cpd11550	6-methyl-3-oxo-heptanoyl-ACP	C19H33N2O9PRS		id_modelseed	cpd11550	6-methyl-3-oxo-heptanoyl-ACP	si	g:cpd11550
+cpd11551	6-methyl-3-hydroxy-heptanoyl-ACP	C19H35N2O9PRS		id_modelseed	cpd11551	6-methyl-3-hydroxy-heptanoyl-ACP	si	g:cpd11551
+cpd11552	6-methyl-trans-hept-2-enoyl-ACP	C19H33N2O8PRS		sin_traduccion				i:cpd11552
+cpd11553	6-methyl-heptanoyl-ACP	C19H35N2O8PRS		sin_traduccion				i:cpd11553
+cpd11554	8-methyl-3-oxo-nonanoyl-ACP	C21H37N2O9PRS		id_modelseed	cpd11554	8-methyl-3-oxo-nonanoyl-ACP	si	g:cpd11554
+cpd11555	8-methyl-3-hydroxy-nonanoyl-ACP	C21H39N2O9PRS		id_modelseed	cpd11555	8-methyl-3-hydroxy-nonanoyl-ACP	si	g:cpd11555
+cpd11556	8-methyl-trans-non-2-enoyl-ACP	C21H37N2O8PRS		sin_traduccion				i:cpd11556
+cpd11557	8-methyl-nonanoyl-ACP	C21H39N2O8PRS		sin_traduccion				i:cpd11557
+cpd11558	10-methyl-3-oxo-undecanoyl-ACP	C23H41N2O9PRS		id_modelseed	cpd11558	10-methyl-3-oxo-undecanoyl-ACP	si	g:cpd11558
+cpd11559	10-methyl-3-hydroxy-undecanoyl-ACP	C23H43N2O9PRS		id_modelseed	cpd11559	10-methyl-3-hydroxy-undecanoyl-ACP	si	g:cpd11559
+cpd11560	10-methyl-trans-undec-2-enoyl-ACP	C23H41N2O8PRS		sin_traduccion				i:cpd11560
+cpd11561	10-methyl-undecanoyl-ACP	C23H43N2O8PRS		sin_traduccion				i:cpd11561
+cpd11562	12-methyl-3-oxo-tridecanoyl-ACP	C25H45N2O9PRS		id_modelseed	cpd11562	12-methyl-3-oxo-tridecanoyl-ACP	si	g:cpd11562
+cpd11563	12-methyl-3-hydroxy-tridecanoyl-ACP	C25H47N2O9PRS		id_modelseed	cpd11563	12-methyl-3-hydroxy-tridecanoyl-ACP	si	g:cpd11563
+cpd11564	12-methyl-trans-tridec-2-enoyl-ACP	C25H45N2O8PRS		sin_traduccion				i:cpd11564
+cpd11565	12-methyl-tridecanoyl-ACP	C25H47N2O8PRS		sin_traduccion				i:cpd11565
+cpd11566	14-methyl-3-oxo-pentadecanoyl-ACP	C27H49N2O9PRS		id_modelseed	cpd11566	14-methyl-3-oxo-pentadecanoyl-ACP	si	g:cpd11566
+cpd11567	14-methyl-3-hydroxy-pentadecanoyl-ACP	C27H51N2O9PRS		id_modelseed	cpd11567	14-methyl-3-hydroxy-pentadecanoyl-ACP	si	g:cpd11567
+cpd11568	14-methyl-trans-pentadec-2-enoyl-ACP	C27H49N2O8PRS		sin_traduccion				i:cpd11568
+cpd11569	14-methyl-pentadecanoyl-ACP	C27H51N2O8PRS		sin_traduccion				i:cpd11569
+cpd11570	3-Oxooctodecanoyl-ACP	C29H53N2O9PRS		id_modelseed	cpd11570	3-Oxooctodecanoyl-ACP	si	g:cpd11570
+cpd11571	3-Hydroxyoctodecanoyl-ACP	C29H55N2O9PRS		id_modelseed	cpd11571	3-Hydroxyoctodecanoyl-ACP	si	g:cpd11571
+cpd11572	trans-Octodec-2-enoyl-ACP	C29H53N2O8PRS		sin_traduccion				i:cpd11572
+cpd11573	Octodecanoyl-ACP	C29H55N2O8PRS		manual	cpd15268	Octadecanoyl-ACP	si	g:cpd15268
+cpd12543	Carboxybiotin-carboxyl-carrierprotein	C18H26N5O6R2S	C04419	id_modelseed	cpd12543	Carboxybiotin-carboxyl-carrier protein	si	g:cpd12543
+cpd12848	Holo-[carboxylase]|Biotin-carboxyl-carrierprotein	C17H27N5O4R2S	C06250	id_modelseed	cpd12848	Holo-[carboxylase]	si	g:cpd12848
+cpd15307	1,2-Diacyl-sn-glycerolditetradecanoyl	C31H60O5		id_modelseed	cpd15307	1,2-Diacyl-sn-glycerol ditetradecanoyl	si	g:cpd15307
+cpd15309	1,2-Diacyl-sn-glyceroldihexadecanoyl|1,2-Diacyl-sn-glycerol(dihexadecanoyl,n-C16:0)	C35H68O5		id_modelseed	cpd15309	1,2-Diacyl-sn-glycerol dihexadecanoyl	si	g:cpd15309
+cpd15311	1,2-Diacyl-sn-glyceroldioctadecanoyl	C39H76O5		id_modelseed	cpd15311	1,2-Diacyl-sn-glycerol dioctadecanoyl	si	g:cpd15311
+cpd15327	1-hexadecanoyl-sn-glycerol3-phosphate	C19H38O7P		id_modelseed	cpd15327	1-hexadecanoyl-sn-glycerol 3-phosphate	si	g:cpd15327
+cpd15329	1-octadecanoyl-sn-glycerol3-phosphate	C21H42O7P		id_modelseed	cpd15329	1-octadecanoyl-sn-glycerol 3-phosphate	si	g:cpd15329
+cpd15331	1-tetradecanoyl-sn-glycerol3-phosphate	C17H34O7P		id_modelseed	cpd15331	1-tetradecanoyl-sn-glycerol 3-phosphate	si	g:cpd15331
+cpd15419	CDP-1,2-dihexadecanoylglycerol	C44H79N3O15P2		id_modelseed	cpd15419	CDP-1,2-dihexadecanoylglycerol	si	g:cpd15419
+cpd15421	CDP-1,2-dioctadecanoylglycerol	C48H87N3O15P2		id_modelseed	cpd15421	CDP-1,2-dioctadecanoylglycerol	si	g:cpd15421
+cpd15423	CDP-1,2-ditetradecanoylglycerol	C40H71N3O15P2		id_modelseed	cpd15423	CDP-1,2-ditetradecanoylglycerol	si	g:cpd15423
+cpd15522	1,2-ditetradecanoyl-sn-glycerol3-phosphate	C31H60O8P		id_modelseed	cpd15522	1,2-ditetradecanoyl-sn-glycerol 3-phosphate	si	g:cpd15522
+cpd15524	1,2-dihexadecanoyl-sn-glycerol3-phosphate	C35H68O8P		id_modelseed	cpd15524	1,2-dihexadecanoyl-sn-glycerol 3-phosphate	si	g:cpd15524
+cpd15526	1,2-dioctadecanoyl-sn-glycerol3-phosphate	C39H76O8P		id_modelseed	cpd15526	1,2-dioctadecanoyl-sn-glycerol 3-phosphate	si	g:cpd15526
+cpd15529	phosphatidylethanolamineditetradecanoyl	C33H66NO8P		id_modelseed	cpd15529	phosphatidylethanolamine ditetradecanoyl	si	g:cpd15529
+cpd15531	phosphatidylethanolaminedihexadecanoyl|phosphatidylethanolamine(dihexadecanoyl,n-C16:0)	C37H74NO8P		id_modelseed	cpd15531	phosphatidylethanolamine dihexadecanoyl	si	g:cpd15531
+cpd15533	phosphatidylethanolaminedioctadecanoyl|phosphatidylethanolamine(dioctadecanoyl,n-C18:0)	C41H82NO8P		id_modelseed	cpd15533	phosphatidylethanolamine dioctadecanoyl	si	g:cpd15533
+cpd15536	Phosphatidylglycerolditetradecanoyl	C34H66O10P		id_modelseed	cpd15536	Phosphatidylglycerol ditetradecanoyl	si	g:cpd15536
+cpd15538	Phosphatidylglyceroldihexadecanoyl|Phosphatidylglycerol(dihexadecanoyl,n-C16:0)	C38H74O10P		id_modelseed	cpd15538	Phosphatidylglycerol dihexadecanoyl	si	g:cpd15538
+cpd15540	Phosphatidylglyceroldioctadecanoyl	C42H82O10P		id_modelseed	cpd15540	Phosphatidylglycerol dioctadecanoyl	si	g:cpd15540
+cpd15543	Phosphatidylglycerophosphateditetradecanoyl	C34H66O13P2		id_modelseed	cpd15543	Phosphatidylglycerophosphate ditetradecanoyl	si	g:cpd15543
+cpd15545	Phosphatidylglycerophosphatedihexadecanoyl|Phosphatidylglycerophosphate(dihexadecanoyl,n-C16:0)	C38H74O13P2		id_modelseed	cpd15545	Phosphatidylglycerophosphate dihexadecanoyl	si	g:cpd15545
+cpd15547	Phosphatidylglycerophosphatedioctadecanoyl	C42H82O13P2		id_modelseed	cpd15547	Phosphatidylglycerophosphate dioctadecanoyl	si	g:cpd15547
+cpd15553	phosphatidylserineditetradecanoyl	C34H64NO10P		id_modelseed	cpd15553	phosphatidylserine ditetradecanoyl	si	g:cpd15553
+cpd15555	phosphatidylserinedihexadecanoyl|phosphatidylserine(dihexadecanoyl,n-C16:0)	C38H72NO10P		id_modelseed	cpd15555	phosphatidylserine dihexadecanoyl	si	g:cpd15555
+cpd15557	phosphatidylserinedioctadecanoyl|phosphatidylserine(dioctadecanoyl,n-C18:0)	C42H80NO10P		id_modelseed	cpd15557	phosphatidylserine dioctadecanoyl	si	g:cpd15557
+cpd15661	45(Phosphoglyceryl)-N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol|Prenol-45nteichoicacid	C206H386N2O242P47		id_modelseed	cpd15661	Prenol-45n teichoic acid	si	g:cpd15661
+cpd15662	45(Glucosyl-phosphoglyceryl)-N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol|Prenol-45nteichoicacid-glucosesubstituted	C476H836N2O467P47		id_modelseed	cpd15662	Prenol-45n teichoic acid-glucose substituted	si	g:cpd15662
+cpd15663	45(Alanyl-phosphoglyceryl)-N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol|Prenol-45nteichoicacid-alaninesubstituted	C341H611N47O287P47		id_modelseed	cpd15663	Prenol-45n teichoic acid-alanine substituted	si	g:cpd15663
+cpd15664	CellwallofB.megaterium			sin_traduccion				i:cpd15664
+cpd15665	Peptidoglycanpolymer(nsubunits)	C80H125N16O42R		id_modelseed	cpd15665	Peptidoglycan polymer (n subunits)	si	g:cpd15665
+cpd15666	Peptidoglycanpolymer(n-1subunits)	C40H63N8O21R		id_modelseed	cpd15666	Peptidoglycan polymer (n-1 subunits)	si	g:cpd15666
+cpd15667	glycerolteichoicacid(n=45),linked,unsubstituted	C191H359N10O259P46R		id_modelseed	cpd15667	glycerol teichoic acid (n=45), linked, unsubstituted	si	g:cpd15667
+cpd15668	glycerolteichoicacid(n=45),linked,D-alasubstituted	C326H584N55O304P46R		id_modelseed	cpd15668	glycerol teichoic acid (n=45), linked, D-ala substituted	si	g:cpd15668
+cpd15669	glycerolteichoicacid(n=45),linked,glucosesubstituted	C461H809N10O484P46R		id_modelseed	cpd15669	glycerol teichoic acid (n=45), linked, glucose substituted	si	g:cpd15669
+cpd15670	Lipoteichoicacidcontent			sin_traduccion				i:cpd15670
+cpd15671	1-isoheptadecanoyl-sn-glycerol3-phosphate	C20H40O7P		id_modelseed	cpd15671	1-isoheptadecanoyl-sn-glycerol 3-phosphate	si	g:cpd15671
+cpd15672	1-anteisoheptadecanoyl-sn-glycerol3-phosphate	C20H40O7P		id_modelseed	cpd15672	1-anteisoheptadecanoyl-sn-glycerol 3-phosphate	si	g:cpd15672
+cpd15673	1-isotetradecanoyl-sn-glycerol3-phosphate	C17H34O7P		id_modelseed	cpd15673	1-isotetradecanoyl-sn-glycerol 3-phosphate	si	g:cpd15673
+cpd15674	1-isopentadecanoyl-sn-glycerol3-phosphate	C18H36O7P		id_modelseed	cpd15674	1-isopentadecanoyl-sn-glycerol 3-phosphate	si	g:cpd15674
+cpd15675	1-anteisopentadecanoyl-sn-glycerol3-phosphate	C18H36O7P		id_modelseed	cpd15675	1-anteisopentadecanoyl-sn-glycerol 3-phosphate	si	g:cpd15675
+cpd15676	1-isohexadecanoyl-sn-glycerol3-phosphate	C19H38O7P		id_modelseed	cpd15676	1-isohexadecanoyl-sn-glycerol 3-phosphate	si	g:cpd15676
+cpd15677	1,2-diisoheptadecanoyl-sn-glycerol3-phosphate	C37H72O8P		id_modelseed	cpd15677	1,2-diisoheptadecanoyl-sn-glycerol 3-phosphate	si	g:cpd15677
+cpd15678	1,2-dianteisoheptadecanoyl-sn-glycerol3-phosphate	C37H72O8P		id_modelseed	cpd15678	1,2-dianteisoheptadecanoyl-sn-glycerol 3-phosphate	si	g:cpd15678
+cpd15679	1,2-diisotetradecanoyl-sn-glycerol3-phosphate	C31H60O8P		id_modelseed	cpd15679	1,2-diisotetradecanoyl-sn-glycerol 3-phosphate	si	g:cpd15679
+cpd15680	1,2-diisopentadecanoyl-sn-glycerol3-phosphate	C33H64O8P		id_modelseed	cpd15680	1,2-diisopentadecanoyl-sn-glycerol 3-phosphate	si	g:cpd15680
+cpd15681	1,2-dianteisopentadecanoyl-sn-glycerol3-phosphate	C33H64O8P		id_modelseed	cpd15681	1,2-dianteisopentadecanoyl-sn-glycerol 3-phosphate	si	g:cpd15681
+cpd15682	1,2-diisohexadecanoyl-sn-glycerol3-phosphate	C35H68O8P		id_modelseed	cpd15682	1,2-diisohexadecanoyl-sn-glycerol 3-phosphate	si	g:cpd15682
+cpd15683	CDP-1,2-diisoheptadecanoylglycerol	C46H83N3O15P2		id_modelseed	cpd15683	CDP-1,2-diisoheptadecanoylglycerol	si	g:cpd15683
+cpd15684	CDP-1,2-dianteisoheptadecanoylglycerol	C46H83N3O15P2		id_modelseed	cpd15684	CDP-1,2-dianteisoheptadecanoylglycerol	si	g:cpd15684
+cpd15685	CDP-1,2-diisotetradecanoylglycerol	C40H71N3O15P2		id_modelseed	cpd15685	CDP-1,2-diisotetradecanoylglycerol	si	g:cpd15685
+cpd15686	CDP-1,2-diisopentadecanoylglycerol	C42H75N3O15P2		id_modelseed	cpd15686	CDP-1,2-diisopentadecanoylglycerol	si	g:cpd15686
+cpd15687	CDP-1,2-dianteisopentadecanoylglycerol	C42H75N3O15P2		id_modelseed	cpd15687	CDP-1,2-dianteisopentadecanoylglycerol	si	g:cpd15687
+cpd15688	CDP-1,2-diisohexadecanoylglycerol	C44H79N3O15P2		id_modelseed	cpd15688	CDP-1,2-diisohexadecanoylglycerol	si	g:cpd15688
+cpd15689	Diisoheptadecanoylphosphatidylserine	C40H76NO10P		id_modelseed	cpd15689	Diisoheptadecanoylphosphatidylserine	si	g:cpd15689
+cpd15690	Dianteisoheptadecanoylphosphatidylserine	C40H76NO10P		id_modelseed	cpd15690	Dianteisoheptadecanoylphosphatidylserine	si	g:cpd15690
+cpd15691	Diisotetradecanoylphosphatidylserine	C34H64NO10P		id_modelseed	cpd15691	Diisotetradecanoylphosphatidylserine	si	g:cpd15691
+cpd15692	Diisopentadecanoylphosphatidylserine	C36H68NO10P		id_modelseed	cpd15692	Diisopentadecanoylphosphatidylserine	si	g:cpd15692
+cpd15693	Dianteisopentadecanoylphosphatidylserine	C36H68NO10P		id_modelseed	cpd15693	Dianteisopentadecanoylphosphatidylserine	si	g:cpd15693
+cpd15694	Diisohexadecanoylphosphatidylserine	C38H72NO10P		id_modelseed	cpd15694	Diisohexadecanoylphosphatidylserine	si	g:cpd15694
+cpd15695	Diisoheptadecanoylphosphatidylethanolamine	C39H78NO8P		id_modelseed	cpd15695	Diisoheptadecanoylphosphatidylethanolamine	si	g:cpd15695
+cpd15696	Dianteisoheptadecanoylphosphatidylethanolamine	C39H78NO8P		id_modelseed	cpd15696	Dianteisoheptadecanoylphosphatidylethanolamine	si	g:cpd15696
+cpd15697	Diisotetradecanoylphosphatidylethanolamine	C33H66NO8P		id_modelseed	cpd15697	Diisotetradecanoylphosphatidylethanolamine	si	g:cpd15697
+cpd15698	Diisopentadecanoylphosphatidylethanolamine	C35H70NO8P		id_modelseed	cpd15698	Diisopentadecanoylphosphatidylethanolamine	si	g:cpd15698
+cpd15699	Dianteisopentadecanoylphosphatidylethanolamine	C35H70NO8P		id_modelseed	cpd15699	Dianteisopentadecanoylphosphatidylethanolamine	si	g:cpd15699
+cpd15700	Diisohexadecanoylphosphatidylethanolamine	C37H74NO8P		id_modelseed	cpd15700	Diisohexadecanoylphosphatidylethanolamine	si	g:cpd15700
+cpd15701	1,2-Diisoheptadecanoyl-sn-glycerol	C37H72O5		id_modelseed	cpd15701	1,2-Diisoheptadecanoyl-sn-glycerol	si	g:cpd15701
+cpd15702	1,2-Dianteisoheptadecanoyl-sn-glycerol	C37H72O5		id_modelseed	cpd15702	1,2-Dianteisoheptadecanoyl-sn-glycerol	si	g:cpd15702
+cpd15703	1,2-Diisotetradecanoyl-sn-glycerol	C31H60O5		id_modelseed	cpd15703	1,2-Diisotetradecanoyl-sn-glycerol	si	g:cpd15703
+cpd15704	1,2-Diisopentadecanoyl-sn-glycerol	C33H64O5		id_modelseed	cpd15704	1,2-Diisopentadecanoyl-sn-glycerol	si	g:cpd15704
+cpd15705	1,2-Dianteisopentadecanoyl-sn-glycerol	C33H64O5		id_modelseed	cpd15705	1,2-Dianteisopentadecanoyl-sn-glycerol	si	g:cpd15705
+cpd15706	1,2-Diisohexadecanoyl-sn-glycerol	C35H68O5		id_modelseed	cpd15706	1,2-Diisohexadecanoyl-sn-glycerol	si	g:cpd15706
+cpd15707	Triglucosyl-1,2dipalmitoylglycerol	C53H98O20		sin_traduccion				i:cpd15707
+cpd15708	Triglucosyl-1,2dimyristoylglycerol	C49H90O20		sin_traduccion				i:cpd15708
+cpd15709	Triglucosyl-1,2distearoylglycerol	C57H106O20		sin_traduccion				i:cpd15709
+cpd15710	Triglucosyl-1,2diisoheptadecanoylglycerol	C55H102O20		sin_traduccion				i:cpd15710
+cpd15711	Triglucosyl-1,2dianteisoheptadecanoylglycerol	C55H102O20		sin_traduccion				i:cpd15711
+cpd15712	Triglucosyl-1,2diisotetradecanoylglycerol	C49H90O20		sin_traduccion				i:cpd15712
+cpd15713	Triglucosyl-1,2diisopentadecanoylglycerol	C51H94O20		sin_traduccion				i:cpd15713
+cpd15714	Triglucosyl-1,2dianteisopentadecanoylglycerol	C51H94O20		sin_traduccion				i:cpd15714
+cpd15715	Triglucosyl-1,2diisohexadecanoylglycerol	C53H98O20		sin_traduccion				i:cpd15715
+cpd15716	Diisoheptadecanoylphosphatidylglycerophosphate	C40H78O13P2		id_modelseed	cpd15716	Diisoheptadecanoylphosphatidylglycerophosphate	si	g:cpd15716
+cpd15717	Dianteisoheptadecanoylphosphatidylglycerophosphate	C40H78O13P2		id_modelseed	cpd15717	Dianteisoheptadecanoylphosphatidylglycerophosphate	si	g:cpd15717
+cpd15718	Diisotetradecanoylphosphatidylglycerophosphate	C34H66O13P2		id_modelseed	cpd15718	Diisotetradecanoylphosphatidylglycerophosphate	si	g:cpd15718
+cpd15719	Diisopentadecanoylphosphatidylglycerophosphate	C36H70O13P2		id_modelseed	cpd15719	Diisopentadecanoylphosphatidylglycerophosphate	si	g:cpd15719
+cpd15720	Dianteisopentadecanoylphosphatidylglycerophosphate	C36H70O13P2		id_modelseed	cpd15720	Dianteisopentadecanoylphosphatidylglycerophosphate	si	g:cpd15720
+cpd15721	Diisohexadecanoylphosphatidylglycerophosphate	C38H74O13P2		id_modelseed	cpd15721	Diisohexadecanoylphosphatidylglycerophosphate	si	g:cpd15721
+cpd15722	Diisoheptadecanoylphosphatidylglycerol	C40H78O10P		id_modelseed	cpd15722	Diisoheptadecanoylphosphatidylglycerol	si	g:cpd15722
+cpd15723	Dianteisoheptadecanoylphosphatidylglycerol	C40H78O10P		id_modelseed	cpd15723	Dianteisoheptadecanoylphosphatidylglycerol	si	g:cpd15723
+cpd15724	Diisotetradecanoylphosphatidylglycerol	C34H66O10P		id_modelseed	cpd15724	Diisotetradecanoylphosphatidylglycerol	si	g:cpd15724
+cpd15725	Diisopentadecanoylphosphatidylglycerol	C36H70O10P		id_modelseed	cpd15725	Diisopentadecanoylphosphatidylglycerol	si	g:cpd15725
+cpd15726	Dianteisopentadecanoylphosphatidylglycerol	C36H70O10P		id_modelseed	cpd15726	Dianteisopentadecanoylphosphatidylglycerol	si	g:cpd15726
+cpd15727	Diisohexadecanoylphosphatidylglycerol	C38H74O10P		id_modelseed	cpd15727	Diisohexadecanoylphosphatidylglycerol	si	g:cpd15727
+cpd15728	Diglucosyl-1,2dipalmitoylglycerol	C47H88O15		sin_traduccion				i:cpd15728
+cpd15729	Diglucosyl-1,2dimyristoylglycerol	C43H80O15		sin_traduccion				i:cpd15729
+cpd15730	Diglucosyl-1,2distearoylglycerol	C51H96O15		id_modelseed	cpd15730	Diglucosyl-1,2 distearoylglycerol	si	g:cpd15730
+cpd15731	Diglucosyl-1,2diisoheptadecanoylglycerol	C49H92O15		id_modelseed	cpd15731	Diglucosyl-1,2 diisoheptadecanoylglycerol	si	g:cpd15731
+cpd15732	Diglucosyl-1,2dianteisoheptadecanoylglycerol	C49H92O15		id_modelseed	cpd15732	Diglucosyl-1,2 dianteisoheptadecanoylglycerol	si	g:cpd15732
+cpd15733	Diglucosyl-1,2diisotetradecanoylglycerol	C43H80O15		sin_traduccion				i:cpd15733
+cpd15734	Diglucosyl-1,2diisopentadecanoylglycerol	C45H84O15		sin_traduccion				i:cpd15734
+cpd15735	Diglucosyl-1,2dianteisopentadecanoylglycerol	C45H84O15		sin_traduccion				i:cpd15735
+cpd15736	Diglucosyl-1,2diisohexadecanoylglycerol	C47H88O15		sin_traduccion				i:cpd15736
+cpd15737	Monoglucosyl-1,2dipalmitoylglycerol	C41H78O10		sin_traduccion				i:cpd15737
+cpd15738	Monoglucosyl-1,2dimyristoylglycerol	C37H70O10		sin_traduccion				i:cpd15738
+cpd15739	Monoglucosyl-1,2distearoylglycerol	C45H86O10		id_modelseed	cpd15739	Monoglucosyl-1,2 distearoylglycerol	si	g:cpd15739
+cpd15740	Monoglucosyl-1,2diisoheptadecanoylglycerol	C43H82O10		id_modelseed	cpd15740	Monoglucosyl-1,2 diisoheptadecanoylglycerol	si	g:cpd15740
+cpd15741	Monoglucosyl-1,2dianteisoheptadecanoylglycerol	C43H82O10		id_modelseed	cpd15741	Monoglucosyl-1,2 dianteisoheptadecanoylglycerol	si	g:cpd15741
+cpd15742	Monoglucosyl-1,2diisotetradecanoylglycerol	C37H70O10		sin_traduccion				i:cpd15742
+cpd15743	Monoglucosyl-1,2diisopentadecanoylglycerol	C39H74O10		sin_traduccion				i:cpd15743
+cpd15744	Monoglucosyl-1,2dianteisopentadecanoylglycerol	C39H74O10		sin_traduccion				i:cpd15744
+cpd15745	Monoglucosyl-1,2diisohexadecanoylglycerol	C41H78O10		sin_traduccion				i:cpd15745
+cpd15746	Palmitoyllipoteichoicacid(n=24),linked,unsubstituted	C119H232O135P24		sin_traduccion				i:cpd15746
+cpd15747	Myristoyllipoteichoicacid(n=24),linked,unsubstituted	C115H224O135P24		sin_traduccion				i:cpd15747
+cpd15748	Stearoyllipoteichoicacid(n=24),linked,unsubstituted	C123H240O135P24		id_modelseed	cpd15748	Stearoyllipoteichoic acid (n=24), linked, unsubstituted	si	g:cpd15748
+cpd15749	Isoheptadecanoyllipoteichoicacid(n=24),linked,unsubstituted	C121H236O135P24		id_modelseed	cpd15749	Isoheptadecanoyllipoteichoic acid (n=24), linked, unsubstituted	si	g:cpd15749
+cpd15750	Anteisoheptadecanoyllipoteichoicacid(n=24),linked,unsubstituted	C121H236O135P24		id_modelseed	cpd15750	Anteisoheptadecanoyllipoteichoic acid (n=24), linked, unsubstituted	si	g:cpd15750
+cpd15751	Isotetradecanoyllipoteichoicacid(n=24),linked,unsubstituted	C115H224O135P24		sin_traduccion				i:cpd15751
+cpd15752	Isopentadecanoyllipoteichoicacid(n=24),linked,unsubstituted	C117H228O135P24		sin_traduccion				i:cpd15752
+cpd15753	Anteisopentadecanoyllipoteichoicacid(n=24),linked,unsubstituted	C117H228O135P24		sin_traduccion				i:cpd15753
+cpd15754	Isohexadecanoyllipoteichoicacid(n=24),linked,unsubstituted	C119H232O135P24		sin_traduccion				i:cpd15754
+cpd15755	Palmitoyllipoteichoicacid(n=24),linked,glucosesubstituted	C263H472O255P24		sin_traduccion				i:cpd15755
+cpd15756	Myristoyllipoteichoicacid(n=24),linked,glucosesubstituted	C259H464O255P24		sin_traduccion				i:cpd15756
+cpd15757	Stearoyllipoteichoicacid(n=24),linked,glucosesubstituted	C267H480O255P24		id_modelseed	cpd15757	Stearoyllipoteichoic acid (n=24), linked, glucose substituted	si	g:cpd15757
+cpd15758	Isoheptadecanoyllipoteichoicacid(n=24),linked,glucosesubstituted	C265H476O255P24		id_modelseed	cpd15758	Isoheptadecanoyllipoteichoic acid (n=24), linked, glucose substituted	si	g:cpd15758
+cpd15759	Anteisoheptadecanoyllipoteichoicacid(n=24),linked,glucosesubstituted	C265H476O255P24		id_modelseed	cpd15759	Anteisoheptadecanoyllipoteichoic acid (n=24), linked, glucose substituted	si	g:cpd15759
+cpd15760	Isotetradecanoyllipoteichoicacid(n=24),linked,glucosesubstituted	C259H464O255P24		sin_traduccion				i:cpd15760
+cpd15761	Isopentadecanoyllipoteichoicacid(n=24),linked,glucosesubstituted	C261H468O255P24		sin_traduccion				i:cpd15761
+cpd15762	Anteisopentadecanoyllipoteichoicacid(n=24),linked,glucosesubstituted	C261H468O255P24		sin_traduccion				i:cpd15762
+cpd15763	Isohexadecanoyllipoteichoicacid(n=24),linked,glucosesubstituted	C263H472O255P24		sin_traduccion				i:cpd15763
+cpd15764	Palmitoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C311H544N24O255P24		sin_traduccion				i:cpd15764
+cpd15765	Myristoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C307H536N24O255P24		sin_traduccion				i:cpd15765
+cpd15766	Stearoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C315H552N24O255P24		id_modelseed	cpd15766	Stearoyllipoteichoic acid (n=24), linked, N-acetyl-D-glucosamine	si	g:cpd15766
+cpd15767	Isoheptadecanoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C313H548N24O255P24		id_modelseed	cpd15767	Isoheptadecanoyllipoteichoic acid (n=24), linked, N-acetyl-D-glucosamine	si	g:cpd15767
+cpd15768	Anteisoheptadecanoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C313H548N24O255P24		id_modelseed	cpd15768	Anteisoheptadecanoyllipoteichoic acid (n=24), linked, N-acetyl-D-glucosamine	si	g:cpd15768
+cpd15769	Isotetradecanoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C307H536N24O255P24		sin_traduccion				i:cpd15769
+cpd15770	Isopentadecanoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C309H540N24O255P24		sin_traduccion				i:cpd15770
+cpd15771	Anteisopentadecanoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C309H540N24O255P24		sin_traduccion				i:cpd15771
+cpd15772	Isohexadecanoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C311H544N24O255P24		sin_traduccion				i:cpd15772
+cpd15773	Palmitoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C191H352N24O159P24		sin_traduccion				i:cpd15773
+cpd15774	Myristoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C187H342N24O159P24		sin_traduccion				i:cpd15774
+cpd15775	Stearoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C195H360N24O159P24		id_modelseed	cpd15775	Stearoyllipoteichoic acid (n=24), linked, D-alanine substituted	si	g:cpd15775
+cpd15776	Isoheptadecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C193H356N24O159P24		id_modelseed	cpd15776	Isoheptadecanoyllipoteichoic acid (n=24), linked, D-alanine substituted	si	g:cpd15776
+cpd15777	Anteisoheptadecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C193H356N24O159P24		id_modelseed	cpd15777	Anteisoheptadecanoyllipoteichoic acid (n=24), linked, D-alanine substituted	si	g:cpd15777
+cpd15778	Isotetradecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C187H344N24O159P24		sin_traduccion				i:cpd15778
+cpd15779	Isopentadecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C189H348N24O159P24		sin_traduccion				i:cpd15779
+cpd15780	Anteisopentadecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C189H349N24O159P24		sin_traduccion				i:cpd15780
+cpd15781	Isohexadecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C191H352N24O159P24		sin_traduccion				i:cpd15781
+cpd15782	Palmitoyllysylphophatidylglycerol	C44H88N2O11P		sin_traduccion				i:cpd15782
+cpd15783	Myristoyllysylphophatidylglycerol	C40H80N2O11P		sin_traduccion				i:cpd15783
+cpd15784	Stearoyllysylphophatidylglycerol	C48H96N2O11P		sin_traduccion				i:cpd15784
+cpd15785	Isoheptadecanoyllysylphophatidylglycerol	C46H92N2O11P		sin_traduccion				i:cpd15785
+cpd15786	Anteisoheptadecanoyllysylphophatidylglycerol	C46H92N2O11P		sin_traduccion				i:cpd15786
+cpd15787	Isotetradecanoyllysylphophatidylglycerol	C40H80N2O11P		sin_traduccion				i:cpd15787
+cpd15788	Isopentadecanoyllysylphophatidylglycerol	C42H84N2O11P		sin_traduccion				i:cpd15788
+cpd15789	Anteisopentadecanoyllysylphophatidylglycerol	C42H84N2O11P		sin_traduccion				i:cpd15789
+cpd15790	Isohexadecanoyllysylphophatidylglycerol	C44H88N2O11P		sin_traduccion				i:cpd15790
+cpd15791	Palmitoylcardiolipin(B.megaterium)	C73H140O17P2		sin_traduccion				i:cpd15791
+cpd15792	Myristoylcardiolipin(B.megaterium)	C65H124O17P2		sin_traduccion				i:cpd15792
+cpd15793	Stearoylcardiolipin(B.megaterium)	C81H156O17P2		id_modelseed	cpd15793	Stearoylcardiolipin (B. subtilis)	si	g:cpd15793
+cpd15794	Isoheptadecanoylcardiolipin(B.megaterium)	C77H148O17P2		id_modelseed	cpd15794	Isoheptadecanoylcardiolipin (B. subtilis)	si	g:cpd15794
+cpd15795	Anteisoheptadecanoylcardiolipin(B.megaterium)	C77H148O17P2		id_modelseed	cpd15795	Anteisoheptadecanoylcardiolipin (B. subtilis)	si	g:cpd15795
+cpd15797	Isopentadecanoylcardiolipin(B.megaterium)	C69H132O17P2		sin_traduccion				i:cpd15797
+cpd15798	Anteisopentadecanoylcardiolipin(B.megaterium)	C69H132O17P2		sin_traduccion				i:cpd15798
+cpd15799	Isohexadecanoylcardiolipin(B.megaterium)	C73H140O17P2		sin_traduccion				i:cpd15799
+cpd15800	LipidcompositionofB.megaterium			sin_traduccion				i:cpd15800
+cpd16488	Genericlipidcontent	C20H28O		sin_traduccion				i:cpd16488
+ppGpp	Guanosine3,5-bis(diphosphate)	C10H12N5O17P4	C01228	kegg	cpd00905	Guanosine 3',5'-bis(diphosphate)	si	g:cpd00905
+pppGpp	Guanosine3-diphosphate5-triphosphate	C10H12N5O20P5	C04494	kegg	cpd02740	Guanosine 5'-triphosphate,3'-diphosphate	si	g:cpd02740

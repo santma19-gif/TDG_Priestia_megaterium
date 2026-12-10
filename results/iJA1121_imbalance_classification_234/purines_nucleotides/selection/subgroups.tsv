@@ -1,0 +1,4 @@
+subgroup	name	reactions	transformation
+SG1	Síntesis de purinas: PurK y PurE	bm00804;bm00803	AIR + HCO3 + ATP → N5-CAIR; N5-CAIR ⇌ CAIR
+SG2	Degradación de ureidos	bm00868	Ureidoglicina + glioxilato → glicina + oxalureato
+SG3	3'-nucleotidasas	bm00857;bm00858	3'-UMP y 3'-CMP → nucleósido + fosfato

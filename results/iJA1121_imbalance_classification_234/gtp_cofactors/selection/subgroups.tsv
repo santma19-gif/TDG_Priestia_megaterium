@@ -1,0 +1,4 @@
+subgroup	name	reactions	transformation
+SG1	Cofactor de molibdeno	bm01240;bm01224;bm01206;bm01142;bm01225	GTP cíclico a precursor Z; adenilación de molibdopterina; inserción de molibdato; formación de MCD y MGD
+SG2	Queuosina	bm01239;bm01252	6-carboxitetrahidropterina → 7-carboxi-7-deazaguanina → preQ0
+SG3	Pterina	bm01175	Oxigenación de 7,8-dihidroneopterina

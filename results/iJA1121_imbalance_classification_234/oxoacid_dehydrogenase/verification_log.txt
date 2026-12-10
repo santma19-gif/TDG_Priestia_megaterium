@@ -1,0 +1,30 @@
+OK	13_reacciones_sin_duplicados	
+OK	en_clasificacion_y_en_S2	
+OK	sin_solape_con_bloques_ni_G1	130
+OK	ecuaciones_reproducibles	
+OK	balances_reproducibles	
+OK	subgrupos_particion	
+OK	subgrupo_tabla_coincide	
+OK	representativas_validas	7
+OK	sin_niveles_de_evidencia	
+OK	informe_parejas_6_de_6	
+OK	informe_aductos_impares	
+OK	informe_recorridos	
+OK	informe_agregadas	
+OK	informe_vectores	
+OK	informe_gpr	
+OK	informe_cita_representativas	
+OK	rerun_iguales	
+OK	rerun_igual_a_tablas	11 archivos
+OK	manifiesto_G1_manifest_sha256.tsv	18 archivos
+OK	manifiesto_G1_external/manifest_sha256.tsv	415 archivos
+OK	sha256_41598_2019_55041_MOESM2_ESM.xml	
+OK	sha256_iJA1121.xml	
+OK	memote_reporte_DSM_319_bactabolize.html	
+OK	memote_reporte_DSM_319_gapseq.html	
+OK	memote_reporte_NBRC_15308_bactabolize.html	
+OK	memote_reporte_NBRC_15308_gapseq.html	
+OK	memote_reporte_iJA1121.html	
+OK	sin_cambios_fuera_de_G2	
+OK	sin_pycache	
+RESULTADO SIN FALLOS

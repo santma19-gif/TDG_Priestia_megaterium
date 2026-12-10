@@ -1,0 +1,3 @@
+antecedent	result_consulted	comparable_observation	similarity	difference_preventing_transfer
+Acil-CoA y ACP	Criterio de identificadores alternativos: C04256 frente a NAGA1P (anómero y protonación)	C01172 (anómero β) frente a G6P; C00497 (D-malato) frente a MAL	Especies con identificador KEGG que difieren de la especie general del modelo	En el bloque Acil era una observación de una especie concreta; aquí solo se usa como hipótesis de trabajo, sin transferir su explicación
+G2	PYR[c] coincide con la forma aniónica de ChEBI (metabolite_evidence.tsv de G2)	PYR[c] es producto de bm01169	Misma especie	PYR también está en la gemela balanceada bm00370, así que no interviene en el residuo

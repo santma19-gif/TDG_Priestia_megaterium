@@ -1,0 +1,10 @@
+locus_tag	gene	product	reactions
+BMD_0067	gcaD	UDP-N-acetylglucosamine pyrophosphorylase	bm01555
+BMD_2504		Acyltransferase domain protein	bm00520;bm00521;bm00522;bm00523;bm00524;bm00525;bm00526;bm00527
+BMD_2536	plsY	glycerol-3-phosphate acyltransferase PlsY	bm00510;bm00511;bm00512
+BMD_2823		putative membrane protein	bm00510;bm00511;bm00512
+BMD_2925	odhB	2-oxoglutarate dehydrogenase, E2 component (dihydrolipoamide succinyltransferase)	bm00289;bm01215
+BMD_4208	fabG	3-oxoacyl-(acyl-carrier-protein) reductase	bm01500;bm01501;bm01502;bm01503;bm01504;bm01505;bm01506;bm01508;bm01630
+BMD_4210	plsX	glycerol-3-phosphate acyltransferase PlsX	bm00510;bm00511;bm00512
+BMD_4331	plsC	1-acyl-sn-glycerol-3-phosphate acyltransferase	bm00520;bm00521;bm00522;bm00523;bm00524;bm00525;bm00526;bm00527
+BMD_4991	fadA	acetyl-CoA acetyltransferase	bm01621

@@ -1,0 +1,17 @@
+OK	01_C20248_179152_no_preferido_sin_advertencia	
+OK	02_61125_con_evidencia_archivada_y_sin_elevar	
+OK	03_C05172_separa_KEGG_y_SBML	
+OK	04_C01028_correspondencia_vs_tautomeria	
+OK	05_C16737_Inferida_con_justificacion	
+OK	06_inventario_35_en_el_informe	
+OK	06b_solo_lineas_38_59_88_89_116	[38, 59, 88, 89, 116]
+OK	07_35_especies_y_12_preguntas_TX01	
+OK	08_42_preguntas_y_relaciones_intactas	
+OK	09_registros_y_comparaciones_intactos	179
+OK	09b_sin_cambios_fuera_del_alcance	{'nuevos_fuera': [], 'modificados': [], 'eliminados': []}
+OK	10_venv_disponible_e_ignorado	
+OK	10b_git_status_igual	
+OK	11_obsidian_intacto	68
+OK	12_sin_niveles_de_reacciones	
+OK	13_sin_Rhea_ni_TX02	
+OK	14_Documentadas_con_par_SBML_registrado	25

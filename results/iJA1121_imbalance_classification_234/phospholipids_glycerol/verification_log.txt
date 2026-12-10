@@ -1,0 +1,32 @@
+OK	cobertura_exacta	11 de 11
+OK	sin_duplicados	
+OK	asignacion_global_91_unicas	
+OK	sin_solape_con_otros_grupos	
+OK	patrones_particion	
+OK	metabolitos_completos	26
+OK	subgrupos_particion	3
+OK	ecuaciones_reproducibles	
+OK	formulas_y_cargas_del_SBML	
+OK	vectores_reproducibles_desde_SBML	
+OK	vectores_iguales_a_la_clasificacion_234	
+OK	masa_y_carga_separadas	
+OK	delta_H_coherente	
+OK	protonacion_solo_en_H_igual_carga	
+OK	relaciones_dentro_del_grupo	29
+OK	recorridos_dentro_del_grupo	
+OK	representativas_validas	3 de 11
+OK	preguntas_validas	3
+OK	hipotesis_validas	3
+OK	sin_niveles_de_evidencia_en_tablas	[]
+OK	informe_menciona_todas_las_reacciones	[]
+OK	informe_menciona_hipotesis_y_preguntas	
+OK	informe_numero_de_reacciones	
+OK	informe_numero_de_metabolitos	26
+OK	informe_sin_niveles_de_evidencia	[]
+OK	informe_diez_secciones	
+OK	readme_presente	
+OK	entradas_sin_cambios	5
+OK	SBML_hash_esperado	
+OK	dos_ejecuciones_nuevas_sin_error	
+OK	reproduccion_tablas_identica	
+OK	reproduccion_seleccion_identica	

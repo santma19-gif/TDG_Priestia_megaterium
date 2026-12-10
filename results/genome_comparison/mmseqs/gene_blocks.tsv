@@ -1,0 +1,60 @@
+cepa	replicon	start	end	size_kb	n_genes	n_unico	n_no_compartidos	pct_hipoteticas	n_mobiles	primer_locus	ultimo_locus	productos_top
+DSM	CP001982.1	1070529	1077291	6.8	8	3	8	25	0	BMD_1091	BMD_1098	capsule biosynthesis protein CapB; capsule biosynthesis protein CapC; capsule biosynthesis protein CapA; gamma-glutamyltransferase
+DSM	CP001982.1	1084850	1108808	24.0	16	11	12	19	0	BMD_1106	BMD_1121	glycosyl transferase, family 2; glycosyl transferase, group 1; putative phosphomannomutase (PMM); HTH-type transcriptional regulator sinR
+DSM	CP001982.1	1564049	1582681	18.6	20	3	17	20	0	BMD_1575	BMD_1594	putative amino acid ABC transporter, permease protein; methionine import ABC transporter, ATP-binding protein MetN; putative amino acid ABC transporter, amino acid-binding protein; putative methionine import ABC transporter, methionine-binding protein Met
+DSM	CP001982.1	1664909	1669044	4.1	5	4	5	80	0	BMD_1673	BMD_1677	bacterial SH3 domain protein
+DSM	CP001982.1	1678466	1685170	6.7	11	2	6	64	0	BMD_1688	BMD_1698	small, acid-soluble spore protein H; dihydrodipicolinate synthase; CBS domain pair family protein; protein of unknown function (DUF421)
+DSM	CP001982.1	1739434	1751723	12.3	8	3	8	38	0	BMD_1750	BMD_1758	putative spore germination protein; transcriptional regulator, MerR family; spore germination protein; trkA-N domain protein
+DSM	CP001982.1	1755094	1836564	81.5	76	29	64	51	0	BMD_1762	BMD_1837	putative membrane protein; putative sigma-B regulator; permease family protein; oligopeptide ABC transporter, permease protein
+DSM	CP001982.1	2404734	2413517	8.8	11	6	6	64	0	BMD_2412	BMD_2422	NAD-specific glutamate dehydrogenase; nitroreductase family protein; putative lipoprotein; putative membrane protein
+DSM	CP001982.1	2426830	2436477	9.6	9	3	5	56	0	BMD_2439	BMD_2447	exonuclease family protein; cell wall-associated protease; glutamate decarboxylase; Translation elongation factor G
+DSM	CP001982.1	2461629	2469474	7.8	8	5	7	12	0	BMD_2473	BMD_2480	acetyltransferase, GNAT family; isochorismatase family protein; DinB family protein; modulator protein RsbR
+DSM	CP001982.1	2741215	2753463	12.2	14	8	10	79	0	BMD_2755	BMD_2768	penicillin-binding protein 1F; iron permease, FTR1 family; flavodoxin-like fold family protein
+DSM	CP001982.1	2914213	2921630	7.4	8	4	6	12	0	BMD_2938	BMD_2945	putative branched-chain amino acid ABC transporter, ATP-binding protein; putative branched-chain amino acid ABC transporter, permease protein; putative branched-chain amino acid ABC transporter, branched-chain amino acid-binding protein; nitrogen regulatory protein P-II
+DSM	CP001982.1	3188168	3191749	3.6	5	4	5	40	0	BMD_3259	BMD_3263	putative membrane protein; competence-specific nuclease; putative lipoprotein
+DSM	CP001982.1	3323524	3338373	14.8	14	10	13	43	0	BMD_3417	BMD_3430	glycosyl hydrolase, family 31; sugar (Glycoside-Pentoside-Hexuronide) transporter; putative phosphoribosylaminoimidazole carboxylase; gluconate 5-dehydrogenase
+DSM	CP001982.1	3357189	3375686	18.5	16	7	16	6	0	BMD_3456	BMD_3471	xylose isomerase domain protein TIM barrel; transcriptional regulator, AraC family; transcriptional regulator family protein; myo-inositol catabolism protein IolH
+DSM	CP001982.1	3399680	3407712	8.0	10	4	7	40	0	BMD_3502	BMD_3511	spore germination protein, putative; transporter, major facilitator family; PEP-utilizing enzyme, mobile domain protein; PEP/pyruvate binding domain protein
+DSM	CP001982.1	3523344	3527102	3.8	7	5	7	57	0	BMD_3639	BMD_3645	carboxymuconolactone decarboxylase family protein; putative tautomerase; transcription regulatory protein, putative
+DSM	CP001982.1	3536106	3551341	15.2	18	15	18	17	0	BMD_3655	BMD_3672	ethanolamine utilization protein; malate dehydrogenase, NAD-dependent; ethanolamine utilization protein EutN; ethanolamine utilization protein EutM
+DSM	CP001982.1	3552756	3560100	7.3	8	4	6	25	0	BMD_3676	BMD_3683	transcriptional regulator, TetR family; multidrug resistance protein, SMR family; putative membrane protein YvaD; S-adenosylmethionine:2-demethylmenaquinone methyltransferase
+DSM	CP001982.1	3581631	3587450	5.8	5	0	5	0	0	BMD_3704	BMD_3708	transcriptional regulator, LysR family; major facilitator superfamily transporter; transporter, EamA family; transcriptional regulator, GntR family/aminotransferase
+DSM	CP001982.1	3636660	3645299	8.6	13	2	8	85	0	BMD_3762	BMD_3774	small acid soluble spore protein; putative metal-dependent hydrolase
+DSM	CP001982.1	3688582	3698002	9.4	8	4	5	38	0	BMD_3824	BMD_3831	glycosyl transferase, family 2; ferritin A; methyltransferase domain protein; extracellular solute-binding protein, family 5
+NBRC	CP035094.1	226430	237983	11.6	9	6	9	0	0	EQG57_01335	EQG57_01375	sigma-54-dependent transcriptional regulator; four-carbon acid sugar kinase family protein; iron-containing alcohol dehydrogenase; 4-hydroxy-tetrahydrodipicolinate synthase
+NBRC	CP035094.1	1088984	1099420	10.4	7	6	7	29	0	EQG57_05520	EQG57_05555	EAL domain-containing protein; glycosyltransferase family 2 protein; alginate lyase family protein; flagellin
+NBRC	CP035094.1	1102208	1116103	13.9	7	6	6	43	0	EQG57_05575	EQG57_05610	DUF2974 domain-containing protein; zinc ribbon domain-containing protein; DUF87 domain-containing protein; zinc-ribbon domain-containing protein
+NBRC	CP035094.1	1118850	1142153	23.3	21	18	21	33	0	EQG57_05630	EQG57_05730	glycosyltransferase family 1 protein; acyltransferase; capsular biosynthesis protein; polysaccharide biosynthesis tyrosine autokinase
+NBRC	CP035094.1	1145139	1163471	18.3	16	15	15	6	0	EQG57_05750	EQG57_05825	acyltransferase; glycosyltransferase; GDP-L-fucose synthase; GDP-mannose 4,6-dehydratase
+NBRC	CP035094.1	1656389	1661449	5.1	10	6	7	80	0	EQG57_08195	EQG57_08240	VOC family protein; HAD family hydrolase
+NBRC	CP035094.1	1688023	1693175	5.2	6	6	6	67	0	EQG57_08390	EQG57_08415	AraC family transcriptional regulator; NDxxF motif lipoprotein
+NBRC	CP035094.1	1734449	1742640	8.2	7	2	6	14	0	EQG57_08635	EQG57_08665	DMT family transporter; CBS domain-containing protein; LacI family transcriptional regulator; 3-keto-5-aminohexanoate cleavage protein
+NBRC	CP035094.1	1753703	1768994	15.3	12	4	9	8	0	EQG57_08720	EQG57_08775	MFS transporter; DUF2294 family protein; serine/threonine protein kinase; PLP-dependent aminotransferase family protein
+NBRC	CP035094.1	1787246	1826866	39.6	42	16	37	29	0	EQG57_08875	EQG57_09085	cold-shock protein; HU family DNA-binding protein; ArsR family transcriptional regulator; aspartyl-phosphate phosphatase Spo0E family protein
+NBRC	CP035094.1	1835536	1864547	29.0	24	12	24	21	4	EQG57_09135	EQG57_09275	transposase; PLP-dependent aminotransferase family protein; aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme; IS3 family transposase
+NBRC	CP035094.1	1881347	1891050	9.7	10	6	9	40	0	EQG57_09355	EQG57_09405	aspartyl-phosphate phosphatase Spo0E family protein; DinB family protein; branched-chain amino acid transport system II carrier protein; Y-family DNA polymerase
+NBRC	CP035094.1	1917597	1923366	5.8	5	3	5	20	0	EQG57_09520	EQG57_09540	PAS domain-containing protein; TRAP transporter large permease subunit; DUF1446 domain-containing protein; peptidase
+NBRC	CP035094.1	2152624	2157091	4.5	5	3	5	20	0	EQG57_10670	EQG57_10690	response regulator transcription factor; HAMP domain-containing histidine kinase; ABC transporter ATP-binding protein; permease
+NBRC	CP035094.1	2240273	2246122	5.8	10	8	10	10	2	EQG57_11130	EQG57_11175	XRE family transcriptional regulator; site-specific integrase; DUF1827 family protein; group-specific protein
+NBRC	CP035094.1	2248297	2282933	34.6	36	33	34	61	7	EQG57_11195	EQG57_11385	transcriptional regulator; HNH endonuclease; terminase large subunit; phage portal protein
+NBRC	CP035094.1	2320350	2326638	6.3	10	8	8	70	0	EQG57_11585	EQG57_11630	general stress protein; glycosyltransferase family 2 protein; glycosyltransferase family 1 protein
+NBRC	CP035094.1	2571036	2597376	26.3	23	8	20	26	0	EQG57_12815	EQG57_12960	SDR family oxidoreductase; transcriptional regulator; LLM class flavin-dependent oxidoreductase; alpha/beta-type small acid-soluble spore protein
+NBRC	CP035094.1	2607506	2626270	18.8	21	7	16	43	0	EQG57_13015	EQG57_13125	DUF3231 family protein; EamA family transporter; MerR family transcriptional regulator; cold-shock protein
+NBRC	CP035094.1	2800411	2812101	11.7	17	10	13	47	0	EQG57_14035	EQG57_14135	ankyrin repeat domain-containing protein; DUF600 family protein; SMI1/KNR4 family protein; tetratricopeptide repeat protein
+NBRC	CP035094.1	2865335	2872595	7.3	7	5	7	57	0	EQG57_14400	EQG57_14440	SMI1/KNR4 family protein; SecY-interacting protein Syd
+NBRC	CP035094.1	2877094	2895334	18.2	19	12	17	37	0	EQG57_14460	EQG57_14570	SMI1/KNR4 family protein; 6-phospho-beta-glucosidase; PTS cellobiose transporter subunit IIC; PTS sugar transporter subunit IIB
+NBRC	CP035094.1	2919176	2933304	14.1	9	5	9	44	0	EQG57_14680	EQG57_14770	cold-shock protein; NADPH:quinone reductase; NAAT family transporter; DUF3231 family protein
+NBRC	CP035094.1	2959998	2969220	9.2	12	5	7	17	0	EQG57_14900	EQG57_14960	DUF805 domain-containing protein; DUF3888 domain-containing protein; NAD(P)/FAD-dependent oxidoreductase; HNH endonuclease
+NBRC	CP035094.1	3327490	3334503	7.0	8	6	8	0	0	EQG57_16890	EQG57_16925	PTS galactitol transporter subunit IIB; bh protein; sorbitol dehydrogenase; galactitol-1-phosphate 5-dehydrogenase
+NBRC	CP035094.1	3348110	3351411	3.3	8	0	8	0	0	EQG57_17005	EQG57_17040	GvpL/GvpF family gas vesicle protein; gas vesicle protein; gas vesicle structural protein GvpA; gas vesicle protein GvpR
+NBRC	CP035094.1	3629888	3655990	26.1	27	19	27	26	3	EQG57_18690	EQG57_18825	ISL3 family transposase; DMT family transporter; amidohydrolase; carboxymuconolactone decarboxylase family protein
+NBRC	CP035094.1	3670410	3681205	10.8	12	5	9	42	0	EQG57_18895	EQG57_18960	MFS transporter; transcriptional regulator; LysR family transcriptional regulator; MarR family transcriptional regulator
+NBRC	CP035094.1	3702580	3732171	29.6	35	13	32	43	1	EQG57_19070	EQG57_19245	YihY/virulence factor BrkB family protein; mechanosensitive ion channel; cation transporter; GlsB/YeaQ/YmgE family stress response membrane protein
+NBRC	CP035094.1	3742540	3749288	6.7	8	1	8	12	1	EQG57_19310	EQG57_19345	GntR family transcriptional regulator; fructoselysine 6-kinase; amino acid ABC transporter ATP-binding protein; amino acid ABC transporter permease
+NBRC	CP035094.1	3805535	3820141	14.6	15	2	10	47	0	EQG57_19635	EQG57_19710	DUF3231 family protein; spore germination protein; Ger(x)C family spore germination protein; MerR family transcriptional regulator
+NBRC	CP035094.1	3941923	3952305	10.4	8	2	6	0	0	EQG57_20400	EQG57_20435	aromatic ring-hydroxylating dioxygenase subunit alpha; DHA2 family efflux MFS transporter permease subunit; TetR/AcrR family transcriptional regulator; carbohydrate ABC transporter permease
+NBRC	CP035094.1	4528650	4576063	47.4	67	66	67	52	3	EQG57_23230	EQG57_23560	XRE family transcriptional regulator; TIGR04255 family protein; LysM peptidoglycan-binding domain-containing protein; PTS mannose transporter subunit IID
+NBRC	CP035095.1	295	293084	292.8	298	218	293	34	27	EQG57_27520	EQG57_29090	transposase; DNA-binding anti-repressor SinI; MarR family transcriptional regulator; ISL3 family transposase
+NBRC	CP035096.1	1	74777	74.8	65	40	64	20	7	EQG57_29130	EQG57_29450	ABC transporter ATP-binding protein; transcriptional regulator; MerR family transcriptional regulator; DNA-binding anti-repressor SinI
+NBRC	CP035097.1	543	10674	10.1	9	8	9	44	0	EQG57_29455	EQG57_29495	cell wall hydrolase; molybdopterin-guanine dinucleotide biosynthesis protein MobA; replication protein; MerR family transcriptional regulator
+NBRC	CP035098.1	463	10509	10.0	10	8	10	50	1	EQG57_29500	EQG57_29545	DNA-binding protein; MarR family transcriptional regulator; relaxase/mobilization nuclease domain-containing protein; plasmid mobilization relaxosome protein MobC

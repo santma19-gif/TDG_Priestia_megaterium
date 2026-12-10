@@ -1,0 +1,22 @@
+reaction_id	locus_tag	in_gff	gff_gene	gff_product	gpr
+bm01248	BMD_0785	True	aepX	phosphoenolpyruvate phosphomutase	BMD_0785
+bm01140	BMD_3230	True	phnW	2-aminoethylphosphonate--pyruvate transaminase	BMD_3230
+bm01147	BMD_3231	True	phnX	phosphonoacetaldehyde hydrolase	BMD_3231
+bm01178	BMD_3248	True		Riboflavin synthase/Ferredoxin reductase FAD binding domain protein	BMD_3248
+bm01179	BMD_3248	True		Riboflavin synthase/Ferredoxin reductase FAD binding domain protein	BMD_3248
+bm01180	BMD_3248	True		Riboflavin synthase/Ferredoxin reductase FAD binding domain protein	BMD_3248
+bm01144	BMD_1488	True	selA	L-seryl-tRNA(Sec) selenium transferase	BMD_1488
+bm00458	BMD_4866	True	fldA	flavodoxin	BMD_4866
+bm00656	BMD_0969	True	bluB	cob(II)yrinic acid a,c-diamide reductase	BMD_0969
+bm01205	BMD_4226	True	fmt	methionyl-tRNA formyltransferase	BMD_4226
+bm01226	BMD_1928	True		3-mercaptopyruvate sulfurtransferase (Rhodanese-like protein) (MST)	BMD_1928
+bm00639	BMD_2116	True	thiE	thiamine-phosphate pyrophosphorylase	BMD_2116
+bm01156	BMD_3584	True		carboxymuconolactone decarboxylase family protein	(BMD_3584 or BMD_3639 or BMD_5007)
+bm01156	BMD_3639	True		carboxymuconolactone decarboxylase family protein	(BMD_3584 or BMD_3639 or BMD_5007)
+bm01156	BMD_5007	True		4-carboxymuconolactone decarboxylase	(BMD_3584 or BMD_3639 or BMD_5007)
+bm01154	BMD_3569	True	kynB	arylformamidase	BMD_3569
+bm01174	BMD_1237	True	mtnD	1,2-dihydroxy-3-keto-5-methylthiopentene dioxygenase	BMD_1237
+bm01200	BMD_0603	True	hemG	protoporphyrinogen oxidase	(BMD_0603 or BMD_3691)
+bm01200	BMD_3691	True		hypothetical protein	(BMD_0603 or BMD_3691)
+bm01163	BMD_1715	True		HMGL-like family protein	(BMD_1715 or BMD_3572)
+bm01163	BMD_3572	True	dmpG	4-hydroxy-2-oxovalerate aldolase	(BMD_1715 or BMD_3572)

@@ -1,0 +1,17 @@
+ENTRY       R05566                      Reaction
+NAME        UDP-N-acetyl-alpha-D-mannosamine:N-acetyl-alpha-D-glucosaminyldiphospho-ditrans,octacis-undecaprenol 4-beta-N-acetylmannosaminyltransferase (configuration-inverting)
+DEFINITION  UDP-N-acetyl-D-mannosamine + N-Acetyl-D-glucosaminyldiphosphoundecaprenol <=> UDP + N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol
+EQUATION    C01170 + C01289 <=> C00015 + C04881
+REMARK      Same as: R06129
+RCLASS      RC00005  C00015_C01170
+            RC00049  C01289_C04881
+ENZYME      2.4.1.187
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.187
+                 R05566  UDP-N-acetyl-D-mannosamine + N-Acetyl-D-glucosaminyldiphosphoundecaprenol <=> UDP + N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol
+ORTHOLOGY   K05946  N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase [EC:2.4.1.187]
+DBLINKS     RHEA: 16056
+///

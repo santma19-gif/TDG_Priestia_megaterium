@@ -1,0 +1,21 @@
+reaction_id	name	name_chain_token	name_chain_length	own_equation_matches	offsets_with_matching_chain
+bm00682	beta-ketoacyl-[acyl-carrier-protein] synthase II			False	
+bm00683	beta-ketoacyl-[acyl-carrier-protein] synthase II			False	
+bm01535	Tetradecanoyl-[acyl-carrier protein]:malonyl-[acyl-carrier-protein]|C-acyltransferase (decarboxylating)|3-oxoacyl-[acyl-carrier-protein] synthase (n-C16:0)|3oxoacyl-acp synthase (c16:0)	c16:0	16	False	1
+bm01536	dodecanoyl-[acyl-carrier-protein]:malonyl-[acyl-carrier-protein]|C-acyltransferase (decarboxylating)|3-oxoacyl-[acyl-carrier-protein] synthase (n-C14:0)|3oxoacyl-acp synthase (c14:0)	c14:0	14	True	-2;0;1
+bm01537	butyryl-[acyl-carrier protein]:malonyl-[acyl-carrier-protein]|C-acyltransferase (decarboxylating)|3-oxoacyl-[acyl-carrier-protein] synthase (n-C6:0)|3oxoacyl-acp synthase (c6:0)	c6:0	6	False	1;4
+bm01539	Decanoyl-[acyl-carrier protein]:malonyl-[acyl-carrier-protein]|C-acyltransferase (decarboxylating)|3-oxoacyl-[acyl-carrier-protein] synthase (n-C12:0)|3oxoacyl-acp synthase (c12:0)	c12:0	12	False	-2;1
+bm01540	acetyl-CoA:[acyl-carrier-protein] S-acetyltransferase|Acetyl-CoA ACP transacylase|Acetyl-CoA ACP transacylase, mitochondrial|ACOATA|Acetyl-CoAACPtransacylase	acetyl	2	False	-1
+bm01516	aldehyde reductase			False	
+bm01517	Hexanoyl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing)|enoyl-[acyl-carrier-protein] reductase (NADH) (n-C6:0)|2enoyl-acp reductase (c6:0)	c6:0	6	False	1
+bm01519	Hexadecanoyl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing)|2enoyl-acp reductase (c16:0)	c16:0	16	False	1
+bm01520	(3R)-3-Hydroxybutanoyl-[acyl-carrier-protein] hydro-lyase|3hydroxyacyl-acp dehydratase (c4:0)	c4:0	4	False	1
+bm01559	Dodecanoyl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing)|enoyl-[acyl-carrier-protein] reductase (NADH) (n-C12:0)|2enoyl-acp reductase (c12:0)	c12:0	12	True	0
+bm01542	Octanoyl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing and|thioester-hydrolysing)|enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C8:0)	c8:0	8	False	-1;1
+bm01543	Butyryl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing and|thioester-hydrolysing)|enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C4:0)	c4:0	4	False	-4;1
+bm01545	Dodecanoyl-[acyl-carrier protein]: malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing and|thioester-hydrolysing)|enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C12:0)	c12:0	12	False	1
+bm01546	Decanoyl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing and|thioester-hydrolysing)|enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C10:0)	c10:0	10	False	1
+bm01547	Hexanoyl-[acyl-carrier protein]:oxoacyl- and enoyl-reducing and|thioester-hydrolysing)|enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C6:0)	c6:0	6	False	1
+bm00688	enoyl-[acyl-carrier-protein] reductase (NADPH, Si-specific)			False	
+bm00689	enoyl-[acyl-carrier-protein] reductase (NADPH, Si-specific)			False	
+bm00696	lipoic acid synthetase			False	

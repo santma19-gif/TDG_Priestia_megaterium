@@ -1,0 +1,4 @@
+session_id	name	themes	partial_questions	evidence	note
+S1	Sesión ChEBI	TX01;TX02;TS06	G4-Q02 (parte de forma química de CDP-glicerol)	Pares fórmula-carga, estados de protonación e identidad química (D2)	Vista complementaria por fuente; no cambia el orden de research_priorities.tsv
+S2	Sesión Rhea	TS01;TS05;TS07	Partes de ecuación curada de G3-Q02, G6-Q03, G7-Q03, G7-Q07, G9-Q01 (TX01) y G8-Q01 (TX02)	Ecuaciones curadas y presencia de H+	Vista complementaria por fuente; no cambia el orden de research_priorities.tsv
+S3	Otras fuentes	TS02;TD01;TS03;TS04;TB01;TR01	G7-Q01 (identidad del anómero y decisión de modelado)	KEGG, UniProt, modelo plantilla y antecedentes de los bloques anteriores	Vista complementaria por fuente; no cambia el orden de research_priorities.tsv

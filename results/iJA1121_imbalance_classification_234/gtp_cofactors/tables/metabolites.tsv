@@ -1,0 +1,26 @@
+metabolite	name	formula	charge	compartment	electron_parity	generic_formula	kegg_compound	id_style	currency	n_reactions_in_group	reactions_in_group	same_formula_and_charge	n_internal_reactions_model	n_internal_balanced_model	h_offset_exercise
+ADP[c]	ADP	C10H12N5O10P2	-2	c	impar	False	C00008	otro	True	1	bm01252		171	141	+2:cierra 2, abre 165
+AMP[c]	AMP	C10H12N5O7P	-2	c	par	False	C00020	otro	True	1	bm01206	3AMP[c];DGMP[c]	57	19	+1:cierra 20, abre 32;+2:cierra 4, abre 32
+ATP[c]	ATP	C10H12N5O13P3	-3	c	impar	False	C00002	otro	True	2	bm01224;bm01252		229	162	-1:cierra 21, abre 197;+2:cierra 4, abre 197;+1:cierra 3, abre 197;-2:cierra 3, abre 197
+C05924[c]	Molybdopterin	C10H14N5O6PS2	0	c	par	False	C05924	KEGG_C	False	1	bm01224		1	0	
+C06232[c]	Molybdate	H2MoO4	0	c	no_evaluable	False	C06232	KEGG_C	False	1	bm01206		1	0	
+C15996[c]	7-Cyano-7-carbaguanine	C7H5N5O	0	c	par	False	C15996	KEGG_C	False	1	bm01252		2	1	
+C18237[c]	Molybdoenzymemolybdenumcofactor	C10H12MoN5O8PS2	0	c	no_evaluable	False	C18237	KEGG_C	False	3	bm01206;bm01142;bm01225		3	0	+1:cierra 2, abre 0
+C19848[c]	Adenylatedmolybdopterin	C20H26N10O12P2S2	0	c	par	False	C19848	KEGG_C	False	2	bm01224;bm01206		2	0	
+C19871[c]	Guanylylmolybdenumcofactor	C20H24MoN10O15P2S2	0	c	no_evaluable	False	C19871	KEGG_C	False	1	bm01225		1	0	
+C20239[c]	6-Carboxy-5,6,7,8-tetrahydropterin	C7H9N5O3	0	c	par	False	C20239	KEGG_C	False	1	bm01239		2	1	
+C20248[c]	7-Carboxy-7-carbaguanine	C7H6N4O3	0	c	par	False	C20248	KEGG_C	False	2	bm01239;bm01252		2	0	
+C21065[c]	7,8-Dihydroxanthopterin	C6H7N5O2	0	c	par	False	C21065	KEGG_C	False	1	bm01175		1	0	
+C21310[c]	(8S)-3',8-Cyclo-7,8-dihydroguanosine5'-triphosphate	C10H16N5O14P3	0	c	par	False	C21310	KEGG_C	False	1	bm01240		1	0	
+C21485[c]	Cytidylylmolybdenumcofactor	C19H24MoN8O15P2S2	0	c	no_evaluable	False	C21485	KEGG_C	False	1	bm01142		1	0	
+CTP[c]	CTP	C9H12N3O14P3	-3	c	impar	False	C00063	otro	True	1	bm01142		17	10	+1:cierra 2, abre 15
+DHP[c]	7,8-Dihydroneopterin	C9H13N5O4	0	c	par	False	C04874	otro	False	1	bm01175	C21008[c]	5	3	
+FOR[c]	Formate	CHO2	-1	c	par	False	C00058	otro	False	1	bm01175	FOR[e]	13	10	+1:cierra 3, abre 10
+GLAL[c]	Glycolaldehyde	C2H4O2	0	c	par	False	C00266	otro	False	1	bm01175		4	3	
+GTP[c]	GTP	C10H12N5O14P3	-3	c	impar	False	C00044	otro	True	1	bm01225		12	5	
+H2O[c]	H2O	H2O	0	c	par	False	C00001	otro	True	3	bm01240;bm01206;bm01252	H2O[e]	445	379	-1:cierra 8, abre 414;+2:cierra 5, abre 414;-2:cierra 3, abre 414;+1:cierra 2, abre 414
+NH3[c]	Ammonia	H4N	1	c	par	False	C00014	otro	False	2	bm01239;bm01252	NH3[e]	67	60	+1:cierra 2, abre 62
+O2[c]	O2	O2	0	c	par	False	C00007	otro	True	1	bm01175	O2[e]	46	31	-1:cierra 3, abre 36
+PI[c]	Orthophosphate	HO4P	-2	c	par	False	C00009	otro	True	1	bm01252	PI[e]	180	149	+2:cierra 5, abre 168;-2:cierra 2, abre 168
+PPI[c]	Diphosphate	HO7P2	-2	c	impar	False	C00013	otro	True	4	bm01240;bm01224;bm01142;bm01225		110	34	+1:cierra 22, abre 75;-1:cierra 4, abre 75;-2:cierra 3, abre 75;-3:cierra 3, abre 75
+PRECZ[c]	PrecursorZ	C10H12N5O8P	-2	c	par	False	C18239	otro	False	1	bm01240	GMP[c];3GMP[c]	1	0	

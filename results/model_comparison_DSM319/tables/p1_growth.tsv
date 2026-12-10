@@ -1,0 +1,11 @@
+escenario	modelo	n_entradas	crecimiento	estado_solver	nota
+C	iJA1121	15	0.2381162766831524	optimal	medio propio publicado
+C	gapseq_DSM319	21	0.6077240410772914	optimal	medio propio de gapseq (gap-filling)
+A	iJA1121	15	0.23811627668312216	optimal	idéntico a C
+A	gapseq_DSM319	13	0.0	optimal	sin equivalente: FORMIE[e], SME3P[e]
+A1	iJA1121	13	0.23200623920292673	optimal	cerradas: FORMIE[e], SME3P[e]
+A1	gapseq_DSM319	13	0.0	optimal	idéntico a A
+A2	iJA1121	12	0.23200623920292604	optimal	A1 sin metanol
+A2	gapseq_DSM319	12	0.0	optimal	A1 sin metanol
+B1	gapseq_DSM319	19	19.291476867776908	optimal	A1 + Mn2+, Zn2+, Cu2+, Cl-, Cobalt, Fe3+
+B2	gapseq_DSM319	18	0.4983079959789419	optimal	A2 + Mn2+, Zn2+, Cu2+, Cl-, Cobalt, Fe3+

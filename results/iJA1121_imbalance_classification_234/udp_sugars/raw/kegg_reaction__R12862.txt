@@ -1,0 +1,17 @@
+ENTRY       R12862                      Reaction
+DEFINITION  n UDP-D-glucose + PolyGroP-WTA <=> n UDP + alpha-Glycosylated WTA
+EQUATION    n G10608 + G13166 <=> n G10619 + G13167
+REMARK      Same as: R12807
+ENZYME      2.4.1.52
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.52
+                 R12862  n UDP-D-glucose + PolyGroP-WTA <=> n UDP + alpha-Glycosylated WTA
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R12862
+ORTHOLOGY   K00712  poly(glycerol-phosphate) alpha-glucosyltransferase [EC:2.4.1.52]
+///

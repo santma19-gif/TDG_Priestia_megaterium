@@ -1,0 +1,10 @@
+reaction_id	cdp_dag	cdp_dag_name	cdp_dag_sbml	cdp_dag_charge	R2_inferred_from_CHEBI_58332	R_is_saturated_alkyl	cdp_dag_charge_match	phosphatidylserine	ps_name	ps_sbml	ps_charge_sbml	ps_expected_from_CHEBI_57262	ps_expected_charge	delta_H_sbml_minus_expected	formula_other_elements_match	bigg_ps	bigg_ps_formula	bigg_ps_charge
+bm00534	cpd15683[c]	CDP-1,2-diisoheptadecanoylglycerol	C46H83N3O15P2	-2	C32H66	True	True	cpd15689[c]	Diisoheptadecanoylphosphatidylserine	C40H76NO10P	-2	C40H77NO10P	-1	-1	True			
+bm00535	cpd15684[c]	CDP-1,2-dianteisoheptadecanoylglycerol	C46H83N3O15P2	-2	C32H66	True	True	cpd15690[c]	Dianteisoheptadecanoylphosphatidylserine	C40H76NO10P	-2	C40H77NO10P	-1	-1	True			
+bm00536	cpd15685[c]	CDP-1,2-diisotetradecanoylglycerol	C40H71N3O15P2	-2	C26H54	True	True	cpd15691[c]	Diisotetradecanoylphosphatidylserine	C34H64NO10P	-2	C34H65NO10P	-1	-1	True			
+bm00537	cpd15686[c]	CDP-1,2-diisopentadecanoylglycerol	C42H75N3O15P2	-2	C28H58	True	True	cpd15692[c]	Diisopentadecanoylphosphatidylserine	C36H68NO10P	-2	C36H69NO10P	-1	-1	True			
+bm00538	cpd15687[c]	CDP-1,2-dianteisopentadecanoylglycerol	C42H75N3O15P2	-2	C28H58	True	True	cpd15693[c]	Dianteisopentadecanoylphosphatidylserine	C36H68NO10P	-2	C36H69NO10P	-1	-1	True			
+bm00539	cpd15688[c]	CDP-1,2-diisohexadecanoylglycerol	C44H79N3O15P2	-2	C30H62	True	True	cpd15694[c]	Diisohexadecanoylphosphatidylserine	C38H72NO10P	-2	C38H73NO10P	-1	-1	True			
+bm00623	cpd15423[c]	CDP-1,2-ditetradecanoylglycerol	C40H71N3O15P2	-2	C26H54	True	True	cpd15553[c]	phosphatidylserineditetradecanoyl	C34H64NO10P	-2	C34H65NO10P	-1	-1	True	ps140	C34H65N1O10P1	-1
+bm00624	cpd15419[c]	CDP-1,2-dihexadecanoylglycerol	C44H79N3O15P2	-2	C30H62	True	True	cpd15555[c]	phosphatidylserinedihexadecanoyl|phosphatidylserine(dihexadecanoyl,n-C16:0)	C38H72NO10P	-2	C38H73NO10P	-1	-1	True	ps160	C38H73N1O10P1	-1
+bm00625	cpd15421[c]	CDP-1,2-dioctadecanoylglycerol	C48H87N3O15P2	-2	C34H70	True	True	cpd15557[c]	phosphatidylserinedioctadecanoyl|phosphatidylserine(dioctadecanoyl,n-C18:0)	C42H80NO10P	-2	C42H81NO10P	-1	-1	True	ps180	C42H81N1O10P1	-1

@@ -1,0 +1,91 @@
+metabolite	name	formula	charge	compartment	electron_parity	generic_formula	kegg_compound	id_style	currency	n_reactions_in_group	reactions_in_group	same_formula_and_charge	n_internal_reactions_model	n_internal_balanced_model	h_offset_exercise
+2MAHMP[c]	2-Methyl-4-amino-5-hydroxymethylpyrimidinediphosphate	C6H8N3O7P2	-3	c	par	False	C04752	otro	False	1	bm00639		3	1	
+5ODHF2A[c]	5-oxo-4,5-dihydro-2-furylacetate	C6H5O4	-1	c	par	False	C03586	otro	False	1	bm01156		1	0	
+ACAL[c]	Acetaldehyde	C2H4O	0	c	par	False	C00084	otro	False	2	bm01147;bm01163		12	8	
+ADP[c]	ADP	C10H12N5O10P2	-2	c	impar	False	C00008	otro	True	1	bm00458		171	141	+2:cierra 2, abre 165
+ALA[c]	L-Alanine	C3H7NO2	0	c	par	False	C00041	otro	False	1	bm01140	bALA[c];SARC[c];DALA[c];ALA[e];DALA[e]	24	20	-1:cierra 2, abre 21
+AMP[c]	AMP	C10H12N5O7P	-2	c	par	False	C00020	otro	True	1	bm01145	3AMP[c];DGMP[c]	57	19	+1:cierra 20, abre 32;+2:cierra 4, abre 32
+ATP[c]	ATP	C10H12N5O13P3	-3	c	impar	False	C00002	otro	True	2	bm01145;bm00458		229	162	-1:cierra 21, abre 197;+2:cierra 4, abre 197;+1:cierra 3, abre 197;-2:cierra 3, abre 197
+C00162[c]	Fattyacid	CHO2R	0	c	no_evaluable	True	C00162	KEGG_C	False	1	bm01180		5	2	+1:cierra 2, abre 2
+C00177[c]	Cyanideion	CN	0	c	impar	False	C00177	KEGG_C	False	1	bm01226		1	0	
+C00237[c]	Carbonmonoxide	CO	0	c	par	False	C00237	KEGG_C	False	1	bm01174		1	0	
+C00296[c]	Quinate	C7H12O6	0	c	par	False	C00296	KEGG_C	False	1	bm01662	C00296[e]	2	1	
+C01278[c]	2-Carboxy-2,5-dihydro-5-oxofuran-2-acetate	C7H6O6	0	c	par	False	C01278	KEGG_C	False	1	bm01156		1	0	
+C01598[c]	Melatonin	C13H16N2O2	0	c	par	False	C01598	KEGG_C	False	1	bm01179		1	0	
+C01755[c]	Thiocyanate	CHNS	0	c	par	False	C01755	KEGG_C	False	1	bm01226		1	0	
+C02798[c]	3-Phosphonopyruvate	C3H5O6P	0	c	par	False	C02798	KEGG_C	False	1	bm01248		2	1	
+C03024[c]	Reduced flavoprotein	H2R	0	c	no_evaluable	True		KEGG_C	False	3	bm01178;bm01179;bm01180		3	0	
+C03161[c]	Oxidized flavoprotein	PR	0	c	no_evaluable	True		KEGG_C	False	3	bm01178;bm01179;bm01180		3	0	
+C03167[c]	Phosphonoacetaldehyde	C2H5O4P	0	c	par	False	C03167	KEGG_C	False	2	bm01140;bm01147		3	1	
+C03294[c]	N-Formylmethionyl-tRNA	C21H30N6O12PSRC5H8O6PR	0	c	no_evaluable	True	C03294	KEGG_C	False	1	bm01205		1	0	
+C03557[c]	2-Aminoethylphosphonate	C2H8NO3P	0	c	par	False	C03557	KEGG_C	False	1	bm01140		1	0	
+C03589[c]	4-Hydroxy-2-oxopentanoate	C5H8O4	0	c	par	False	C03589	KEGG_C	False	1	bm01163	DIHY23DIO[c];C00489[c]	1	0	
+C05102[c]	alpha-Hydroxyfattyacid	C2H3O3R	0	c	no_evaluable	True	C05102	KEGG_C	False	1	bm01180		1	0	
+C05172[c]	Selenophosphoricacid	H3PO3Se	0	c	no_evaluable	False	C05172	KEGG_C	False	2	bm01144;bm01145		2	0	
+C05643[c]	6-Hydroxymelatonin	C13H16N2O3	0	c	par	False	C05643	KEGG_C	False	1	bm01179		1	0	
+C05648[c]	5-Hydroxy-N-formyl-L-kynurenine	C11H12N2O5	0	c	par	False	C05648	KEGG_C	False	1	bm01154		1	0	
+C05651[c]	5-Hydroxykynurenine	C10H12N2O4	0	c	par	False	C05651	KEGG_C	False	1	bm01154		1	0	
+C05770[c]	CoproporphyrinIII	C36H38N4O8	0	c	par	False	C05770	KEGG_C	False	1	bm01200		2	1	
+C06481[c]	L-Seryl-tRNA(Sec)	C13H22NO12PR2C5H8O6PR	0	c	no_evaluable	True	C06481	KEGG_C	False	1	bm01144		1	0	
+C06482[c]	L-Selenocysteinyl-tRNA(Sec)	C13H22NO11PSeR2C5H8O6PR	0	c	no_evaluable	True	C06482	KEGG_C	False	1	bm01144		1	0	
+C06604[c]	Parathion	C10H14NO5PS	0	c	par	False	C06604	KEGG_C	False	1	bm01178		1	0	
+C06606[c]	Paraoxon	C10H14NO6P	0	c	par	False	C06606	KEGG_C	False	1	bm01178		1	0	
+C08276[c]	3-(Methylthio)propanoate	C4H8O2S	0	c	par	False	C08276	KEGG_C	False	1	bm01174		1	0	
+C20247[c]	2-(2-Carboxy-4-methylthiazol-5-yl)ethylphosphate	C7H10NO6PS	0	c	par	False	C20247	KEGG_C	False	1	bm00639	C20246[c]	2	1	
+CO2[c]	CO2	CO2	0	c	par	False	C00011	otro	True	2	bm00639;bm01156	CO2[e]	118	88	-4:cierra 6, abre 98;+1:cierra 4, abre 98
+CPGIII[c]	CoproporphyrinogenIII	C36H40N4O8	-4	c	par	False	C03263	otro	False	1	bm01200	CPGI[c]	3	2	
+D5MPO[c]	1,2-Dihydroxy-5-(methylthio)pent-1-en-3-one	C6H10O3S	0	c	par	False	C15606	otro	False	1	bm01174		3	2	
+DIMBEN[c]	Dimethylbenzimidazole	C9H10N2	0	c	par	False	C03114	otro	False	1	bm00656		2	1	
+DQT[c]	3-Dehydroquinate	C7H9O6	-1	c	par	False	C00944	otro	False	1	bm01662		3	2	
+E4P[c]	D-Erythrose4-phosphate	C4H7O7P	-2	c	par	False	C00279	otro	False	1	bm00656		4	0	
+FADH2[c]	FADH2	C27H33N9O15P2	-2	c	par	False	C01352	otro	True	1	bm00458		16	14	
+FAD[c]	FAD	C27H31N9O15P2	-2	c	par	False	C00016	otro	True	1	bm00458		18	15	
+FMNH2[c]	FMNH2	C17H21N4O9P	-2	c	par	False	C01847	otro	False	1	bm00656		9	5	
+FOR[c]	Formate	CHO2	-1	c	par	False	C00058	otro	False	2	bm01154;bm01174	FOR[e]	13	10	+1:cierra 3, abre 10
+FTHF[c]	10-Formyltetrahydrofolate	C20H21N7O7	-2	c	par	False	C00234	otro	False	1	bm01205	5FTHF[c]	6	5	
+H2O2[c]	H2O2	H2O2	0	c	par	False	C00027	otro	False	1	bm01200		12	11	
+H2O[c]	H2O	H2O	0	c	par	False	C00001	otro	True	8	bm01147;bm01178;bm01179;bm01180;bm01145;bm00458;bm00656;bm01154	H2O[e]	445	379	-1:cierra 8, abre 414;+2:cierra 5, abre 414;-2:cierra 3, abre 414;+1:cierra 2, abre 414
+H2SO3[c]	Sulfite	HO3S	-1	c	par	False	C00094	otro	False	1	bm01226		17	6	
+H[c]	H+	H	1	c	par	False	C00080	otro	True	3	bm00458;bm00656;bm01662	H[e]	758	626	
+LMETTRNA[c]	L-Methionyl-tRNA(Met)	C5H11NO2SX	1	c	no_evaluable	True	C02430	otro	False	1	bm01205		2	1	
+N2[c]	nitrogen	N2	0	c	par	False		otro	False	2	bm00458;bm00656	N2[e]	3	1	
+NADH[c]	NADH	C21H27N7O14P2	-2	c	par	False	C00004	otro	True	1	bm01662		138	124	+1:cierra 2, abre 126
+NAD[c]	NAD+	C21H26N7O14P2	-1	c	par	False	C00003	otro	True	1	bm01662		141	127	-1:cierra 2, abre 129
+NH3[c]	Ammonia	H4N	1	c	par	False	C00014	otro	False	1	bm00458	NH3[e]	67	60	+1:cierra 2, abre 62
+O2[c]	O2	O2	0	c	par	False	C00007	otro	True	6	bm01178;bm01179;bm01180;bm00656;bm01174;bm01200	O2[e]	46	31	-1:cierra 3, abre 36
+PEP[c]	Phosphoenolpyruvate	C3H2O6P	-2	c	impar	False	C00074	otro	False	1	bm01248		22	2	
+PI[c]	Orthophosphate	HO4P	-2	c	par	False	C00009	otro	True	4	bm01147;bm01144;bm01145;bm00458	PI[e]	180	149	+2:cierra 5, abre 168;-2:cierra 2, abre 168
+PPI[c]	Diphosphate	HO7P2	-2	c	impar	False	C00013	otro	True	1	bm00639		110	34	+1:cierra 22, abre 75;-1:cierra 4, abre 75;-2:cierra 3, abre 75;-3:cierra 3, abre 75
+PYR[c]	Pyruvate	C3H3O3	-1	c	par	False	C00022	otro	False	2	bm01140;bm01163	3OPP[c];PYR[e]	52	32	+1:cierra 5, abre 46
+SELD[c]	selane	HSe	-1	c	no_evaluable	False	C01528	otro	False	1	bm01145		3	2	
+S[c]	Sulfur	S	0	c	par	False	C00087	otro	False	1	bm01178		2	1	
+THF[c]	Tetrahydrofolate	C19H21N7O6	-2	c	par	False	C00101	otro	False	1	bm01205		13	12	
+THJ[c]	Thiosulfate	HO3S2	-1	c	par	False	C00320	otro	False	1	bm01226	THJ[e]	4	3	
+THMP[c]	Thiaminmonophosphate	C12H16N4O4PS	-1	c	par	False	C01081	otro	False	1	bm00639		4	2	
+cpd15529[c]	phosphatidylethanolamineditetradecanoyl	C33H66NO8P	0	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15697[c]	2	1	
+cpd15531[c]	phosphatidylethanolaminedihexadecanoyl|phosphatidylethanolamine(dihexadecanoyl,n-C16:0)	C37H74NO8P	0	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15700[c]	2	1	
+cpd15533[c]	phosphatidylethanolaminedioctadecanoyl|phosphatidylethanolamine(dioctadecanoyl,n-C18:0)	C41H82NO8P	0	c	par	False		ModelSEED_cpd	False	1	bm01406		2	1	
+cpd15536[c]	Phosphatidylglycerolditetradecanoyl	C34H66O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15724[c]	5	2	
+cpd15538[c]	Phosphatidylglyceroldihexadecanoyl|Phosphatidylglycerol(dihexadecanoyl,n-C16:0)	C38H74O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15727[c]	5	2	
+cpd15540[c]	Phosphatidylglyceroldioctadecanoyl	C42H82O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm01406		5	2	
+cpd15695[c]	Diisoheptadecanoylphosphatidylethanolamine	C39H78NO8P	0	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15696[c]	2	1	
+cpd15696[c]	Dianteisoheptadecanoylphosphatidylethanolamine	C39H78NO8P	0	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15695[c]	2	1	
+cpd15697[c]	Diisotetradecanoylphosphatidylethanolamine	C33H66NO8P	0	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15529[c]	2	1	
+cpd15698[c]	Diisopentadecanoylphosphatidylethanolamine	C35H70NO8P	0	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15699[c]	2	1	
+cpd15699[c]	Dianteisopentadecanoylphosphatidylethanolamine	C35H70NO8P	0	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15698[c]	2	1	
+cpd15700[c]	Diisohexadecanoylphosphatidylethanolamine	C37H74NO8P	0	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15531[c]	2	1	
+cpd15722[c]	Diisoheptadecanoylphosphatidylglycerol	C40H78O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15723[c]	5	2	
+cpd15723[c]	Dianteisoheptadecanoylphosphatidylglycerol	C40H78O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15722[c]	5	2	
+cpd15724[c]	Diisotetradecanoylphosphatidylglycerol	C34H66O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15536[c]	3	1	
+cpd15725[c]	Diisopentadecanoylphosphatidylglycerol	C36H70O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15726[c]	5	2	
+cpd15726[c]	Dianteisopentadecanoylphosphatidylglycerol	C36H70O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15725[c]	5	2	
+cpd15727[c]	Diisohexadecanoylphosphatidylglycerol	C38H74O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15538[c]	5	2	
+cpd15791[c]	Palmitoylcardiolipin(B.megaterium)	C73H140O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15799[c]	3	1	
+cpd15792[c]	Myristoylcardiolipin(B.megaterium)	C65H124O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm01406		3	1	
+cpd15793[c]	Stearoylcardiolipin(B.megaterium)	C81H156O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm01406		3	1	
+cpd15794[c]	Isoheptadecanoylcardiolipin(B.megaterium)	C77H148O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15795[c]	3	1	
+cpd15795[c]	Anteisoheptadecanoylcardiolipin(B.megaterium)	C77H148O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15794[c]	3	1	
+cpd15797[c]	Isopentadecanoylcardiolipin(B.megaterium)	C69H132O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15798[c]	3	1	
+cpd15798[c]	Anteisopentadecanoylcardiolipin(B.megaterium)	C69H132O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15797[c]	3	1	
+cpd15799[c]	Isohexadecanoylcardiolipin(B.megaterium)	C73H140O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm01406	cpd15791[c]	3	1	
+cpd16488[c]	Genericlipidcontent	C20H28O	0	c	par	False		ModelSEED_cpd	False	1	bm01406		1	0	

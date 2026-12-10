@@ -1,0 +1,13 @@
+umbral	grupo	n	esencial_ambos	esencial_solo_iJA1121	esencial_solo_gapseq	no_esencial_ambos	concordancia	jaccard_esenciales
+abs	compartidos	754	78	35	54	587	0.882	0.467
+abs	genes_solo_iJA1121	354		12				
+abs	genes_solo_gapseq	301			3			
+rel	compartidos	754	78	35	54	587	0.882	0.467
+rel	genes_solo_iJA1121	354		12				
+rel	genes_solo_gapseq	301			3			
+abs	causa	13	esencial solo en gapseq: isoenzima_o_GPR_en_otro					
+abs	causa	39	esencial solo en gapseq: ruta_alternativa_en_otro					
+abs	causa	2	esencial solo en gapseq: sin_pareja					
+abs	causa	20	esencial solo en iJA1121: isoenzima_o_GPR_en_otro					
+abs	causa	14	esencial solo en iJA1121: ruta_alternativa_en_otro					
+abs	causa	1	esencial solo en iJA1121: sin_pareja					

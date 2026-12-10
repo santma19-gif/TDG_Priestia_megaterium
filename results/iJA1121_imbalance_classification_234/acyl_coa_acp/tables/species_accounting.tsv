@@ -1,0 +1,46 @@
+metabolite	name	formula	charge	id_style	annotation	electron_parity	reference	acyl_increment	H_excess	charge_excess	n_reactions_in_block	n_internal_reactions	n_internal_mass_balanced
+ACCOA[c]	Acetyl-CoA	C23H34N7O17P3S	-3	abreviatura	kegg.compound/C00024	impar	COA[c] + acilo	C2H2O	0	0	2	40	37
+ACP[c]	Acyl-carrierprotein	C11H21N2O7PRS	-1	abreviatura	kegg.compound/C00229	no_evaluable	referencia		0	0	9	48	32
+C00412[c]	Stearoyl-CoA	C39H70N7O17P3S	-3	KEGG_C	kegg.compound/C00412	impar	COA[c] + acilo	C18H34O	+4	0	3	3	0
+C00527[c]	Glutaryl-CoA	C26H42N7O19P3S	0	KEGG_C	kegg.compound/C00527	par	COA[c] + acilo	C5H6O3	+4	+3	1	2	0
+C01033[c]	2-Methylbutanoyl-CoA	C26H44N7O17P3S	0	KEGG_C	kegg.compound/C01033	par	COA[c] + acilo	C5H8O	+4	+3	1	3	0
+C06157[c]	[Dihydrolipoyllysine-residuesuccinyltransferase]S-glutaryldihydrolipoyllysine	C13H22NO4S2R	0	KEGG_C	kegg.compound/C06157	no_evaluable	C15973[c] + acilo		0	0	1	2	1
+C10OCOA[c]	3-Oxodecanoyl-CoA	C31H48N7O18P3S	-4	abreviatura	kegg.compound/C05265	par	COA[c] + acilo	C10H16O2	0	-1	1	3	2
+C140ACP[c]	Tetradecanoyl-[acp]	C25H47N2O8PRS	-1	abreviatura	kegg.compound/C05761	no_evaluable	ACP[c] + acilo		0	0	1	4	0
+C16254[c]	[Dihydrolipoyllysine-residuesuccinyltransferase]S-succinyldihydrolipoyllysine	C12H20NO4S2R	0	KEGG_C	kegg.compound/C16254	no_evaluable	C15973[c] + acilo		0	0	1	2	0
+COA[c]	CoA	C21H32N7O16P3S	-3	abreviatura	kegg.compound/C00010	impar	referencia		0	0	24	100	72
+GL3P[c]	sn-Glycerol3-phosphate	C3H7O6P	-1	abreviatura	kegg.compound/C00093	impar	referencia		0	0	3	25	21
+PMTCOA[c]	palmitoyl-CoA(n-C16:0CoA)	C37H62N7O17P3S	-3	abreviatura	kegg.compound/C00154	impar	COA[c] + acilo	C16H30O	0	0	1	7	5
+SUCCOA[c]	Succinyl-CoA	C25H35N7O19P3S	-4	abreviatura	kegg.compound/C00091	impar	COA[c] + acilo	C4H4O3	-1	-1	1	8	7
+TDCOA[c]	tetradecanoyl-CoA(C14:0CoA)	C35H62N7O17P3S	0	abreviatura		par	COA[c] + acilo	C14H26O	+4	+3	3	6	3
+cpd11432[c]	fa11coa|Iso-C17:0CoAIsoheptadecanoyl-CoA	C38H65N7O17P3S	-3	ModelSEED_cpd		par	COA[c] + acilo	C17H32O	+1	0	2	4	2
+cpd11434[c]	fa12coa|Anteiso-C17:0CoAAnteisoheptadecanoyl-CoA	C38H65N7O17P3S	-3	ModelSEED_cpd		par	COA[c] + acilo	C17H32O	+1	0	2	4	2
+cpd11435[c]	fa1coa|Iso-C14:0CoAIsotetradecanoyl-CoA	C35H59N7O17P3S	-3	ModelSEED_cpd		par	COA[c] + acilo	C14H26O	+1	0	2	4	2
+cpd11437[c]	fa3coa|Iso-C15:0CoAIsopentadecanoyl-CoA	C36H61N7O17P3S	-3	ModelSEED_cpd		par	COA[c] + acilo	C15H28O	+1	0	2	4	2
+cpd11439[c]	fa4coa|Anteiso-C15:0CoAAnteisopentadecanoyl-CoA	C36H61N7O17P3S	-3	ModelSEED_cpd		par	COA[c] + acilo	C15H28O	+1	0	2	4	2
+cpd11441[c]	fa6coa|Iso-C16:0CoAIsohexadecanoyl-CoA	C37H63N7O17P3S	-3	ModelSEED_cpd		par	COA[c] + acilo	C16H30O	+1	0	2	4	2
+cpd11495[c]	2-methylbutanoyl-ACP|2-methylbutyryl-ACP	C16H29N2O8PRS	-1	ModelSEED_cpd		no_evaluable	ACP[c] + acilo		0	0	1	3	2
+cpd11515[c]	12-methyl-tetra-decanoyl-ACP	C26H49N2O8PRS	-1	ModelSEED_cpd		no_evaluable	ACP[c] + acilo		0	0	1	4	3
+cpd11519[c]	14-methyl-hexa-decanoyl-ACP	C28H53N2O8PRS	-1	ModelSEED_cpd		no_evaluable	ACP[c] + acilo		0	0	1	3	2
+cpd11540[c]	13-methyl-tetra-decanoyl-ACP	C26H49N2O8PRS	-1	ModelSEED_cpd		no_evaluable	ACP[c] + acilo		0	0	1	4	3
+cpd11544[c]	15-methyl-hexa-decanoyl-ACP	C28H53N2O8PRS	-1	ModelSEED_cpd		no_evaluable	ACP[c] + acilo		0	0	1	3	2
+cpd11565[c]	12-methyl-tridecanoyl-ACP	C25H47N2O8PRS	-1	ModelSEED_cpd		no_evaluable	ACP[c] + acilo		0	0	1	4	3
+cpd11569[c]	14-methyl-pentadecanoyl-ACP	C27H51N2O8PRS	-1	ModelSEED_cpd		no_evaluable	ACP[c] + acilo		0	0	1	3	2
+cpd11573[c]	Octodecanoyl-ACP	C29H55N2O8PRS	-1	ModelSEED_cpd		no_evaluable	ACP[c] + acilo		0	0	1	3	2
+cpd15327[c]	1-hexadecanoyl-sn-glycerol3-phosphate	C19H38O7P	-1	ModelSEED_cpd		par	GL3P[c] + acilo		+1	0	1	2	1
+cpd15329[c]	1-octadecanoyl-sn-glycerol3-phosphate	C21H42O7P	-1	ModelSEED_cpd		par	GL3P[c] + acilo		+1	0	2	2	0
+cpd15331[c]	1-tetradecanoyl-sn-glycerol3-phosphate	C17H34O7P	-1	ModelSEED_cpd		par	GL3P[c] + acilo		+1	0	2	2	0
+cpd15522[c]	1,2-ditetradecanoyl-sn-glycerol3-phosphate	C31H60O8P	-1	ModelSEED_cpd		par	LPA + acilo		0	0	1	4	3
+cpd15526[c]	1,2-dioctadecanoyl-sn-glycerol3-phosphate	C39H76O8P	-1	ModelSEED_cpd		par	LPA + acilo		0	0	1	4	3
+cpd15671[c]	1-isoheptadecanoyl-sn-glycerol3-phosphate	C20H40O7P	-1	ModelSEED_cpd		par	GL3P[c] + acilo		+1	0	1	2	1
+cpd15672[c]	1-anteisoheptadecanoyl-sn-glycerol3-phosphate	C20H40O7P	-1	ModelSEED_cpd		par	GL3P[c] + acilo		+1	0	1	2	1
+cpd15673[c]	1-isotetradecanoyl-sn-glycerol3-phosphate	C17H34O7P	-1	ModelSEED_cpd		par	GL3P[c] + acilo		+1	0	1	2	1
+cpd15674[c]	1-isopentadecanoyl-sn-glycerol3-phosphate	C18H36O7P	-1	ModelSEED_cpd		par	GL3P[c] + acilo		+1	0	1	2	1
+cpd15675[c]	1-anteisopentadecanoyl-sn-glycerol3-phosphate	C18H36O7P	-1	ModelSEED_cpd		par	GL3P[c] + acilo		+1	0	1	2	1
+cpd15676[c]	1-isohexadecanoyl-sn-glycerol3-phosphate	C19H38O7P	-1	ModelSEED_cpd		par	GL3P[c] + acilo		+1	0	1	2	1
+cpd15677[c]	1,2-diisoheptadecanoyl-sn-glycerol3-phosphate	C37H72O8P	-1	ModelSEED_cpd		par	LPA + acilo		0	0	1	4	3
+cpd15678[c]	1,2-dianteisoheptadecanoyl-sn-glycerol3-phosphate	C37H72O8P	-1	ModelSEED_cpd		par	LPA + acilo		0	0	1	4	3
+cpd15679[c]	1,2-diisotetradecanoyl-sn-glycerol3-phosphate	C31H60O8P	-1	ModelSEED_cpd		par	LPA + acilo		0	0	1	4	3
+cpd15680[c]	1,2-diisopentadecanoyl-sn-glycerol3-phosphate	C33H64O8P	-1	ModelSEED_cpd		par	LPA + acilo		0	0	1	4	3
+cpd15681[c]	1,2-dianteisopentadecanoyl-sn-glycerol3-phosphate	C33H64O8P	-1	ModelSEED_cpd		par	LPA + acilo		0	0	1	4	3
+cpd15682[c]	1,2-diisohexadecanoyl-sn-glycerol3-phosphate	C35H68O8P	-1	ModelSEED_cpd		par	LPA + acilo		0	0	1	4	3

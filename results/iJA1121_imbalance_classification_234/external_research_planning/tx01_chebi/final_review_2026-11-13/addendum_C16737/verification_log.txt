@@ -1,0 +1,16 @@
+OK	01_35_especies	
+OK	02_otras_34_sin_cambio	
+OK	03_estado_previo_coherente_con_d2_changes	
+OK	04_totales_actuales	
+OK	05_C16737_Documentada_con_evidencia	
+OK	06_C16737_par_SBML_registrado_como_limitacion	
+FALLO	07_tablas_registros_y_revisiones_previas_intactos	['results/iJA1121_imbalance_classification_234/external_research_planning/tx01_chebi/structural_review/verification_log.txt']
+OK	08_tabla_reproducible	
+OK	09_informe_final_solo_cambios_de_C16737	5
+OK	10_decision_log_solo_fila_nueva_de_C16737	
+OK	11_aclaracion_registrada	
+FALLO	12_sin_cambios_fuera_del_alcance	{'mod': ['results/iJA1121_imbalance_classification_234/external_research_planning/tx01_chebi/structural_review/verification_log.txt'], 'gone': [], 'new': []}
+OK	13_git_status_igual	
+OK	14_obsidian_intacto	68
+OK	15_sin_niveles_de_reacciones	
+OK	16_sin_Rhea_ni_TX02	

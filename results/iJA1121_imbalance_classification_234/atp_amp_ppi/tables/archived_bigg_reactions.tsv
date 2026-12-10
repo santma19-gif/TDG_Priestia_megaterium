@@ -1,0 +1,3 @@
+reaction	name	equation	elemental_delta	charge_delta	models
+LIPO3S24_BS	Lipoteichoic acid synthesis  n24   unliked  D alanine substituted	2400.0 ala__D_c + 2400.0 atp_c + 2400.0 h2o_c + 2400.0 cdpglyc_c + d12dg_BS_c <=> 2400.0 amp_c + 2400.0 cmp_c + 4800.0 h_c + 2400.0 ppi_c + lipo3_24_BS_c	0	2160	iYO844
+TECA2S	Glycerol techoic acid synthesis (D-ala, n=25)	acgam_c + 25.0 ala__D_c + 25.0 atp_c + uacmam_c + 25.0 cdpglyc_c <=> 25.0 amp_c + 25.0 cmp_c + 26.0 h_c + 25.0 ppi_c + udp_c + gtca2_c	0	0	iSB619

@@ -1,0 +1,4 @@
+item	kind	n_tables	blocks	tables
+CYTD[c]	metabolito	2	CDP;UDP	cdp/tables_final/control_reactions.tsv;udp_sugars/tables/udp_control_reactions.tsv
+GLY[c]	metabolito	1	Siete	tables/critical_reactions_reference_7.tsv
+URI[c]	metabolito	1	UDP	udp_sugars/tables/udp_control_reactions.tsv

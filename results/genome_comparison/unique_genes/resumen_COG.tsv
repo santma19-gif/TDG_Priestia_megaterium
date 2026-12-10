@@ -1,0 +1,40 @@
+cepa	COG	descripcion	genes	pct	metabolica
+DSM	-	Sin categoría COG	200	55.2	False
+DSM	S	Función desconocida	51	14.1	False
+DSM	E	Transporte y metabolismo de aminoácidos	25	6.9	True
+DSM	G	Transporte y metabolismo de carbohidratos	19	5.2	True
+DSM	K	Transcripción	15	4.1	False
+DSM	T	Transducción de señales	13	3.6	False
+DSM	P	Transporte y metabolismo de iones inorgánicos	11	3.0	True
+DSM	M	Pared, membrana y envoltura	10	2.8	False
+DSM	Q	Metabolitos secundarios	7	1.9	True
+DSM	L	Replicación, recombinación y reparación	6	1.7	False
+DSM	C	Producción y conversión de energía	5	1.4	True
+DSM	V	Mecanismos de defensa	4	1.1	False
+DSM	N	Motilidad	3	0.8	False
+DSM	U	Tráfico intracelular y secreción	3	0.8	False
+DSM	F	Transporte y metabolismo de nucleótidos	2	0.6	True
+DSM	I	Transporte y metabolismo de lípidos	2	0.6	True
+DSM	J	Traducción y ribosomas	1	0.3	False
+DSM	O	Modificación postraduccional y chaperonas	1	0.3	False
+DSM	H	Transporte y metabolismo de coenzimas	1	0.3	True
+NBRC	-	Sin categoría COG	299	40.8	False
+NBRC	S	Función desconocida	158	21.6	False
+NBRC	L	Replicación, recombinación y reparación	66	9.0	False
+NBRC	K	Transcripción	44	6.0	False
+NBRC	M	Pared, membrana y envoltura	39	5.3	False
+NBRC	E	Transporte y metabolismo de aminoácidos	33	4.5	True
+NBRC	G	Transporte y metabolismo de carbohidratos	22	3.0	True
+NBRC	V	Mecanismos de defensa	14	1.9	False
+NBRC	T	Transducción de señales	13	1.8	False
+NBRC	P	Transporte y metabolismo de iones inorgánicos	12	1.6	True
+NBRC	D	Ciclo celular y división	9	1.2	False
+NBRC	C	Producción y conversión de energía	8	1.1	True
+NBRC	Q	Metabolitos secundarios	8	1.1	True
+NBRC	U	Tráfico intracelular y secreción	7	1.0	False
+NBRC	O	Modificación postraduccional y chaperonas	6	0.8	False
+NBRC	F	Transporte y metabolismo de nucleótidos	6	0.8	True
+NBRC	H	Transporte y metabolismo de coenzimas	5	0.7	True
+NBRC	I	Transporte y metabolismo de lípidos	5	0.7	True
+NBRC	J	Traducción y ribosomas	4	0.5	False
+NBRC	N	Motilidad	4	0.5	False

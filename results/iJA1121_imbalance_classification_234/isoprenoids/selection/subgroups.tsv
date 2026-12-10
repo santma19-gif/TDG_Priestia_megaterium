@@ -1,0 +1,3 @@
+subgroup	name	reactions	transformation
+SG1	Fitoeno sintasa en dos pasos	bm01201;bm01202	2 GGPP → prefitoeno difosfato + PPI; prefitoeno difosfato → fitoeno + PPI
+SG2	Elongación a pentaprenil difosfato	bm01629	IPP + GGPP → pentaprenil difosfato + PPI

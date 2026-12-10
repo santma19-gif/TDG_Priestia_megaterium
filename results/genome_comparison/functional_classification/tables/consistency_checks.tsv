@@ -1,0 +1,18 @@
+control	resultado	detalle
+1095 proteínas en la tabla maestra	OK	1095
+733 NBRC y 362 DSM	OK	{'NBRC': 733, 'DSM': 362}
+Mismos protein_id que presence_absence_full	OK	
+Clase y subtipo idénticos a presence_absence_full	OK	
+product NCBI idéntico a presence_absence_full	OK	
+locus_tag idéntico a presence_absence_full	OK	
+Mismos protein_id que la clasificación del 2026-11-07	OK	
+Cada proteína tiene exactamente una categoría principal	OK	
+La secundaria nunca coincide con la principal	OK	
+Producto NCBI y descripción eggNOG copiados sin cambios	OK	
+md5 sin cambios: results/genome_comparison/annotation_recovery/tables/master_annotation_table.tsv	OK	7ffda18f497b1c36c688e5077eafa710
+md5 sin cambios: results/genome_comparison/annotation_recovery/tables/annotation_records.tsv	OK	b631d2e0b4602f55a0af046a2252447a
+md5 sin cambios: results/genome_comparison/annotation_recovery/tables/product_inventory.tsv	OK	96995c4b0c1a3809f1d214e8cea7480a
+md5 sin cambios: results/genome_comparison/annotation_recovery/tables/summary_by_strain.tsv	OK	bc1b6b1c5965213f99d676bd7364c6c0
+md5 sin cambios: results/genome_comparison/presence_absence_full/tables/proteins.tsv	OK	30020d56ddb315d4542fae43292abd3d
+md5 sin cambios: results/genome_comparison/functional_differences/tables/functional_classification.tsv	OK	b367ab60d7965364cbffb78b42f3a627
+md5 sin cambios: results/genome_comparison/functional_classification/scripts/rules.py	OK	77f48baa4603e1e71908c0c0a0d2c516

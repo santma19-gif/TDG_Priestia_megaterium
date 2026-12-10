@@ -1,0 +1,9 @@
+feature	n_with	unbalanced_with	pct_with	n_without	unbalanced_without	pct_without
+metabolito_id_KEGG_C	204	120	58.8	1317	121	9.2
+metabolito_id_cpd	294	117	39.8	1227	124	10.1
+especie_electrones_impares	589	161	27.3	932	80	8.6
+formula_generica_RX	218	50	22.9	1303	191	14.7
+sin_EC	238	34	14.3	1283	207	16.1
+sin_GPR	142	25	17.6	1379	216	15.7
+nombre_no_congruente	42	15	35.7	1479	226	15.3
+transporte_Rt	189	0	0.0	1332	241	18.1

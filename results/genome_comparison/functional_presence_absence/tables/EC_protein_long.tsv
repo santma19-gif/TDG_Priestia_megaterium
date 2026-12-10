@@ -1,0 +1,83 @@
+EC	cepa	grupo	clase_pa	protein_id	nombre	desc
+3.4.13.21	NBRC	cand_NBRC_cromosoma	1c	QCY25710.1	ygaJ	Belongs to the peptidase S51 family
+1.11.1.6	NBRC	cand_NBRC_cromosoma	1c	QCY26824.1	katE	serves to protect cells from the toxic effects of hydrogen peroxide
+1.17.4.1	NBRC	cand_NBRC_cromosoma	1c	QCY27346.1	nrdA	Catalyzes the reduction of ribonucleotides to deoxyribonucleotides. May function to provide a pool of deoxyribonucleotide precursors for DNA repair during oxygen limitation and or for immediate growth after restoration of oxygen
+1.17.4.1	NBRC	cand_NBRC_cromosoma	1c	QCY27347.1	nrdA	Catalyzes the reduction of ribonucleotides to deoxyribonucleotides. May function to provide a pool of deoxyribonucleotide precursors for DNA repair during oxygen limitation and or for immediate growth after restoration of oxygen
+1.1.1.408	NBRC	cand_NBRC_cromosoma	2	QCY23315.1	pdxA	Belongs to the PdxA family
+1.1.1.409	NBRC	cand_NBRC_cromosoma	2	QCY23315.1	pdxA	Belongs to the PdxA family
+5.1.3.2	NBRC	cand_NBRC_cromosoma	2	QCY24091.1		GDP-mannose 4,6 dehydratase
+3.6.3.40	NBRC	cand_NBRC_cromosoma	2	QCY24105.1	tagH	Part of the ABC transporter complex TagGH involved in teichoic acids export. Responsible for energy coupling to the transport system
+1.1.1.271	NBRC	cand_NBRC_cromosoma	2	QCY24109.1	fcl	Catalyzes the two-step NADP-dependent conversion of GDP- 4-dehydro-6-deoxy-D-mannose to GDP-fucose, involving an epimerase and a reductase reaction
+4.2.1.47	NBRC	cand_NBRC_cromosoma	2	QCY24110.1	gmd	Catalyzes the conversion of GDP-D-mannose to GDP-4- dehydro-6-deoxy-D-mannose
+2.7.7.13	NBRC	cand_NBRC_cromosoma	2	QCY24122.1		mannose-1-phosphate guanylyltransferase
+5.3.1.8	NBRC	cand_NBRC_cromosoma	2	QCY24124.1	manA	mannose-6-phosphate isomerase
+2.3.1.247	NBRC	cand_NBRC_cromosoma	2	QCY24660.1		beta-keto acid cleavage enzyme
+4.2.1.141	NBRC	cand_NBRC_cromosoma	2	QCY24679.1		Fumarylacetoacetate (FAA) hydrolase family
+4.2.1.82	NBRC	cand_NBRC_cromosoma	2	QCY24683.1		Dehydratase family
+2.7.7.7	NBRC	cand_NBRC_cromosoma	2	QCY24790.1	polYB	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged DNA at stalled replication forks, which arise in vivo from mismatched or misaligned primer ends. These misaligned primers can be extended by PolIV. Exhibits no 3'-5' exonuclease (proofreading) activity. May be involved in translesional synthesis, in conjunction with the beta clamp from PolIII
+3.5.1.104	NBRC	cand_NBRC_cromosoma	2	QCY24849.1		Polysaccharide deacetylase
+3.1.1.81	NBRC	cand_NBRC_cromosoma	2	QCY25756.1		Metallo-beta-lactamase superfamily
+2.7.1.200	NBRC	cand_NBRC_cromosoma	2	QCY26172.1		COG3414 Phosphotransferase system, galactitol-specific IIB component
+2.7.1.200	NBRC	cand_NBRC_cromosoma	2	QCY26173.1		COG3414 Phosphotransferase system, galactitol-specific IIB component
+2.7.1.200	NBRC	cand_NBRC_cromosoma	2	QCY26174.1		Phosphoenolpyruvate-dependent sugar phosphotransferase system, EIIA 2
+3.1.4.46	NBRC	cand_NBRC_cromosoma	2	QCY26214.1		Glycerophosphoryl diester phosphodiesterase family
+5.1.1.13	NBRC	cand_NBRC_cromosoma	2	QCY26504.1	racD	Belongs to the aspartate glutamate racemases family
+5.4.2.11	NBRC	cand_NBRC_cromosoma	2	QCY26716.1	gpmA1	Phosphoglycerate mutase
+3.1.1.5	NBRC	cand_NBRC_cromosoma	2	QCY27374.1		lipolytic protein G-D-S-L family
+3.5.5.1	NBRC	cand_NBRC_cromosoma	3	QCY24763.1		Carbon-nitrogen hydrolase
+4.2.1.6	NBRC	cand_NBRC_cromosoma	3	QCY26580.1	dgoD	Belongs to the mandelate racemase muconate lactonizing enzyme family
+1.11.1.10	NBRC	cand_NBRC_cromosoma	3	QCY26630.1	yvaM	Serine aminopeptidase, S33
+3.4.21.92	NBRC	cand_NBRC_cromosoma	4	QCY25140.1	clpP	Serine dehydrogenase proteinase
+1.6.5.2	NBRC	cand_NBRC_cromosoma	4	QCY25438.1		NmrA-like family
+2.7.1.48	NBRC	cand_NBRC_cromosoma	4	QCY25449.1		Phosphoribulokinase / Uridine kinase family
+2.7.7.7	NBRC	cand_NBRC_plasmido	0	QCY28377.1	polYB	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged DNA at stalled replication forks, which arise in vivo from mismatched or misaligned primer ends. These misaligned primers can be extended by PolIV. Exhibits no 3'-5' exonuclease (proofreading) activity. May be involved in translesional synthesis, in conjunction with the beta clamp from PolIII
+2.7.7.7	NBRC	cand_NBRC_plasmido	0	QCY28379.1	polC	Required for replicative DNA synthesis. This DNA polymerase also exhibits 3' to 5' exonuclease activity
+3.6.4.12	NBRC	cand_NBRC_plasmido	0	QCY28381.1		UvrD-like helicase C-terminal domain
+6.3.2.5	NBRC	cand_NBRC_plasmido	0	QCY28388.1	coaB	DNA / pantothenate metabolism flavoprotein
+2.7.7.49	NBRC	cand_NBRC_plasmido	0	QCY28412.1		N-terminal domain of reverse transcriptase
+3.6.1.11	NBRC	cand_NBRC_plasmido	0	QCY28415.1	ppx	Ppx/GppA phosphatase family
+3.6.1.40	NBRC	cand_NBRC_plasmido	0	QCY28415.1	ppx	Ppx/GppA phosphatase family
+3.6.1.11	NBRC	cand_NBRC_plasmido	0	QCY28416.1	ppx	Ppx/GppA phosphatase family
+3.6.1.40	NBRC	cand_NBRC_plasmido	0	QCY28416.1	ppx	Ppx/GppA phosphatase family
+3.5.4.5	NBRC	cand_NBRC_plasmido	0	QCY28425.1		Reclaims exogenous and endogenous cytidine and 2'-deoxycytidine molecules for UMP synthesis
+3.5.1.49	NBRC	cand_NBRC_plasmido	0	QCY28431.1	amiF	Is an aliphatic amidase with a restricted substrate specificity, as it only hydrolyzes formamide
+4.3.3.7	NBRC	cand_NBRC_plasmido	0	QCY28489.1		Dihydrodipicolinate synthetase family
+2.5.1.105	NBRC	cand_NBRC_plasmido	0	QCY28517.1		Metallo-beta-lactamase superfamily
+5.1.1.4	NBRC	cand_NBRC_plasmido	0	QCY28579.1		Belongs to the proline racemase family
+1.5.3.1	NBRC	cand_NBRC_plasmido	0	QCY28583.1		2Fe-2S iron-sulfur cluster binding domain
+1.5.3.1	NBRC	cand_NBRC_plasmido	0	QCY28584.1		HI0933-like protein
+4.3.1.19	NBRC	cand_NBRC_plasmido	0	QCY28629.1	eutB	Pyridoxal-phosphate dependent enzyme
+3.4.13.9	NBRC	cand_NBRC_plasmido	0	QCY28631.1		Creatinase/Prolidase N-terminal domain
+4.3.1.12	NBRC	cand_NBRC_plasmido	0	QCY28632.1		Ornithine cyclodeaminase/mu-crystallin family
+1.1.1.3	NBRC	cand_NBRC_plasmido	0	QCY28635.1		Homoserine dehydrogenase
+2.1.1.187	NBRC	cand_NBRC_plasmido	0	QCY28640.1	rrmA	Methyltransferase domain
+2.2.1.6	NBRC	cand_NBRC_plasmido	0	QCY28656.1		Belongs to the TPP enzyme family
+3.5.1.28	DSM	cand_DSM	1c	ADF39902.1	lytC_3	COG3103 SH3 domain protein
+1.1.1.25	DSM	cand_DSM	1c	ADF40443.1	aroE	Involved in the biosynthesis of the chorismate, which leads to the biosynthesis of aromatic amino acids. Catalyzes the reversible NADPH linked reduction of 3-dehydroshikimate (DHSA) to yield shikimate (SA)
+1.20.4.1	DSM	cand_DSM	1c	ADF40460.1	arsC	Catalyzes the reduction of arsenate As(V) to arsenite As(III)
+6.3.5.4	DSM	cand_DSM	2	ADF37970.1	asnB	Asparagine synthase
+2.7.1.40	DSM	cand_DSM	2	ADF38385.1		Belongs to the pyruvate kinase family
+3.5.1.28	DSM	cand_DSM	2	ADF38532.1		N-acetylmuramoyl-L-alanine amidase
+1.6.5.2	DSM	cand_DSM	2	ADF39324.1		Flavodoxin-like fold
+2.6.1.37	DSM	cand_DSM	2	ADF40070.1	phnW	Belongs to the class-V pyridoxal-phosphate-dependent aminotransferase family. PhnW subfamily
+3.11.1.1	DSM	cand_DSM	2	ADF40071.1	phnX	Belongs to the HAD-like hydrolase superfamily. PhnX family
+1.14.11.17	DSM	cand_DSM	2	ADF40165.1		Taurine catabolism dioxygenase TauD, TfdA family
+3.2.1.20	DSM	cand_DSM	2	ADF40257.1		Belongs to the glycosyl hydrolase 31 family
+4.99.1.12	DSM	cand_DSM	2	ADF40259.1		Protein of unknown function DUF111
+4.99.1.12	DSM	cand_DSM	2	ADF40260.1	larC	Protein of unknown function DUF111
+5.3.1.12	DSM	cand_DSM	2	ADF40265.1	uxaC	glucuronate isomerase
+1.1.1.18	DSM	cand_DSM	2	ADF40301.1	iolG	Involved in the oxidation of myo-inositol (MI) and D- chiro-inositol (DCI) to 2-keto-myo-inositol (2KMI or 2-inosose) and 1-keto-D-chiro-inositol (1KDCI), respectively
+1.1.1.369	DSM	cand_DSM	2	ADF40301.1	iolG	Involved in the oxidation of myo-inositol (MI) and D- chiro-inositol (DCI) to 2-keto-myo-inositol (2KMI or 2-inosose) and 1-keto-D-chiro-inositol (1KDCI), respectively
+5.3.1.30	DSM	cand_DSM	2	ADF40305.1	iolB	Involved in the isomerization of 5-deoxy-glucuronate (5DG) to 5-dehydro-2-deoxy-D-gluconate (DKG or 2-deoxy-5-keto-D- gluconate)
+5.3.99.11	DSM	cand_DSM	2	ADF40309.1	iolI	Involved in the reversible interconverion of 2-keto-myo- inositol (2KMI, inosose or 2,4,6 3,5-pentahydroxycyclohexanone) to 1-keto-D-chiro-inositol (1KDCI or 2,3,5 4,6- pentahydroxycyclohexanone)
+2.7.9.2	DSM	cand_DSM	2	ADF40346.1	yvkC	Phosphotransferase
+2.7.9.2	DSM	cand_DSM	2	ADF40347.1		phosphoenolpyruvate synthase
+4.1.1.44	DSM	cand_DSM	2	ADF40472.1		Carboxymuconolactone decarboxylase family
+2.3.1.8	DSM	cand_DSM	2	ADF40493.1		Involved in 1,2-propanediol (1,2-PD) degradation by catalyzing the conversion of propanoyl-CoA to propanoyl-phosphate
+4.3.1.7	DSM	cand_DSM	2	ADF40497.1	eutC	Ethanolamine ammonia-lyase light chain (EutC)
+2.7.13.3	DSM	cand_DSM	2	ADF40504.1	pdtaS	Histidine kinase
+4.1.3.17	DSM	cand_DSM	2	ADF40514.1		Methyltransferase
+2.7.13.3	DSM	cand_DSM	2	ADF42033.1		COG0642 Signal transduction histidine kinase
+2.4.1.129	DSM	cand_DSM	3	ADF39596.1	pbpF	penicillin-binding protein
+3.4.16.4	DSM	cand_DSM	3	ADF39596.1	pbpF	penicillin-binding protein
+1.6.5.2	DSM	cand_DSM	3	ADF39607.1		Flavodoxin-like fold

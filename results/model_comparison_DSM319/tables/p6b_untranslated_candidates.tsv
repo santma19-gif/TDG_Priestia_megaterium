@@ -1,0 +1,232 @@
+met_iJA1121	nombre_iJA1121	formula_iJA1121	compartimentos	tipo	n_reacciones	n_reacciones_solo_iJA1121	n_candidatos_formula	nivel_propuesto	similitud_mejor	cand1	cand1_nombre	cand1_similitud	cand1_ya_usado_por	cand2	cand2_nombre	cand2_similitud	cand2_ya_usado_por	cand3	cand3_nombre	cand3_similitud	cand3_ya_usado_por	decision_usuario
+C03619	Methyl beta-D-galactoside	C7H14O6	c;e	otro	3	3	7	probable	0.698	cpd15584	alpha-Methyl-D-glucoside	0.698		cpd15585	beta-Methylglucoside	0.683		cpd02597	cis-2-Methylaconitate	0.488		
+CELLOT	cellotriose	C18H32O16	c;e	otro	3	3	5	probable	0.727	cpd01262	Amylotriose	0.727		cpd21648	6-kestotriose	0.696		cpd00382	Melitose	0.632	RAF	
+GENTB	gentiobiose	C12H22O11	c;e	otro	3	3	15	probable	0.7	cpd03198	Melibiose	0.7	MELI	cpd03845	beta-Cellobiose	0.64	CELLOB	cpd03196	Epimelibiose	0.609	EPIBIO	
+HDBUT	(R)-3-Hydroxybutanoate	C4H7O3	c;e	otro	3	3	9	probable	0.914	cpd00728	4-Hydroxybutanoate	0.914		cpd03561	2-Hydroxybutyrate	0.765	HBUT	cpd00876	3-Hydroxyisobutyrate	0.757	HYISORATE	
+cpd11564	12-methyl-trans-tridec-2-enoyl-ACP	C25H45N2O8PRS	c	acil-ACP	3	3	4	probable	0.739	cpd11467	(2E)-Tetradecenoyl-[acp]	0.739	C05760	cpd15294	Tetradecenoyl-ACP	0.682		cpd11466	Myristoyl-ACP	0.55	C140ACP	
+cpd11565	12-methyl-tridecanoyl-ACP	C25H47N2O8PRS	c	acil-ACP	4	3	4	probable	0.75	cpd11467	(2E)-Tetradecenoyl-[acp]	0.75	C05760	cpd15294	Tetradecenoyl-ACP	0.684		cpd11466	Myristoyl-ACP	0.588	C140ACP	
+cpd11568	14-methyl-trans-pentadec-2-enoyl-ACP	C27H49N2O8PRS	c	acil-ACP	3	3	6	probable	0.638	cpd11477	(2E)-Hexadecenoyl-[acp]	0.638	C05763	cpd15239	Hexadecenoyl-ACP	0.578		cpd11476	hexadecanoyl-acp	0.533	C160ACP;cpd11476	
+cpd11569	14-methyl-pentadecanoyl-ACP	C27H51N2O8PRS	c	acil-ACP	3	3	6	probable	0.683	cpd11477	(2E)-Hexadecenoyl-[acp]	0.683	C05763	cpd11476	hexadecanoyl-acp	0.667	C160ACP;cpd11476	cpd15239	Hexadecenoyl-ACP	0.615		
+cpd11572	trans-Octodec-2-enoyl-ACP	C29H53N2O8PRS	c	acil-ACP	3	3	6	probable	0.778	cpd11825	Octadecenoyl-ACP	0.778		cpd14940	(2E)-Octadecenoyl-[acp]	0.737		cpd15268	Octadecanoyl-ACP	0.722	cpd11573	
+ALTRN	D-Altronate	C6H11O7	c	otro	2	2	23	probable	0.833	cpd00280	D-Galacturonate	0.833	GALUNT	cpd00653	D-Galactonate	0.818	DGALAC	cpd00437	D-Tagaturonate	0.783	TAGUR	
+C04217	all-trans-Pentaprenyldiphosphate 	C25H44O7P2	c	otro	2	2	1	probable	0.844	cpd17565	ditrans,dicis-Pentaprenyl diphosphate	0.844										
+DMET	D-Methionine	C5H11NO2S	c;e	dipeptido	2	2	1	probable	0.909	cpd00060	L-Methionine	0.909	MET									
+GALAC	L-Galactono-1,4-lactone	C6H10O6	c	otro	2	2	37	probable	0.788	cpd00765	L-Gulonolactone	0.788		cpd01992	D-Glucono-1,4-lactone	0.778		cpd00170	Gluconolactone	0.727	GLCN15LAC	
+LGALNT	L-Galactonate	C6H11O7	c	otro	2	2	23	probable	0.917	cpd00653	D-Galactonate	0.917	DGALAC	cpd05262	galacturonate	0.88		cpd00280	D-Galacturonate	0.846	GALUNT	
+MANOE	D-Mannonate	C6H11O7	c	otro	2	2	23	probable	0.667	cpd00573	L-Idonate	0.667		cpd00653	D-Galactonate	0.636	DGALAC	cpd00437	D-Tagaturonate	0.609	TAGUR	
+PHYDP	Phytyldiphosphate	C20H39O7P2	c	otro	2	2	2	probable	0.667	cpd00289	Geranylgeranyl diphosphate	0.667	GERGDP	cpd08211	trans,trans,cis-Geranylgeranyl diphosphate	0.509						
+SALAL	Salicyl alcohol	C7H8O2	e	otro	2	2	8	probable	0.69	cpd03709	Salicylaldehyde	0.69		cpd01063	Guaiacol	0.545		cpd01871	3-Methylcatechol	0.483		
+TUR	turanose	C12H22O11	c;e	otro	3	2	15	probable	0.667	cpd00076	Sucrose	0.667	SUC	cpd00179	Maltose	0.533	MLT	cpd01354	beta-Lactose	0.526	LACTOSE	
+cpd11549	4-methyl-pentanoyl-ACP	C17H31N2O8PRS	c	acil-ACP	3	2	2	probable	0.625	cpd11473	(2E)-Hexenoyl-[acp]	0.625	C05748	cpd11472	Hexanoyl-ACP	0.6	C05749					
+cpd11553	6-methyl-heptanoyl-ACP	C19H35N2O8PRS	c	acil-ACP	3	2	2	probable	0.625	cpd11471	(2E)-Octenoyl-[acp]	0.625	C05751	cpd11470	Octanoyl-ACP	0.6	C80ACP					
+cpd11557	8-methyl-nonanoyl-ACP	C21H39N2O8PRS	c	acil-ACP	3	2	3	probable	0.621	cpd11474	Decanoyl-ACP	0.621	C100ACP	cpd11475	(2E)-Decenoyl-[acp]	0.516	C05754	cpd15416	cis-dec-3-enoyl-[acyl-carrier protein]	0.333		
+cpd11561	10-methyl-undecanoyl-ACP	C23H43N2O8PRS	c	acil-ACP	3	2	4	probable	0.647	cpd11468	Dodecanoyl-ACP	0.647	C120ACP	cpd11469	(2E)-Dodecenoyl-[acp]	0.611	C05758	cpd15569	trans-3-cis-5-dodecenoyl-[acyl-carrier protein]	0.407		
+ATHEDI	all-trans-Heptaprenyldiphosphate	C35H57O7P2	c	otro	1	1	1	probable	0.806	cpd17566	ditrans,tetracis-Heptaprenyl diphosphate	0.806										
+C00252	Isomaltose 	C12H22O11	c	otro	1	1	15	probable	0.824	cpd00179	Maltose	0.824	MLT	cpd01355	beta-Maltose	0.667		cpd00665	alpha-Maltose	0.636	MLT	
+C01368	3'-UMP 	C9H13N2O9P	c	otro	2	1	1	probable	0.857	cpd00091	UMP	0.857	UMP									
+C01825	L-Galactose 	C6H12O6	c	otro	1	1	37	probable	0.947	cpd00108	Galactose	0.947	C00984;GAL	cpd01112	Galactose	0.947		cpd00724	alpha-D-Galactose	0.8	C00984;GAL	
+C05822	3'-CMP 	C9H14N3O8P	c	otro	2	1	1	probable	0.857	cpd00046	CMP	0.857	CMP									
+C06153	scyllo-Inositol 	C6H12O6	c	otro	1	1	37	probable	0.783	cpd00121	L-Inositol	0.783	C19891;MYOI	cpd01066	L-Iditol	0.571		cpd00588	Sorbitol	0.545	SOT	
+C21008	7,8-Dihydromonapterin 	C9H13N5O4	c	otro	1	1	2	probable	0.8	cpd02961	Dihydroneopterin	0.8	DHP	cpd03897	4a-Hydroxytetrahydrobiopterin	0.511						
+COHYP6	Cobalt-dihydro-precorrin6	C44H47CoN4O16	c	otro	2	1	2	probable	0.821	cpd08372	Cobalt-precorrin 6	0.821	COPR6	cpd08370	Cobalt-precorrin 4	0.769	COPR4					
+COPR5A	Cobalt-precorrin5A	C45H45CoN4O16	c	otro	2	1	1	probable	0.97	cpd08371	Cobalt-precorrin 5	0.97										
+CTETRAOSE	cellotetraose	C24H42O21	c	otro	1	1	6	probable	0.769	cpd01399	Maltotetraose	0.769		cpd25730	6,6-kestotetraose	0.714		cpd01133	Stachyose	0.364	STAC	
+PYRTETR	6-Pyruvoyltetrahydropterin	C9H11N5O3	c	otro	1	1	2	probable	0.727	cpd00233	Tetrahydrobiopterin	0.727		cpd00231	Dihydrobiopterin	0.537						
+3AMP	3-AMP	C10H12N5O7P	c	otro	1	0	2	probable	0.857	cpd00018	AMP	0.857	AMP	cpd00296	dGMP	0.5	DGMP					
+COSIR	Cobalt-sirohydrochlorin	C42H36CoN4O16	c	otro	2	0	1	probable	0.632	cpd08368	Cobalt-precorrin 2	0.632										
+DEKG6P	2-Deoxy-5-keto-D-gluconicacid6-phosphate	C6H8O9P	c	otro	2	0	33	probable	0.643	cpd00863	beta-D-Glucose 6-phosphate	0.643	C01172	cpd00079	D-glucose-6-phosphate	0.615	G6P	cpd00945	2-Dehydro-3-deoxy-D-galactonate 6-phosphate	0.571		
+DHMP	(R)-2,3-Dihydroxy-3-methylpentanoate	C6H11O4	c	otro	2	0	14	probable	0.881	cpd10162	(R)-3-Hydroxy-3-methyl-2-oxopentanoate	0.881	HMOP	cpd02535	2,3-Dihydroxy-3-methylvalerate	0.8		cpd00712	2-Dehydropantoate	0.622	AKP	
+CYAL	L-3-cyanoalanine	C4H6N2O2	c	otro	5	5	3	posible	0.375	cpd02095	L-2,4-Diaminobutyrate	0.375	DIAMIBU	cpd00092	Uracil	0.1	URA	cpd00337	Hydrouracil	0.08	DIHURA	
+23CGMP	2,3-CyclicGMP	C10H11N5O7P	c;e	otro	3	3	2	posible	0.4	cpd00296	dGMP	0.4	DGMP	cpd00018	AMP	0.286	AMP					
+ALATHR	ala-L-Thr-L	C7H14N2O4	c;e	otro	3	3	2	posible	0.296	cpd00504	LL-2,6-Diaminopimelate	0.296	DAPIM	cpd00516	meso-2,6-Diaminopimelate	0.276	MDAPIM					
+GLYGLU	gly-glu-L	C7H11N2O5	c;e	otro	3	3	1	posible	0.4	cpd11593	ala-L-asp-L	0.4	ALAASP									
+GLYPHE	Gly-Phe	C11H14N2O3	c;e	dipeptido	3	3	1	posible	0.32	cpd00490	5-Hydroxy-L-tryptophan	0.32										
+cpd11548	4-methyl-trans-pent-2-enoyl-ACP	C17H29N2O8PRS	c	acil-ACP	3	3	2	posible	0.579	cpd11473	(2E)-Hexenoyl-[acp]	0.579	C05748	cpd11472	Hexanoyl-ACP	0.5	C05749					
+cpd11552	6-methyl-trans-hept-2-enoyl-ACP	C19H33N2O8PRS	c	acil-ACP	3	3	2	posible	0.526	cpd11471	(2E)-Octenoyl-[acp]	0.526	C05751	cpd11470	Octanoyl-ACP	0.5	C80ACP					
+cpd11556	8-methyl-trans-non-2-enoyl-ACP	C21H37N2O8PRS	c	acil-ACP	3	3	3	posible	0.514	cpd11474	Decanoyl-ACP	0.514	C100ACP	cpd11475	(2E)-Decenoyl-[acp]	0.486	C05754	cpd15416	cis-dec-3-enoyl-[acyl-carrier protein]	0.333		
+cpd11560	10-methyl-trans-undec-2-enoyl-ACP	C23H41N2O8PRS	c	acil-ACP	3	3	4	posible	0.571	cpd11469	(2E)-Dodecenoyl-[acp]	0.571	C05758	cpd11468	Dodecanoyl-ACP	0.5	C120ACP	cpd15569	trans-3-cis-5-dodecenoyl-[acyl-carrier protein]	0.492		
+5MC	5-Methylcytosine	C5H7N3O	c	otro	2	2	1	posible	0.125	cpd01723	4-Guanidinobutanal	0.125										
+AMPROTR	beta-Aminopropionitrile	C3H7N2	c	otro	2	2	1	posible	0.316	cpd00726	1,3-Propanediamine	0.316	C00986									
+C03427	Prephytoenediphosphate 	C40H68O7P2	c	otro	2	2	2	posible	0.517	cpd17567	ditrans,pentacis-Octaprenyl diphosphate	0.517		cpd02557	Farnesylfarnesylgeraniol	0.217	OPP					
+C20251	1-Keto-D-chiro-inositol 	C6H10O6	c	otro	2	2	37	posible	0.571	cpd00121	L-Inositol	0.571	C19891;MYOI	cpd00176	2-keto-3-deoxygluconate	0.462	KDG	cpd00588	Sorbitol	0.444	SOT	
+GLYPRO	gly-pro-L	C7H12N2O3	c;e	otro	2	2	1	posible	0.174	cpd00342	N-Acetylornithine	0.174	NAORN									
+GLYTYR	Gly-Tyr	C11H14N2O4	c;e	dipeptido	2	2	3	posible	0.267	cpd04672	Felbamate	0.267		cpd01749	N-Formylkynurenine	0.261	FKYN	cpd11254	N-Formyl-D-kynurenine	0.25	FKYN	
+HEXSUL	hexanesulfonate	C6H13O3S	c;e	otro	2	2	1	posible	0.163	cpd11255	1,2-dihydroxy-3-keto-5-methylthiopentene	0.163	D5MPO									
+PRE8X	Precorrin8X	C45H53N4O14	c	otro	2	2	1	posible	0.429	cpd03832	Hydrogenobyrinate	0.429	HYBY									
+SULDO	Sulfurdonor	S	c	otro	2	2	2	posible	0.167	cpd00074	S	0.167	S	cpd00239	H2S	0.143	H2S					
+3GMP	Guanosine3-phosphate	C10H12N5O8P	c	otro	2	1	2	posible	0.182	cpd00126	GMP	0.182	GMP	cpd19505	Precursor Z	0.138	PRECZ					
+5ODHF2A	5-oxo-4,5-dihydro-2-furylacetate	C6H5O4	c	otro	1	1	14	posible	0.538	cpd02535	2,3-Dihydroxy-3-methylvalerate	0.538		cpd00712	2-Dehydropantoate	0.524	AKP	cpd04141	4-Hydroxy-2-oxohexanoate	0.468		
+ADPR	ADP-ribose	C15H21N5O14P2	c	otro	1	1	1	posible	0.462	cpd01777	Phosphoribosyl-AMP	0.462	PRBAMP									
+BGAL	BGAL[c]	C6H12O6	c	otro	2	1	37	posible	0.571	cpd00108	Galactose	0.571	C00984;GAL	cpd01112	Galactose	0.571		cpd00709	beta D-Galactose	0.526		
+C00802	Oxalureate 	C3H4N2O4	c	otro	1	1	1	posible	0.48	cpd00465	Ureidoglycolate	0.48	UGLYC									
+C01278	2-Carboxy-2,5-dihydro-5-oxofuran-2-acetate 	C7H6O6	c	otro	1	1	7	posible	0.49	cpd00699	5-Dehydroquinate	0.49	DQT	cpd23103	2-hydroxy-5-carboxymuconate-6-semialdehyde	0.366		cpd02483	cis-Homoaconitate	0.36		
+C02354	2',3'-CyclicCMP 	C9H12N3O7P	c	otro	1	1	1	posible	0.4	cpd00206	dCMP	0.4	DCMP									
+C02355	2',3'-CyclicUMP 	C9H11N2O8P	c	otro	1	1	1	posible	0.4	cpd00299	dUMP	0.4	DUMP									
+C04650	L-Phosphinothricin 	C5H12NO4P	c	otro	1	1	1	posible	0.516	cpd00457	Phosphocholine	0.516										
+C05421	15-cis-Phytoene 	C40H64	c	otro	1	1	2	posible	0.476	cpd03217	Lycopene	0.476		cpd14589	7,9,7',9'-Tetra-cis-lycopene	0.424						
+C18091	Ethylnitronate 	C2H4NO2	c	otro	1	1	2	posible	0.095	cpd00033	Glycine	0.095	GLY	cpd14545	Iminoglycine	0.077	IMGLY					
+C19831	(1R,6S)-6-Amino-5-oxocyclohex-2-ene-1-carboxylate 	C7H9NO3	c	otro	1	1	2	posible	0.293	cpd17077	trans-2,3-dihydro-3-hydroxyanthranilic acid	0.293	C19830	cpd00483	3-Hydroxyanthranilate	0.276						
+C19975	2-Oxepin-2(3H)-ylideneacetyl-CoA 	C29H42N7O18P3S	c	acil-CoA	1	1	5	posible	0.39	cpd03121	3-Oxooctanoyl-CoA	0.39	C8OCOA	cpd12690	(S)-3-Hydroxycapryloyl-CoA	0.383		cpd12691	(R)-3-Hydroxycapryloyl-CoA	0.383		
+C20062	2-(1,2-Epoxy-1,2-dihydrophenyl)acetyl-CoA 	C29H42N7O18P3S	c	acil-CoA	1	1	5	posible	0.491	cpd12690	(S)-3-Hydroxycapryloyl-CoA	0.491		cpd12691	(R)-3-Hydroxycapryloyl-CoA	0.491		cpd03120	(S)-Hydroxyoctanoyl-CoA	0.431	HYTACOA	
+C21310	(8S)-3',8-Cyclo-7,8-dihydroguanosine5'-triphosphate 	C10H16N5O14P3	c	otro	1	1	1	posible	0.14	cpd00038	GTP	0.14	GTP									
+ERY	D-erythrose	C4H8O4	e	dipeptido	1	1	3	posible	0.417	cpd01468	Methylmalonate	0.417	MMALN	cpd00106	Fumarate	0.111	FUM	cpd00036	Succinate	0.105	SUCC	
+GCALA	gamma-Glutamyl-beta-cyanoalanine	C9H12N3O5	c	otro	1	1	1	posible	0.27	cpd00367	Cytidine	0.27	CYTD									
+LEVM	Levan(m)	C18H32O16	c	otro	1	1	5	posible	0.286	cpd00382	Melitose	0.286	RAF	cpd01262	Amylotriose	0.235		cpd03200	Manninotriose	0.211	MATR	
+LEVMN	Levan(m+n)	C42H72O36	c	otro	1	1	1	posible	0.3	cpd15494	Maltoheptaose	0.3										
+LEVN	Levan(n)	C24H42O21	c	otro	2	1	6	posible	0.5	cpd15302	glycogen(n-1)	0.5		cpd15301	glycogen(n-1)branch	0.364		cpd11976	Maltodextrin	0.333	AMYLS1;AMYLS2	
+cpd11545	2-methylpropionyl-ACP|isobutyryl-ACP	C15H27N2O8PRS	c	acil-ACP	2	1	2	posible	0.476	cpd11464	Butyryl-ACP	0.476	C05745	cpd11465	But-2-enoyl-[acyl-carrier protein]	0.373	C04246					
+cpd16488	Genericlipidcontent	C20H28O	c	lipido	1	1	9	posible	0.316	cpd10547	Benzo[a]pyrene-7,8-oxide	0.316		cpd10548	Benzo[a]pyrene-4,5-oxide	0.316		cpd10546	Benzo[a]pyrene-9,10-oxide	0.308		
+LEVN1	Levan(n-1)	C18H32O16	c	otro	1	0	5	posible	0.3	cpd03200	Manninotriose	0.3	MATR	cpd00382	Melitose	0.267	RAF	cpd01262	Amylotriose	0.222		
+cpd15746	Palmitoyllipoteichoicacid(n=24),linked,unsubstituted	C119H232O135P24	c	otro	5	5	0	sin_candidato														
+cpd15747	Myristoyllipoteichoicacid(n=24),linked,unsubstituted	C115H224O135P24	c	otro	5	5	0	sin_candidato														
+cpd15751	Isotetradecanoyllipoteichoicacid(n=24),linked,unsubstituted	C115H224O135P24	c	otro	5	5	0	sin_candidato														
+cpd15752	Isopentadecanoyllipoteichoicacid(n=24),linked,unsubstituted	C117H228O135P24	c	otro	5	5	0	sin_candidato														
+cpd15753	Anteisopentadecanoyllipoteichoicacid(n=24),linked,unsubstituted	C117H228O135P24	c	otro	5	5	0	sin_candidato														
+cpd15754	Isohexadecanoyllipoteichoicacid(n=24),linked,unsubstituted	C119H232O135P24	c	otro	5	5	0	sin_candidato														
+cpd15728	Diglucosyl-1,2dipalmitoylglycerol	C47H88O15	c	lipido	4	4	0	sin_candidato														
+cpd15729	Diglucosyl-1,2dimyristoylglycerol	C43H80O15	c	lipido	4	4	0	sin_candidato														
+cpd15733	Diglucosyl-1,2diisotetradecanoylglycerol	C43H80O15	c	lipido	4	4	0	sin_candidato														
+cpd15734	Diglucosyl-1,2diisopentadecanoylglycerol	C45H84O15	c	lipido	4	4	0	sin_candidato														
+cpd15735	Diglucosyl-1,2dianteisopentadecanoylglycerol	C45H84O15	c	lipido	4	4	0	sin_candidato														
+cpd15736	Diglucosyl-1,2diisohexadecanoylglycerol	C47H88O15	c	lipido	4	4	0	sin_candidato														
+cpd15791	Palmitoylcardiolipin(B.megaterium)	C73H140O17P2	c	lipido	4	4	0	sin_candidato														
+cpd15792	Myristoylcardiolipin(B.megaterium)	C65H124O17P2	c	lipido	4	4	0	sin_candidato														
+cpd15797	Isopentadecanoylcardiolipin(B.megaterium)	C69H132O17P2	c	lipido	4	4	0	sin_candidato														
+cpd15798	Anteisopentadecanoylcardiolipin(B.megaterium)	C69H132O17P2	c	lipido	4	4	0	sin_candidato														
+cpd15799	Isohexadecanoylcardiolipin(B.megaterium)	C73H140O17P2	c	lipido	4	4	0	sin_candidato														
+C18237	Molybdoenzymemolybdenumcofactor 	C10H12MoN5O8PS2	c	otro	3	3	0	sin_candidato														
+GLYASN	gly-asn-L	C6H11N3O4	c;e	otro	3	3	0	sin_candidato														
+GLYLEU	Gly-Leu	C8H16N2O3	c;e	dipeptido	3	3	0	sin_candidato														
+METALA	met-L-ala-L	C8H16N2O3S	c;e	otro	3	3	0	sin_candidato														
+cpd11498	4-methyl-trans-hex-2-enoyl-ACP	C18H31N2O8PRS	c	acil-ACP	3	3	0	sin_candidato														
+cpd11502	6-methyl-trans-oct-2-enoyl-ACP	C20H35N2O8PRS	c	acil-ACP	3	3	0	sin_candidato														
+cpd11506	8-methyl-trans-dec-2-enoyl-ACP	C22H39N2O8PRS	c	acil-ACP	3	3	0	sin_candidato														
+cpd11510	10-methyl-trans-dodec-2-enoyl-ACP	C24H43N2O8PRS	c	acil-ACP	3	3	0	sin_candidato														
+cpd11514	12-methyl-trans-tetra-dec-2-enoyl-ACP	C26H47N2O8PRS	c	acil-ACP	3	3	0	sin_candidato														
+cpd11515	12-methyl-tetra-decanoyl-ACP	C26H49N2O8PRS	c	acil-ACP	4	3	0	sin_candidato														
+cpd11518	14-methyl-trans-hexa-dec-2-enoyl-ACP	C28H51N2O8PRS	c	acil-ACP	3	3	0	sin_candidato														
+cpd11519	14-methyl-hexa-decanoyl-ACP	C28H53N2O8PRS	c	acil-ACP	3	3	0	sin_candidato														
+cpd11523	5-methyl-trans-hex-2-enoyl-ACP	C18H31N2O8PRS	c	acil-ACP	3	3	0	sin_candidato														
+cpd11527	7-methyl-trans-oct-2-enoyl-ACP	C20H35N2O8PRS	c	acil-ACP	3	3	0	sin_candidato														
+cpd11531	9-methyl-trans-dec-2-enoyl-ACP	C22H39N2O8PRS	c	acil-ACP	3	3	0	sin_candidato														
+cpd11535	11-methyl-trans-dodec-2-enoyl-ACP	C24H43N2O8PRS	c	acil-ACP	3	3	0	sin_candidato														
+cpd11539	13-methyl-trans-tetra-dec-2-enoyl-ACP	C26H47N2O8PRS	c	acil-ACP	3	3	0	sin_candidato														
+cpd11540	13-methyl-tetra-decanoyl-ACP	C26H49N2O8PRS	c	acil-ACP	4	3	0	sin_candidato														
+cpd11543	15-methyl-trans-hexa-dec-2-enoyl-ACP	C28H51N2O8PRS	c	acil-ACP	3	3	0	sin_candidato														
+cpd11544	15-methyl-hexa-decanoyl-ACP	C28H53N2O8PRS	c	acil-ACP	3	3	0	sin_candidato														
+cpd15737	Monoglucosyl-1,2dipalmitoylglycerol	C41H78O10	c	lipido	3	3	0	sin_candidato														
+cpd15738	Monoglucosyl-1,2dimyristoylglycerol	C37H70O10	c	lipido	3	3	0	sin_candidato														
+cpd15742	Monoglucosyl-1,2diisotetradecanoylglycerol	C37H70O10	c	lipido	3	3	0	sin_candidato														
+cpd15743	Monoglucosyl-1,2diisopentadecanoylglycerol	C39H74O10	c	lipido	3	3	0	sin_candidato														
+cpd15744	Monoglucosyl-1,2dianteisopentadecanoylglycerol	C39H74O10	c	lipido	3	3	0	sin_candidato														
+cpd15745	Monoglucosyl-1,2diisohexadecanoylglycerol	C41H78O10	c	lipido	3	3	0	sin_candidato														
+BUTSUL	butanesulfonate	C4H8O3S	c;e	otro	3	2	0	sin_candidato														
+C05172	Selenophosphoricacid 	H3PO3Se	c	otro	2	2	0	sin_candidato														
+C15996	7-Cyano-7-carbaguanine 	C7H5N5O	c	otro	2	2	0	sin_candidato														
+C19848	Adenylatedmolybdopterin 	C20H26N10O12P2S2	c	otro	2	2	0	sin_candidato														
+C20239	6-Carboxy-5,6,7,8-tetrahydropterin 	C7H9N5O3	c	otro	2	2	0	sin_candidato														
+C20248	7-Carboxy-7-carbaguanine 	C7H6N4O3	c	otro	2	2	0	sin_candidato														
+C20373	3-Hydroxyglutaryl-[acp]methylester 	C6H9O4SR	c	acil-ACP	2	2	0	sin_candidato														
+C20374	Enoylglutaryl-[acp]methylester 	C6H7O3SR	c	acil-ACP	2	2	0	sin_candidato														
+C20377	3-Hydroxypimeloyl-[acp]methylester 	C8H13O4SR	c	acil-ACP	2	2	0	sin_candidato														
+C20378	Enoylpimeloyl-[acp]methylester 	C8H11O3SR	c	acil-ACP	2	2	0	sin_candidato														
+CRO4	chromate	O4Cr	c;e	otro	2	2	0	sin_candidato														
+ETSUL	ethanesulfonate	C2H4O3S	c;e	otro	3	2	0	sin_candidato														
+HEMEO	HemeO	C49H56FeN4O5	c	otro	2	2	0	sin_candidato														
+HYURCAR	5-Hydroxy-2-oxo-4-ureido-2,5-dihydro-1H-imidazole-5-carboxylate	C5H5N4O5	c	otro	2	2	0	sin_candidato														
+METSA	Methanesulfonicacid	CH3SO3	c;e	otro	3	2	0	sin_candidato														
+OXGLY	Oxaloglycolate	C4H2O6	c	otro	2	2	0	sin_candidato														
+PMEACP	Pimeloyl-[acyl-carrierprotein]methylester	C19H33N2O10PRS	c	acil-ACP	2	2	0	sin_candidato														
+PRE3A	precorrin3A	C43H43N4O16	c	otro	2	2	0	sin_candidato														
+PRE5	precorrin5	C45H46N4O17	c	otro	2	2	0	sin_candidato														
+PRE6X	Precorrin6X	C44H46N4O16	c	otro	2	2	0	sin_candidato														
+PRE6Y	Precorrin6Y	C44H49N4O16	c	otro	2	2	0	sin_candidato														
+TART	L-tartarate	C4H4O6	c	otro	2	2	0	sin_candidato														
+cpd11495	2-methylbutanoyl-ACP|2-methylbutyryl-ACP	C16H29N2O8PRS	c	acil-ACP	3	2	0	sin_candidato														
+cpd11499	4-methyl-hexanoyl-ACP	C18H33N2O8PRS	c	acil-ACP	3	2	0	sin_candidato														
+cpd11503	6-methyl-octanoyl-ACP	C20H37N2O8PRS	c	acil-ACP	3	2	0	sin_candidato														
+cpd11507	8-methyl-decanoyl-ACP	C22H41N2O8PRS	c	acil-ACP	3	2	0	sin_candidato														
+cpd11511	10-methyl-dodecanoyl-ACP	C24H45N2O8PRS	c	acil-ACP	3	2	0	sin_candidato														
+cpd11524	5-methyl-hexanoyl-ACP	C18H33N2O8PRS	c	acil-ACP	3	2	0	sin_candidato														
+cpd11528	7-methyl-octanoyl-ACP	C20H37N2O8PRS	c	acil-ACP	3	2	0	sin_candidato														
+cpd11532	9-methyl-decanoyl-ACP	C22H41N2O8PRS	c	acil-ACP	3	2	0	sin_candidato														
+cpd11536	11-methyl-dodecanoyl-ACP	C24H45N2O8PRS	c	acil-ACP	3	2	0	sin_candidato														
+cpd15707	Triglucosyl-1,2dipalmitoylglycerol	C53H98O20	c	lipido	2	2	0	sin_candidato														
+cpd15708	Triglucosyl-1,2dimyristoylglycerol	C49H90O20	c	lipido	2	2	0	sin_candidato														
+cpd15709	Triglucosyl-1,2distearoylglycerol	C57H106O20	c	lipido	2	2	0	sin_candidato														
+cpd15710	Triglucosyl-1,2diisoheptadecanoylglycerol	C55H102O20	c	lipido	2	2	0	sin_candidato														
+cpd15711	Triglucosyl-1,2dianteisoheptadecanoylglycerol	C55H102O20	c	lipido	2	2	0	sin_candidato														
+cpd15712	Triglucosyl-1,2diisotetradecanoylglycerol	C49H90O20	c	lipido	2	2	0	sin_candidato														
+cpd15713	Triglucosyl-1,2diisopentadecanoylglycerol	C51H94O20	c	lipido	2	2	0	sin_candidato														
+cpd15714	Triglucosyl-1,2dianteisopentadecanoylglycerol	C51H94O20	c	lipido	2	2	0	sin_candidato														
+cpd15715	Triglucosyl-1,2diisohexadecanoylglycerol	C53H98O20	c	lipido	2	2	0	sin_candidato														
+cpd15755	Palmitoyllipoteichoicacid(n=24),linked,glucosesubstituted	C263H472O255P24	c	otro	2	2	0	sin_candidato														
+cpd15756	Myristoyllipoteichoicacid(n=24),linked,glucosesubstituted	C259H464O255P24	c	otro	2	2	0	sin_candidato														
+cpd15760	Isotetradecanoyllipoteichoicacid(n=24),linked,glucosesubstituted	C259H464O255P24	c	otro	2	2	0	sin_candidato														
+cpd15761	Isopentadecanoyllipoteichoicacid(n=24),linked,glucosesubstituted	C261H468O255P24	c	otro	2	2	0	sin_candidato														
+cpd15762	Anteisopentadecanoyllipoteichoicacid(n=24),linked,glucosesubstituted	C261H468O255P24	c	otro	2	2	0	sin_candidato														
+cpd15763	Isohexadecanoyllipoteichoicacid(n=24),linked,glucosesubstituted	C263H472O255P24	c	otro	2	2	0	sin_candidato														
+cpd15764	Palmitoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C311H544N24O255P24	c	otro	2	2	0	sin_candidato														
+cpd15765	Myristoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C307H536N24O255P24	c	otro	2	2	0	sin_candidato														
+cpd15769	Isotetradecanoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C307H536N24O255P24	c	otro	2	2	0	sin_candidato														
+cpd15770	Isopentadecanoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C309H540N24O255P24	c	otro	2	2	0	sin_candidato														
+cpd15771	Anteisopentadecanoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C309H540N24O255P24	c	otro	2	2	0	sin_candidato														
+cpd15772	Isohexadecanoyllipoteichoicacid(n=24),linked,N-acetyl-D-glucosamine	C311H544N24O255P24	c	otro	2	2	0	sin_candidato														
+cpd15773	Palmitoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C191H352N24O159P24	c	otro	2	2	0	sin_candidato														
+cpd15774	Myristoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C187H342N24O159P24	c	otro	2	2	0	sin_candidato														
+cpd15778	Isotetradecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C187H344N24O159P24	c	otro	2	2	0	sin_candidato														
+cpd15779	Isopentadecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C189H348N24O159P24	c	otro	2	2	0	sin_candidato														
+cpd15780	Anteisopentadecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C189H349N24O159P24	c	otro	2	2	0	sin_candidato														
+cpd15781	Isohexadecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted	C191H352N24O159P24	c	otro	2	2	0	sin_candidato														
+cpd15782	Palmitoyllysylphophatidylglycerol	C44H88N2O11P	c	lipido	2	2	0	sin_candidato														
+cpd15783	Myristoyllysylphophatidylglycerol	C40H80N2O11P	c	lipido	2	2	0	sin_candidato														
+cpd15784	Stearoyllysylphophatidylglycerol	C48H96N2O11P	c	lipido	2	2	0	sin_candidato														
+cpd15785	Isoheptadecanoyllysylphophatidylglycerol	C46H92N2O11P	c	lipido	2	2	0	sin_candidato														
+cpd15786	Anteisoheptadecanoyllysylphophatidylglycerol	C46H92N2O11P	c	lipido	2	2	0	sin_candidato														
+cpd15787	Isotetradecanoyllysylphophatidylglycerol	C40H80N2O11P	c	lipido	2	2	0	sin_candidato														
+cpd15788	Isopentadecanoyllysylphophatidylglycerol	C42H84N2O11P	c	lipido	2	2	0	sin_candidato														
+cpd15789	Anteisopentadecanoyllysylphophatidylglycerol	C42H84N2O11P	c	lipido	2	2	0	sin_candidato														
+cpd15790	Isohexadecanoyllysylphophatidylglycerol	C44H88N2O11P	c	lipido	2	2	0	sin_candidato														
+ANIL	Aniline	C6H7N	c	otro	1	1	0	sin_candidato														
+ASPRM	N-Acetylspermidine	C9H23N3O	c	otro	1	1	0	sin_candidato														
+C03294	N-Formylmethionyl-tRNA 	C21H30N6O12PSRC5H8O6PR	c	grupo_R	1	1	0	sin_candidato														
+C04230	1-Acyl-sn-glycero-3-phosphocholine 	C9H20NO7PR	c	lipido	1	1	0	sin_candidato														
+C04233	2-Acyl-sn-glycero-3-phosphocholine 	C9H20NO7PR	c	lipido	1	1	0	sin_candidato														
+C04438	1-Acyl-sn-glycero-3-phosphoethanolamine 	C6H13NO7PR	c	lipido	1	1	0	sin_candidato														
+C05924	Molybdopterin 	C10H14N5O6PS2	c	otro	1	1	0	sin_candidato														
+C05973	2-Acyl-sn-glycero-3-phosphoethanolamine 	C6H13NO7PR	c	lipido	1	1	0	sin_candidato														
+C06481	L-Seryl-tRNA(Sec) 	C13H22NO12PR2C5H8O6PR	c	grupo_R	1	1	0	sin_candidato														
+C06482	L-Selenocysteinyl-tRNA(Sec) 	C13H22NO11PSeR2C5H8O6PR	c	grupo_R	1	1	0	sin_candidato														
+C16675	7-Aminomethyl-7-carbaguanine 	C7H9N5O	c	otro	1	1	0	sin_candidato														
+C17558	di-trans,poly-cis-Undecaprenol	C55H90O	c	otro	1	1	0	sin_candidato														
+C17949	N-Acetyldemethylphosphinothricin 	C6H12NO5P	c	otro	1	1	0	sin_candidato														
+C17952	N-Acetylphosphinothricin 	C7H14NO5P	c	otro	1	1	0	sin_candidato														
+C17962	Demethylphosphinothricin 	C4H10NO4P	c	otro	1	1	0	sin_candidato														
+C19871	Guanylylmolybdenumcofactor 	C20H24MoN10O15P2S2	c	otro	1	1	0	sin_candidato														
+C20372	3-Ketoglutaryl-[acp]methylester 	C6H7O4SR	c	acil-ACP	2	1	0	sin_candidato														
+C20376	3-Ketopimeloyl-[acp]methylester 	C8H11O4SR	c	acil-ACP	2	1	0	sin_candidato														
+C20440	alpha-D-Ribose1,2-cyclicphosphate5-phosphate 	C5H10O10P2	c	otro	1	1	0	sin_candidato														
+C21018	EnzymeN6-(S-propyldihydrolipoyl)lysine 	C11H20NO2S2R	c	grupo_R	2	1	0	sin_candidato														
+C21065	7,8-Dihydroxanthopterin 	C6H7N5O2	c	otro	1	1	0	sin_candidato														
+C21485	Cytidylylmolybdenumcofactor 	C19H24MoN8O15P2S2	c	otro	1	1	0	sin_candidato														
+GAPPN	gamma-glutamyl-beta-aminopropiononitrile	C8H13N3O3	c	otro	1	1	0	sin_candidato														
+GMEACP	Glutaryl-[acyl-carrierprotein]methylester	C17H29N2O10PRS	c	acil-ACP	2	1	0	sin_candidato														
+HEMEA	HemeA	C49H54FeN4O6	c	otro	1	1	0	sin_candidato														
+LGT	(R)-S-Lactoylglutathione	C13H20N3O8S	c	otro	1	1	0	sin_candidato														
+LPACP	Lipoyl-[acp]	C8H13OS3R	c	acil-ACP	1	1	0	sin_candidato														
+METOX	L-methionineS-oxide	C5H11NO3S	c	otro	1	1	0	sin_candidato														
+MMEACP	Malonyl-[acyl-carrierprotein]methylester	C15H25N2O10PRS	c	acil-ACP	2	1	0	sin_candidato														
+MTART	meso-Tartaricacid	C4H4O6	c	otro	1	1	0	sin_candidato														
+PIMACP	Pimeloyl-[acyl-carrierprotein]	C18H31N2O10PRS	c	acil-ACP	2	1	0	sin_candidato														
+POLHYBU	Poly-beta-hydroxybutyrate	C12H18O6	c	otro	1	1	0	sin_candidato														
+cpd11520	3-methylbutanoyl-ACP|isovaleryl-ACP	C16H29N2O8PRS	c	acil-ACP	2	1	0	sin_candidato														
+cpd15664	CellwallofB.megaterium		c	otro	2	1	0	sin_candidato														
+cpd15670	Lipoteichoicacidcontent		c	otro	2	1	0	sin_candidato														
+cpd15800	LipidcompositionofB.megaterium		c	lipido	2	1	0	sin_candidato														
+C15811	[Enzyme]-cysteine 	C4H6N2O2SR2	c	grupo_R	1	0	0	sin_candidato														
+C15812	[Enzyme]-S-sulfanylcysteine 	C4H6N2O2S2R2	c	grupo_R	1	0	0	sin_candidato														
+C15975	[Dihydrolipoyllysine-residue(2-methylpropanoyl)transferase]S-(3-methylbutanoyl)dihydrolipoyllysine 	C13H24NO2S2R	c	grupo_R	2	0	0	sin_candidato														
+C15977	[Dihydrolipoyllysine-residue(2-methylpropanoyl)transferase]S-(2-methylpropanoyl)dihydrolipoyllysine 	C12H22NO2S2R	c	grupo_R	2	0	0	sin_candidato														
+C16254	[Dihydrolipoyllysine-residuesuccinyltransferase]S-succinyldihydrolipoyllysine 	C12H20NO4S2R	c	grupo_R	2	0	0	sin_candidato														
+C16255	[Dihydrolipoyllysine-residueacetyltransferase]S-acetyldihydrolipoyllysine 	C10H18NO2S2R	c	grupo_R	2	0	0	sin_candidato														
+C21017	2-(alpha-Hydroxypropyl)thiaminediphosphate 	C15H25N4O8P2S	c	otro	2	0	0	sin_candidato														

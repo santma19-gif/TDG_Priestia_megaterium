@@ -1,0 +1,17 @@
+cepa	elemento	GBFF_Biopython	GFF
+NBRC	CDS funcionales	5596	5596
+NBRC	CDS pseudo	145	145
+NBRC	gene pseudo sin CDS	0	
+NBRC	pseudogene (GFF)		145
+NBRC	rRNA	41	41
+NBRC	tRNA funcional	123	123
+NBRC	tRNA pseudo	0	0
+NBRC	CDS compuestas (join)	8	
+DSM	CDS funcionales	5100	5100
+DSM	CDS pseudo	24	24
+DSM	gene pseudo sin CDS	0	
+DSM	pseudogene (GFF)		25
+DSM	rRNA	33	33
+DSM	tRNA funcional	114	114
+DSM	tRNA pseudo	1	1
+DSM	CDS compuestas (join)	0	

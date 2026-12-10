@@ -1,0 +1,7 @@
+reaction_a	reaction_b	shared_metabolite	relation	producer	consumer	producer_direction	consumer_direction	direction_allowed_by_model	scale	net_equation	net_delta_elements	net_delta_charge	net_equivalent_in_model
+bm00391	bm00392	C05993[c]	consecutiva	bm00392	bm00391	directa	directa	False	1:1	1 ATP[c] + 1 AC[c] + 1 COA[c] => 1 PPI[c] + 1 AMP[c] + 1 ACCOA[c]	0	0	bm00279(balanceada)
+bm00391	bm00392	C05993[c]	consecutiva	bm00391	bm00392	inversa	inversa	False	1:1	1 AMP[c] + 1 ACCOA[c] + 1 PPI[c] => 1 COA[c] + 1 ATP[c] + 1 AC[c]	0	0	bm00279(balanceada)
+bm00393	bm00394	C05983[c]	consecutiva	bm00394	bm00393	directa	directa	True	1:1	1 ATP[c] + 1 PROP[c] + 1 COA[c] => 1 PPI[c] + 1 AMP[c] + 1 PROPCOA[c]	0	0	
+bm00393	bm00394	C05983[c]	consecutiva	bm00393	bm00394	inversa	inversa	False	1:1	1 AMP[c] + 1 PROPCOA[c] + 1 PPI[c] => 1 COA[c] + 1 ATP[c] + 1 PROP[c]	0	0	
+bm01647	bm01648	C01033[c]	consecutiva_invirtiendo	bm01648	bm01647	inversa	directa	True	2:1	2 MCRCOA[c] + 1 O2[c] => 2 H2O[c] + 2 FAD[c]	C+2;H-10;N+4;O-4;P-2;S-2	2	
+bm01647	bm01648	C01033[c]	consecutiva_invirtiendo	bm01647	bm01648	inversa	directa	False	1:2	2 H2O[c] + 2 FAD[c] => 1 O2[c] + 2 MCRCOA[c]	C-2;H+10;N-4;O+4;P+2;S+2	-2	

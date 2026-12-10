@@ -1,0 +1,31 @@
+metabolite	name	formula	charge	compartment	electron_parity	generic_formula	kegg_compound	id_style	currency	n_reactions_in_group	reactions_in_group	same_formula_and_charge	n_internal_reactions_model	n_internal_balanced_model	h_offset_exercise
+ADP[c]	ADP	C10H12N5O10P2	-2	c	impar	False	C00008	otro	True	1	bm01243		171	141	+2:cierra 2, abre 165
+AKG[c]	2-Oxoglutarate	C5H4O5	-2	c	par	False	C00026	otro	True	1	bm00285	AKG[e]	34	29	
+ATP[c]	ATP	C10H12N5O13P3	-3	c	impar	False	C00002	otro	True	1	bm01243		229	162	-1:cierra 21, abre 197;+2:cierra 4, abre 197;+1:cierra 3, abre 197;-2:cierra 3, abre 197
+C00221[c]	beta-D-Glucose	C6H12O6	0	c	par	False	C00221	KEGG_C	False	1	bm01243	GLC[c];FRU[c];C00984[c];GAL[c];MAN[c];MYOI[c];C19891[c];GLC[e];FRU[e];GAL[e];MYOI[e];MAN[e];C01825[c];C06153[c];SOR[e];BGAL[c]	2	1	
+C00497[c]	(R)-Malate	C4H6O5	0	c	par	False	C00497	KEGG_C	False	1	bm01169	C00497[e]	1	0	
+C00615[c]	Proteinhistidine	C7H8N4O2R2	0	c	no_evaluable	True	C00615	KEGG_C	False	1	bm01141		1	0	
+C01172[c]	beta-D-Glucose6-phosphate	C6H13O9P	-2	c	par	False	C01172	KEGG_C	False	4	bm00258;bm00260;bm00296;bm01243	MNT1P[c]	4	0	-2:cierra 3, abre 0
+C04261[c]	ProteinN(pi)-phospho-L-histidine	C7H9N4O5PR2	0	c	no_evaluable	True	C04261	KEGG_C	False	1	bm01141		1	0	
+C04349[c]	(4S)-4,6-Dihydroxy-2,5-dioxohexanoate	C6H8O6	0	c	par	False	C04349	KEGG_C	False	1	bm01166	GLUAC[c]	1	0	
+C04534[c]	Cellobiose6-phosphate	C12H23O14P	-2	c	par	False	C04534	KEGG_C	False	1	bm00268		1	0	
+C05379[c]	Oxalosuccinate	C6H6O7	-2	c	par	False	C05379	KEGG_C	False	2	bm00285;bm00286		2	0	
+C16737[c]	5-Deoxy-D-glucuronate	C6H10O6	-1	c	impar	False	C16737	KEGG_C	False	1	bm00411		2	0	
+CO2[c]	CO2	CO2	0	c	par	False	C00011	otro	True	2	bm00285;bm01169	CO2[e]	118	88	-4:cierra 6, abre 98;+1:cierra 4, abre 98
+D6PGL[c]	D-Glucono-1,5-lactone6-phosphate	C6H9O9P	-2	c	par	False	C01236	otro	False	1	bm00296		2	1	
+DEKEGLU[c]	2-Deoxy-5-keto-D-gluconicacid	C6H9O6	-1	c	par	False	C06892	otro	False	1	bm00411	KDG[c]	2	1	
+DEX[c]	Dextrin(n)	C24H40O20	0	c	par	False	C00721	otro	False	1	bm01148	DEX[e]	3	2	
+F6P[c]	D-Fructose6-phosphate	C6H11O9P	-1	c	impar	False	C00085	otro	False	1	bm00260	G1P[c];GAL1P[c]	13	2	
+G6P[c]	D-Glucose6-phosphate	C6H11O9P	-2	c	par	False	C00092	otro	False	2	bm00258;bm00268	ARAHE6P[c];MAN6P[c];MAN1P[c];F1P[c];MYOIP[c];T6P[c];F6P[e]	10	5	+2:cierra 2, abre 8
+GLC[c]	D-Glucose	C6H12O6	0	c	par	False	C00031	otro	False	2	bm00268;bm01148	FRU[c];C00984[c];GAL[c];MAN[c];MYOI[c];C19891[c];GLC[e];FRU[e];GAL[e];MYOI[e];MAN[e];C01825[c];C06153[c];C00221[c];SOR[e];BGAL[c]	19	17	
+H2O[c]	H2O	H2O	0	c	par	False	C00001	otro	True	2	bm00268;bm01148	H2O[e]	445	379	-1:cierra 8, abre 414;+2:cierra 5, abre 414;-2:cierra 3, abre 414;+1:cierra 2, abre 414
+H[c]	H+	H	1	c	par	False	C00080	otro	True	4	bm00296;bm01166;bm00286;bm01169	H[e]	758	626	
+ICIT[c]	Isocitrate	C6H5O7	-3	c	par	False	C00311	otro	False	1	bm00286	CIT[c];CIT[e]	3	2	
+KDG[c]	2-Dehydro-3-deoxy-D-gluconate	C6H9O6	-1	c	par	False	C00204	otro	False	1	bm01166	DEKEGLU[c]	4	3	
+NADH[c]	NADH	C21H27N7O14P2	-2	c	par	False	C00004	otro	True	2	bm01166;bm01169		138	124	+1:cierra 2, abre 126
+NADPH[c]	NADPH	C21H26N7O17P3	-4	c	par	False	C00005	otro	True	2	bm00296;bm00286		109	96	
+NADP[c]	NADP+	C21H25N7O17P3	-3	c	par	False	C00006	otro	True	2	bm00296;bm00286		110	97	
+NAD[c]	NAD+	C21H26N7O14P2	-1	c	par	False	C00003	otro	True	2	bm01166;bm01169		141	127	-1:cierra 2, abre 129
+PYR[c]	Pyruvate	C3H3O3	-1	c	par	False	C00022	otro	False	1	bm01169	3OPP[c];PYR[e]	52	32	+1:cierra 5, abre 46
+SUC6P[c]	Sucrose6-phosphate	C12H21O14P	-2	c	par	False	C16688	otro	False	1	bm01141	TRE6P[c];LAC6P[c]	3	1	
+SUC[c]	Sucrose	C12H22O11	0	c	par	False	C00089	otro	False	1	bm01141	MELI[c];EPIBIO[c];GALOL[c];MLT[c];LACTOSE[c];CELLOB[c];GENTB[c];TUR[c];MLT[e];LACTOSE[e];TRE[e];MELI[e];CELLOB[e];GENTB[e];TUR[e];C00252[c];SUC[e]	4	3	

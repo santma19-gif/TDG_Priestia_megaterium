@@ -1,0 +1,1 @@
+{"old_identifiers": ["dag_MRSA"], "compartments_in_models": [{"organism": "Staphylococcus aureus subsp. aureus USA300_TCH1516", "bigg_id": "c", "model_bigg_id": "iYS854"}], "name": "1,2-diacyl-sn-glycerol 3-phosphate (MRSA)", "charges": [2], "database_links": {}, "bigg_id": "dag_MRSA", "formulae": ["C53H103N2O13"]}

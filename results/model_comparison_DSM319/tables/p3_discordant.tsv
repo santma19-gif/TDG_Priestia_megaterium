@@ -1,0 +1,90 @@
+locus_tag	en_iJA1121	en_gapseq	gen_gapseq	crecimiento_iJA1121	esencial_abs_iJA1121	esencial_rel_iJA1121	reacciones_inactivadas_iJA1121	crecimiento_gapseq	esencial_abs_gapseq	esencial_rel_gapseq	reacciones_inactivadas_gapseq	causa_discrepancia_abs	clases_P6_inactivadas
+BMD_0016	si	si	CP001982_1_11	0.232006	no	no		0.0	si	si	rxn05144_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_0019	si	si	CP001982_1_13	0.0	si	si	bm00819;bm00820;bm00833	0.498287	no	no	rxn00134_c0;rxn01220_c0;rxn01508_c0;rxn01668_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_0068	si	si	CP001982_1_46	0.232006	no	no	bm00306	-0.0	si	si	rxn00770_c0;rxn15108_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_0090	si	si	CP001982_1_65	0.232006	no	no	bm00674;bm00677	0.0	si	si	rxn02128_c0;rxn03047_c0;rxn12510_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_0093	si	si	CP001982_1_68	0.0	si	si	bm00706	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_0095	si	si	CP001982_1_70	-0.0	si	si	bm00707	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_0111	si	si	CP001982_1_83	0.232006	no	no	bm00725	0.0	si	si	rxn06937_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_0112	si	si	CP001982_1_84	0.232006	no	no		0.0	si	si	rxn00423_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_0213	si	si	CP001982_1_175	0.0	si	si	bm00469	0.498308	no	no	rxn00851_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_0220	si	si	CP001982_1_182	0.0	si	si	bm00224	0.498308	no	no	rxn00320_c0	esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_0271	si	si	CP001982_1_213	0.0	si	si	bm00803	0.498308	no	no	rxn05115_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_0272	si	si	CP001982_1_214	-0.0	si	si	bm00804	0.498308	no	no	rxn05114_c0;rxn10053_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_0280	si	si	CP001982_1_222	0.0	si	si	bm00715;bm00800	0.497987	no	no	rxn03004_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida;probable
+BMD_0450	si	si	CP001982_1_376	0.232006	no	no	bm00633	0.0	si	si	rxn08131_c0;rxn20643_c0;rxn41668_c0	esencial solo en gapseq: ruta_alternativa_en_otro	agrupacion_distinta;solo_gapseq
+BMD_0552	si	si	CP001982_1_473	0.232006	no	no	bm00198;bm00220;bm00636	0.0	si	si	rxn00269_c0;rxn01778_c0;rxn02071_c0;rxn02091_c0;rxn02946_c0;rxn04092_c0;rxn04093_c0;rxn04094_c0;rxn05110_c0;rxn05978_c0;rxn23045_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;probable;solo_gapseq
+BMD_0601	si	si	CP001982_1_523	0.232006	no	no	bm00731;bm00733	-0.0	si	si	rxn02288_c0;rxn03384_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_0602	si	si	CP001982_1_524	0.232006	no	no	bm00737;bm00738	-0.0	si	si	rxn00224_c0;rxn46036_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_0678	si	si	CP001982_1_579	0.0	si	si	bm00124	0.498308	no	no	rxn02465_c0;rxn16619_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_0679	si	si	CP001982_1_580	0.0	si	si	bm00122;bm00127	0.498308	no	no	rxn01636_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_0680	si	si	CP001982_1_581	-0.0	si	si	bm00123	0.498308	no	no	rxn01917_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_0681	si	si	CP001982_1_582	0.0	si	si	bm00125;bm01221	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_0697	si	si	CP001982_1_600	0.0	si	si	bm00682;bm00683;bm01409;bm01413;bm01417;bm01421;bm01425;bm01429;bm01434;bm01438;bm01442;bm01446;bm01450;bm01454;bm01459;bm01463;bm01467;bm01471;bm01475;bm01479;bm01509;bm01536;bm01537;bm01538;bm01539;bm01540;bm01541;bm01632	0.498308	no	no	rxn07997_c0;rxn07998_c0;rxn08000_c0;rxn08001_c0;rxn08002_c0;rxn13667_c0;rxn13668_c0;rxn13669_c0;rxn13671_c0;rxn13673_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	agrupacion_distinta;compartida;solo_iJA1121
+BMD_0955	si	si	CP001982_1_863	0.232006	no	no		-0.0	si	si	rxn02213_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_0975	si	si	CP001982_1_880	0.0	si	si	bm00175	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_1046	si	si	CP001982_1_947	0.232006	no	no	bm00339	-0.0	si	si	rxn00214_c0;rxn00295_c0;rxn01075_c0;rxn02138_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_1233	si	si	CP001982_1_1130	0.232006	no	no	bm00073	0.0	si	si	rxn07441_c0;rxn14382_c0	esencial solo en gapseq: sin_pareja	solo_gapseq
+BMD_1273	si	si	CP001982_1_1170	0.23187	no	no	bm00717	-0.0	si	si	rxn00693_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_1274	si	si	CP001982_1_1171	0.23187	no	no	bm00723;bm00724	0.0	si	si	rxn00910_c0;rxn04954_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_1277	si	si	CP001982_1_1173	0.232006	no	no	bm00652	-0.0	si	si	rxn00048_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_1278	si	si	CP001982_1_1174	0.232006	no	no	bm00650	-0.0	si	si	rxn00300_c0;rxn05040_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_1279	si	si	CP001982_1_1175	0.232006	no	no	bm00651	-0.0	si	si	rxn03080_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_1292	si	si	CP001982_1_1189	0.0	si	si	bm00116	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_1310	si	si	CP001982_1_1207	0.0	si	si	bm00115	0.498308	no	no	rxn03030_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_1311	si	si	CP001982_1_1208	-0.0	si	si	bm00118	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_1371	si	si	CP001982_1_1267	0.232006	no	no	bm00670	0.0	si	si	rxn00905_c0;rxn00912_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_1372	si	si	CP001982_1_1268	0.232006	no	no	bm00673	-0.0	si	si	rxn01791_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_1919	si	si	CP001982_1_1835	0.232006	no	no	bm00647;bm00648	0.0	si	si	rxn02474_c0;rxn02475_c0;rxn10506_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_1937	si	si	CP001982_1_1852	0.231009	no	no	bm00050;bm01214	0.0	si	si	rxn01304_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_1957	si	si	CP001982_1_1872	0.232006	no	no		0.0	si	si	rxn03535_c0;rxn05029_c0;rxn08194_c0;rxn10091_c0;rxn11650_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida;solo_gapseq
+BMD_2116	si	si	CP001982_1_2035	0.232006	no	no	bm00638;bm00639	-0.0	si	si	rxn02305_c0;rxn23042_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_2502	si	si	CP001982_1_2435	0.232006	no	no	bm00086;bm00088;bm00096	-0.0	si	si	rxn00806_c0;rxn00903_c0;rxn01575_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_2814	si	si	CP001982_1_2771	0.0	si	si	bm00309	0.498287	no	no	rxn00784_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_2944	si	si	CP001982_1_2900	0.232006	no	no		-0.0	si	si	rxn05466_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_3069	si	si	CP001982_1_3024	0.232006	no	no	bm00776	0.0	si	si	rxn02897_c0;rxn10582_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_3122	si	si	CP001982_1_3074	-0.0	si	si	bm00463	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4045	si	si	CP001982_1_3993	0.23164	no	no	bm00718	0.0	si	si	rxn01520_c0;rxn11007_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;probable
+BMD_4086	si	si	CP001982_1_4036	0.232006	no	no	bm00021	-0.0	si	si	rxn00187_c0;rxn01159_c0;rxn31278_c0;rxn31279_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_4148	si	si	CP001982_1_4099	0.232006	no	no	bm01132	-0.0	si	si	rxn04308_c0;rxn09345_c0;rxn16106_c0;rxn32623_c0;rxn32808_c0;rxn33047_c0;rxn33320_c0;rxn33576_c0;rxn33674_c0;rxn33834_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;probable;solo_gapseq
+BMD_4150	si	si	CP001982_1_4101	0.0	si	si	bm00880	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4208	si	si	CP001982_1_4159	0.0	si	si	bm01408;bm01433;bm01458;bm01500;bm01501;bm01502;bm01503;bm01504;bm01505;bm01506;bm01507;bm01508;bm01630;bm01631	0.498308	no	no		esencial solo en iJA1121: sin_pareja	solo_iJA1121
+BMD_4209	si	si	CP001982_1_4160	-0.0	si	si	bm00473	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4219	si	si	CP001982_1_4170	0.232006	no	no	bm00642;bm00643	0.0	si	si	rxn00437_c0;rxn00440_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4229	si	si	CP001982_1_4180	0.232006	no	no	bm00675;bm00676;bm00678	-0.0	si	si	rxn02341_c0;rxn09177_c0;rxn12512_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4238	si	si	CP001982_1_4189	0.0	si	si	bm00873	0.498308	no	no	rxn08336_c0;rxn13251_c0;rxn27812_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_4239	si	si	CP001982_1_4190	-0.0	si	si	bm00873	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4242	si	si	CP001982_1_4193	0.232006	no	no		0.0	si	si	rxn01465_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_4274	si	si	CP001982_1_4225	0.232006	no	no		0.0	si	si	rxn01790_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_4287	si	si	CP001982_1_4238	0.232006	no	no	bm00679	-0.0	si	si	rxn02175_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4303	si	si	CP001982_1_4255	-0.0	si	si	bm00189	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4309	si	si	CP001982_1_4261	0.232006	no	no		-0.0	si	si	rxn00791_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_4310	si	si	CP001982_1_4262	-0.0	si	si	bm00179;bm00213	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4319	si	si	CP001982_1_4271	0.232006	no	no		-0.0	si	si	rxn00299_c0;rxn00302_c0;rxn03174_c0;rxn03419_c0;rxn03421_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida;solo_gapseq
+BMD_4332	si	si	CP001982_1_4284	-0.0	si	si	bm00893;bm00896	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4382	si	si	CP001982_1_4333	0.0	si	si	bm00311	0.498287	no	no	rxn01986_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_4423	si	si	CP001982_1_4375	0.0	si	si	bm01208;bm01209;bm01210;bm01211	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	agrupacion_distinta;probable;solo_iJA1121
+BMD_4568	si	si	CP001982_1_4514	0.232006	no	no		-0.0	si	si	rxn00105_c0;rxn02155_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida
+BMD_4582	si	si	CP001982_1_4528	0.232006	no	no		0.0	si	si	rxn00143_c0;rxn01021_c0;rxn08013_c0;rxn13649_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida;solo_gapseq
+BMD_4638	si	si	CP001982_1_4585	-0.0	si	si	bm00007;bm00657	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4668	si	si	CP001982_1_4614	0.232006	no	no	bm00728	0.0	si	si	rxn00029_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4670	si	si	CP001982_1_4616	0.232006	no	no	bm00729	0.0	si	si	rxn00060_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4672	si	si	CP001982_1_4618	0.232006	no	no	bm00726	0.0	si	si	rxn06591_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4685	si	si	CP001982_1_4631	0.232006	no	no		0.0	si	si	rxn00003_c0;rxn02185_c0;rxn03194_c0;rxn08043_c0;rxn15021_c0;rxn15491_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida;probable;solo_gapseq
+BMD_4692	si	si	CP001982_1_4637	-0.0	si	si	bm00465	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4745	si	si	CP001982_1_4690	0.232006	no	no	bm00061	0.0	si	si	rxn00127_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4747	si	si	CP001982_1_4692	0.232006	no	no	bm00680	0.0	si	si	rxn00100_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4768	si	si	CP001982_1_4713	0.232006	no	no	bm00934	0.0	si	si	rxn00137_c0;rxn00360_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_4847	si	si	CP001982_1_4792	0.232006	no	no	bm00057	-0.0	si	si	rxn00126_c0;rxn03264_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_4858	si	si	CP001982_1_4803	0.232006	no	no	bm00060	-0.0	si	si	rxn00955_c0;rxn05958_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;probable
+BMD_4871	si	si	CP001982_1_4814	0.230894	no	no	bm00844;bm00894;bm00902;bm00916	0.0	si	si	rxn05231_c0;rxn05233_c0;rxn06075_c0;rxn06076_c0;rxn06641_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_4872	si	si	CP001982_1_4815	0.230894	no	no	bm00844;bm00894;bm00902;bm00916	-0.0	si	si	rxn05231_c0;rxn05233_c0;rxn06075_c0;rxn06076_c0;rxn06641_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;solo_gapseq
+BMD_4874	si	si	CP001982_1_4817	-0.0	si	si	bm00783	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_4876	si	si	CP001982_1_4819	0.0	si	si	bm00781	0.498308	no	no	rxn11703_c0	esencial solo en iJA1121: ruta_alternativa_en_otro	compartida
+BMD_4912	si	si	CP001982_1_4832	0.232006	no	no	bm00742;bm00790	-0.0	si	si	rxn02774_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4916	si	si	CP001982_1_4836	0.232006	no	no	bm00226;bm00460	0.0	si	si	rxn00379_c0;rxn03373_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida
+BMD_4918	si	si	CP001982_1_4838	0.232006	no	no	bm00462	0.0	si	si	rxn03983_c0;rxn05239_c0;rxn05256_c0;rxn09069_c0	esencial solo en gapseq: ruta_alternativa_en_otro	compartida;probable;solo_gapseq
+BMD_4961	si	si	CP001982_1_4882	0.232006	no	no		0.0	si	si	rxn01069_c0;rxn03446_c0	esencial solo en gapseq: isoenzima_o_GPR_en_otro	compartida;solo_gapseq
+BMD_5050	si	si	CP001982_1_4971	0.232006	no	no		0.0	si	si	rxn05289_c0;rxn05910_c0;rxn16213_c0	esencial solo en gapseq: sin_pareja	solo_gapseq
+BMD_5054	si	si	CP001982_1_4975	0.0	si	si	bm00163	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida
+BMD_5057	si	si	CP001982_1_4978	-0.0	si	si	bm00168	0.498308	no	no		esencial solo en iJA1121: isoenzima_o_GPR_en_otro	compartida

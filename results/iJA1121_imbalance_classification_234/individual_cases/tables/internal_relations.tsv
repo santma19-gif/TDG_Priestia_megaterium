@@ -1,0 +1,15 @@
+reaction_a	reaction_b	shared_metabolite	relation	producer	consumer	producer_direction	consumer_direction	direction_allowed_by_model	scale	net_equation	net_delta_elements	net_delta_charge	net_equivalent_in_model
+bm01140	bm01147	C03167[c]	consecutiva	bm01140	bm01147	directa	directa	True	1:1	1 PYR[c] + 1 C03557[c] + 1 H2O[c] => 1 ALA[c] + 1 ACAL[c] + 1 PI[c]	H-1	-1	
+bm01140	bm01147	C03167[c]	consecutiva	bm01147	bm01140	inversa	inversa	False	1:1	1 ACAL[c] + 1 PI[c] + 1 ALA[c] => 1 H2O[c] + 1 PYR[c] + 1 C03557[c]	H+1	1	
+bm01140	bm01163	PYR[c]	consecutiva_invirtiendo	bm01163	bm01140	inversa	directa	True	1:1	1 C03589[c] + 1 C03557[c] => 1 ACAL[c] + 1 ALA[c] + 1 C03167[c]	0	0	
+bm01140	bm01163	PYR[c]	consecutiva_invirtiendo	bm01140	bm01163	inversa	directa	True	1:1	1 ALA[c] + 1 C03167[c] + 1 ACAL[c] => 1 C03557[c] + 1 C03589[c]	0	0	
+bm01147	bm01163	ACAL[c]	consecutiva	bm01147	bm01163	directa	directa	True	1:1	1 H2O[c] + 1 C03167[c] + 1 PYR[c] => 1 PI[c] + 1 C03589[c]	H-1	-1	
+bm01147	bm01163	ACAL[c]	consecutiva	bm01163	bm01147	inversa	inversa	False	1:1	1 C03589[c] + 1 PI[c] => 1 PYR[c] + 1 H2O[c] + 1 C03167[c]	H+1	1	
+bm01178	bm01179	C03024[c];C03161[c]	comparten_metabolito										
+bm01178	bm01180	C03024[c];C03161[c]	comparten_metabolito										
+bm01179	bm01180	C03024[c];C03161[c]	comparten_metabolito										
+bm01144	bm01145	C05172[c]	consecutiva	bm01145	bm01144	directa	directa	True	1:1	1 H2O[c] + 1 ATP[c] + 1 SELD[c] + 1 C06481[c] => 1 AMP[c] + 2 PI[c] + 1 C06482[c]	H-1	-2	
+bm01144	bm01145	C05172[c]	consecutiva	bm01144	bm01145	inversa	inversa	False	1:1	2 PI[c] + 1 C06482[c] + 1 AMP[c] => 1 C06481[c] + 1 H2O[c] + 1 ATP[c] + 1 SELD[c]	H+1	2	
+bm00458	bm00656	N2[c]	consecutiva	bm00656	bm00458	directa	directa	True	1:2	4 H2O[c] + 1.5 O2[c] + 1 FMNH2[c] + 8 ATP[c] + 12 FADH2[c] => 3 H[c] + 2 E4P[c] + 1 DIMBEN[c] + 4 NH3[c] + 8 ADP[c] + 8 PI[c] + 12 FAD[c]	H-2;N+2;O+6;P+1	-3	
+bm00458	bm00656	N2[c]	consecutiva	bm00458	bm00656	inversa	inversa	False	2:1	4 NH3[c] + 3 H[c] + 8 ADP[c] + 8 PI[c] + 12 FAD[c] + 2 E4P[c] + 1 DIMBEN[c] => 4 H2O[c] + 8 ATP[c] + 12 FADH2[c] + 1.5 O2[c] + 1 FMNH2[c]	H+2;N-2;O-6;P-1	3	
+bm01154	bm01174	FOR[c]	comparten_metabolito										

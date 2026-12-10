@@ -1,0 +1,39 @@
+ruta	nombre	nivel_A	nivel_B	total_proteinas	NBRC_cromosoma_n_proteinas	NBRC_cromosoma_n_bloques	NBRC_cromosoma_n_KO_ausente_en_otra	NBRC_cromosoma_proteinas	NBRC_plasmidos_n_proteinas	NBRC_plasmidos_n_bloques	NBRC_plasmidos_n_KO_ausente_en_otra	NBRC_plasmidos_proteinas	DSM_cromosoma_n_proteinas	DSM_cromosoma_n_bloques	DSM_cromosoma_n_KO_ausente_en_otra	DSM_cromosoma_proteinas
+map04212	Longevity regulating pathway - worm	Organismal Systems	Aging	2	2	2	0	EQG57_11255 (Clp protease ClpP) | EQG57_20465 (catalase)	0	0	0	—	0	0	0	—
+map04211	Longevity regulating pathway	Organismal Systems	Aging	1	1	1	0	EQG57_20465 (catalase)	0	0	0	—	0	0	0	—
+map04213	Longevity regulating pathway - multiple species	Organismal Systems	Aging	1	1	1	0	EQG57_20465 (catalase)	0	0	0	—	0	0	0	—
+map05230	Central carbon metabolism in cancer	Human Diseases	Cancer: overview	2	1	1	0	EQG57_19890 (histidine phosphatase family protein)	0	0	0	—	1	1	0	BMD_1526 (pyruvate kinase)
+map05200	Pathways in cancer	Human Diseases	Cancer: overview	2	0	0	0	—	0	0	0	—	2	2	2	BMD_2478 (flavodoxin-like fold family protein) | BMD_2766 (flavodoxin-like fold family protein)
+map05203	Viral carcinogenesis	Human Diseases	Cancer: overview	1	0	0	0	—	0	0	0	—	1	1	0	BMD_1526 (pyruvate kinase)
+map05225	Hepatocellular carcinoma	Human Diseases	Cancer: specific types	2	0	0	0	—	0	0	0	—	2	2	2	BMD_2478 (flavodoxin-like fold family protein) | BMD_2766 (flavodoxin-like fold family protein)
+map05418	Fluid shear stress and atherosclerosis	Human Diseases	Cardiovascular disease	2	0	0	0	—	0	0	0	—	2	2	2	BMD_2478 (flavodoxin-like fold family protein) | BMD_2766 (flavodoxin-like fold family protein)
+map04112	Cell cycle - Caulobacter	Cellular Processes	Cell growth and death	1	1	1	0	EQG57_11255 (Clp protease ClpP)	0	0	0	—	0	0	0	—
+map02040	Flagellar assembly	Cellular Processes	Cell motility	2	1	1	0	EQG57_05540 (flagellin)	0	0	0	—	1	1	0	BMD_1098 (flagellin)
+map02030	Bacterial chemotaxis	Cellular Processes	Cell motility	1	0	0	0	—	1	1	0	EQG57_28605 (methyl-accepting chemotaxis protein)	0	0	0	—
+map02024	Quorum sensing	Cellular Processes	Cellular community - prokaryotes	7	1	1	1	EQG57_14655 (N-acyl homoserine lactonase family prote)	1	1	1	EQG57_28020 (type 2 lantipeptide synthetase LanM)	5	3	3	BMD_1832 (oligopeptide ABC transporter, oligopepti) | BMD_2940 (putative branched-chain amino acid ABC t) | BMD_2941 (putative branched-chain amino acid ABC t) | BMD_2942 (putative branched-chain amino acid ABC t) | BMD_3830 (extracellular solute-binding protein, fa)
+map02026	Biofilm formation - Escherichia coli	Cellular Processes	Cellular community - prokaryotes	1	0	0	0	—	0	0	0	—	1	1	0	BMD_3824 (glycosyl transferase, family 2)
+map01503	Cationic antimicrobial peptide (CAMP) resistance	Human Diseases	Drug resistance: antimicrobial	2	0	0	0	—	0	0	0	—	2	2	1	BMD_3062 (N-acetylmuramoyl-L-alanine amidase cwlB ) | BMD_5210 (putative membrane protein)
+map01501	beta-Lactam resistance	Human Diseases	Drug resistance: antimicrobial	1	0	0	0	—	0	0	0	—	1	1	0	BMD_2755 (penicillin-binding protein 1F)
+map04930	Type II diabetes mellitus	Human Diseases	Endocrine and metabolic disease	1	0	0	0	—	0	0	0	—	1	1	0	BMD_1526 (pyruvate kinase)
+map04922	Glucagon signaling pathway	Organismal Systems	Endocrine system	2	1	1	0	EQG57_19890 (histidine phosphatase family protein)	0	0	0	—	1	1	0	BMD_1526 (pyruvate kinase)
+map04626	Plant-pathogen interaction	Organismal Systems	Environmental adaptation	2	1	1	0	EQG57_05540 (flagellin)	0	0	0	—	1	1	0	BMD_1098 (flagellin)
+map04141	Protein processing in endoplasmic reticulum	Genetic Information Processing	Folding, sorting and degradation	2	0	0	0	—	2	2	0	EQG57_27565 (Hsp20/alpha crystallin family protein) | EQG57_28320 (Hsp20/alpha crystallin family protein)	0	0	0	—
+map04621	NOD-like receptor signaling pathway	Organismal Systems	Immune system	2	1	1	0	EQG57_05540 (flagellin)	0	0	0	—	1	1	0	BMD_1098 (flagellin)
+map05132	Salmonella infection	Human Diseases	Infectious disease: bacterial	2	1	1	0	EQG57_05540 (flagellin)	0	0	0	—	1	1	0	BMD_1098 (flagellin)
+map05134	Legionellosis	Human Diseases	Infectious disease: bacterial	2	1	1	0	EQG57_05540 (flagellin)	0	0	0	—	1	1	0	BMD_1098 (flagellin)
+map05133	Pertussis	Human Diseases	Infectious disease: bacterial	1	0	0	0	—	1	1	1	EQG57_28025 (peptidase domain-containing ABC transpor)	0	0	0	—
+map05165	Human papillomavirus infection	Human Diseases	Infectious disease: viral	1	0	0	0	—	0	0	0	—	1	1	0	BMD_1526 (pyruvate kinase)
+map02010	ABC transporters	Environmental Information Processing	Membrane transport	9	3	2	3	EQG57_05715 (ABC transporter permease) | EQG57_05720 (teichoic acids export ABC transporter AT) | EQG57_10685 (permease)	2	2	1	EQG57_28025 (peptidase domain-containing ABC transpor) | EQG57_29195 (ABC transporter substrate-binding protei)	4	2	4	BMD_2940 (putative branched-chain amino acid ABC t) | BMD_2941 (putative branched-chain amino acid ABC t) | BMD_2942 (putative branched-chain amino acid ABC t) | BMD_3323 (putative taurine ABC transporter, taurin)
+map02060	Phosphotransferase system (PTS)	Environmental Information Processing	Membrane transport	5	5	2	5	EQG57_16905 (PTS galactitol transporter subunit IIC) | EQG57_16910 (PTS galactitol transporter subunit IIB) | EQG57_16915 (PTS galactitol transporter subunit IIB) | EQG57_16920 (PTS sugar transporter subunit IIA) | EQG57_17595 (PTS beta-glucoside transporter subunit E)	0	0	0	—	0	0	0	—
+map03070	Bacterial secretion system	Environmental Information Processing	Membrane transport	1	0	0	0	—	1	1	1	EQG57_28025 (peptidase domain-containing ABC transpor)	0	0	0	—
+map05014	Amyotrophic lateral sclerosis	Human Diseases	Neurodegenerative disease	1	1	1	0	EQG57_20465 (catalase)	0	0	0	—	0	0	0	—
+map03430	Mismatch repair	Genetic Information Processing	Replication and repair	2	0	0	0	—	2	1	0	EQG57_27905 (3'-5' exonuclease) | EQG57_27915 (ATP-dependent helicase)	0	0	0	—
+map03030	DNA replication	Genetic Information Processing	Replication and repair	1	0	0	0	—	1	1	0	EQG57_27905 (3'-5' exonuclease)	0	0	0	—
+map03440	Homologous recombination	Genetic Information Processing	Replication and repair	1	0	0	0	—	1	1	0	EQG57_27905 (3'-5' exonuclease)	0	0	0	—
+map03420	Nucleotide excision repair	Genetic Information Processing	Replication and repair	1	0	0	0	—	1	1	0	EQG57_27915 (ATP-dependent helicase)	0	0	0	—
+map02020	Two-component system	Environmental Information Processing	Signal transduction	3	1	1	0	EQG57_05540 (flagellin)	1	1	0	EQG57_28605 (methyl-accepting chemotaxis protein)	1	1	0	BMD_1098 (flagellin)
+map04011	MAPK signaling pathway - yeast	Environmental Information Processing	Signal transduction	1	1	1	0	EQG57_20465 (catalase)	0	0	0	—	0	0	0	—
+map04016	MAPK signaling pathway - plant	Environmental Information Processing	Signal transduction	1	1	1	0	EQG57_20465 (catalase)	0	0	0	—	0	0	0	—
+map04068	FoxO signaling pathway	Environmental Information Processing	Signal transduction	1	1	1	0	EQG57_20465 (catalase)	0	0	0	—	0	0	0	—
+map03010	Ribosome	Genetic Information Processing	Translation	1	1	1	1	EQG57_00790 (50S ribosomal protein L36)	0	0	0	—	0	0	0	—
+map04146	Peroxisome	Cellular Processes	Transport and catabolism	1	1	1	0	EQG57_20465 (catalase)	0	0	0	—	0	0	0	—

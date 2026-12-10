@@ -1,0 +1,12 @@
+reaction_a	reaction_b	shared_metabolite	relation	producer	consumer	producer_direction	consumer_direction	direction_allowed_by_model	scale	net_equation	net_delta_elements	net_delta_charge	net_equivalent_in_model
+bm01224	bm01206	C19848[c]	consecutiva	bm01224	bm01206	directa	directa	True	1:1	1 ATP[c] + 1 C05924[c] + 1 C06232[c] => 1 PPI[c] + 1 H2O[c] + 1 AMP[c] + 1 C18237[c]	H-1	-1	
+bm01224	bm01206	C19848[c]	consecutiva	bm01206	bm01224	inversa	inversa	False	1:1	1 H2O[c] + 1 AMP[c] + 1 C18237[c] + 1 PPI[c] => 1 C06232[c] + 1 ATP[c] + 1 C05924[c]	H+1	1	
+bm01206	bm01142	C18237[c]	consecutiva	bm01206	bm01142	directa	directa	True	1:1	1 C19848[c] + 1 C06232[c] + 1 CTP[c] => 1 H2O[c] + 1 AMP[c] + 1 PPI[c] + 1 C21485[c]	H-1	-1	
+bm01206	bm01142	C18237[c]	consecutiva	bm01142	bm01206	inversa	inversa	False	1:1	1 PPI[c] + 1 C21485[c] + 1 H2O[c] + 1 AMP[c] => 1 CTP[c] + 1 C19848[c] + 1 C06232[c]	H+1	1	
+bm01206	bm01225	C18237[c]	consecutiva	bm01206	bm01225	directa	directa	True	1:1	1 C19848[c] + 1 C06232[c] + 1 GTP[c] => 1 H2O[c] + 1 AMP[c] + 1 PPI[c] + 1 C19871[c]	H-1	-1	
+bm01206	bm01225	C18237[c]	consecutiva	bm01225	bm01206	inversa	inversa	False	1:1	1 PPI[c] + 1 C19871[c] + 1 H2O[c] + 1 AMP[c] => 1 GTP[c] + 1 C19848[c] + 1 C06232[c]	H+1	1	
+bm01142	bm01225	C18237[c]	comparten_metabolito										
+bm01239	bm01252	C20248[c]	consecutiva	bm01239	bm01252	directa	directa	True	1:1	1 C20239[c] + 1 ATP[c] => 1 H2O[c] + 1 ADP[c] + 1 PI[c] + 1 C15996[c]	H-1	-1	
+bm01239	bm01252	C20248[c]	consecutiva	bm01252	bm01239	inversa	inversa	False	1:1	1 H2O[c] + 1 ADP[c] + 1 PI[c] + 1 C15996[c] => 1 ATP[c] + 1 C20239[c]	H+1	1	
+bm01239	bm01252	NH3[c]	consecutiva	bm01239	bm01252	directa	directa	True	1:1	1 C20239[c] + 1 ATP[c] => 1 H2O[c] + 1 ADP[c] + 1 PI[c] + 1 C15996[c]	H-1	-1	
+bm01239	bm01252	NH3[c]	consecutiva	bm01252	bm01239	inversa	inversa	False	1:1	1 H2O[c] + 1 ADP[c] + 1 PI[c] + 1 C15996[c] => 1 ATP[c] + 1 C20239[c]	H+1	1	

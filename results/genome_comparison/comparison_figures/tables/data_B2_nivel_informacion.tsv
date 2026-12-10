@@ -1,0 +1,13 @@
+grupo	nivel	n	pct
+NBRC_cromosoma	Función asignada (categoría funcional)	188	41.3
+NBRC_cromosoma	Actividad molecular general sin proceso	39	8.6
+NBRC_cromosoma	No concluyente	2	0.4
+NBRC_cromosoma	Función no determinada	226	49.7
+NBRC_plasmidos	Función asignada (categoría funcional)	141	50.7
+NBRC_plasmidos	Actividad molecular general sin proceso	24	8.6
+NBRC_plasmidos	No concluyente	2	0.7
+NBRC_plasmidos	Función no determinada	111	39.9
+DSM_cromosoma	Función asignada (categoría funcional)	116	32.0
+DSM_cromosoma	Actividad molecular general sin proceso	16	4.4
+DSM_cromosoma	No concluyente	4	1.1
+DSM_cromosoma	Función no determinada	226	62.4

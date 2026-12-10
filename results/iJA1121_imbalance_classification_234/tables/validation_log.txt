@@ -1,0 +1,17 @@
+sbml models/iJA1121/41598_2019_55041_MOESM2_ESM.xml
+sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6 OK
+reacciones 1709 metabolitos 1349
+frontera 183 biomasa 1 internas 1525
+sin_formula 4 ['Rt_bm01707', 'bm01405', 'bm01407', 'bm01569']
+desbalance_elemental 241
+criticas_presentes 7 de 7
+objetivo 234
+masa_informe 245 igual_a_real+sin_formula True
+carga_informe 266 igual_a_calculo True
+carga_y_masa 112 solo_carga 154
+cobra 0.32.1 memote 0.17.0 internas 1525
+internas_iguales True
+masa_memote_igual True
+carga_memote_igual True
+filas 234 con_2+_senales 169 sin_senal_y_familia_unica 3 ['bm01553', 'bm01221', 'bm01200']
+solo_carga_fuera_del_universo 154

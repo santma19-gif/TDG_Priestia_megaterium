@@ -1,0 +1,25 @@
+modelo	modo	entrada_formaldehido	crecimiento	estado_solver	entrada_usada_pfba
+iJA1121	permitido	0	0.07053	optimal	-0.0
+iJA1121	permitido	0.5	0.074397	optimal	0.5
+iJA1121	permitido	1	0.078263	optimal	1.0
+iJA1121	permitido	2	0.085997	optimal	2.0
+iJA1121	permitido	5	0.109198	optimal	5.0
+iJA1121	permitido	10	0.147865	optimal	10.0
+iJA1121	forzado	0	0.07053	optimal	
+iJA1121	forzado	0.5	0.074397	optimal	
+iJA1121	forzado	1	0.078263	optimal	
+iJA1121	forzado	2	0.085997	optimal	
+iJA1121	forzado	5	0.109198	optimal	
+iJA1121	forzado	10	0.147865	optimal	
+gapseq_DSM319	permitido	0	0.151486	optimal	-0.0
+gapseq_DSM319	permitido	0.5	0.159791	optimal	0.5
+gapseq_DSM319	permitido	1	0.168096	optimal	1.0
+gapseq_DSM319	permitido	2	0.184706	optimal	2.0
+gapseq_DSM319	permitido	5	0.234537	optimal	5.0
+gapseq_DSM319	permitido	10	0.317588	optimal	10.0
+gapseq_DSM319	forzado	0	0.151486	optimal	
+gapseq_DSM319	forzado	0.5	0.159791	optimal	
+gapseq_DSM319	forzado	1	0.168096	optimal	
+gapseq_DSM319	forzado	2	0.184706	optimal	
+gapseq_DSM319	forzado	5	0.234537	optimal	
+gapseq_DSM319	forzado	10	0.317588	optimal	

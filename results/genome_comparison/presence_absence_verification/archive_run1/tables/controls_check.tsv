@@ -1,0 +1,241 @@
+protein_id	cepa_origen	grupo	par_RBH_id	socio	par_plasmidico	criterio	clase	subtipo	estado_contexto	exito	discrepancias	marcas	suma_principal	ruido_cadena
+QCY27591.1	NBRC	control_RBH	RBH01	ADF41484.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	123.0	26.9
+ADF41484.1	DSM	control_RBH	RBH01	QCY27591.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	123.0	27.3
+QCY25784.1	NBRC	control_RBH	RBH02	ADF39625.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	178.0	27.7
+ADF39625.1	DSM	control_RBH	RBH02	QCY25784.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	solo_proyeccion	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	178.0	25.4
+QCY26348.1	NBRC	control_RBH	RBH03	ADF40244.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	134.0	24.3
+ADF40244.1	DSM	control_RBH	RBH03	QCY26348.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	133.0	27.7
+QCY26563.1	NBRC	control_RBH	RBH04	ADF38613.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	180.0	28.9
+ADF38613.1	DSM	control_RBH	RBH04	QCY26563.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	solo_proyeccion	True		homólogos_en_otros_loci,proteína_corta	180.0	29.3
+QCY23825.1	NBRC	control_RBH	RBH05	ADF37693.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	117.0	26.2
+ADF37693.1	DSM	control_RBH	RBH05	QCY23825.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	117.0	23.9
+QCY25498.1	NBRC	control_RBH	RBH06	ADF39347.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	196.0	27.3
+ADF39347.1	DSM	control_RBH	RBH06	QCY25498.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	196.0	39.7
+QCY23288.1	NBRC	control_RBH	RBH07	ADF37153.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			231.0	26.9
+ADF37153.1	DSM	control_RBH	RBH07	QCY23288.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			231.0	28.9
+QCY27530.1	NBRC	control_RBH	RBH08	ADF41419.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			280.0	28.5
+ADF41419.1	DSM	control_RBH	RBH08	QCY27530.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			280.0	30.4
+QCY26959.1	NBRC	control_RBH	RBH09	ADF40896.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			362.0	30.0
+ADF40896.1	DSM	control_RBH	RBH09	QCY26959.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			307.0	32.0
+QCY28159.1	NBRC	control_RBH	RBH10	ADF42065.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	511.0	32.0
+ADF42065.1	DSM	control_RBH	RBH10	QCY28159.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	511.0	40.8
+QCY23711.1	NBRC	control_RBH	RBH11	ADF37578.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	598.0	30.0
+ADF37578.1	DSM	control_RBH	RBH11	QCY23711.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	598.0	30.0
+QCY25957.1	NBRC	control_RBH	RBH12	ADF39823.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			409.0	29.6
+ADF39823.1	DSM	control_RBH	RBH12	QCY25957.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			409.0	31.6
+QCY27017.1	NBRC	control_RBH	RBH13	ADF40960.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	845.0	30.4
+ADF40960.1	DSM	control_RBH	RBH13	QCY27017.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	845.0	28.5
+QCY26321.1	NBRC	control_RBH	RBH14	ADF40216.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	874.0	33.9
+ADF40216.1	DSM	control_RBH	RBH14	QCY26321.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	874.0	32.7
+QCY23181.1	NBRC	control_RBH	RBH15	ADF37045.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			735.0	32.7
+ADF37045.1	DSM	control_RBH	RBH15	QCY23181.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			735.0	31.2
+QCY28044.1	NBRC	control_RBH	RBH16	ADF41943.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			781.0	31.2
+ADF41943.1	DSM	control_RBH	RBH16	QCY28044.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	781.0	33.5
+QCY27974.1	NBRC	control_RBH	RBH17	ADF41872.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			778.0	32.3
+ADF41872.1	DSM	control_RBH	RBH17	QCY27974.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			779.0	35.0
+QCY23533.1	NBRC	control_RBH	RBH18	ADF37398.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	1043.0	30.0
+ADF37398.1	DSM	control_RBH	RBH18	QCY23533.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	1042.0	30.8
+QCY28657.1	NBRC	control_RBH	RBH19	ADF38652.1	True	par plasmídico: socio en alguna cadena sobre el ruido (solo E1/E2)	0		no_evaluable	True		homólogos_en_otros_loci,patrón_multicopia		30.4
+ADF38652.1	DSM	control_RBH	RBH19	QCY28657.1	True	par plasmídico: socio en alguna cadena sobre el ruido (solo E1/E2)	1	1a	solo_proyeccion	True		homólogos_en_otros_loci,patrón_multicopia	209.0	26.9
+QCY28593.1	NBRC	control_RBH	RBH20	ADF38603.1	True	par plasmídico: socio en alguna cadena sobre el ruido (solo E1/E2)	0		no_evaluable	True		homólogos_en_otros_loci,patrón_multicopia		31.2
+ADF38603.1	DSM	control_RBH	RBH20	QCY28593.1	True	par plasmídico: socio en alguna cadena sobre el ruido (solo E1/E2)	1	1a	solo_proyeccion	True		homólogos_en_otros_loci,patrón_multicopia	567.0	30.0
+QCY27982.1	NBRC	control_RBH_verif	VRBH001	ADF41880.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	139.0	27.7
+ADF41880.1	DSM	control_RBH_verif	VRBH001	QCY27982.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	139.0	26.9
+QCY23839.1	NBRC	control_RBH_verif	VRBH002	ADF37708.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	132.0	26.9
+ADF37708.1	DSM	control_RBH_verif	VRBH002	QCY23839.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	120.0	24.6
+QCY25558.1	NBRC	control_RBH_verif	VRBH003	ADF39408.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	159.0	26.2
+ADF39408.1	DSM	control_RBH_verif	VRBH003	QCY25558.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	159.0	26.2
+QCY25312.1	NBRC	control_RBH_verif	VRBH004	ADF39177.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	165.0	25.8
+ADF39177.1	DSM	control_RBH_verif	VRBH004	QCY25312.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	165.0	28.1
+QCY26102.1	NBRC	control_RBH_verif	VRBH005	ADF39987.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	183.0	28.5
+ADF39987.1	DSM	control_RBH_verif	VRBH005	QCY26102.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	183.0	28.5
+QCY25369.1	NBRC	control_RBH_verif	VRBH006	ADF39250.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	156.0	25.0
+ADF39250.1	DSM	control_RBH_verif	VRBH006	QCY25369.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	156.0	28.1
+QCY25269.1	NBRC	control_RBH_verif	VRBH007	ADF39132.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	136.0	26.9
+ADF39132.1	DSM	control_RBH_verif	VRBH007	QCY25269.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	136.0	30.8
+QCY23736.1	NBRC	control_RBH_verif	VRBH008	ADF37603.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	70.1	25.4
+ADF37603.1	DSM	control_RBH_verif	VRBH008	QCY23736.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	70.1	24.3
+QCY28161.1	NBRC	control_RBH_verif	VRBH009	ADF42067.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	solo_proyeccion	True		proteína_corta	86.3	22.7
+ADF42067.1	DSM	control_RBH_verif	VRBH009	QCY28161.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	solo_proyeccion	True		proteína_corta	86.3	28.1
+QCY23645.1	NBRC	control_RBH_verif	VRBH010	ADF37513.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	111.0	25.4
+ADF37513.1	DSM	control_RBH_verif	VRBH010	QCY23645.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	111.0	26.9
+QCY23593.1	NBRC	control_RBH_verif	VRBH011	ADF37462.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	179.0	28.1
+ADF37462.1	DSM	control_RBH_verif	VRBH011	QCY23593.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	179.0	26.9
+QCY26089.1	NBRC	control_RBH_verif	VRBH012	ADF39972.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	147.0	38.9
+ADF39972.1	DSM	control_RBH_verif	VRBH012	QCY26089.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,proteína_corta	147.0	26.2
+QCY25453.1	NBRC	control_RBH_verif	VRBH013	ADF39317.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	solo_proyeccion	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	193.0	27.3
+ADF39317.1	DSM	control_RBH_verif	VRBH013	QCY25453.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	193.0	28.1
+QCY23559.1	NBRC	control_RBH_verif	VRBH014	ADF37424.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	167.0	28.1
+ADF37424.1	DSM	control_RBH_verif	VRBH014	QCY23559.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	167.0	25.8
+QCY26144.1	NBRC	control_RBH_verif	VRBH015	ADF40034.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	137.0	26.9
+ADF40034.1	DSM	control_RBH_verif	VRBH015	QCY26144.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	137.0	26.2
+QCY26718.1	NBRC	control_RBH_verif	VRBH016	ADF40642.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	69.3	24.6
+ADF40642.1	DSM	control_RBH_verif	VRBH016	QCY26718.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	69.3	24.6
+QCY28132.1	NBRC	control_RBH_verif	VRBH017	ADF42038.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	104.0	24.6
+ADF42038.1	DSM	control_RBH_verif	VRBH017	QCY28132.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	104.0	25.8
+QCY25241.1	NBRC	control_RBH_verif	VRBH018	ADF39098.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	200.0	27.3
+ADF39098.1	DSM	control_RBH_verif	VRBH018	QCY25241.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	200.0	32.3
+QCY27871.1	NBRC	control_RBH_verif	VRBH019	ADF41769.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	188.0	41.2
+ADF41769.1	DSM	control_RBH_verif	VRBH019	QCY27871.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	188.0	28.1
+QCY26639.1	NBRC	control_RBH_verif	VRBH020	ADF40563.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	129.0	26.9
+ADF40563.1	DSM	control_RBH_verif	VRBH020	QCY26639.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	129.0	31.6
+QCY23211.1	NBRC	control_RBH_verif	VRBH021	ADF37077.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	189.0	28.1
+ADF37077.1	DSM	control_RBH_verif	VRBH021	QCY23211.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	189.0	27.3
+QCY27477.1	NBRC	control_RBH_verif	VRBH022	ADF41365.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	189.0	27.3
+ADF41365.1	DSM	control_RBH_verif	VRBH022	QCY27477.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	189.0	28.1
+QCY23507.1	NBRC	control_RBH_verif	VRBH023	ADF37366.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	77.8	25.4
+ADF37366.1	DSM	control_RBH_verif	VRBH023	QCY23507.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	77.8	23.9
+QCY24528.1	NBRC	control_RBH_verif	VRBH024	ADF38411.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	105.0	26.6
+ADF38411.1	DSM	control_RBH_verif	VRBH024	QCY24528.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	105.0	25.4
+QCY25892.1	NBRC	control_RBH_verif	VRBH025	ADF39750.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	161.0	28.5
+ADF39750.1	DSM	control_RBH_verif	VRBH025	QCY25892.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	161.0	29.6
+QCY26237.1	NBRC	control_RBH_verif	VRBH026	ADF40124.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	81.6	24.6
+ADF40124.1	DSM	control_RBH_verif	VRBH026	QCY26237.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	81.6	24.3
+QCY25000.1	NBRC	control_RBH_verif	VRBH027	ADF38902.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	99.0	27.7
+ADF38902.1	DSM	control_RBH_verif	VRBH027	QCY25000.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	99.0	23.9
+QCY26634.1	NBRC	control_RBH_verif	VRBH028	ADF40535.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	117.0	26.6
+ADF40535.1	DSM	control_RBH_verif	VRBH028	QCY26634.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	solo_proyeccion	True		homólogos_en_otros_loci,proteína_corta	117.0	26.9
+QCY26287.1	NBRC	control_RBH_verif	VRBH029	ADF40183.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	147.0	26.2
+ADF40183.1	DSM	control_RBH_verif	VRBH029	QCY26287.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	148.0	25.8
+QCY25160.1	NBRC	control_RBH_verif	VRBH030	ADF39244.1	False	clase 1 con el socio en una cadena del locus correspondiente	2		intervalo_anclas	False		homólogos_en_otros_loci,patrón_multicopia,proteína_corta		26.9
+ADF39244.1	DSM	control_RBH_verif	VRBH030	QCY25160.1	False	clase 1 con el socio en una cadena del locus correspondiente	3		no_identificable	False		homólogos_en_otros_loci,patrón_multicopia,proteína_corta		28.1
+QCY27662.1	NBRC	control_RBH_verif	VRBH031	ADF41554.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	133.0	26.2
+ADF41554.1	DSM	control_RBH_verif	VRBH031	QCY27662.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	133.0	30.4
+QCY26247.1	NBRC	control_RBH_verif	VRBH032	ADF40137.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	186.0	28.5
+ADF40137.1	DSM	control_RBH_verif	VRBH032	QCY26247.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia,proteína_corta	186.0	27.7
+QCY24625.1	NBRC	control_RBH_verif	VRBH033	ADF38519.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	142.0	30.0
+ADF38519.1	DSM	control_RBH_verif	VRBH033	QCY24625.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	142.0	31.2
+QCY27919.1	NBRC	control_RBH_verif	VRBH034	ADF41817.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	154.0	28.9
+ADF41817.1	DSM	control_RBH_verif	VRBH034	QCY27919.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		proteína_corta	154.0	26.6
+QCY24494.1	NBRC	control_RBH_verif	VRBH035	ADF38374.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1c	intervalo_anclas	True	subtipo 1c (esperado 1a)		320.0	28.5
+ADF38374.1	DSM	control_RBH_verif	VRBH035	QCY24494.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			316.0	28.1
+QCY27141.1	NBRC	control_RBH_verif	VRBH036	ADF41087.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	526.0	32.0
+ADF41087.1	DSM	control_RBH_verif	VRBH036	QCY27141.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	526.0	30.0
+QCY27823.1	NBRC	control_RBH_verif	VRBH037	ADF41720.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	254.0	29.3
+ADF41720.1	DSM	control_RBH_verif	VRBH037	QCY27823.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	254.0	37.0
+QCY26628.1	NBRC	control_RBH_verif	VRBH038	ADF40531.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	560.0	30.8
+ADF40531.1	DSM	control_RBH_verif	VRBH038	QCY26628.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	561.0	31.2
+QCY24607.1	NBRC	control_RBH_verif	VRBH039	ADF38501.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	464.0	30.4
+ADF38501.1	DSM	control_RBH_verif	VRBH039	QCY24607.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	464.0	32.3
+QCY27183.1	NBRC	control_RBH_verif	VRBH040	ADF41129.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			375.0	33.5
+ADF41129.1	DSM	control_RBH_verif	VRBH040	QCY27183.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			375.0	41.2
+QCY26302.1	NBRC	control_RBH_verif	VRBH041	ADF40196.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			335.0	35.4
+ADF40196.1	DSM	control_RBH_verif	VRBH041	QCY26302.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	335.0	28.1
+QCY23809.1	NBRC	control_RBH_verif	VRBH042	ADF37677.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			493.0	32.3
+ADF37677.1	DSM	control_RBH_verif	VRBH042	QCY23809.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			493.0	31.6
+QCY27452.1	NBRC	control_RBH_verif	VRBH043	ADF41340.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	283.0	28.1
+ADF41340.1	DSM	control_RBH_verif	VRBH043	QCY27452.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	283.0	28.1
+QCY23253.1	NBRC	control_RBH_verif	VRBH044	ADF37118.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	381.0	40.8
+ADF37118.1	DSM	control_RBH_verif	VRBH044	QCY23253.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	381.0	33.5
+QCY26474.1	NBRC	control_RBH_verif	VRBH045	ADF40407.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	516.0	29.3
+ADF40407.1	DSM	control_RBH_verif	VRBH045	QCY26474.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	516.0	29.6
+QCY25629.1	NBRC	control_RBH_verif	VRBH046	ADF39482.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	390.0	28.9
+ADF39482.1	DSM	control_RBH_verif	VRBH046	QCY25629.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	390.0	29.3
+QCY27945.1	NBRC	control_RBH_verif	VRBH047	ADF41843.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	395.0	27.7
+ADF41843.1	DSM	control_RBH_verif	VRBH047	QCY27945.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	395.0	30.0
+QCY24281.1	NBRC	control_RBH_verif	VRBH048	ADF38147.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	230.0	29.6
+ADF38147.1	DSM	control_RBH_verif	VRBH048	QCY24281.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	230.0	28.5
+QCY25900.1	NBRC	control_RBH_verif	VRBH049	ADF39757.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	449.0	32.0
+ADF39757.1	DSM	control_RBH_verif	VRBH049	QCY25900.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	449.0	29.3
+QCY28012.1	NBRC	control_RBH_verif	VRBH050	ADF41912.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			337.0	30.0
+ADF41912.1	DSM	control_RBH_verif	VRBH050	QCY28012.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			337.0	29.3
+QCY26893.1	NBRC	control_RBH_verif	VRBH051	ADF40829.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	339.0	30.4
+ADF40829.1	DSM	control_RBH_verif	VRBH051	QCY26893.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	339.0	30.8
+QCY25289.1	NBRC	control_RBH_verif	VRBH052	ADF39151.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	464.0	28.9
+ADF39151.1	DSM	control_RBH_verif	VRBH052	QCY25289.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	464.0	30.0
+QCY28302.1	NBRC	control_RBH_verif	VRBH053	ADF41781.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	259.0	28.5
+ADF41781.1	DSM	control_RBH_verif	VRBH053	QCY28302.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	259.0	25.8
+QCY24915.1	NBRC	control_RBH_verif	VRBH054	ADF38810.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			388.0	31.6
+ADF38810.1	DSM	control_RBH_verif	VRBH054	QCY24915.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			388.0	30.0
+QCY23449.1	NBRC	control_RBH_verif	VRBH055	ADF37307.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			548.0	32.0
+ADF37307.1	DSM	control_RBH_verif	VRBH055	QCY23449.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			548.0	29.6
+QCY23929.1	NBRC	control_RBH_verif	VRBH056	ADF37804.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			548.0	29.6
+ADF37804.1	DSM	control_RBH_verif	VRBH056	QCY23929.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			548.0	30.4
+QCY25804.1	NBRC	control_RBH_verif	VRBH057	ADF39655.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			442.0	29.3
+ADF39655.1	DSM	control_RBH_verif	VRBH057	QCY25804.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			442.0	29.3
+QCY23770.1	NBRC	control_RBH_verif	VRBH058	ADF37638.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	276.0	30.0
+ADF37638.1	DSM	control_RBH_verif	VRBH058	QCY23770.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	276.0	28.9
+QCY25275.1	NBRC	control_RBH_verif	VRBH059	ADF39137.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	465.0	34.7
+ADF39137.1	DSM	control_RBH_verif	VRBH059	QCY25275.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	466.0	30.0
+QCY26217.1	NBRC	control_RBH_verif	VRBH060	ADF40105.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	449.0	32.7
+ADF40105.1	DSM	control_RBH_verif	VRBH060	QCY26217.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	449.0	27.3
+QCY25287.1	NBRC	control_RBH_verif	VRBH061	ADF39149.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	214.0	26.9
+ADF39149.1	DSM	control_RBH_verif	VRBH061	QCY25287.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	214.0	29.3
+QCY25650.1	NBRC	control_RBH_verif	VRBH062	ADF39504.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	525.0	41.6
+ADF39504.1	DSM	control_RBH_verif	VRBH062	QCY25650.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	524.0	32.0
+QCY27950.1	NBRC	control_RBH_verif	VRBH063	ADF41848.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	320.0	27.7
+ADF41848.1	DSM	control_RBH_verif	VRBH063	QCY27950.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	320.0	28.5
+QCY27039.1	NBRC	control_RBH_verif	VRBH064	ADF40982.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			486.0	33.9
+ADF40982.1	DSM	control_RBH_verif	VRBH064	QCY27039.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			486.0	30.8
+QCY27732.1	NBRC	control_RBH_verif	VRBH065	ADF41626.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	525.0	33.5
+ADF41626.1	DSM	control_RBH_verif	VRBH065	QCY27732.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	525.0	27.7
+QCY27911.1	NBRC	control_RBH_verif	VRBH066	ADF41808.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	597.0	41.5
+ADF41808.1	DSM	control_RBH_verif	VRBH066	QCY27911.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	597.0	32.3
+QCY24146.1	NBRC	control_RBH_verif	VRBH067	ADF38002.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	221.0	28.1
+ADF38002.1	DSM	control_RBH_verif	VRBH067	QCY24146.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			221.0	32.0
+QCY25320.1	NBRC	control_RBH_verif	VRBH068	ADF39185.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			1013.0	29.6
+ADF39185.1	DSM	control_RBH_verif	VRBH068	QCY25320.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			1013.0	29.6
+QCY24500.1	NBRC	control_RBH_verif	VRBH069	ADF38380.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	789.0	33.9
+ADF38380.1	DSM	control_RBH_verif	VRBH069	QCY24500.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	789.0	30.0
+QCY28077.1	NBRC	control_RBH_verif	VRBH070	ADF41978.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	1423.0	43.1
+ADF41978.1	DSM	control_RBH_verif	VRBH070	QCY28077.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	1423.0	43.5
+QCY23203.1	NBRC	control_RBH_verif	VRBH071	ADF37067.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			2414.0	32.3
+ADF37067.1	DSM	control_RBH_verif	VRBH071	QCY23203.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			2414.0	33.1
+QCY24835.1	NBRC	control_RBH_verif	VRBH072	ADF38730.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	697.0	29.6
+ADF38730.1	DSM	control_RBH_verif	VRBH072	QCY24835.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	697.0	33.5
+QCY25989.1	NBRC	control_RBH_verif	VRBH073	ADF39860.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	885.0	31.6
+ADF39860.1	DSM	control_RBH_verif	VRBH073	QCY25989.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	885.0	35.0
+QCY27597.1	NBRC	control_RBH_verif	VRBH074	ADF41490.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			714.0	31.6
+ADF41490.1	DSM	control_RBH_verif	VRBH074	QCY27597.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			714.0	37.4
+QCY26946.1	NBRC	control_RBH_verif	VRBH075	ADF40884.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			1055.0	30.0
+ADF40884.1	DSM	control_RBH_verif	VRBH075	QCY26946.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			1055.0	32.7
+QCY23943.1	NBRC	control_RBH_verif	VRBH076	ADF37818.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	960.0	32.0
+ADF37818.1	DSM	control_RBH_verif	VRBH076	QCY23943.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	960.0	30.4
+QCY24132.1	NBRC	control_RBH_verif	VRBH077	ADF37988.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	520.0	37.0
+ADF37988.1	DSM	control_RBH_verif	VRBH077	QCY24132.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	493.0	32.7
+QCY25980.1	NBRC	control_RBH_verif	VRBH078	ADF39847.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	1160.0	30.4
+ADF39847.1	DSM	control_RBH_verif	VRBH078	QCY25980.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	1160.0	32.0
+QCY27151.1	NBRC	control_RBH_verif	VRBH079	ADF41097.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	991.0	30.8
+ADF41097.1	DSM	control_RBH_verif	VRBH079	QCY27151.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	998.0	32.3
+QCY24378.1	NBRC	control_RBH_verif	VRBH080	ADF38246.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	664.0	42.7
+ADF38246.1	DSM	control_RBH_verif	VRBH080	QCY24378.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	664.0	29.3
+QCY23784.1	NBRC	control_RBH_verif	VRBH081	ADF37652.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	1140.0	42.4
+ADF37652.1	DSM	control_RBH_verif	VRBH081	QCY23784.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	1140.0	30.8
+QCY25596.1	NBRC	control_RBH_verif	VRBH082	ADF39446.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			791.0	29.6
+ADF39446.1	DSM	control_RBH_verif	VRBH082	QCY25596.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			791.0	31.2
+QCY27828.1	NBRC	control_RBH_verif	VRBH083	ADF41724.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	1569.0	35.8
+ADF41724.1	DSM	control_RBH_verif	VRBH083	QCY27828.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	1515.0	32.0
+QCY27066.1	NBRC	control_RBH_verif	VRBH084	ADF41009.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			677.0	32.3
+ADF41009.1	DSM	control_RBH_verif	VRBH084	QCY27066.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			677.0	28.9
+QCY23876.1	NBRC	control_RBH_verif	VRBH085	ADF37746.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	874.0	32.7
+ADF37746.1	DSM	control_RBH_verif	VRBH085	QCY23876.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	874.0	30.4
+QCY24878.1	NBRC	control_RBH_verif	VRBH086	ADF38772.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	738.0	33.5
+ADF38772.1	DSM	control_RBH_verif	VRBH086	QCY24878.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	738.0	32.0
+QCY27307.1	NBRC	control_RBH_verif	VRBH087	ADF41255.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	685.0	31.2
+ADF41255.1	DSM	control_RBH_verif	VRBH087	QCY27307.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	685.0	33.1
+QCY27985.1	NBRC	control_RBH_verif	VRBH088	ADF41883.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			1725.0	31.6
+ADF41883.1	DSM	control_RBH_verif	VRBH088	QCY27985.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			1725.0	31.6
+QCY25376.1	NBRC	control_RBH_verif	VRBH089	ADF39259.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	887.0	29.6
+ADF39259.1	DSM	control_RBH_verif	VRBH089	QCY25376.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	887.0	31.6
+QCY26775.1	NBRC	control_RBH_verif	VRBH090	ADF40711.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	1001.0	30.4
+ADF40711.1	DSM	control_RBH_verif	VRBH090	QCY26775.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	1001.0	31.2
+QCY27673.1	NBRC	control_RBH_verif	VRBH091	ADF41565.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	967.0	31.2
+ADF41565.1	DSM	control_RBH_verif	VRBH091	QCY27673.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	967.0	30.0
+QCY23407.1	NBRC	control_RBH_verif	VRBH092	ADF37264.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	2109.0	33.5
+ADF37264.1	DSM	control_RBH_verif	VRBH092	QCY23407.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	2109.0	34.7
+QCY27443.1	NBRC	control_RBH_verif	VRBH093	ADF41330.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			831.0	30.8
+ADF41330.1	DSM	control_RBH_verif	VRBH093	QCY27443.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True			831.0	30.8
+QCY25075.1	NBRC	control_RBH_verif	VRBH094	ADF38976.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	613.0	31.6
+ADF38976.1	DSM	control_RBH_verif	VRBH094	QCY25075.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	613.0	29.3
+QCY27128.1	NBRC	control_RBH_verif	VRBH095	ADF41074.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	856.0	30.4
+ADF41074.1	DSM	control_RBH_verif	VRBH095	QCY27128.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	856.0	37.7
+QCY25922.1	NBRC	control_RBH_verif	VRBH096	ADF39787.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	640.0	28.9
+ADF39787.1	DSM	control_RBH_verif	VRBH096	QCY25922.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci	640.0	29.6
+QCY26773.1	NBRC	control_RBH_verif	VRBH097	ADF40709.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	974.0	32.7
+ADF40709.1	DSM	control_RBH_verif	VRBH097	QCY26773.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	974.0	36.2
+QCY23859.1	NBRC	control_RBH_verif	VRBH098	ADF37726.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	939.0	29.3
+ADF37726.1	DSM	control_RBH_verif	VRBH098	QCY23859.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	939.0	32.0
+QCY26812.1	NBRC	control_RBH_verif	VRBH099	ADF40750.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	1007.0	32.7
+ADF40750.1	DSM	control_RBH_verif	VRBH099	QCY26812.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	1007.0	32.0
+QCY24437.1	NBRC	control_RBH_verif	VRBH100	ADF38317.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	612.0	30.0
+ADF38317.1	DSM	control_RBH_verif	VRBH100	QCY24437.1	False	clase 1 con el socio en una cadena del locus correspondiente	1	1a	intervalo_anclas	True		homólogos_en_otros_loci,patrón_multicopia	612.0	31.6

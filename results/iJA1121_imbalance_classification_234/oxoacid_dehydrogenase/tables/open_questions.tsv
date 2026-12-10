@@ -1,0 +1,9 @@
+question_id	question	affected	alternatives	candidate_sources	priority	status
+Q01	¿Qué fórmula y carga tienen ThDP y los hidroxialquil-ThDP en ChEBI y KEGG? ¿Corresponden las del modelo a una misma forma de protonación?	SG1;SG2	Aducto neutro con fórmula de otra forma, frente a ThDP con otra convención.	ChEBI, KEGG	Alta	Abierta
+Q02	¿Las reacciones de referencia de los dos pasos de E1 incluyen H+? ¿Dónde se consume el protón del oxoácido?	SG1;SG2	H+ en la descarboxilación, en la transferencia o en ninguna.	Rhea, KEGG, BiGG	Alta	Abierta
+Q03	¿Existen en KEGG reacciones con los mismos compuestos que los pasos de E1 del modelo, y cierran con fórmulas de KEGG?	SG1;SG2	Ecuaciones tomadas de KEGG con especies en otra forma, o de otra fuente.	KEGG	Alta	Abierta
+Q04	¿Cómo representan las fuentes la lipoil-lisina y la S-acil-dihidrolipoil-lisina (formas con R)?	SG2	Convención de R comparable o no con la del modelo.	KEGG, ChEBI, Rhea	Media	Abierta
+Q05	¿Qué forma tienen el 2-oxoadipato y el glutaril-CoA en las fuentes, y existe la reacción agregada de bm01188?	bm01188	La forma de glutaril-CoA ya se estudió en el bloque Acil-CoA y ACP; falta el 2-oxoadipato y la reacción.	ChEBI, KEGG, Rhea	Media	Abierta
+Q06	¿Por qué los pasos de E1 tienen lógica GPR distinta (AND en bm01186 y bm01190; OR en sus parejas)?	SG1;SG2	Error de anotación o convención.	Bibliografía, UniProt	Media	Abierta
+Q07	¿Representan las fuentes y otros modelos estos complejos en pasos, de forma agregada o de ambas maneras?	SG1;SG2	La coexistencia con bm01693 y bm01688 puede ser redundancia de modelado.	BiGG, KEGG	Media	Abierta
+Q08	¿Actúa el complejo de cadena ramificada sobre 2-oxobutanoato en Bacillus?	bm01190;bm01191	Actividad descrita o extrapolación del modelo.	Bibliografía, UniProt	Baja	Abierta

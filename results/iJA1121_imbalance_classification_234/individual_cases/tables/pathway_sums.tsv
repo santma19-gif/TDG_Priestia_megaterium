@@ -1,0 +1,2 @@
+reactions	orientation	uses_disallowed_direction	net_equation	net_delta_elements	net_delta_charge	cancelled_intermediates
+bm01140;bm01147;bm01163	bm01140:directa;bm01147:directa;bm01163:inversa	False	1 C03557[c] + 1 H2O[c] + 1 C03589[c] => 1 ALA[c] + 2 ACAL[c] + 1 PI[c]	H-2	-2	C03167[c];PYR[c]

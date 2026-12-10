@@ -1,0 +1,4 @@
+delta_elements	delta_charge	H_charge_relation	n_in_group	reactions	n_in_234_same_vector
+C-3;H-7;S+1	-1	otros_elementos	8	bm00597;bm00598;bm00599;bm00600;bm00601;bm00602;bm00603;bm00604	8
+H-1	0	carga_0	2	bm01228;bm01229	48
+H+1	0	carga_0	1	bm01551	13

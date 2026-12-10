@@ -1,0 +1,54 @@
+modelo	reaccion	nombre	categoria	clase	capa	parejas	n_parejas	enzima_compartida	central	subsistema	ec	gapfill	n_genes	genes_en_otro_modelo	ecuacion
+iJA1121	bm00147	prolyl 4-hydroxylase	interna	solo_iJA1121			0		si	Amino acid metabolism	1.14.11.2		1	0	2-Oxoglutarate + O2 + L-Proline --> CO2 + trans-4-Hydroxy-L-proline + Succinate
+iJA1121	bm00264	Protein-N(pai)-phosphohistidine:sugar N(pai)-phosphotransferase	transporte	solo_iJA1121			0		si	Carbohydrate metabolism	2.7.1.0		1	0	Arbutin_e + Phosphoenolpyruvate --> Arbutin6-phosphate + Pyruvate
+iJA1121	bm00268	6-phospho-beta-D-glucosyl-(1->4)-D-glucose 6-phosphoglucohydrolase	interna	solo_iJA1121			0		si	Carbohydrate metabolism	3.2.1.86		3	1	Cellobiose6-phosphate  + H2O --> D-Glucose6-phosphate + D-Glucose
+iJA1121	bm00374	pyruvate oxidase (poxL)	interna	solo_iJA1121			0		si	Carbohydrate metabolism	1.2.3.3		2	2	H+ + O2 + Orthophosphate + Pyruvate <=> Acetylphosphate + CO2 + H2O2
+iJA1121	bm00377	Acetyl phosphate phosphohydrolase	interna	solo_iJA1121			0		si	Carbohydrate metabolism	3.6.1.7		1	0	Acetylphosphate + H2O <=> Acetate + H+ + Orthophosphate
+iJA1121	bm00381	2-dehydro-3-deoxyphosphogluconate aldolase / 4-hydroxy-2-oxoglutarate aldolase (eda)	interna	solo_iJA1121			0		si	Carbohydrate metabolism	4.1.3.42		1	0	Glyoxylate + Pyruvate <=> 4-Hydroxy-2-oxoglutarate
+iJA1121	bm00501	3-oxoacid CoA-transferase	interna	solo_iJA1121			0		si	Fatty acid and Lipid	2.8.3.5		4	3	Acetoacetate + Succinyl-CoA <=> Acetoacetyl-CoA + Succinate
+iJA1121	Rt_bm00988	Protein-N(pai)-phosphohistidine:sugar N(pai)-phosphotransferase	transporte	solo_iJA1121			0		si	Transporting system	2.7.1.192		1	0	N-Acetylmuramate_e + Phosphoenolpyruvate --> N-Acetylmuramicacid6-phosphate + Pyruvate
+iJA1121	bm01670	salicin transport- PEP mechanism	interna	solo_iJA1121			0		si	Carbohydrate metabolism			0	0	Phosphoenolpyruvate + Salicin_e --> Pyruvate + Salicin6-phosphate
+gapseq	rxn00162_c0	oxaloacetate carboxy-lyase (pyruvate-forming)	interna	solo_gapseq			0	si	si	PWY-7686	1.1.1.38	no	7	5	Oxaloacetate-c0 + H+-c0 --> CO2-c0 + Pyruvate-c0
+gapseq	rxn00191_c0	L-Alanine:2-oxoglutarate aminotransferase	interna	solo_gapseq			0		si	PWY-8189	2.6.1.2	no	0	0	2-Oxoglutarate-c0 + L-Alanine-c0 <=> Pyruvate-c0 + L-Glutamate-c0
+gapseq	rxn00202_c0	acetyl-CoA:2-oxoglutarate C-acetyltransferase (thioester-hydrolysing, carboxymethyl forming)	interna	solo_gapseq			0		si	PWY-7710	2.3.3.14	no	1	1	CoA-c0 + H+-c0 + Homocitrate-c0 <=> H2O-c0 + Acetyl-CoA-c0 + 2-Oxoglutarate-c0
+gapseq	rxn00286_c0	succinyl-CoA:malate CoA-transferase	interna	solo_gapseq			0		si	PWY-5749	2.8.3.20;2.8.3.22	no	1	0	Succinyl-CoA-c0 + L-Malate-c0 <=> Succinate-c0 + Malyl-CoA-c0
+gapseq	rxn00289_c0	(2S,3R)-3-hydroxybutane-1,2,3-tricarboxylate pyruvate-lyase (succinate-forming)	interna	solo_gapseq			0		si	PWY0-42	4.1.3.30	no	1	1	Methylisocitrate-c0 <=> Pyruvate-c0 + Succinate-c0
+gapseq	rxn00505_c0	Isocitrate:NAD+ oxidoreductase (decarboxylating)	interna	solo_gapseq			0		si	PWY-3081	1.1.1.286;1.1.1.87	no	3	3	NAD-c0 + Isocitrate-c0 --> NADH-c0 + CO2-c0 + 2-Oxoglutarate-c0
+gapseq	rxn00551_c0	diphosphate:D-fructose-6-phosphate 1-phosphotransferase	interna	solo_gapseq			0		si	PWY-8178	2.7.1.90	no	1	1	PPi-c0 + D-fructose-6-phosphate-c0 --> Phosphate-c0 + H+-c0 + D-fructose-1,6-bisphosphate-c0
+gapseq	rxn00677_c0	Acetyl-CoA:propanoate CoA-transferase	interna	solo_gapseq			0		si	PWY-8190	2.8.3.1	no	7	4	Acetyl-CoA-c0 + Propionate-c0 <=> Acetate-c0 + Propionyl-CoA-c0
+gapseq	rxn00678_c0	(S)-2-Methyl-3-oxopropanoyl-CoA:pyruvate carboxyltransferase	interna	solo_gapseq			0		si	P108-PWY	2.1.3.1	no	3	2	Pyruvate-c0 + D-methylmalonyl-CoA-c0 <=> Oxaloacetate-c0 + Propionyl-CoA-c0
+gapseq	rxn00783_c0	2-dehydro-3-deoxy-D-galactonate-6-phosphate D-glyceraldehyde-3-phosphate-lyase (pyruvate-forming)	interna	solo_gapseq			0		si	PWY-7562	4.1.2.14;4.1.2.55	no	1	0	2-Dehydro-3-deoxy-D-galactonate 6-phosphate-c0 <=> Pyruvate-c0 + Glyceraldehyde3-phosphate-c0
+gapseq	rxn00849_c0	D-Alanine:2-oxoglutarate aminotransferase	interna	solo_gapseq			0	si	si	PWY-8448	2.6.1.21	no	1	1	2-Oxoglutarate-c0 + D-Alanine-c0 <=> Pyruvate-c0 + D-Glutamate-c0
+gapseq	rxn01136_c0	Succinyl-CoA:oxalate CoA-transferase	interna	solo_gapseq			0		si	PWY-6696	2.8.3.2	no	1	0	H+-c0 + Succinyl-CoA-c0 + Oxalate-c0 <=> Succinate-c0 + Oxalyl-CoA-c0
+gapseq	rxn01187_c0	D-Xylulose 5-phosphate D-glyceraldehyde-3-phosphate-lyase (adding phosphate; acetyl-phosphate-forming)	interna	solo_gapseq			0		si	P124-PWY	4.1.2.9	no	0	0	Phosphate-c0 + D-Xylulose5-phosphate-c0 --> H2O-c0 + Glyceraldehyde3-phosphate-c0 + Acetylphosphate-c0
+gapseq	rxn01334_c0	Sedoheptulose 1,7-bisphosphate D-glyceraldehyde-3-phosphate-lyase	interna	solo_gapseq			0	si	si	PWY0-1517	4.1.2.13	no	2	2	Sedoheptulose 1,7-bisphosphate-c0 <=> Glycerone-phosphate-c0 + D-Erythrose4-phosphate-c0
+gapseq	rxn01503_c0	succinyl-CoA:3-hydroxy-3-methylglutarate CoA-transferase	interna	solo_gapseq			0		si	PWY-6328	2.8.3.13	no	1	0	Succinyl-CoA-c0 + Meglutol-c0 <=> Succinate-c0 + HMG-CoA-c0
+gapseq	rxn01734_c0	Succinyl-CoA:citramalate CoA-transferase	interna	solo_gapseq			0		si	PWY-5749	2.8.3.20;2.8.3.22	no	1	0	H+-c0 + Succinyl-CoA-c0 + Itaconate-c0 <=> Succinate-c0 + Itaconyl-CoA-c0
+gapseq	rxn02121_c0	Succinyl-CoA:citramalate CoA-transferase	interna	solo_gapseq			0		si	PWY-5749	2.8.3.20;2.8.3.22	no	1	0	H+-c0 + Succinyl-CoA-c0 + Citramalate-c0 <=> Succinate-c0 + Citramalyl-CoA-c0
+gapseq	rxn02143_c0	Succinyl-CoA:3-oxoadipate CoA-transferase	interna	solo_gapseq			0		si	PWY-6185	2.8.3.6	no	2	2	Succinyl-CoA-c0 + 3-Oxoadipate-c0 <=> Succinate-c0 + 3-Oxoadipyl-CoA-c0
+gapseq	rxn02258_c0	Succinyl-CoA:citramalate CoA-transferase	interna	solo_gapseq			0		si	PWY-5749	2.8.3.20;2.8.3.22	no	1	0	H+-c0 + Succinyl-CoA-c0 + S-Citramalate-c0 <=> Succinate-c0 + L-Citramalyl-CoA-c0
+gapseq	rxn03630_c0	Taurine, 2-oxoglutarate:O2 oxidoreductase (sulfite-forming)	interna	solo_gapseq			0		si	PWY0-981	1.14.11.17	no	1	0	O2-c0 + 2-Oxoglutarate-c0 + Taurine-c0 --> CO2-c0 + Succinate-c0 + Sulfite-c0 + Aminoacetaldehyde-c0
+gapseq	rxn03798_c0	R05508	interna	solo_gapseq			0		si	PWY-8190	2.8.3.1	no	7	4	Acetate-c0 + Lactoyl-CoA-c0 <=> Acetyl-CoA-c0 + H+-c0 + L-Lactate-c0
+gapseq	rxn04443_c0	sedoheptulose-7-phosphate:D-glyceraldehyde-3-phosphate glycolaldehydetransferase	interna	solo_gapseq			0	si	si	PWY-8178	2.2.1.1	no	2	2	ribose-5-phosphate-c0 + Aminofructose 6-phosphate-c0 <=> Sedoheptulose7-phosphate-c0 + Iminoerythrose 4-phosphate-c0
+gapseq	rxn05109_c0	R07399	interna	solo_gapseq			0		si	PWY-5101	2.3.3.21	no	1	1	H2O-c0 + Pyruvate-c0 + Acetyl-CoA-c0 --> CoA-c0 + H+-c0 + D-Citramalate-c0
+gapseq	rxn05518_c0	cellobiose transport via PEP:Pyr PTS	transporte	solo_gapseq			0		si			no	0	0	Phosphoenolpyruvate-c0 + CELB-e0 --> Pyruvate-c0 + cellobiose 6-phoshate-c0
+gapseq	rxn05569_c0	D-glucosamine transport via PEP:Pyr PTS	transporte	solo_gapseq			0		si			no	7	4	Phosphoenolpyruvate-c0 + GLUM-e0 --> Pyruvate-c0 + D-Glucosamine phosphate-c0
+gapseq	rxn05607_c0	maltose transport via PEP:Pyr PTS	transporte	solo_gapseq			0		si			no	3	2	Phosphoenolpyruvate-c0 + Maltose-e0 --> Pyruvate-c0 + maltose-6-phosphate-c0
+gapseq	rxn05610_c0	D-mannose transport via PEP:Pyr PTS	transporte	solo_gapseq			0		si			no	0	0	Phosphoenolpyruvate-c0 + D-Mannose-e0 --> Pyruvate-c0 + D-mannose-6-phosphate-c0
+gapseq	rxn05833_c0	Acyl-CoA:acetate CoA-transferase	interna	solo_gapseq			0	si	si	PWY-8190	2.8.3.1;2.8.3.8	no	6	4	Acetate-c0 + Acyl-CoA-c0 --> Acetyl-CoA-c0 + H+-c0 + Alkanate-c0
+gapseq	rxn06231_c0	Protein-N(pai)-phosphohistidine:sugar N(pai)-phosphotransferase	interna	solo_gapseq			0		si	MANNCAT-PWY	2.7.1.191	no	1	1	D-Glucose-c0 + Protein N-pros-phosphohistidine-c0 --> D-glucose-6-phosphate-c0 + Protein histidine-c0
+gapseq	rxn07623_c0	3-hydroxy-5-oxohexanoyl-CoA:acetate CoA-transferase	interna	solo_gapseq			0	si	si	PWY-8190	2.8.3.1;2.8.3.8	no	6	4	Acetyl-CoA-c0 + H+-c0 + 3-Hydroxy-5-oxohexanoate-c0 <=> Acetate-c0 + 3-Hydroxy-5-oxohexanoyl-CoA-c0
+gapseq	rxn08158_c0	RXN0-2461.cp	transporte	solo_gapseq			0		si			no	0	0	L-Ascorbate-e0 + Phosphoenolpyruvate-c0 <=> Pyruvate-c0 + L-Ascorbate 6-phosphate-c0
+gapseq	rxn08535_c0	Fructose transport via PEP:Pyr PTS (f6p generating) (periplasm)	transporte	solo_gapseq			0		si			no	4	2	Phosphoenolpyruvate-c0 + D-Fructose-e0 --> Pyruvate-c0 + D-fructose-6-phosphate-c0
+gapseq	rxn08733_c0	Acetyl-CoA:hexanoate-CoA transferase	interna	solo_gapseq			0	si	si	PWY-8190	2.8.3.1;2.8.3.8	no	6	4	Acetyl-CoA-c0 + Hexanoate-c0 <=> Acetate-c0 + Hexanoyl-CoA-c0
+gapseq	rxn09167_c0	pyruvic (cytochrome b1) dehydrogenase	interna	solo_gapseq			0		si	PWY-7545	1.2.5.1	no	3	3	H2O-c0 + Pyruvate-c0 + Ubiquinone-8-c0 --> CO2-c0 + Acetate-c0 + Ubiquinol-8-c0
+gapseq	rxn09174_c0	RXN0-268.c	interna	solo_gapseq			0		si	PWY0-43	2.8.3.27	no	1	0	Succinate-c0 + Propionyl-CoA-c0 <=> Succinyl-CoA-c0 + Propionate-c0
+gapseq	rxn09402_c0	methyisocitrate lyase, mitochondrial	interna	solo_gapseq			0		si	PWY0-42	4.1.3.30	no	1	1	2-Methylcitrate-c0 <=> Pyruvate-c0 + Succinate-c0
+gapseq	rxn10951_c0	PDH2	interna	solo_gapseq			0		si	PWY-8377	1.2.7.1	no	0	0	CoA-c0 + Pyruvate-c0 + FMN-c0 + 2.0 H+-c0 --> CO2-c0 + Acetyl-CoA-c0 + FMNH2-c0
+gapseq	rxn15056_c0	Isocitrate:NAD+ oxidoreductase (decarboxylating)	interna	solo_gapseq			0		si	PWY-3081	1.1.1.286;1.1.1.87	no	3	3	NAD-c0 + D-threo-Isocitric acid-c0 --> NADH-c0 + CO2-c0 + 2-Oxoglutarate-c0
+gapseq	rxn15057_c0	Isocitrate:NAD+ oxidoreductase (decarboxylating)	interna	solo_gapseq			0		si	PWY-3081	1.1.1.286;1.1.1.87	no	3	3	NAD-c0 + D-erythro-Isocitric acid-c0 --> NADH-c0 + CO2-c0 + 2-Oxoglutarate-c0
+gapseq	rxn15363_c0	Protein-N(pai)-phosphohistidine:sugar N(pai)-phosphotransferase	interna	solo_gapseq			0		si	MANNCAT-PWY	2.7.1.191	no	1	1	Protein N-pros-phosphohistidine-c0 + alpha-D-Glucose-c0 --> Protein histidine-c0 + alpha-D-Glucose 6-phosphate-c0
+gapseq	rxn15630_c0	sedoheptulose-7-phosphate:D-glyceraldehyde-3-phosphate glycolaldehydetransferase	interna	solo_gapseq			0	si	si	PWY-8178	2.2.1.1	no	2	2	Aminofructose 6-phosphate-c0 + alpha-D-Ribose 5-phosphate-c0 <=> Sedoheptulose7-phosphate-c0 + Iminoerythrose 4-phosphate-c0
+gapseq	rxn22497_c0	succinyl-CoA:mesaconate CoA-transferase	interna	solo_gapseq			0		si	PWY-6728	2.8.3.26	no	1	0	H+-c0 + Succinyl-CoA-c0 + Mesaconate-c0 --> Succinate-c0 + Mesaconyl-CoA-c0
+gapseq	rxn25164_c0	RXN-8807.c	interna	solo_gapseq			0		si	PWY-7254	2.8.3.18	no	1	0	Acetyl-CoA-c0 + Succinate-c0 <=> Acetate-c0 + Succinyl-CoA-c0
+gapseq	rxn90046_c0	N acetylgalactosamine via PTS	transporte	solo_gapseq			0		si			si	0	0	Phosphoenolpyruvate-c0 + H+-c0 + N-Acetyl-D-chondrosamine-e0 --> Pyruvate-c0 + N-Acetyl-D-galactosamine 6-phosphate-c0

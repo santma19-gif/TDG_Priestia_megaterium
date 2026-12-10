@@ -1,0 +1,7 @@
+metabolite	name	formula	charge	compartment	electron_parity	generic_formula	kegg_compound	id_style	currency	n_reactions_in_group	reactions_in_group	same_formula_and_charge	n_internal_reactions_model	n_internal_balanced_model	h_offset_exercise
+C03427[c]	Prephytoenediphosphate	C40H68O7P2	0	c	par	False	C03427	KEGG_C	False	2	bm01201;bm01202		2	0	-3:cierra 2, abre 0
+C04217[c]	all-trans-Pentaprenyldiphosphate	C25H44O7P2	0	c	par	False	C04217	KEGG_C	False	1	bm01629		2	0	
+C05421[c]	15-cis-Phytoene	C40H64	0	c	par	False	C05421	KEGG_C	False	1	bm01202		1	0	
+GERGDP[c]	Geranylgeranyldiphosphate	C20H33O7P2	-3	c	par	False	C00353	otro	False	2	bm01201;bm01629		4	1	
+IPP[c]	Isopentenyldiphosphate	C5H9O7P2	-3	c	par	False	C00129	otro	False	1	bm01629	DMPP[c]	10	2	
+PPI[c]	Diphosphate	HO7P2	-2	c	impar	False	C00013	otro	True	3	bm01201;bm01202;bm01629		110	34	+1:cierra 22, abre 75;-1:cierra 4, abre 75;-2:cierra 3, abre 75;-3:cierra 3, abre 75

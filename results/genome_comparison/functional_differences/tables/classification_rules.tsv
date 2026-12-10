@@ -1,0 +1,71 @@
+regla	categoria	subcategoria	nivel	campos	patron
+MOV01	MOVIL	Transposasa / secuencia de inserción	esp	dpf	transposase|insertion element|\bIS\d{2,4}\b|IstB|\bDDE domain|Integrase catalytic region|\btnp[AB]\b
+MOV02	MOVIL	Integrasa / resolvasa / recombinasa específica de sitio	esp	dpfn	\bintegrase\b|resolvase|\brecombinase\b|\btnpR\d?\b|\bbinR\b
+MOV03	MOVIL	Proteínas de fago	esp	dpf	phage|prophage|HK97|terminase|portal protein|capsid|tail tape|tail tube|tail protein|holin|baseplate|head-tail
+MOV04	MOVIL	Conjugación / movilización de plásmidos	esp	dpfn	VirD4|Type IV secretory|TrwB|TraM recognition|\bTra[DGM]\b|conjugal|conjugative|relaxase|mobili[sz]ation|MobA/MobL|\bMobC\b|\btraA\b
+MOV07	MOVIL	Proteínas de profago SPβ (genérico)	gen	dpf	YopX
+MOV05	MOVIL	Retroelemento / transcriptasa inversa	esp	dpf	reverse transcriptase|group II intron
+MOV06	MOVIL	Replicación y mantenimiento de plásmidos	esp	dpf	Replication-relaxation|Replic_Relax|plasmid stabili[sz]ation|plasmid replication|^Replication protein$|\bRepA\b
+ESP01	ESPOR	Esporulación (regulación y desarrollo)	esp	dpfn	sporulation|Spo0|\bspo[IV]+[A-Z]*\b|\bSpoV|Stage [0IV]+ sporulation
+ESP02	ESPOR	Cubierta de espora	esp	dpfn	spore coat|\bcot[A-Z]\b
+ESP03	ESPOR	Germinación	esp	dpfn	germination|\bger[A-Z]{1,2}\d?\b
+REG01	REG	Sistema de dos componentes	esp	dpf	cheY-homologous receiver|response regulator|histidine kinase|two-component (system|sensor|response|regulator)|Histidine kinase|HATPase
+COM01	COMP	Competencia	esp	dpfn	competence|\bcom[EGK][A-Z]?\b|\bdprA\b|DNA processing protein
+COM02	COMP	Pilina / peptidasa de prepilina (competencia o secreción)	gen	dpf	prepilin|Tfp pilus
+COM03	COMP	Comunicación (quorum sensing)	esp	dpf	quorum|\bPhr[A-Z]?\b|Rap phosphatase|autoinducer
+MOT01	MOTIL	Flagelo	esp	dpfn	flagell|\bfla[A-Z]\b|\bfli[A-Z]\b|\bflg[A-Z]\b|\bmot[AB]\b
+MOT02	MOTIL	Quimiotaxis	esp	dpfn	chemotaxis|\bche[ABRWVDCXZ]\b|methyl-accepting
+MOT04	MOTIL	Motilidad (genérico)	gen	dpf	motility protein
+MOT03	MOTIL	Vesículas de gas	esp	dpfn	gas vesicle|\bgvp[A-Z]\b
+REG02	REG	Regulador transcripcional	esp	dpf	transcriptional|transcription regulator|tetR family|repressor|activator|anti-repressor|\bSinI\b|helix.turn.helix|\bHTH\b|AraC|LysR|TetR|MarR|GntR|PadR|ArsR|MerR|LytTr|Cro/C1|\bXRE\b|DeoR|LacI|catabolite gene activator|cAMP-binding|Winged helix|ArpU|Negative regulator
+REG03	REG	Factor sigma / anti-sigma	esp	dpf	sigma-54|sigma-70|Sigma-70|sigma factor|anti-sigma
+REG04	REG	Segundos mensajeros y dominios sensores	esp	dpf	diguanylate|GGDEF|\bEAL\b|ANTAR|\bcAMP\b|cyclic nucleotide|c-di-GMP
+REG05	REG	Unión a ADN (genérica)	gen	dpf	sequence-specific DNA binding|DNA-binding protein
+DEF01	DEFENSA	Restricción-modificación	esp	dpf	restriction|CRISPR
+DEF02	DEFENSA	Toxinas, bacteriocinas y sistemas polimórficos	esp	dpf	toxin|bacteriocin|lantibiotic|cytolysin|\bLXG\b|Rhs element|\bvgr\b
+DEF03	DEFENSA	Resistencia a antimicrobianos	esp	dpfn	antibiotic|multidrug|drug resistance|bacitracin|tetracycline|vancomycin|daunorubicin|microcin|\bdrr[AB]\b|\bbcrB|\btet\d?\b|\btet[ABKLMOPQ]\b
+DEF04	DEFENSA	Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH)	gen	dpf	SMI1|KNR4|Immunity protein|\bImm\d+|SUKH
+DEF06	DEFENSA	Hemolisinas	gen	dpfn	haemolysin|hemolysin|\bxhlA\b
+DEF05	DEFENSA	Inhibidor de lisozima	gen	dpf	Lysozyme inhibitor
+TRA01	TRANS	Sistema PTS	esp	dpf	phosphotransferase system|\bPTS\b|PTS_EIIC|PTS_IIB
+TRA02	TRANS	Transportador ABC	esp	dpf	\bABC\b|ATP-binding cassette|ABC_tran|ABC-2|binding-protein-dependent|ABC-type
+TRA03	TRANS	Proteína de unión a soluto	esp	dpf	solute-binding|substrate-binding|Periplasmic binding protein|SBP_bac|NMT1
+TRA04	TRANS	Transportador secundario / permeasa	esp	dpf	transporter|permease|symporter|antiporter|uniporter|Major facilitator|\bMFS\b|Kef-type|EamA|LysE|BCCT|AbgT|Sodium:solute|exporter|efflux|uptake|Transport permease
+TRA05	TRANS	Canal	esp	dpf	channel|porin
+TRA07	TRANS	Bomba de eflujo FUSC (genérico)	gen	dpf	Fusaric acid|FUSC
+TRA06	TRANS	Transporte o secreción (genérico)	gen	dpf	secretion effector|Transmembrane secretion
+EST06	ESTRES	Estrés osmótico	esp	dpf	mechanosensitive|osmoprotect|osmotic
+EST01	ESTRES	Estrés oxidativo	esp	dpfn	catalase|\bkat[AEGX]\b|superoxide|peroxidase|peroxiredoxin|alkyl hydroperoxid|Antioxidant|rubrerythrin
+EST02	ESTRES	Choque térmico, frío y chaperonas	esp	dpfn	\bHsp\d*|heat.shock|alpha crystallin|chaperonin|molecular chaperone|cold.shock|Cold shock|\bcsp[A-Z]\b|stress protein|universal stress
+EST03	ESTRES	Daño en el ADN (respuesta SOS)	esp	dpf	SOS response
+EST04	ESTRES	Resistencia a metales	esp	dpfn	copper resistance|Cu resistance|CopC|chromate|tellurite|arsenate|cadmium resistance|mercuric
+EST05	ESTRES	Estrés (dominio genérico)	gen	dpf	DJ-1|PfpI|Redoxin|thioredoxin|chaperone-mediated
+OME01	OMET	Etanolamina / propanodiol / microcompartimentos BMC	esp	dpfn	ethanolamine|\beut[A-Z]\b|\bBMC\b|microcompartment|carboxysome|propanediol|\bpdu[A-Z]\b
+OME02	OMET	Fosfonatos	esp	dpfn	phosphonate|\bphn[A-Z]\b|PhnX
+OME03	OMET	Compuestos azufrados (taurina, sulfonatos, tiosulfato)	esp	dpf	taurine|TauD|sulfonate|thiosulfate|\bTQO\b|DoxD|sulfite
+OME04	OMET	Compuestos nitrogenados (nitrilos, amidas)	esp	dpfn	nitrilase|Carbon-nitrogen hydrolase|aliphatic amidase|\bami[EF]\b|nitrate|nitrite
+OME05	OMET	Compuestos aromáticos y xenobióticos	esp	dpf	aromatic (compound|ring|hydrocarbon)|ring-cleav|formaldehyde|benzoate|Fumarylacetoacetate|xenobiotic|beta-keto acid cleavage
+OME06	OMET	Transferencia de electrones y redox (genérico)	gen	dpf	ferredoxin|2Fe-2S|iron-sulfur|BFD-like|flavodoxin|Flavodoxin|cytochrome|quinone reductase|\bqor\b|FAD dependent oxidoreductase|HI0933|FMN reductase|oxidoreductase
+COF01	COF	Cofactores y vitaminas	esp	dpfn	PdxA|\bpdx[A-Z]\b|thiamin\w* (transport|biosynth|synth|kinase|pyrophosphokinase)|\bthi[A-Z]\b|riboflavin|folate|biotin|cobalamin|NAD synthase|nicotinate|pantothenate|\bcoa[A-Z]\b|\bheme\b|\bhem[A-Z]\b|molybdopterin|menaquinone|ubiquinone|lipoate|\blar[A-E]\b|nickel-pincer
+PAR01	PARED	Ácidos teicoicos / teicurónicos	esp	dpfn	teichoic|teichuronic|\btag[A-H]\b|\btua[A-H]\b
+PAR02	PARED	Peptidoglicano y autolisinas	esp	dpfn	peptidoglycan|murein|penicillin-binding|\bpbp[A-Z]?\b|N-acetylmuramoyl|lytic transglycosylase|transglycosylase|LysM|\bmur[A-Z]\b|cell wall anchor|LPXTG|D-alanyl|sortase|CGP-CTERM|ErfK|YkuD|L,D-transpeptidase|Cell wall formation
+PAR03	PARED	Polisacáridos de superficie y azúcares-nucleótido	esp	dpfn	polysaccharide|capsul|mannosyltransferase|\bica[A-D]\b|lipopolysaccharide|O-antigen|undecaprenyl|GDP-mannose|GDP-fucose|GDP-4|\bgmd\b|\bfcl\b|oligosaccharide repeat unit|cell wall biogenes|mannose-1-phosphate guanylyltransferase
+PAR04	PARED	Glicosiltransferasa (sustrato no definido)	gen	dpf	glycosyl ?transferase|Glycosyltransferase|transferring glycosyl|Glycos_transf
+CAR01	CARB	Azúcares y polioles	esp	dpfn	glucose|mannose|galact|fructose|xylose|xylos|arabin|\bribose\b|glucuronate|uronate|inositol|\biol[A-Z]\b|sucrose|maltose|trehalose|lactose|cellobio|chitin|starch|glycogen|amylase|glucosidase|galactosidase|glucanase|glycosyl hydrolase|\bsugar|carbohydrate|glycoside hydrolase|pentose|hexose|gluconate|galactonate|\bdgo[A-Z]\b|\bman[A-Z]\b|\buxa[A-Z]\b|\bbgl[A-Z]\b|\bgat[A-Z]\b|galactitol|sorbitol|mannitol|glycerol
+CAR03	CARB	Polisacárido liasas (genérico)	gen	dpf	Heparinase|polysaccharide lyase
+CAR02	CARB	Metabolismo central de carbono (piruvato, lactato, acetato)	esp	dpf	pyruvate|\blactate\b|acetate kinase|citrate|malate|fumarate|succinate
+AA01	AA	Aminoácidos	esp	dpfn	amino acid|amino-acid|glutamate|glutamine|aspartate|asparagin|proline|ornithine|arginine|\blysine\b|valine|branched-chain|methionine|homoserine (dehydrogenase|kinase|O-|acetyl|succinyl)|shikimate|shikimic|chorismate|serine acetyltransferase|aminotransferase|transaminase|serine (dehydratase|racemase|O-acetyl|hydroxymethyl)|threonine (dehydratase|synthase|aldolase)|leucine (dehydrogenase|biosynth)|histidine (biosynth|ammonia|decarboxylase)|cysteine (synthase|desulfurase|dioxygenase)|dihydrodipicolinate|diaminopimelate|creatinase|prolidase|cyanophycin|dipeptidase|\bliv[A-Z]\b|\bput[A-Z]\b|urea|racemase
+NUC01	NUC	Nucleótidos	esp	dpfn	ribonucleotide|deoxyribonucleotide|\bnrd[A-Z]\b|purine|pyrimidine|nucleoside|nucleotidase|cytidine|adenylate kinase|guanylate kinase|thymidyl|Ppx/GppA|exopolyphosphatase|ppGpp
+NUC02	NUC	Nucleótidos (genérico)	gen	dpf	Uridine kinase
+LIP01	LIP	Lípidos	esp	dpfn	fatty acid|fatty-acid|acyl-CoA|acyl carrier|Enoyl-\(Acyl|phospholipid|glycerophospholipid|\blipase\b|phospholipase|\bfab[A-Z]\b|cardiolipin|sterol|glycerophosphodiester|Glycerophosphoryl diester
+LIP02	LIP	Lípidos (genérico)	gen	dpf	lipolytic|G-D-S-L|GDSL|PLDc
+INF01	INFO	Traducción y ARN	esp	dpfn	ribosom|\btRNA\b|tRNA-binding|\brRNA\b|\brpm[A-Z]\b|\brps[A-Z]\b|\brpl[A-Z]\b|translation elongation|elongation factor (G|Tu|Ts|P|4)\b|translation|\brrmA\b|FtsJ
+INF02	INFO	Replicación, recombinación y reparación del ADN	esp	dpfn	DNA polymerase|\bpolC\b|\bpolY|helicase|UvrD|primase|topoisomerase|gyrase|\bdnaA\b|DnaA|DNA repair|mismatch|DEAD/DEAH|error-prone
+INF03	INFO	Transcripción (maquinaria)	esp	dpf	RNA polymerase|GreA|Transcription elongation
+INF04	INFO	División y segregación cromosómica	esp	dpf	FtsK|SpoIIIE|cell division|Cell division
+INF05	INFO	Unión a ADN y recombinación (genérico)	gen	dpf	DNA recombination|DNA binding
+OTR01	OTRAS	Proteólisis	gen	dpfn	peptidase|protease|proteinase|\bclp[PX]\b|aminopeptidase|Zn peptidase|self proteolysis
+OTR02	OTRAS	Hidrolasas (sustrato no definido)	gen	dpf	hydrolase|esterase|Abhydrolase|Metallo-beta-lactamase|amidohydrolase|Amidohydrolase|\bHAD\b|phytase
+OTR03	OTRAS	Transferasas (sustrato no definido)	gen	dpf	sulfotransferase|succinyl-transferase|methyltransferase|Methyltransferase|Methyltransf|acetyltransferase|Acetyltransferase|GNAT|nucleotidyltransferase|sulfation
+OTR04	OTRAS	Nucleasas (función no definida)	gen	dpf	nuclease|endonuclease|HNH|NucA|NucB
+OTR05	OTRAS	Otras enzimas o dominios con actividad general	gen	dpf	pirin|Pirin|cupin|Cupin|NmrA|dehydrogenase|reductase|kinase|isomerase|synthetase|Dehydratase|dehydratase|Phosphoribulokinase|TPP enzyme

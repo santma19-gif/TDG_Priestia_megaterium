@@ -1,0 +1,77 @@
+cepa	nivel_A	nivel_B	ruta_id	ruta	genes	locus_tags	nombres
+DSM	Cellular Processes	Cellular community - prokaryotes	02024	Quorum sensing	5	BMD_1832, BMD_2940, BMD_2941, BMD_2942, BMD_3830	livM
+DSM	Environmental Information Processing	Membrane transport	02010	ABC transporters	4	BMD_2940, BMD_2941, BMD_2942, BMD_3323	livM
+DSM	Metabolism	Carbohydrate metabolism	00620	Pyruvate metabolism	4	BMD_1526, BMD_3506, BMD_3507, BMD_3660	yvkC
+DSM	Metabolism	Carbohydrate metabolism	00562	Inositol phosphate metabolism	3	BMD_3461, BMD_3465, BMD_3469	iolB, iolG, iolI
+DSM	Metabolism	Energy metabolism	00720	Other carbon fixation pathways	3	BMD_3506, BMD_3507, BMD_3660	yvkC
+DSM	Metabolism	Energy metabolism	00680	Methane metabolism	2	BMD_3506, BMD_3507	yvkC
+DSM	Metabolism	Energy metabolism	00920	Sulfur metabolism	2	BMD_3323, BMD_3325	
+DSM	Metabolism	Metabolism of cofactors and vitamins	00130	Ubiquinone and other terpenoid-quinone biosynthesis	2	BMD_2478, BMD_2766	
+DSM	Metabolism	Metabolism of other amino acids	00430	Taurine and hypotaurine metabolism	2	BMD_3325, BMD_3660	
+DSM	Metabolism	Metabolism of other amino acids	00440	Phosphonate and phosphinate metabolism	2	BMD_3230, BMD_3231	phnW, phnX
+DSM	Metabolism	Xenobiotics biodegradation and metabolism	00362	Benzoate degradation	2	BMD_3639, BMD_3681	
+DSM	Cellular Processes	Cell motility	02040	Flagellar assembly	1	BMD_1098	flaA
+DSM	Cellular Processes	Cellular community - prokaryotes	02026	Biofilm formation - Escherichia coli	1	BMD_3824	icaA
+DSM	Environmental Information Processing	Signal transduction	02020	Two-component system	1	BMD_1098	flaA
+DSM	Metabolism	Amino acid metabolism	00250	Alanine, aspartate and glutamate metabolism	1	BMD_1109	asnB
+DSM	Metabolism	Amino acid metabolism	00400	Phenylalanine, tyrosine and tryptophan biosynthesis	1	BMD_3610	aroE
+DSM	Metabolism	Biosynthesis of other secondary metabolites	00521	Streptomycin biosynthesis	1	BMD_3461	iolG
+DSM	Metabolism	Carbohydrate metabolism	00010	Glycolysis / Gluconeogenesis	1	BMD_1526	
+DSM	Metabolism	Carbohydrate metabolism	00040	Pentose and glucuronate interconversions	1	BMD_3425	uxaC
+DSM	Metabolism	Carbohydrate metabolism	00052	Galactose metabolism	1	BMD_3417	
+DSM	Metabolism	Carbohydrate metabolism	00500	Starch and sucrose metabolism	1	BMD_3417	
+DSM	Metabolism	Carbohydrate metabolism	00640	Propanoate metabolism	1	BMD_3660	
+DSM	Metabolism	Carbohydrate metabolism	00660	C5-Branched dibasic acid metabolism	1	BMD_3681	
+DSM	Metabolism	Glycan biosynthesis and metabolism	00550	Peptidoglycan biosynthesis	1	BMD_2755	pbpF
+DSM	Metabolism	Lipid metabolism	00564	Glycerophospholipid metabolism	1	BMD_3664	eutC
+DSM	Metabolism	Nucleotide metabolism	00230	Purine metabolism	1	BMD_1526	
+NBRC	Environmental Information Processing	Membrane transport	02010	ABC transporters	6	EQG57_05715, EQG57_05720, EQG57_10685, EQG57_10690, EQG57_28025, EQG57_29195	bcrB1, fhuD9, mrsE1, tagG, tagH
+NBRC	Metabolism	Carbohydrate metabolism	00052	Galactose metabolism	6	EQG57_05650, EQG57_16905, EQG57_16910, EQG57_16915, EQG57_16920, EQG57_19155	dgoD, gatC
+NBRC	Environmental Information Processing	Membrane transport	02060	Phosphotransferase system (PTS)	5	EQG57_16905, EQG57_16910, EQG57_16915, EQG57_16920, EQG57_17595	bglP, gatC
+NBRC	Metabolism	Amino acid metabolism	00260	Glycine, serine and threonine metabolism	5	EQG57_19890, EQG57_29060, EQG57_29065, EQG57_29215, EQG57_29245	eutB, gpmA1
+NBRC	Metabolism	Glycan biosynthesis and metabolism	00520	Amino sugar and nucleotide sugar metabolism	5	EQG57_05650, EQG57_05750, EQG57_05755, EQG57_05815, EQG57_05825	fcl, gmd, manA
+NBRC	Metabolism	Nucleotide metabolism	00230	Purine metabolism	5	EQG57_23145, EQG57_23150, EQG57_27905, EQG57_28095, EQG57_28100	nrdA, polC, ppx
+NBRC	Metabolism	Nucleotide metabolism	00240	Pyrimidine metabolism	5	EQG57_12945, EQG57_23145, EQG57_23150, EQG57_27905, EQG57_28160	nrdA, polC
+NBRC	Environmental Information Processing	Signal transduction	02020	Two-component system	4	EQG57_05540, EQG57_05680, EQG57_18100, EQG57_28605	fliC
+NBRC	Metabolism	Carbohydrate metabolism	00051	Fructose and mannose metabolism	4	EQG57_05750, EQG57_05755, EQG57_05815, EQG57_05825	fcl, gmd, manA
+NBRC	Cellular Processes	Cell motility	02030	Bacterial chemotaxis	3	EQG57_05680, EQG57_18100, EQG57_28605	
+NBRC	Cellular Processes	Cellular community - prokaryotes	02024	Quorum sensing	3	EQG57_14535, EQG57_14655, EQG57_28020	salB
+NBRC	Environmental Information Processing	Membrane transport	03070	Bacterial secretion system	3	EQG57_27755, EQG57_27765, EQG57_28025	
+NBRC	Genetic Information Processing	Folding, sorting and degradation	04141	Protein processing in endoplasmic reticulum	2	EQG57_27565, EQG57_28320	hsp
+NBRC	Genetic Information Processing	Replication and repair	03430	Mismatch repair	2	EQG57_27905, EQG57_27915	polC
+NBRC	Metabolism	Amino acid metabolism	00290	Valine, leucine and isoleucine biosynthesis	2	EQG57_29215, EQG57_29370	eutB
+NBRC	Metabolism	Amino acid metabolism	00300	Lysine biosynthesis	2	EQG57_28545, EQG57_29245	
+NBRC	Metabolism	Amino acid metabolism	00330	Arginine and proline metabolism	2	EQG57_29040, EQG57_29230	
+NBRC	Metabolism	Amino acid metabolism	00380	Tryptophan metabolism	2	EQG57_09200, EQG57_20465	katE
+NBRC	Metabolism	Carbohydrate metabolism	00040	Pentose and glucuronate interconversions	2	EQG57_08750, EQG57_08770	
+NBRC	Metabolism	Carbohydrate metabolism	00630	Glyoxylate and dicarboxylate metabolism	2	EQG57_20465, EQG57_28190	amiF, katE
+NBRC	Metabolism	Energy metabolism	00910	Nitrogen metabolism	2	EQG57_09200, EQG57_28190	amiF
+NBRC	Metabolism	Metabolism of cofactors and vitamins	00770	Pantothenate and CoA biosynthesis	2	EQG57_27950, EQG57_29370	coaB
+NBRC	Metabolism	Metabolism of other amino acids	00460	Cyanoamino acid metabolism	2	EQG57_09200, EQG57_28190	amiF
+NBRC	Metabolism	Xenobiotics biodegradation and metabolism	00983	Drug metabolism - other enzymes	2	EQG57_12945, EQG57_28160	
+NBRC	Cellular Processes	Cell growth and death	04112	Cell cycle - Caulobacter	1	EQG57_11255	clpP
+NBRC	Cellular Processes	Cell motility	02040	Flagellar assembly	1	EQG57_05540	fliC
+NBRC	Cellular Processes	Transport and catabolism	04146	Peroxisome	1	EQG57_20465	katE
+NBRC	Environmental Information Processing	Signal transduction	04011	MAPK signaling pathway - yeast	1	EQG57_20465	katE
+NBRC	Environmental Information Processing	Signal transduction	04016	MAPK signaling pathway - plant	1	EQG57_20465	katE
+NBRC	Environmental Information Processing	Signal transduction	04068	FoxO signaling pathway	1	EQG57_20465	katE
+NBRC	Genetic Information Processing	Replication and repair	03030	DNA replication	1	EQG57_27905	polC
+NBRC	Genetic Information Processing	Replication and repair	03420	Nucleotide excision repair	1	EQG57_27915	
+NBRC	Genetic Information Processing	Replication and repair	03440	Homologous recombination	1	EQG57_27905	polC
+NBRC	Genetic Information Processing	Translation	03010	Ribosome	1	EQG57_00790	rpmJ
+NBRC	Metabolism	Amino acid metabolism	00250	Alanine, aspartate and glutamate metabolism	1	EQG57_18720	racD
+NBRC	Metabolism	Amino acid metabolism	00270	Cysteine and methionine metabolism	1	EQG57_29245	
+NBRC	Metabolism	Amino acid metabolism	00310	Lysine degradation	1	EQG57_08650	
+NBRC	Metabolism	Biosynthesis of other secondary metabolites	00261	Monobactam biosynthesis	1	EQG57_28545	
+NBRC	Metabolism	Carbohydrate metabolism	00010	Glycolysis / Gluconeogenesis	1	EQG57_19890	gpmA1
+NBRC	Metabolism	Carbohydrate metabolism	00650	Butanoate metabolism	1	EQG57_29370	
+NBRC	Metabolism	Carbohydrate metabolism	00660	C5-Branched dibasic acid metabolism	1	EQG57_29370	
+NBRC	Metabolism	Energy metabolism	00680	Methane metabolism	1	EQG57_19890	gpmA1
+NBRC	Metabolism	Glycan biosynthesis and metabolism	00540	Lipopolysaccharide biosynthesis	1	EQG57_05800	
+NBRC	Metabolism	Lipid metabolism	00564	Glycerophospholipid metabolism	1	EQG57_17120	
+NBRC	Metabolism	Lipid metabolism	01040	Biosynthesis of unsaturated fatty acids	1	EQG57_23295	
+NBRC	Metabolism	Metabolism of cofactors and vitamins	00130	Ubiquinone and other terpenoid-quinone biosynthesis	1	EQG57_12870	
+NBRC	Metabolism	Metabolism of cofactors and vitamins	00790	Folate biosynthesis	1	EQG57_28710	
+NBRC	Metabolism	Metabolism of terpenoids and polyketides	01054	Nonribosomal peptide structures	1	EQG57_18720	racD
+NBRC	Metabolism	Xenobiotics biodegradation and metabolism	00627	Aminobenzoate degradation	1	EQG57_09200	
+NBRC	Metabolism	Xenobiotics biodegradation and metabolism	00643	Styrene degradation	1	EQG57_09200	

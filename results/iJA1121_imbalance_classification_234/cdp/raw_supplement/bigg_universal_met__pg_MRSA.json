@@ -1,0 +1,1 @@
+{"old_identifiers": ["pg_MRSA"], "compartments_in_models": [{"organism": "Staphylococcus aureus subsp. aureus USA300_TCH1516", "bigg_id": "c", "model_bigg_id": "iYS854"}], "name": "L-1-phosphatidyl-sn-glycerol (MRSA)", "charges": [0], "database_links": {}, "bigg_id": "pg_MRSA", "formulae": ["C56H109N2O21P2"]}

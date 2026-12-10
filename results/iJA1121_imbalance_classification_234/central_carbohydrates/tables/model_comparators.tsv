@@ -1,0 +1,3 @@
+reaction_id	comparator	comparator_name	shared_non_currency	comparator_equation	comparator_balanced	comparator_delta_elements	comparator_delta_charge	comparator_in_234
+bm00268	bm00270	glucokinase	G6P[c];GLC[c]	ATP[c] + GLC[c] --> H[c] + ADP[c] + G6P[c]	True	0	0	False
+bm00268	bm00352	trehalose-6-phosphate hydrolase	G6P[c];GLC[c]	H2O[c] + TRE6P[c] --> G6P[c] + GLC[c]	True	0	0	False

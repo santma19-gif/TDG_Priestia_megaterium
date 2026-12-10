@@ -1,0 +1,22 @@
+reacciones 24 unicas 24
+firmas {'+COA[c]': 15, '+ACP[c]|-COA[c]': 9}
+subgrupos {'S4_lipoil_aciltransferasa': 2, 'S2_GL3P_aciltransferasa': 3, 'S3_LPA_aciltransferasa': 8, 'S1_transacilacion_ACP_CoA': 9, 'S5_N_acetilacion_GlcN1P': 1, 'S6_tiolasa_con_AONA': 1}
+solape_ACP_fragmento 0
+vectores_distintos 11
+vectores [('C+20;H+29;N+6;O+14;P+3;S+1[q-4]', 1), ('H+1[q+1]', 1), ('H+1[q0]', 7), ('H+2[q0]', 1), ('H+4[q+3]', 1), ('H+4[q0]', 1), ('H-1[q0]', 6), ('H-3[q-3]', 1), ('H-3[q0]', 1), ('H-4[q-3]', 3), ('H-4[q0]', 1)]
+prediccion_coincide 22 de 22 evaluables
+direccion {'bloqueada_0_0': 1, 'irreversible': 12, 'reversible': 11}
+compartimentos {'c': 24}
+moneda {'ninguno': 23, 'H[c]': 1}
+S1_nombre_propio_contiene_sustrato 1 de 9
+S1_nombre_dos_antes_contiene_sustrato 8 de 9
+comparadores 23 masa_balanceada 23
+comparadores_prediccion_coincide 14 de 14 evaluables
+familias_comparadores {('EC_o_CoA_ACP_relacionada', 'masa_balanceada'): 9, ('ACP_CoA', 'masa_balanceada'): 7, ('GPAT', 'masa_balanceada'): 6, ('AGPAT', 'masa_balanceada'): 1}
+acil_CoA_modelo_por_carga_paridad [((-3, 'impar'), 25), ((-3, 'par'), 6), ((-4, 'impar'), 5), ((-4, 'par'), 18), ((-5, 'par'), 3), ((0, 'par'), 5)]
+acil_CoA_modelo_total 62
+bm01621_con_C80COA_delta 0 q 0
+bm01555_C04256 C8H16NO9P q-1 vs NAGA1P C8H14NO9P q-1
+relacion_ACP_fragmento 20 otros_CoA_ACP 8
+ACP_fragmento_comparten_metabolitos 9
+escenarios [('E1_resto_CoA_homogeneo_como_COA', 18, 15, 1), ('E2_solo_GL3P_mas_1H', 1, 21, 1), ('E3_E1_mas_GL3P_mas_1H', 21, 24, 2)]

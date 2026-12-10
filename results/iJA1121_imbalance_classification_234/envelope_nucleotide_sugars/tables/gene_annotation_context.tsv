@@ -1,0 +1,13 @@
+reaction_id	locus_tag	in_gff	gff_gene	gff_product	gpr
+bm01570	BMD_3054	True	murG	undecaprenyldiphospho-muramoylpentapeptide beta-N-acetylglucosaminyltransferase	BMD_3054
+bm01557	BMD_0326	True		putative membrane protein	(BMD_0326 or BMD_0452 or BMD_3151 or BMD_4013 or BMD_4845 or BMD_5014)
+bm01557	BMD_0452	True	uppP	undecaprenol kinase	(BMD_0326 or BMD_0452 or BMD_3151 or BMD_4013 or BMD_4845 or BMD_5014)
+bm01557	BMD_3151	True		undecaprenyl kinase putative	(BMD_0326 or BMD_0452 or BMD_3151 or BMD_4013 or BMD_4845 or BMD_5014)
+bm01557	BMD_4013	True		PAP2 family protein	(BMD_0326 or BMD_0452 or BMD_3151 or BMD_4013 or BMD_4845 or BMD_5014)
+bm01557	BMD_4845	True		PAP2 family protein	(BMD_0326 or BMD_0452 or BMD_3151 or BMD_4013 or BMD_4845 or BMD_5014)
+bm01557	BMD_5014	True		PAP2 family protein	(BMD_0326 or BMD_0452 or BMD_3151 or BMD_4013 or BMD_4845 or BMD_5014)
+bm01558	BMD_4266	True	mraY	phospho-N-acetylmuramoyl-pentapeptide-transferase	BMD_4266
+bm01223	BMD_4536	True	dgkA	diacylglycerol kinase	BMD_4536
+bm01556	BMD_5115	True	tagA	N-acetylmannosaminyltransferase	BMD_5115
+bm01550	BMD_0067	True	gcaD	UDP-N-acetylglucosamine pyrophosphorylase	BMD_0067
+bm01553	BMD_2413	True	rocG	NAD-specific glutamate dehydrogenase	BMD_2413

@@ -1,0 +1,8 @@
+reaction_id	comparator	comparator_name	shared_non_currency	comparator_equation	comparator_balanced	comparator_delta_elements	comparator_delta_charge	comparator_in_234
+bm01158	bm00113	dihydrodipicolinate synthase	ASPSA[c];PYR[c]	PYR[c] + ASPSA[c] --> 2 H2O[c] + H[c] + DHDP[c]	True	0	0	False
+bm01152	bm00001	alanine dehydrogenase (ald)	ALA[c];PYR[c]	ALA[c] + NAD[c] + H2O[c] --> PYR[c] + NH3[c] + NADH[c] + H[c]	True	0	0	False
+bm01152	bm00090	valine-pyruvate aminotransferase (avtA)	ALA[c];PYR[c]	ALA[c] + OMVAL[c] --> PYR[c] + VAL[c]	True	0	0	False
+bm01152	bm00210	L-Alanine:glyoxylate aminotransferase	ALA[c];PYR[c]	ALA[c] + GLX[c] --> PYR[c] + GLY[c]	True	0	0	False
+bm01152	bm00211	L-Serine:pyruvate aminotransferase	ALA[c];PYR[c]	PYR[c] + SER[c] <=> ALA[c] + HPYR[c]	True	0	0	False
+bm01152	bm01140	2-aminoethylphosphonate---pyruvate transaminase	ALA[c];PYR[c]	PYR[c] + C03557[c] <=> ALA[c] + C03167[c]	False	H+1	1	True
+bm01150	bm00007	L-aspartate oxidase (nadB)	NH3[c];OA[c]	H2O[c] + ASP[c] + O2[c] --> NH3[c] + OA[c] + H2O2[c]	True	0	0	False

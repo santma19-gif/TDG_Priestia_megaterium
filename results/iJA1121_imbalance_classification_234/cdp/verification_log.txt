@@ -1,0 +1,40 @@
+OK    tables_final sin faltantes ni sobrantes faltan=[] sobran=[]
+OK    segunda ejecución con los mismos archivos dif=[]
+OK    tablas idénticas entre ejecuciones 11/11
+manifiesto raw 96
+manifiesto raw_supplement 47
+manifiesto raw_supplement2 15
+manifiesto raw_supplement3 3
+OK    registro idéntico a los manifiestos 161 filas
+OK    archivos crudos presentes []
+OK    hashes de crudos correctos []
+OK    sin archivos crudos no listados []
+OK    consultas previas intactas en número 
+OK    preliminar sin cambios control_reactions.tsv 
+OK    preliminar sin cambios external_reaction_balance.tsv 
+OK    preliminar sin cambios lipid_class_contrast.tsv 
+OK    preliminar sin cambios metabolite_contrast.tsv 
+OK    preliminar sin cambios pg_synthase_control.tsv 
+OK    preliminar sin cambios reaction_table_19.tsv 
+OK    analysis_log preliminar presente 
+OK    hash models/iJA1121/41598_2019_55041_MOESM2_ESM.xml 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+OK    hash data/models/iJA1121/iJA1121.xml 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+OK    hash results/memote/reporte_DSM_319_bactabolize.html 28a12e8e41ae9308cbe7b07586aa13d993495e6f3c627036803fe45a31700a13
+OK    hash results/memote/reporte_DSM_319_gapseq.html c99f51516ea5f2a20e169b2afbb766c3b92a481c6e788d4c7e946a608829d162
+OK    hash results/memote/reporte_NBRC_15308_bactabolize.html bc7d561c33433c8bf7bd1a0c8de8af08b2257906b172e7f551b8b26dea43ccd5
+OK    hash results/memote/reporte_NBRC_15308_gapseq.html d671254960891bd41b68a874ba52f5499dd66a018491abcad14b112194347428
+OK    hash results/memote/reporte_iJA1121.html 6048012a17ff5f4cc8dfda12f0e8030146b8b47a9d58633ca4d508ca8df771f3
+OK    clasificación de 234 sin cambios 
+OK    19 reacciones esperadas 19
+OK    desbalances recalculados de forma independiente []
+OK    patrones por subgrupo {('PS_ramificada', 'H-1', '0', 'Probable'): 6, ('PS_lineal', 'H-1', '0', 'Respaldado'): 3, ('WTA_TagB_TagF', 'H-47', '0', 'Respaldado'): 1, ('LTA_CDPglicerol', 'H-24', '0', 'Probable'): 9}
+OK    LTA como hipótesis pendiente 
+OK    ninguna reacción validada funcionalmente 
+OK    referencia externa en cada reacción 
+OK    CMP: fórmula coincide, carga no 
+OK    CMP presente en las 19 
+OK    excepción bm01563 
+OK    excepción bm01551 fuera del bloque 
+BiGG LIPO4S24_BS elementos balanceada carga 2160.0
+OK    LIPO4S24_BS balanceada en elementos 
+RESULTADO SIN FALLOS

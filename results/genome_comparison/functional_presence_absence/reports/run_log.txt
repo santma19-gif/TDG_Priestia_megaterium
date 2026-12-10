@@ -1,0 +1,48 @@
+python 3.11.14; pandas 2.3.3
+input results/genome_comparison/presence_absence_full/tables/proteins.tsv md5=30020d56ddb315d4542fae43292abd3d
+input results/genome_comparison/presence_absence_full/tables/review_queue.tsv md5=2413ac378c8862ffc54eb434339a0b47
+input results/genome_comparison/unique_genes/unique_genes_funcion.tsv md5=1ea1f7192375fbb318b5cc94b256c262
+input results/genome_comparison/unique_genes/unique_genes.tsv md5=307fb784dfce227e85802a286761f6d4
+input results/genome_comparison/eggnog/NBRC_15308.emapper.annotations md5=f55e6670ca322f2eb53ae795771471cb
+input results/genome_comparison/eggnog/DSM_319.emapper.annotations md5=f427e1981ae818709a1728fd2ca83c83
+input results/genome_comparison/eggnog/kegg_br08901.json md5=4ed3c0c3b6ec110c399b26adf92cdaba
+
+                                                                                 control resultado                                                 detalle
+                                                                proteins.tsv: 1095 filas        OK                                              1095 filas
+                                                 proteins.tsv: protein_id sin duplicados        OK                                            0 duplicados
+                                                    unique_genes_funcion.tsv: 1095 filas        OK                                              1095 filas
+                                     unique_genes_funcion.tsv: protein_id sin duplicados        OK                                            0 duplicados
+                                                            unique_genes.tsv: 1095 filas        OK                                              1095 filas
+                                             unique_genes.tsv: protein_id sin duplicados        OK                                            0 duplicados
+                                                      emapper: protein_id sin duplicados        OK                             0 duplicados en 10150 filas
+                      Mismo conjunto de protein_id (proteins vs funcion vs unique_genes)        OK solo proteins: 0; solo funcion: 0; solo unique_genes: 0
+                                            unique_genes.tsv: todas categoria_v2 = unico        OK                                         {'unico': 1095}
+                       proteins.tsv: todas categoria_v3 = sin_correspondencia_detectable        OK                {'sin_correspondencia_detectable': 1095}
+                                                       proteins.tsv: conjunto = completo        OK                                      {'completo': 1095}
+                                         Prefijo de protein_id coherente con cepa_origen        OK                                          0 incoherentes
+                                   Concordancia cepa_origen (proteins) vs cepa (funcion)        OK                                           0 diferencias
+                                  Concordancia replicon (proteins) vs replicon (funcion)        OK                                           0 diferencias
+                        Concordancia tipo_replicon (proteins) vs tipo_replicon (funcion)        OK                                           0 diferencias
+                                Concordancia locus_tag (proteins) vs locus_tag (funcion)        OK                                           0 diferencias
+                                    Concordancia product (proteins) vs product (funcion)        OK                                           0 diferencias
+                                                             Clase 1 siempre con subtipo        OK                                   0 clase 1 sin subtipo
+                                                       Subtipo vacío fuera de la clase 1        OK                                           0 con subtipo
+                            Recuentos grupo × clase = informe full_analysis_report.md §2        OK                         15 celdas coinciden; total 1095
+                        review_queue.tsv = proteínas con motivo_revision en proteins.tsv        OK                  cola 290; con motivo 290; diferencia 0
+                                           review_queue.tsv: clase coincide con clase_pa        OK                                           0 diferencias
+                          Concordancia COG_category: emapper vs unique_genes_funcion.tsv        OK                                           0 diferencias
+                           Concordancia Description: emapper vs unique_genes_funcion.tsv        OK                                           0 diferencias
+                        Concordancia Preferred_name: emapper vs unique_genes_funcion.tsv        OK                                           0 diferencias
+                                    Concordancia EC: emapper vs unique_genes_funcion.tsv        OK                                           0 diferencias
+                               Concordancia KEGG_ko: emapper vs unique_genes_funcion.tsv        OK                                           0 diferencias
+                           Concordancia KEGG_Module: emapper vs unique_genes_funcion.tsv        OK                                           0 diferencias
+                         Concordancia BiGG_Reaction: emapper vs unique_genes_funcion.tsv        OK                                           0 diferencias
+                               anotado_eggnog (2026-10-20) = Description o COG presentes        OK                                           0 diferencias
+                                          rutas_KEGG (filtradas) ⊂ KEGG_Pathway original        OK                     0 rutas filtradas sin mapa original
+    md5 sin cambios: results/genome_comparison/presence_absence_full/tables/proteins.tsv        OK                        30020d56ddb315d4542fae43292abd3d
+md5 sin cambios: results/genome_comparison/presence_absence_full/tables/review_queue.tsv        OK                        2413ac378c8862ffc54eb434339a0b47
+        md5 sin cambios: results/genome_comparison/unique_genes/unique_genes_funcion.tsv        OK                        1ea1f7192375fbb318b5cc94b256c262
+                md5 sin cambios: results/genome_comparison/unique_genes/unique_genes.tsv        OK                        307fb784dfce227e85802a286761f6d4
+        md5 sin cambios: results/genome_comparison/eggnog/NBRC_15308.emapper.annotations        OK                        f55e6670ca322f2eb53ae795771471cb
+           md5 sin cambios: results/genome_comparison/eggnog/DSM_319.emapper.annotations        OK                        f427e1981ae818709a1728fd2ca83c83
+                     md5 sin cambios: results/genome_comparison/eggnog/kegg_br08901.json        OK                        4ed3c0c3b6ec110c399b26adf92cdaba

@@ -1,0 +1,5 @@
+priority	reaction_id	reason	questions
+1	bm01206	Paso central del recorrido del cofactor de molibdeno, donde se compensan los residuos (H1)	Q01
+1	bm01239	Representa la pareja de la queuosina y la convención del amonio (H2)	Q03
+2	bm01240	Variante de H1 con 1 H sin explicar	Q02
+2	bm01175	Caso aislado de pterina (H3)	Q04

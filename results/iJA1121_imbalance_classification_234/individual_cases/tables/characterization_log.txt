@@ -1,0 +1,19 @@
+grupo G11 (Casos individuales y vías pequeñas); carpeta individual_cases
+reacciones 20 (declaradas 20); únicas 20
+metabolitos 90; frecuentes excluidos de relaciones ['ADP[c]', 'AMP[c]', 'ATP[c]', 'CO2[c]', 'FADH2[c]', 'FAD[c]', 'H2O[c]', 'H[c]', 'NADH[c]', 'NAD[c]', 'O2[c]', 'PI[c]', 'PPI[c]']
+evaluabilidad {'completa': 15, 'parcial_generica': 5}
+vectores distintos 13; relación H-carga {'H_igual_carga': 4, 'carga_0': 2, 'otros_elementos': 6, 'otra_relacion': 1}
+especies con paridad impar ['ADP[c]', 'ATP[c]', 'C00177[c]', 'PEP[c]', 'PPI[c]']
+relaciones internas 14 (consecutivas 10)
+recorridos de 3 o más reacciones 1
+comparadores del modelo 1 (balanceados 0)
+genes del GPR 21 (en el GFF 21)
+antecedentes 25 elementos mencionados en tablas previas
+entradas (sha256):
+  results/iJA1121_imbalance_classification_234/tables/reaction_classification_234.tsv f1842019cc904f3278548b9eb7a5b314a3b1c348bad2b24b9df4bf111d8f0afc
+  results/iJA1121_imbalance_classification_234/internal_G3_G11/group_assignment.tsv f0a16a09e0d6a4047094e692234db799034f66921bfdb924b9061067cc9f49a3
+  results/iJA1121_imbalance_classification_234/tables/h_offset_candidates.tsv cb778a71508e170936899c542a9be82ceec1923fa66ae3763d07ce5a581af207
+  data/genomes/DSM_319/download/ncbi_dataset/data/GCA_000025805.1/genomic.gff 9b960253d276136fd9c61d8bae826dc3d1035ea14e3a568a1da7a639b71f06d5
+  models/iJA1121/41598_2019_55041_MOESM2_ESM.xml 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+tablas no generadas por no tener filas: ninguna
+entorno: Python 3.11.14; sin consultas de red

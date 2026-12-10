@@ -1,0 +1,21 @@
+protein_id	grupo	caso	clase_esperada	marca_esperada	clase_obtenida	marcas	coincide	motivo_clase
+QCY26928.1	cand_NBRC_cromosoma	ORF no anotado en posición sinténica	1b		1b	homólogos_en_otros_loci,proteína_corta	True	cadena sobre el ruido en el locus correspondiente
+QCY26362.1	cand_NBRC_cromosoma	ORF no anotado en posición sinténica	1b		1b	proteína_corta	True	cadena sobre el ruido en el locus correspondiente
+ADF38047.1	cand_DSM	ORF no anotado en posición sinténica	1b		1b	proteína_corta	True	cadena sobre el ruido en el locus correspondiente
+ADF40243.1	cand_DSM	ORF no anotado en posición sinténica	1b		1b	homólogos_en_otros_loci,patrón_multicopia,proteína_corta	True	cadena sobre el ruido en el locus correspondiente
+ADF40127.1	cand_DSM	ORF no anotado en posición sinténica	1b		1b	proteína_corta	True	cadena sobre el ruido en el locus correspondiente
+ADF39721.1	cand_DSM	ORF no anotado en posición sinténica	1b		1b	proteína_corta	True	cadena sobre el ruido en el locus correspondiente
+ADF38315.1	cand_DSM	regla de solape P7 (roza CDS en hebra opuesta)	1b	solo_CDS_hebra_opuesta	1b	proteína_corta	False	cadena sobre el ruido en el locus correspondiente
+QCY28252.1	cand_NBRC_cromosoma	pseudogén BMD_2946 con cambio de marco	1c		1c		True	cadena sobre el ruido en el locus correspondiente
+QCY25294.1	parcial_NBRC	dos CDS (BMD_2310/BMD_2309) en una cadena	1c		1c	homólogos_en_otros_loci	True	cadena sobre el ruido en el locus correspondiente
+ADF39703.1	cand_DSM	pseudogén EQG57_15225 sin cambio de marco (regla pseudo -> 1c)	1c		1c	proteína_corta	True	cadena sobre el ruido en el locus correspondiente
+ADF40603.1	cand_DSM	probable 1c (marcos 1/3); antes dependiente de SEG	1c		1c	homólogos_en_otros_loci,patrón_multicopia	True	cadena sobre el ruido en el locus correspondiente
+QCY26563.1	control_RBH	control con dos copias; el socio debe estar entre las cadenas del locus	1a		1a	homólogos_en_otros_loci,patrón_multicopia,proteína_corta	True	cadena sobre el ruido en el locus correspondiente
+ADF38613.1	control_RBH	control con anclas incoherentes; rescate por proyección	1a		1a	homólogos_en_otros_loci,proteína_corta	True	cadena sobre el ruido en el locus correspondiente
+QCY24790.1	cand_NBRC_cromosoma	homólogo en otro locus; nunca 1	3|2		2	homólogos_en_otros_loci	True	intervalo entre anclas sin cadena por encima del ruido
+QCY25951.1	cand_NBRC_cromosoma	contexto conservado sin señal; copias en otro lugar	2	homólogos_en_otros_loci	2	duplicado_en_origen	False	intervalo entre anclas sin cadena por encima del ruido
+QCY25762.1	cand_NBRC_cromosoma	intervalo coherente sin señal	2		2	proteína_corta	True	intervalo entre anclas sin cadena por encima del ruido
+QCY28593.1	control_RBH	GerKB, plásmido NBRC frente a DSM (control plasmídico)	0		0	homólogos_en_otros_loci,patrón_multicopia	True	sin replicón comparable: ensamblaje de DSM 319 solo cromosómico
+ADF38603.1	control_RBH	GerKB, lado DSM (socio en plásmido NBRC)	1a	patrón_multicopia	1a	homólogos_en_otros_loci,patrón_multicopia	True	cadena sobre el ruido en el locus correspondiente
+QCY24758.1	cand_NBRC_cromosoma	idéntica a QCY28565.1 (cromosoma)	(sin expectativa de clase)	duplicado_en_origen	3	homólogos_en_otros_loci,duplicado_en_origen	True	locus no evaluable; homólogo sobre el ruido en CDS de socio RBH de otra proteína
+QCY28565.1	cand_NBRC_plasmido	idéntica a QCY24758.1 (plásmido)	0	duplicado_en_origen	0	homólogos_en_otros_loci,duplicado_en_origen	True	sin replicón comparable: ensamblaje de DSM 319 solo cromosómico

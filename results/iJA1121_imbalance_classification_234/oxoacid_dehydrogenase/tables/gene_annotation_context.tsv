@@ -1,0 +1,30 @@
+locus_tag	gene	product	g2_reactions
+BMD_0155	adk	adenylate kinase	
+BMD_0524	ldh	L-lactate dehydrogenase	
+BMD_1326	pdhA	pyruvate dehydrogenase E1 component, alpha subunit	bm01186;bm01187
+BMD_1327	pdhB	pyruvate dehydrogenase E1 component, beta subunit	bm01186;bm01187
+BMD_1328	pdhC	pyruvate dehydrogenase complex E2 component, dihydrolipoamide acetyltransferase	
+BMD_1329	pdhD	pyruvate dehydrogenase complex E3 component, dihydrolipoamide dehydrogenase	
+BMD_1371	panB	3-methyl-2-oxobutanoate hydroxymethyltransferase	
+BMD_1396	metB	cystathionine gamma-synthase	
+BMD_1512	megL	L-methionine gamma-lyase, megL	
+BMD_1601		3-isopropylmalate dehydrogenase (Beta-IPM dehydrogenase)(IMDH) (3-IPM-DH)	
+BMD_1874	acoC	acetoin dehydrogenase E2 component (dihydrolipoamide acetyltransferase)	
+BMD_1875	acoL	acetoin dehydrogenase E3 component (dihydrolipoamide dehydrogenase)	
+BMD_1878		cystathionine gamma-synthase	
+BMD_2353		Aminotransferase class I and II	
+BMD_2497	ilvD	dihydroxy-acid dehydratase	
+BMD_2502	ilvK	branched-chain amino acid aminotransferase	
+BMD_2925	odhB	2-oxoglutarate dehydrogenase, E2 component (dihydrolipoamide succinyltransferase)	
+BMD_2926	odhA	2-oxoglutarate dehydrogenase, E1 component	bm00287;bm00288;bm01188
+BMD_4043	ilvA	threonine dehydratase	
+BMD_4219	thiN	thiamine pyrophosphokinase	
+BMD_4221	rsgA	ribosome small subunit-dependent GTPase A	
+BMD_4423	bkdB	lipoamide acyltransferase E2 component of branched-chain alpha-keto acid dehydrogenase complex	
+BMD_4424	bkdAB	2-oxoisovalerate dehydrogenase E1 component beta subunit	bm01190;bm01191;bm01192;bm01193;bm01194;bm01195;bm01196;bm01197
+BMD_4425	bkdAA	2-oxoisovalerate dehydrogenase E1 component alpha subunit	bm01190;bm01191;bm01192;bm01193;bm01194;bm01195;bm01196;bm01197
+BMD_4426	lpdV	dihydrolipoamide dehydrogenase E3 component of branched-chain alpha-keto acid dehydrogenase complex	
+BMD_4428	bcd	butyryl-CoA dehydrogenase	
+BMD_4580	mccB	cystathionine gamma-lyase	
+BMD_4682	leuB	3-isopropylmalate dehydrogenase	
+BMD_4683	leuA	2-isopropylmalate synthase	

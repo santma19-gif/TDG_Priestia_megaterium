@@ -1,0 +1,37 @@
+metabolite	name	formula	charge	acp_form	kegg_id_sbml	kegg_formula_archived	formula_equals_archived_kegg	kegg_source	n_g1_reactions	n_internal_reactions
+ACACP[c]	Acetyl-[ACP]	C13H23O8N2PRS	-1	expandida	C03939				1	2
+ACP[c]	Acyl-carrierprotein	C11H21N2O7PRS	-1	expandida	C00229				7	48
+C05744[c]	Acetoacetyl-[acp]	C4H5O2SR	-1	abreviada	C05744	C4H5O2SR	True	acyl_coa_acp/external/raw_round2 (reutilizado; observación Q14)	1	2
+C05751[c]	trans-Oct-2-enoyl-[acp]	C8H13OSR	-1	abreviada	C05751	C8H13OSR	True	acyl_coa_acp/external/raw_round2 (reutilizado; observación Q14)	2	3
+C05753[c]	3-Oxodecanoyl-[acp]	C10H17O2SR	-1	abreviada	C05753	C10H17O2SR	True	acyl_coa_acp/external/raw_round2 (reutilizado; observación Q14)	1	2
+C05754[c]	trans-Dec-2-enoyl-[acp]	C10H17OSR	-1	abreviada	C05754	C10H17OSR	True	acyl_coa_acp/external/raw_round2 (reutilizado; observación Q14)	2	3
+C05756[c]	3-Oxododecanoyl-[acp]	C12H21O2SR	-1	abreviada	C05756	C12H21O2SR	True	acyl_coa_acp/external/raw_round2 (reutilizado; observación Q14)	1	2
+C05758[c]	trans-Dodec-2-enoyl-[acp]	C12H21OSR	-1	abreviada	C05758	C12H21OSR	True	acyl_coa_acp/external/raw_round2 (reutilizado; observación Q14)	2	3
+C05759[c]	3-Oxotetradecanoyl-[acp]	C14H25O2SR	-1	abreviada	C05759	C14H25O2SR	True	acyl_coa_acp/external/raw_round2 (reutilizado; observación Q14)	1	2
+C05760[c]	trans-Tetradec-2-enoyl-[acp]	C14H25OSR	-1	abreviada	C05760	C14H25OSR	True	acyl_coa_acp/external/raw_round2 (reutilizado; observación Q14)	2	3
+C05762[c]	3-Oxohexadecanoyl-[acp]	C16H29O2SR	-1	abreviada	C05762	C16H29O2SR	True	acyl_coa_acp/external/raw_round2 (reutilizado; observación Q14)	1	2
+C05763[c]	trans-Hexadec-2-enoyl-[acp]	C16H29OSR	-1	abreviada	C05763	C16H29OSR	True	acyl_coa_acp/external/raw_round2 (reutilizado; observación Q14)	2	3
+C100ACP[c]	Decanoyl-[acp]	C21H39N2O8PRS	-1	expandida	C05755				3	3
+C120ACP[c]	Dodecanoyl-[acyl-carrierprotein]	C23H43N2O8PRS	-1	expandida	C05223				3	3
+C140ACP[c]	Tetradecanoyl-[acp]	C25H47N2O8PRS	-1	expandida	C05761				3	4
+C160ACP[c]	Hexadecanoyl-[acp]	C27H51N2O8PRS	-1	expandida	C05764				2	4
+C20372[c]	3-Ketoglutaryl-[acp]methylester	C6H7O4SR	0	abreviada	C20372	C6H7O4SR	True	acyl_coa_acp/external/raw_round2 (reutilizado; observación Q14)	1	2
+C20374[c]	Enoylglutaryl-[acp]methylester	C6H7O3SR	0	abreviada	C20374	C6H7O3SR	True	acyl_coa_acp/external/raw_round2 (reutilizado; observación Q14)	1	2
+C20376[c]	3-Ketopimeloyl-[acp]methylester	C8H11O4SR	0	abreviada	C20376	C8H11O4SR	True	acyl_coa_acp/external/raw_round2 (reutilizado; observación Q14)	1	2
+C20378[c]	Enoylpimeloyl-[acp]methylester	C8H11O3SR	0	abreviada	C20378	C8H11O3SR	True	acyl_coa_acp/external/raw_round2 (reutilizado; observación Q14)	1	2
+C80ACP[c]	octanoyl-[acyl-carrierprotein]	C19H35N2O8PRS	-1	expandida	C05752				4	4
+CO2[c]	CO2	CO2	0		C00011				7	118
+DAD5[c]	5-Deoxyadenosine	C10H13N5O3	0		C05198				1	4
+GMEACP[c]	Glutaryl-[acyl-carrierprotein]methylester	C17H29N2O10PRS	-1	expandida	C20375				2	2
+H[c]	H+	H	1		C00080				18	758
+LPACP[c]	Lipoyl-[acp]	C8H13OS3R	0	abreviada	C16239				1	1
+MALACP[c]	Malonyl-[ACP]	C14H22N2O10PRS	-2	expandida	C01209				7	31
+MET[c]	L-Methionine	C5H11NO2S	0		C00073				1	15
+MMEACP[c]	Malonyl-[acyl-carrierprotein]methylester	C15H25N2O10PRS	-1	expandida	C19673				1	2
+NADH[c]	NADH	C21H27N7O14P2	-2		C00004				5	138
+NADPH[c]	NADPH	C21H26N7O17P3	-4		C00005				7	109
+NADP[c]	NADP+	C21H25N7O17P3	-3		C00006				7	110
+NAD[c]	NAD+	C21H26N7O14P2	-1		C00003				5	141
+PMEACP[c]	Pimeloyl-[acyl-carrierprotein]methylester	C19H33N2O10PRS	-1	expandida	C19846				1	2
+SAM[c]	S-Adenosyl-L-methionine	C15H23N6O5S	1		C00019				1	25
+SULDO[c]	Sulfurdonor	S	-2		C17023				1	2

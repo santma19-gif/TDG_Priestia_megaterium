@@ -1,0 +1,340 @@
+run_seg	grupo	clase_longitud	variable	valor	n
+yes	cand_DSM	corta	intervalo_mejor_E_descr	1e-10<E<=1e-3	2
+yes	cand_DSM	corta	intervalo_mejor_E_descr	E<=1e-10	5
+yes	cand_DSM	intermedia	intervalo_mejor_E_descr	1e-10<E<=1e-3	1
+yes	cand_DSM	intermedia	intervalo_mejor_E_descr	1e-3<E<=10	4
+yes	cand_DSM	intermedia	intervalo_mejor_E_descr	E<=1e-10	2
+yes	cand_DSM	larga	intervalo_mejor_E_descr	1e-10<E<=1e-3	2
+yes	cand_DSM	larga	intervalo_mejor_E_descr	1e-3<E<=10	2
+yes	cand_DSM	larga	intervalo_mejor_E_descr	E<=1e-10	2
+yes	cand_NBRC_cromosoma	corta	intervalo_mejor_E_descr	1e-10<E<=1e-3	1
+yes	cand_NBRC_cromosoma	corta	intervalo_mejor_E_descr	1e-3<E<=10	2
+yes	cand_NBRC_cromosoma	corta	intervalo_mejor_E_descr	E<=1e-10	3
+yes	cand_NBRC_cromosoma	corta	intervalo_mejor_E_descr	sin_HSP	1
+yes	cand_NBRC_cromosoma	intermedia	intervalo_mejor_E_descr	1e-10<E<=1e-3	2
+yes	cand_NBRC_cromosoma	intermedia	intervalo_mejor_E_descr	1e-3<E<=10	5
+yes	cand_NBRC_cromosoma	larga	intervalo_mejor_E_descr	1e-10<E<=1e-3	2
+yes	cand_NBRC_cromosoma	larga	intervalo_mejor_E_descr	1e-3<E<=10	2
+yes	cand_NBRC_cromosoma	larga	intervalo_mejor_E_descr	E<=1e-10	2
+yes	cand_NBRC_plasmido	corta	intervalo_mejor_E_descr	1e-3<E<=10	4
+yes	cand_NBRC_plasmido	intermedia	intervalo_mejor_E_descr	1e-10<E<=1e-3	1
+yes	cand_NBRC_plasmido	intermedia	intervalo_mejor_E_descr	1e-3<E<=10	3
+yes	cand_NBRC_plasmido	larga	intervalo_mejor_E_descr	1e-10<E<=1e-3	1
+yes	cand_NBRC_plasmido	larga	intervalo_mejor_E_descr	1e-3<E<=10	1
+yes	control_RBH	corta	intervalo_mejor_E_descr	E<=1e-10	12
+yes	control_RBH	intermedia	intervalo_mejor_E_descr	E<=1e-10	14
+yes	control_RBH	larga	intervalo_mejor_E_descr	E<=1e-10	14
+yes	parcial_DSM	corta	intervalo_mejor_E_descr	E<=1e-10	4
+yes	parcial_DSM	intermedia	intervalo_mejor_E_descr	E<=1e-10	4
+yes	parcial_DSM	larga	intervalo_mejor_E_descr	E<=1e-10	2
+yes	parcial_NBRC	corta	intervalo_mejor_E_descr	E<=1e-10	3
+yes	parcial_NBRC	intermedia	intervalo_mejor_E_descr	E<=1e-10	5
+yes	parcial_NBRC	larga	intervalo_mejor_E_descr	E<=1e-10	2
+yes	cand_DSM	corta	anot_clase	CDS_anotada	1
+yes	cand_DSM	corta	anot_clase	CDS_anotada_hebra_opuesta_solape_parcial	1
+yes	cand_DSM	corta	anot_clase	pseudogen	1
+yes	cand_DSM	corta	anot_clase	region_no_anotada	4
+yes	cand_DSM	intermedia	anot_clase	CDS_anotada	5
+yes	cand_DSM	intermedia	anot_clase	CDS_anotada_hebra_opuesta	2
+yes	cand_DSM	larga	anot_clase	CDS_anotada	6
+yes	cand_NBRC_cromosoma	corta	anot_clase	CDS_anotada	3
+yes	cand_NBRC_cromosoma	corta	anot_clase	region_no_anotada	3
+yes	cand_NBRC_cromosoma	corta	anot_clase	sin_HSP	1
+yes	cand_NBRC_cromosoma	intermedia	anot_clase	CDS_anotada	6
+yes	cand_NBRC_cromosoma	intermedia	anot_clase	CDS_anotada_solape_parcial	1
+yes	cand_NBRC_cromosoma	larga	anot_clase	CDS_anotada	5
+yes	cand_NBRC_cromosoma	larga	anot_clase	pseudogen	1
+yes	cand_NBRC_plasmido	corta	anot_clase	CDS_anotada	2
+yes	cand_NBRC_plasmido	corta	anot_clase	CDS_anotada_hebra_opuesta	2
+yes	cand_NBRC_plasmido	intermedia	anot_clase	CDS_anotada	3
+yes	cand_NBRC_plasmido	intermedia	anot_clase	region_no_anotada	1
+yes	cand_NBRC_plasmido	larga	anot_clase	CDS_anotada	1
+yes	cand_NBRC_plasmido	larga	anot_clase	CDS_anotada_hebra_opuesta	1
+yes	control_RBH	corta	anot_clase	CDS_anotada	12
+yes	control_RBH	intermedia	anot_clase	CDS_anotada	14
+yes	control_RBH	larga	anot_clase	CDS_anotada	14
+yes	parcial_DSM	corta	anot_clase	CDS_anotada	4
+yes	parcial_DSM	intermedia	anot_clase	CDS_anotada	3
+yes	parcial_DSM	intermedia	anot_clase	CDS_anotada_hebra_opuesta_solape_parcial	1
+yes	parcial_DSM	larga	anot_clase	CDS_anotada	2
+yes	parcial_NBRC	corta	anot_clase	CDS_anotada	1
+yes	parcial_NBRC	corta	anot_clase	CDS_anotada_solape_parcial	1
+yes	parcial_NBRC	corta	anot_clase	region_no_anotada	1
+yes	parcial_NBRC	intermedia	anot_clase	CDS_anotada	4
+yes	parcial_NBRC	intermedia	anot_clase	CDS_anotada_solape_parcial	1
+yes	parcial_NBRC	larga	anot_clase	CDS_anotada	2
+yes	cand_DSM	corta	supera_max_bitscore_barajado	True	7
+yes	cand_DSM	intermedia	supera_max_bitscore_barajado	False	3
+yes	cand_DSM	intermedia	supera_max_bitscore_barajado	True	4
+yes	cand_DSM	larga	supera_max_bitscore_barajado	False	2
+yes	cand_DSM	larga	supera_max_bitscore_barajado	True	4
+yes	cand_NBRC_cromosoma	corta	supera_max_bitscore_barajado		1
+yes	cand_NBRC_cromosoma	corta	supera_max_bitscore_barajado	False	2
+yes	cand_NBRC_cromosoma	corta	supera_max_bitscore_barajado	True	4
+yes	cand_NBRC_cromosoma	intermedia	supera_max_bitscore_barajado	False	5
+yes	cand_NBRC_cromosoma	intermedia	supera_max_bitscore_barajado	True	2
+yes	cand_NBRC_cromosoma	larga	supera_max_bitscore_barajado	False	2
+yes	cand_NBRC_cromosoma	larga	supera_max_bitscore_barajado	True	4
+yes	cand_NBRC_plasmido	corta	supera_max_bitscore_barajado	False	4
+yes	cand_NBRC_plasmido	intermedia	supera_max_bitscore_barajado	False	2
+yes	cand_NBRC_plasmido	intermedia	supera_max_bitscore_barajado	True	2
+yes	cand_NBRC_plasmido	larga	supera_max_bitscore_barajado	False	1
+yes	cand_NBRC_plasmido	larga	supera_max_bitscore_barajado	True	1
+yes	control_RBH	corta	supera_max_bitscore_barajado	True	12
+yes	control_RBH	intermedia	supera_max_bitscore_barajado	True	14
+yes	control_RBH	larga	supera_max_bitscore_barajado	True	14
+yes	parcial_DSM	corta	supera_max_bitscore_barajado	True	4
+yes	parcial_DSM	intermedia	supera_max_bitscore_barajado	True	4
+yes	parcial_DSM	larga	supera_max_bitscore_barajado	True	2
+yes	parcial_NBRC	corta	supera_max_bitscore_barajado	True	3
+yes	parcial_NBRC	intermedia	supera_max_bitscore_barajado	True	5
+yes	parcial_NBRC	larga	supera_max_bitscore_barajado	True	2
+yes	cand_DSM	corta	locus_coincide_socio_RBH		7
+yes	cand_DSM	intermedia	locus_coincide_socio_RBH		7
+yes	cand_DSM	larga	locus_coincide_socio_RBH		6
+yes	cand_NBRC_cromosoma	corta	locus_coincide_socio_RBH		7
+yes	cand_NBRC_cromosoma	intermedia	locus_coincide_socio_RBH		7
+yes	cand_NBRC_cromosoma	larga	locus_coincide_socio_RBH		6
+yes	cand_NBRC_plasmido	corta	locus_coincide_socio_RBH		4
+yes	cand_NBRC_plasmido	intermedia	locus_coincide_socio_RBH		4
+yes	cand_NBRC_plasmido	larga	locus_coincide_socio_RBH		2
+yes	control_RBH	corta	locus_coincide_socio_RBH	True	12
+yes	control_RBH	intermedia	locus_coincide_socio_RBH	True	14
+yes	control_RBH	larga	locus_coincide_socio_RBH	True	14
+yes	parcial_DSM	corta	locus_coincide_socio_RBH		4
+yes	parcial_DSM	intermedia	locus_coincide_socio_RBH		4
+yes	parcial_DSM	larga	locus_coincide_socio_RBH		2
+yes	parcial_NBRC	corta	locus_coincide_socio_RBH		3
+yes	parcial_NBRC	intermedia	locus_coincide_socio_RBH		5
+yes	parcial_NBRC	larga	locus_coincide_socio_RBH		2
+yes	cand_DSM	corta	locus_en_intervalo_flanqueo	False	1
+yes	cand_DSM	corta	locus_en_intervalo_flanqueo	True	6
+yes	cand_DSM	intermedia	locus_en_intervalo_flanqueo	False	5
+yes	cand_DSM	intermedia	locus_en_intervalo_flanqueo	sin_intervalo	2
+yes	cand_DSM	larga	locus_en_intervalo_flanqueo	False	4
+yes	cand_DSM	larga	locus_en_intervalo_flanqueo	sin_intervalo	2
+yes	cand_NBRC_cromosoma	corta	locus_en_intervalo_flanqueo		1
+yes	cand_NBRC_cromosoma	corta	locus_en_intervalo_flanqueo	False	1
+yes	cand_NBRC_cromosoma	corta	locus_en_intervalo_flanqueo	True	2
+yes	cand_NBRC_cromosoma	corta	locus_en_intervalo_flanqueo	sin_intervalo	3
+yes	cand_NBRC_cromosoma	intermedia	locus_en_intervalo_flanqueo	False	6
+yes	cand_NBRC_cromosoma	intermedia	locus_en_intervalo_flanqueo	sin_intervalo	1
+yes	cand_NBRC_cromosoma	larga	locus_en_intervalo_flanqueo	False	4
+yes	cand_NBRC_cromosoma	larga	locus_en_intervalo_flanqueo	True	1
+yes	cand_NBRC_cromosoma	larga	locus_en_intervalo_flanqueo	sin_intervalo	1
+yes	cand_NBRC_plasmido	corta	locus_en_intervalo_flanqueo	sin_intervalo	4
+yes	cand_NBRC_plasmido	intermedia	locus_en_intervalo_flanqueo	sin_intervalo	4
+yes	cand_NBRC_plasmido	larga	locus_en_intervalo_flanqueo	sin_intervalo	2
+yes	control_RBH	corta	locus_en_intervalo_flanqueo	False	1
+yes	control_RBH	corta	locus_en_intervalo_flanqueo	True	9
+yes	control_RBH	corta	locus_en_intervalo_flanqueo	sin_intervalo	2
+yes	control_RBH	intermedia	locus_en_intervalo_flanqueo	True	12
+yes	control_RBH	intermedia	locus_en_intervalo_flanqueo	sin_intervalo	2
+yes	control_RBH	larga	locus_en_intervalo_flanqueo	True	12
+yes	control_RBH	larga	locus_en_intervalo_flanqueo	sin_intervalo	2
+yes	parcial_DSM	corta	locus_en_intervalo_flanqueo	False	1
+yes	parcial_DSM	corta	locus_en_intervalo_flanqueo	True	2
+yes	parcial_DSM	corta	locus_en_intervalo_flanqueo	sin_intervalo	1
+yes	parcial_DSM	intermedia	locus_en_intervalo_flanqueo	False	1
+yes	parcial_DSM	intermedia	locus_en_intervalo_flanqueo	True	3
+yes	parcial_DSM	larga	locus_en_intervalo_flanqueo	True	2
+yes	parcial_NBRC	corta	locus_en_intervalo_flanqueo	False	1
+yes	parcial_NBRC	corta	locus_en_intervalo_flanqueo	True	2
+yes	parcial_NBRC	intermedia	locus_en_intervalo_flanqueo	False	1
+yes	parcial_NBRC	intermedia	locus_en_intervalo_flanqueo	True	3
+yes	parcial_NBRC	intermedia	locus_en_intervalo_flanqueo	sin_intervalo	1
+yes	parcial_NBRC	larga	locus_en_intervalo_flanqueo	True	2
+yes	cand_DSM	corta	locus_en_proyeccion_blastn	True	6
+yes	cand_DSM	corta	locus_en_proyeccion_blastn	sin_proyeccion	1
+yes	cand_DSM	intermedia	locus_en_proyeccion_blastn	False	1
+yes	cand_DSM	intermedia	locus_en_proyeccion_blastn	sin_proyeccion	6
+yes	cand_DSM	larga	locus_en_proyeccion_blastn	False	1
+yes	cand_DSM	larga	locus_en_proyeccion_blastn	sin_proyeccion	5
+yes	cand_NBRC_cromosoma	corta	locus_en_proyeccion_blastn		1
+yes	cand_NBRC_cromosoma	corta	locus_en_proyeccion_blastn	True	2
+yes	cand_NBRC_cromosoma	corta	locus_en_proyeccion_blastn	sin_proyeccion	4
+yes	cand_NBRC_cromosoma	intermedia	locus_en_proyeccion_blastn	sin_proyeccion	7
+yes	cand_NBRC_cromosoma	larga	locus_en_proyeccion_blastn	True	1
+yes	cand_NBRC_cromosoma	larga	locus_en_proyeccion_blastn	sin_proyeccion	5
+yes	cand_NBRC_plasmido	corta	locus_en_proyeccion_blastn	sin_proyeccion	4
+yes	cand_NBRC_plasmido	intermedia	locus_en_proyeccion_blastn	sin_proyeccion	4
+yes	cand_NBRC_plasmido	larga	locus_en_proyeccion_blastn	sin_proyeccion	2
+yes	control_RBH	corta	locus_en_proyeccion_blastn	True	12
+yes	control_RBH	intermedia	locus_en_proyeccion_blastn	True	14
+yes	control_RBH	larga	locus_en_proyeccion_blastn	True	14
+yes	parcial_DSM	corta	locus_en_proyeccion_blastn	True	4
+yes	parcial_DSM	intermedia	locus_en_proyeccion_blastn	False	1
+yes	parcial_DSM	intermedia	locus_en_proyeccion_blastn	True	3
+yes	parcial_DSM	larga	locus_en_proyeccion_blastn	True	2
+yes	parcial_NBRC	corta	locus_en_proyeccion_blastn	True	2
+yes	parcial_NBRC	corta	locus_en_proyeccion_blastn	sin_proyeccion	1
+yes	parcial_NBRC	intermedia	locus_en_proyeccion_blastn	True	5
+yes	parcial_NBRC	larga	locus_en_proyeccion_blastn	True	2
+no	cand_DSM	corta	intervalo_mejor_E_descr	1e-10<E<=1e-3	1
+no	cand_DSM	corta	intervalo_mejor_E_descr	E<=1e-10	6
+no	cand_DSM	intermedia	intervalo_mejor_E_descr	1e-3<E<=10	4
+no	cand_DSM	intermedia	intervalo_mejor_E_descr	E<=1e-10	3
+no	cand_DSM	larga	intervalo_mejor_E_descr	1e-10<E<=1e-3	2
+no	cand_DSM	larga	intervalo_mejor_E_descr	1e-3<E<=10	2
+no	cand_DSM	larga	intervalo_mejor_E_descr	E<=1e-10	2
+no	cand_NBRC_cromosoma	corta	intervalo_mejor_E_descr	1e-10<E<=1e-3	1
+no	cand_NBRC_cromosoma	corta	intervalo_mejor_E_descr	1e-3<E<=10	3
+no	cand_NBRC_cromosoma	corta	intervalo_mejor_E_descr	E<=1e-10	3
+no	cand_NBRC_cromosoma	intermedia	intervalo_mejor_E_descr	1e-10<E<=1e-3	2
+no	cand_NBRC_cromosoma	intermedia	intervalo_mejor_E_descr	1e-3<E<=10	5
+no	cand_NBRC_cromosoma	larga	intervalo_mejor_E_descr	1e-10<E<=1e-3	1
+no	cand_NBRC_cromosoma	larga	intervalo_mejor_E_descr	1e-3<E<=10	2
+no	cand_NBRC_cromosoma	larga	intervalo_mejor_E_descr	E<=1e-10	3
+no	cand_NBRC_plasmido	corta	intervalo_mejor_E_descr	1e-3<E<=10	4
+no	cand_NBRC_plasmido	intermedia	intervalo_mejor_E_descr	1e-10<E<=1e-3	1
+no	cand_NBRC_plasmido	intermedia	intervalo_mejor_E_descr	1e-3<E<=10	3
+no	cand_NBRC_plasmido	larga	intervalo_mejor_E_descr	1e-10<E<=1e-3	1
+no	cand_NBRC_plasmido	larga	intervalo_mejor_E_descr	1e-3<E<=10	1
+no	control_RBH	corta	intervalo_mejor_E_descr	E<=1e-10	12
+no	control_RBH	intermedia	intervalo_mejor_E_descr	E<=1e-10	14
+no	control_RBH	larga	intervalo_mejor_E_descr	E<=1e-10	14
+no	parcial_DSM	corta	intervalo_mejor_E_descr	E<=1e-10	4
+no	parcial_DSM	intermedia	intervalo_mejor_E_descr	E<=1e-10	4
+no	parcial_DSM	larga	intervalo_mejor_E_descr	E<=1e-10	2
+no	parcial_NBRC	corta	intervalo_mejor_E_descr	E<=1e-10	3
+no	parcial_NBRC	intermedia	intervalo_mejor_E_descr	E<=1e-10	5
+no	parcial_NBRC	larga	intervalo_mejor_E_descr	E<=1e-10	2
+no	cand_DSM	corta	anot_clase	CDS_anotada	1
+no	cand_DSM	corta	anot_clase	CDS_anotada_hebra_opuesta_solape_parcial	1
+no	cand_DSM	corta	anot_clase	pseudogen	1
+no	cand_DSM	corta	anot_clase	region_no_anotada	4
+no	cand_DSM	intermedia	anot_clase	CDS_anotada	5
+no	cand_DSM	intermedia	anot_clase	CDS_anotada_hebra_opuesta	2
+no	cand_DSM	larga	anot_clase	CDS_anotada	6
+no	cand_NBRC_cromosoma	corta	anot_clase	CDS_anotada	3
+no	cand_NBRC_cromosoma	corta	anot_clase	CDS_anotada_hebra_opuesta	1
+no	cand_NBRC_cromosoma	corta	anot_clase	region_no_anotada	3
+no	cand_NBRC_cromosoma	intermedia	anot_clase	CDS_anotada	6
+no	cand_NBRC_cromosoma	intermedia	anot_clase	CDS_anotada_solape_parcial	1
+no	cand_NBRC_cromosoma	larga	anot_clase	CDS_anotada	4
+no	cand_NBRC_cromosoma	larga	anot_clase	CDS_anotada_hebra_opuesta	1
+no	cand_NBRC_cromosoma	larga	anot_clase	pseudogen	1
+no	cand_NBRC_plasmido	corta	anot_clase	CDS_anotada	2
+no	cand_NBRC_plasmido	corta	anot_clase	CDS_anotada_hebra_opuesta	2
+no	cand_NBRC_plasmido	intermedia	anot_clase	CDS_anotada	3
+no	cand_NBRC_plasmido	intermedia	anot_clase	region_no_anotada	1
+no	cand_NBRC_plasmido	larga	anot_clase	CDS_anotada	1
+no	cand_NBRC_plasmido	larga	anot_clase	CDS_anotada_hebra_opuesta	1
+no	control_RBH	corta	anot_clase	CDS_anotada	12
+no	control_RBH	intermedia	anot_clase	CDS_anotada	14
+no	control_RBH	larga	anot_clase	CDS_anotada	14
+no	parcial_DSM	corta	anot_clase	CDS_anotada	4
+no	parcial_DSM	intermedia	anot_clase	CDS_anotada	3
+no	parcial_DSM	intermedia	anot_clase	CDS_anotada_hebra_opuesta_solape_parcial	1
+no	parcial_DSM	larga	anot_clase	CDS_anotada	2
+no	parcial_NBRC	corta	anot_clase	CDS_anotada	1
+no	parcial_NBRC	corta	anot_clase	CDS_anotada_solape_parcial	1
+no	parcial_NBRC	corta	anot_clase	region_no_anotada	1
+no	parcial_NBRC	intermedia	anot_clase	CDS_anotada	4
+no	parcial_NBRC	intermedia	anot_clase	CDS_anotada_solape_parcial	1
+no	parcial_NBRC	larga	anot_clase	CDS_anotada	2
+no	cand_DSM	corta	supera_max_bitscore_barajado	True	7
+no	cand_DSM	intermedia	supera_max_bitscore_barajado	False	4
+no	cand_DSM	intermedia	supera_max_bitscore_barajado	True	3
+no	cand_DSM	larga	supera_max_bitscore_barajado	False	2
+no	cand_DSM	larga	supera_max_bitscore_barajado	True	4
+no	cand_NBRC_cromosoma	corta	supera_max_bitscore_barajado	False	3
+no	cand_NBRC_cromosoma	corta	supera_max_bitscore_barajado	True	4
+no	cand_NBRC_cromosoma	intermedia	supera_max_bitscore_barajado	False	5
+no	cand_NBRC_cromosoma	intermedia	supera_max_bitscore_barajado	True	2
+no	cand_NBRC_cromosoma	larga	supera_max_bitscore_barajado	False	2
+no	cand_NBRC_cromosoma	larga	supera_max_bitscore_barajado	True	4
+no	cand_NBRC_plasmido	corta	supera_max_bitscore_barajado	False	4
+no	cand_NBRC_plasmido	intermedia	supera_max_bitscore_barajado	False	2
+no	cand_NBRC_plasmido	intermedia	supera_max_bitscore_barajado	True	2
+no	cand_NBRC_plasmido	larga	supera_max_bitscore_barajado	False	1
+no	cand_NBRC_plasmido	larga	supera_max_bitscore_barajado	True	1
+no	control_RBH	corta	supera_max_bitscore_barajado	True	12
+no	control_RBH	intermedia	supera_max_bitscore_barajado	True	14
+no	control_RBH	larga	supera_max_bitscore_barajado	True	14
+no	parcial_DSM	corta	supera_max_bitscore_barajado	True	4
+no	parcial_DSM	intermedia	supera_max_bitscore_barajado	True	4
+no	parcial_DSM	larga	supera_max_bitscore_barajado	True	2
+no	parcial_NBRC	corta	supera_max_bitscore_barajado	True	3
+no	parcial_NBRC	intermedia	supera_max_bitscore_barajado	True	5
+no	parcial_NBRC	larga	supera_max_bitscore_barajado	True	2
+no	cand_DSM	corta	locus_coincide_socio_RBH		7
+no	cand_DSM	intermedia	locus_coincide_socio_RBH		7
+no	cand_DSM	larga	locus_coincide_socio_RBH		6
+no	cand_NBRC_cromosoma	corta	locus_coincide_socio_RBH		7
+no	cand_NBRC_cromosoma	intermedia	locus_coincide_socio_RBH		7
+no	cand_NBRC_cromosoma	larga	locus_coincide_socio_RBH		6
+no	cand_NBRC_plasmido	corta	locus_coincide_socio_RBH		4
+no	cand_NBRC_plasmido	intermedia	locus_coincide_socio_RBH		4
+no	cand_NBRC_plasmido	larga	locus_coincide_socio_RBH		2
+no	control_RBH	corta	locus_coincide_socio_RBH	True	12
+no	control_RBH	intermedia	locus_coincide_socio_RBH	True	14
+no	control_RBH	larga	locus_coincide_socio_RBH	True	14
+no	parcial_DSM	corta	locus_coincide_socio_RBH		4
+no	parcial_DSM	intermedia	locus_coincide_socio_RBH		4
+no	parcial_DSM	larga	locus_coincide_socio_RBH		2
+no	parcial_NBRC	corta	locus_coincide_socio_RBH		3
+no	parcial_NBRC	intermedia	locus_coincide_socio_RBH		5
+no	parcial_NBRC	larga	locus_coincide_socio_RBH		2
+no	cand_DSM	corta	locus_en_intervalo_flanqueo	False	1
+no	cand_DSM	corta	locus_en_intervalo_flanqueo	True	6
+no	cand_DSM	intermedia	locus_en_intervalo_flanqueo	False	4
+no	cand_DSM	intermedia	locus_en_intervalo_flanqueo	True	1
+no	cand_DSM	intermedia	locus_en_intervalo_flanqueo	sin_intervalo	2
+no	cand_DSM	larga	locus_en_intervalo_flanqueo	False	4
+no	cand_DSM	larga	locus_en_intervalo_flanqueo	sin_intervalo	2
+no	cand_NBRC_cromosoma	corta	locus_en_intervalo_flanqueo	False	2
+no	cand_NBRC_cromosoma	corta	locus_en_intervalo_flanqueo	True	2
+no	cand_NBRC_cromosoma	corta	locus_en_intervalo_flanqueo	sin_intervalo	3
+no	cand_NBRC_cromosoma	intermedia	locus_en_intervalo_flanqueo	False	6
+no	cand_NBRC_cromosoma	intermedia	locus_en_intervalo_flanqueo	sin_intervalo	1
+no	cand_NBRC_cromosoma	larga	locus_en_intervalo_flanqueo	False	4
+no	cand_NBRC_cromosoma	larga	locus_en_intervalo_flanqueo	True	1
+no	cand_NBRC_cromosoma	larga	locus_en_intervalo_flanqueo	sin_intervalo	1
+no	cand_NBRC_plasmido	corta	locus_en_intervalo_flanqueo	sin_intervalo	4
+no	cand_NBRC_plasmido	intermedia	locus_en_intervalo_flanqueo	sin_intervalo	4
+no	cand_NBRC_plasmido	larga	locus_en_intervalo_flanqueo	sin_intervalo	2
+no	control_RBH	corta	locus_en_intervalo_flanqueo	False	1
+no	control_RBH	corta	locus_en_intervalo_flanqueo	True	9
+no	control_RBH	corta	locus_en_intervalo_flanqueo	sin_intervalo	2
+no	control_RBH	intermedia	locus_en_intervalo_flanqueo	True	12
+no	control_RBH	intermedia	locus_en_intervalo_flanqueo	sin_intervalo	2
+no	control_RBH	larga	locus_en_intervalo_flanqueo	True	12
+no	control_RBH	larga	locus_en_intervalo_flanqueo	sin_intervalo	2
+no	parcial_DSM	corta	locus_en_intervalo_flanqueo	False	1
+no	parcial_DSM	corta	locus_en_intervalo_flanqueo	True	2
+no	parcial_DSM	corta	locus_en_intervalo_flanqueo	sin_intervalo	1
+no	parcial_DSM	intermedia	locus_en_intervalo_flanqueo	False	1
+no	parcial_DSM	intermedia	locus_en_intervalo_flanqueo	True	3
+no	parcial_DSM	larga	locus_en_intervalo_flanqueo	True	2
+no	parcial_NBRC	corta	locus_en_intervalo_flanqueo	False	1
+no	parcial_NBRC	corta	locus_en_intervalo_flanqueo	True	2
+no	parcial_NBRC	intermedia	locus_en_intervalo_flanqueo	False	1
+no	parcial_NBRC	intermedia	locus_en_intervalo_flanqueo	True	3
+no	parcial_NBRC	intermedia	locus_en_intervalo_flanqueo	sin_intervalo	1
+no	parcial_NBRC	larga	locus_en_intervalo_flanqueo	True	2
+no	cand_DSM	corta	locus_en_proyeccion_blastn	True	6
+no	cand_DSM	corta	locus_en_proyeccion_blastn	sin_proyeccion	1
+no	cand_DSM	intermedia	locus_en_proyeccion_blastn	True	1
+no	cand_DSM	intermedia	locus_en_proyeccion_blastn	sin_proyeccion	6
+no	cand_DSM	larga	locus_en_proyeccion_blastn	False	1
+no	cand_DSM	larga	locus_en_proyeccion_blastn	sin_proyeccion	5
+no	cand_NBRC_cromosoma	corta	locus_en_proyeccion_blastn	True	2
+no	cand_NBRC_cromosoma	corta	locus_en_proyeccion_blastn	sin_proyeccion	5
+no	cand_NBRC_cromosoma	intermedia	locus_en_proyeccion_blastn	sin_proyeccion	7
+no	cand_NBRC_cromosoma	larga	locus_en_proyeccion_blastn	True	1
+no	cand_NBRC_cromosoma	larga	locus_en_proyeccion_blastn	sin_proyeccion	5
+no	cand_NBRC_plasmido	corta	locus_en_proyeccion_blastn	sin_proyeccion	4
+no	cand_NBRC_plasmido	intermedia	locus_en_proyeccion_blastn	sin_proyeccion	4
+no	cand_NBRC_plasmido	larga	locus_en_proyeccion_blastn	sin_proyeccion	2
+no	control_RBH	corta	locus_en_proyeccion_blastn	True	12
+no	control_RBH	intermedia	locus_en_proyeccion_blastn	True	14
+no	control_RBH	larga	locus_en_proyeccion_blastn	True	14
+no	parcial_DSM	corta	locus_en_proyeccion_blastn	True	4
+no	parcial_DSM	intermedia	locus_en_proyeccion_blastn	False	1
+no	parcial_DSM	intermedia	locus_en_proyeccion_blastn	True	3
+no	parcial_DSM	larga	locus_en_proyeccion_blastn	True	2
+no	parcial_NBRC	corta	locus_en_proyeccion_blastn	True	2
+no	parcial_NBRC	corta	locus_en_proyeccion_blastn	sin_proyeccion	1
+no	parcial_NBRC	intermedia	locus_en_proyeccion_blastn	True	5
+no	parcial_NBRC	larga	locus_en_proyeccion_blastn	True	2

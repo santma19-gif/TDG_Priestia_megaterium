@@ -1,0 +1,155 @@
+reaction_id	name	equation	delta_charge
+Re_bm00265	Protein-N(pai)-phosphohistidine:sugar N(pai)-phosphotransferase	PEP[c] + SALI[e] --> PYR[c] + SALCN6P[c]	-1
+Re_bm00986	PTS system, glucose-specific IIA component	PEP[c] + GLC[e] --> PYR[c] + G6P[c]	-1
+Rt_bm00966	sn-Glycerol ABC transport	H2O[c] + ATP[c] + GL3P[e] --> H[c] + ADP[c] + PI[c] + GL3P[c]	+1
+Rt_bm00988	Protein-N(pai)-phosphohistidine:sugar N(pai)-phosphotransferase	PEP[c] + ACMUM[e] --> PYR[c] + MURNAC6P[c]	-1
+Rt_bm00989	PTS system, fructose-specific IIC component	PEP[c] + FRU[e] --> PYR[c] + F1P[c]	-1
+Rt_bm00990	PTS system, mannitol-specific IIC component	PEP[c] + MNT[e] --> PYR[c] + MNT1P[c]	-1
+Rt_bm00992	PTS system, trehalose-specific IIC component	PEP[c] + TRE[e] --> PYR[c] + TRE6P[c]	-1
+Rt_bm00993	Protein-N(pai)-phosphohistidine:sugar N(pai)-phosphotransferase	PEP[c] + LACTOSE[e] --> PYR[c] + LAC6P[c]	-1
+Rt_bm01014	phosphate ABC transporter permease protein	H[c] + PPI[c] <=> H[e] + PPI[e]	-1
+Rt_bm01094	UMP transport in via proton symport	H[e] + UMP[e] <=> H[c] + UMP[c]	+1
+Rt_bm01651	PTS- systemsucrose transport	PEP[c] + SUC[e] --> PYR[c] + SUC6P[c]	-1
+Rt_bm01658	fructose-6P transport	H[e] + F6P[e] <=> H[c] + F6P[c]	+1
+bm00161	phosphoribosyl-ATP pyrophosphohydrolase / phosphoribosyl-AMP cyclohydrolase (hisIE)	H2O[c] + PRBATP[c] --> H[c] + PPI[c] + PRBAMP[c]	+1
+bm00172	3-deoxy-7-phosphoheptulonate synthase (aroA)	H2O[c] + PEP[c] + E4P[c] <=> PI[c] + 3DDAH7P[c]	-1
+bm00177	3-phosphoshikimate 1-carboxyvinyltransferase (aroA)	PEP[c] + SME3P[c] <=> PI[c] + 3PSME[c]	-1
+bm00180	anthranilate phosphoribosyltransferase	PRPP[c] + AN[c] --> PPI[c] + NPRAN[c]	+1
+bm00259	D-glucose-6-phosphate aldose-ketose-isomerase	G6P[c] <=> F6P[c]	+1
+bm00261	6-phosphofructokinase	ATP[c] + F6P[c] --> H[c] + ADP[c] + FDP[c]	-1
+bm00262	fructose-bisphosphatase	H2O[c] + FDP[c] --> PI[c] + F6P[c]	+1
+bm00263	fructose-bisphosphate aldolase	FDP[c] <=> T3P1[c] + T3P2[c]	+1
+bm00264	Protein-N(pai)-phosphohistidine:sugar N(pai)-phosphotransferase	PEP[c] + ARBUTIN[e] --> PYR[c] + ARBT6P[c]	-1
+bm00269	alpha-D-Glucose 1-phosphate 1,6-phosphomutase	G6P[c] <=> G1P[c]	+1
+bm00271	triosephosphate isomerase (TIM)	T3P1[c] <=> T3P2[c]	+1
+bm00276	enolase (eno)	2PG[c] <=> H2O[c] + PEP[c]	+1
+bm00277	pyruvate kinase (pyk)	H[c] + ADP[c] + PEP[c] --> PYR[c] + ATP[c]	-1
+bm00282	phosphoenolpyruvate carboxykinase	ATP[c] + OA[c] --> CO2[c] + ADP[c] + PEP[c]	+1
+bm00291	2-oxoacid oxidoreductase (ferredoxin)	3 H[c] + AKG[c] + COA[c] + 2 OFER[c] <=> CO2[c] + SUCCOA[c] + 2 RFER[c]	-2
+bm00299	6-phospho-3-hexuloisomerase	F6P[c] <=> ARAHE6P[c]	-1
+bm00301	transketolase (tktA, tktB)	E4P[c] + XUL5P[c] <=> T3P1[c] + F6P[c]	+1
+bm00302	transaldolase	T3P1[c] + S7P[c] <=> E4P[c] + F6P[c]	+1
+bm00306	ribose-phosphate pyrophosphokinase	ATP[c] + R5P[c] --> H[c] + AMP[c] + PRPP[c]	-1
+bm00329	mannitol-1-phosphate 5-dehydrogenase	NADH[c] + H[c] + F6P[c] <=> NAD[c] + MNT1P[c]	-1
+bm00330	mannose-6-phosphate isomerase (manA)	F6P[c] <=> MAN6P[c]	-1
+bm00334	fructose-bisphosphate aldolase	F1P[c] <=> T3P2[c] + GLYAL[c]	+1
+bm00336	fructokinase (scrK)	ATP[c] + FRU[c] --> H[c] + ADP[c] + F6P[c]	+1
+bm00337	galactokinase	ATP[c] + C00984[c] <=> H[c] + ADP[c] + GAL1P[c]	+1
+bm00353	starch synthase	ADPGLC[c] + AMYLS1[c] --> H[c] + ADP[c] + AMYLS2[c]	+1
+bm00358	N-acetylmuramic acid 6-phosphate etherase	H2O[c] + MURNAC6P[c] <=> LAC[c] + NAGA6P[c]	+1
+bm00366	UDP-N-acetylglucosamine 1-carboxyvinyltransferase (murA)	PEP[c] + UDPNAG[c] --> PI[c] + UACCG[c]	-1
+bm00372	phosphoenolpyruvate carboxylase	H2O[c] + CO2[c] + PEP[c] --> H[c] + OA[c] + PI[c]	-1
+bm00378	glycerone-phosphate phosphate-lyase (methylglyoxal-forming)	T3P2[c] --> PI[c] + MTHGXL[c]	-1
+bm00387	acetoacetyl-CoA reductase	H[c] + NADPH[c] + AACCOA[c] --> NADP[c] + RHYBC[c]	-1
+bm00389	2-oxobutanoate:oxygen 2-oxidoreductase (phosphorylating)	3 H[c] + O2[c] + PI[c] + OBUT[c] --> 2 H2O[c] + CO2[c] + PPAP[c]	-1
+bm00390	acetate kinase	ADP[c] + PPAP[c] <=> ATP[c] + PROP[c]	-1
+bm00395	phosphate acetyltransferase (pta)	PI[c] + PROPCOA[c] <=> COA[c] + PPAP[c]	+1
+bm00410	3D-(3,5/4)-trihydroxycyclohexane-1,2-dione acylhydrolase (ring-opening)	H2O[c] + TCHDIONE[c] --> C16737[c]	-1
+bm00413	5-dehydro-2-deoxyphosphogluconate aldolase	DEKG6P[c] --> 3OPP[c] + T3P2[c]	+1
+bm00418	ADP-glucose synthase	H[c] + ATP[c] + G1P[c] --> PPI[c] + ADPGLC[c]	-1
+bm00424	D-tagatose 1,6-bisphosphate D-glyceraldehyde-3-phosphate-lyase (glycerone-phosphate-forming)	TAGBP[c] <=> T3P1[c] + T3P2[c]	+1
+bm00427	starch phosphorylase	PI[c] + STAR[c] --> G1P[c] + AMYLS1[c]	+1
+bm00453	inorganic pyrophosphatase	H2O[c] + PPI[c] --> H[c] + 2 PI[c]	-1
+bm00454	polyphosphate kinase	ATP[c] + PPI[c] <=> ADP[c] + PPPI[c]	-1
+bm00455	polyphosphate kinase	ATP[c] + PI[c] --> PPI[c] + ADP[c]	+1
+bm00477	acetyl-CoA acyltransferase (fadA)	4 H[c] + COA[c] + C16OCOA[c] <=> ACCOA[c] + TDCOA[c]	-1
+bm00494	acyl-CoA dehydrogenase	FAD[c] + C60COA[c] --> FADH2[c] + C6DCOA[c]	+1
+bm00504	dihydroxyacetone kinase	ATP[c] + GLYN[c] --> H[c] + ADP[c] + T3P2[c]	+1
+bm00508	glycerol kinase	ATP[c] + GL[c] --> H[c] + ADP[c] + GL3P[c]	+1
+bm00626	glycerophosphoryl diester phosphodiesterase (glpQ)	H2O[c] + GLYCEROCHO[c] --> H[c] + GL3P[c] + CHO[c]	+1
+bm00627	glycerophosphoryl diester phosphodiesterase (glpQ)	H2O[c] + GLYCEROPE[c] --> H[c] + GL3P[c] + ETHAM[c]	+1
+bm00629	acyl-carrier protein synthase	COA[c] + APOACP[c] --> H[c] + PAP[c] + ACP[c]	-1
+bm00636	glycine oxidase	GLY[c] --> 3 H[c] + IMGLY[c]	+2
+bm00638	thiamine-phosphate pyrophosphorylase	H[c] + 2MAHMP[c] + THZP[c] --> PPI[c] + THMP[c]	+1
+bm00641	adenylate kinase	ADP[c] + THDP[c] --> AMP[c] + THTP[c]	-1
+bm00642	thiamine pyrophosphokinase	ATP[c] + THME[c] --> H[c] + AMP[c] + THDP[c]	-1
+bm00658	quinolinate synthase	T3P2[c] + IMASP[c] --> 2 H2O[c] + PI[c] + PYR2CAR[c]	-1
+bm00659	nicotinate-nucleotide pyrophosphorylase (carboxylating)	2 H[c] + PRPP[c] + PYR2CAR[c] --> PPI[c] + CO2[c] + NAMN[c]	+1
+bm00667	nicotinate phosphoribosyltransferase	H[c] + PRPP[c] + NICA[c] --> PPI[c] + NAMN[c]	+1
+bm00675	phosphopantothenoylcysteine decarboxylase / phosphopantothenate-cysteine ligase	CYS[c] + CTP[c] + 4PPNTO[c] --> H[c] + PPI[c] + CMP[c] + 4PPNCYS[c]	+1
+bm00680	dephospho-CoA kinase (coaE)	ATP[c] + DPCOA[c] --> H[c] + COA[c] + ADP[c]	+1
+bm00692	8-amino-7-oxononanoate synthase	ALA[c] + H[c] + PMCOA[c] --> CO2[c] + COA[c] + AONA[c]	+1
+bm00697	GTP cyclohydrolase I	H2O[c] + H[c] + GTP[c] --> FPYNTP[c]	-1
+bm00702	alkaline phosphatase D	H2O[c] + T3P2[c] --> PI[c] + GLYN[c]	-1
+bm00705	ATP:2-amino-4-hydroxy-6-hydroxymethyl-7,8-dihydropteridine	ATP[c] + AHHMP[c] --> H[c] + AMP[c] + AHHMD[c]	-1
+bm00709	dihydropteroate synthase	AHHMD[c] + PABA[c] --> PPI[c] + DHPT[c]	+1
+bm00739	protoheme IX farnesyltransferase	H2O[c] + HEME[c] + FRDP[c] <=> PPI[c] + HEMEO[c]	+1
+bm00740	Heme A synthase	H2O[c] + HEMEO[c] --> 4 H[c] + HEMEA[c]	+4
+bm00745	Cobalt-precorrin-2 C(20)-methyltransferase	3 H[c] + COBFIII[c] <=> COPR3[c]	-2
+bm00766	cob(I)alamin adenosyltransferase	ATP[c] + COB1DIDE[c] --> PPPI[c] + ADCODIE[c]	-1
+bm00770	adenosylcobinamide kinase	GTP[c] + ADOCBI[c] --> H[c] + ADOCBIP[c] + GDP[c]	-1
+bm00783	O-succinylbenzoic acid-CoA ligase	ATP[c] + COA[c] + SUCBEN[c] --> AMP[c] + PPI[c] + SUCBENCO[c]	-1
+bm00785	1,4-dihydroxy-2-naphthoyl-CoA hydrolase	H2O[c] + DHNTCOA[c] --> H[c] + COA[c] + DHN[c]	+1
+bm00786	1,4-dihydroxy-2-naphthoate octaprenyltransferase	H[c] + DHN[c] + OPP[c] --> PPI[c] + CO2[c] + DMKH[c]	+1
+bm00788	1,4-dihydroxy-2-naphthoate octaprenyltransferase	DHN[c] + PHYDP[c] --> H[c] + PPI[c] + CO2[c] + 2P14NQ[c]	+3
+bm00798	amidophosphoribosyltransferase	H2O[c] + GLN[c] + PRPP[c] --> PPI[c] + GLU[c] + PRAM[c]	+1
+bm00807	adenine phosphoribosyltransferase	PPI[c] + AICAR[c] <=> PRPP[c] + AICAD[c]	-1
+bm00813	hypoxanthine phosphoribosyltransferase	PRPP[c] + HYXN[c] <=> PPI[c] + IMP[c]	+1
+bm00817	adenylosuccinate synthase	ASP[c] + GTP[c] + IMP[c] --> 2 H[c] + PI[c] + GDP[c] + ASUC[c]	-1
+bm00827	hypoxanthine phosphoribosyltransferase/xanthine phosphoribosyltransferase	AD[c] + PRPP[c] <=> AMP[c] + PPI[c]	+1
+bm00832	pyruvate kinase	PYR[c] + DATP[c] <-- H[c] + PEP[c] + DADP[c]	+1
+bm00835	hypoxanthine phosphoribosyltransferase/xanthine phosphoribosyltransferase	PRPP[c] + XAN[c] --> PPI[c] + XMP[c]	+1
+bm00840	adenine phosphoribosyltransferase/hypoxanthine phosphoribosyltransferase/xanthine phosphoribosyltransferase	PRPP[c] + GN[c] <=> PPI[c] + GMP[c]	+1
+bm00843	nucleoside-diphosphate kinase	ATP[c] + GDP[c] --> ADP[c] + GTP[c]	+1
+bm00846	pyruvate kinase	PYR[c] + DGTP[c] <-- H[c] + PEP[c] + DGDP[c]	+1
+bm00848	GTP pyrophosphokinase	ATP[c] + GTP[c] --> AMP[c] + pppGpp[c]	-2
+bm00851	dITP/XTP pyrophosphatase	H2O[c] + DITP[c] --> H[c] + PPI[c] + DIMP[c]	+1
+bm00852	XTP/dITP diphosphatase	H2O[c] + XTP[c] --> H[c] + PPI[c] + XMP[c]	+1
+bm00874	orotate phosphoribosyltransferase	PRPP[c] + OROA[c] <=> PPI[c] + OMP[c]	+1
+bm00875	orotidine-5'-phosphate decarboxylase	H[c] + OMP[c] --> CO2[c] + UMP[c]	+1
+bm00876	uridine kinase	ATP[c] + URI[c] --> H[c] + ADP[c] + UMP[c]	+1
+bm00878	uridine kinase	ITP[c] + URI[c] --> H[c] + IDP[c] + UMP[c]	+1
+bm00879	uracil phosphoribosyltransferase	PPI[c] + UMP[c] <=> PRPP[c] + URA[c]	-2
+bm00883	uridine kinase	ATP[c] + CYTD[c] --> H[c] + ADP[c] + CMP[c]	+1
+bm00885	ITP:cytidine 5'-phosphotransferase	ITP[c] + CYTD[c] --> H[c] + CMP[c] + IDP[c]	+1
+bm00887	pyrimidine-5-nucleotide nucleosidase	H2O[c] + CMP[c] --> CYTS[c] + R5P[c]	-1
+bm00889	nucleoside-diphosphate kinase	ATP[c] + UDP[c] <=> ADP[c] + UTP[c]	-1
+bm00890	CTP synthase	NH3[c] + ATP[c] + UTP[c] --> 2 H[c] + ADP[c] + PI[c] + CTP[c]	+1
+bm00891	CTP synthase	H2O[c] + ATP[c] + GLN[c] + UTP[c] --> 2 H[c] + GLU[c] + ADP[c] + PI[c] + CTP[c]	+1
+bm00892	nucleoside-diphosphate kinase	ATP[c] + CDP[c] --> ADP[c] + CTP[c]	+1
+bm00893	cytidylate kinase	ADP[c] + CDP[c] <=> ATP[c] + CMP[c]	+1
+bm00894	ribonucleoside-diphosphate reductase	ADP[c] + TRDRD[c] --> H2O[c] + TRDOX[c] + DADP[c]	-1
+bm00902	ribonucleoside-diphosphate reductase	TRDRD[c] + UDP[c] --> H2O[c] + TRDOX[c] + DUDP[c]	-1
+bm00905	nucleoside-diphosphate kinase	ATP[c] + DTDP[c] --> ADP[c] + DTTP[c]	+1
+bm00915	cytidine-5'-monophosphate phosphohydrolase	H2O[c] + CMP[c] --> PI[c] + CYTD[c]	-1
+bm00918	uridine 5'-monophosphate phosphohydrolase	H2O[c] + UMP[c] --> PI[c] + URI[c]	-1
+bm00922	uridine kinase	DATP[c] + CYTD[c] --> H[c] + CMP[c] + DADP[c]	+1
+bm00923	uridine kinase	UTP[c] + CYTD[c] --> H[c] + CMP[c] + UDP[c]	+2
+bm00924	uridine kinase	CYTD[c] + DUTP[c] --> H[c] + CMP[c] + DUDP[c]	+1
+bm00925	uridine kinase	DGTP[c] + CYTD[c] --> H[c] + CMP[c] + DGDP[c]	+1
+bm00927	uridine kinase	CYTD[c] + DCTP[c] --> H[c] + CMP[c] + DCDP[c]	+1
+bm00928	uridine kinase	DATP[c] + URI[c] --> H[c] + DADP[c] + UMP[c]	+1
+bm00929	uridine kinase	UTP[c] + URI[c] --> H[c] + UDP[c] + UMP[c]	+2
+bm00930	uridine kinase	DGTP[c] + URI[c] --> H[c] + DGDP[c] + UMP[c]	+1
+bm00932	uridine kinase	URI[c] + DCTP[c] --> H[c] + UMP[c] + DCDP[c]	+1
+bm00933	uridine kinase	URI[c] + DUTP[c] --> H[c] + UMP[c] + DUDP[c]	+1
+bm00935	ribonucleoside-triphosphate reductase	TRDRD[c] + CTP[c] <=> H2O[c] + TRDOX[c] + DCTP[c]	-1
+bm00936	ribonucleoside-triphosphate reductase	TRDRD[c] + GTP[c] <=> H2O[c] + TRDOX[c] + DGTP[c]	-1
+bm00937	ribonucleoside-triphosphate reductase	ATP[c] + TRDRD[c] <=> H2O[c] + TRDOX[c] + DATP[c]	-1
+bm01116	FMNH2-dependent monooxygenase (butanesulfonate)	H[c] + O2[c] + FMNH2[c] + BUTSUL[c] --> H2O[c] + BUTAL[c] + H2SO3[c] + FMN[c]	-1
+bm01117	FMNH2-dependent monooxygenase (ethanesulfonate)	H[c] + O2[c] + FMNH2[c] + ETSUL[c] --> H2O[c] + ACAL[c] + H2SO3[c] + FMN[c]	-1
+bm01124	2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase	2P4C2ME[c] --> CMP[c] + 2MECDP[c]	+1
+bm01129	geranylgeranyl diphosphate synthase, type II	IPP[c] + DMPP[c] --> PPI[c] + GRDP[c]	+1
+bm01130	geranylgeranyl diphosphate synthase, type II	IPP[c] + GRDP[c] --> PPI[c] + FRDP[c]	+1
+bm01131	geranylgeranyl diphosphate synthase, type II	FRDP[c] + IPP[c] --> PPI[c] + GERGDP[c]	+1
+bm01132	undecaprenyl diphosphate synthase	FRDP[c] + 8 IPP[c] <=> 8 PPI[c] + UDCPDP[c]	+9
+bm01134	(2E,6E)-farnesyl-diphosphate:isopentenyl-diphosphate farnesyltranstransferase (adding 5 isopentenyl units)	FRDP[c] + 5 IPP[c] --> 5 PPI[c] + OPP[c]	+5
+bm01135	heptaprenyl diphosphate synthase	FRDP[c] + 4 IPP[c] --> 4 PPI[c] + ATHEDI[c]	+4
+bm01136	Farnesyl-diphosphate:farnesyl-diphosphate farnesyltransferase	2 FRDP[c] --> PPI[c] + PREQ2P[c]	+1
+bm01137	Presqualene diphosphate:farnesyl-diphosphate farnesyltransferase	H[c] + NADPH[c] + PREQ2P[c] --> PPI[c] + NADP[c] + SQL[c]	+1
+bm01138	acetyl-CoA acyltransferase (fadA)	ACCOA[c] + SUCCOA[c] <=> COA[c] + 3OACOA[c]	-1
+bm01139	aniline dioxygenase	3 H[c] + O2[c] + ANIL[c] --> NH3[c] + CCL[c]	-2
+bm01176	nitronate monooxygenase	O2[c] + FMNH2[c] + C18091[c] --> H2O[c] + ACAL[c] + HNO2[c] + FMN[c]	-1
+bm01184	(E)-4-hydroxy-3-methylbut-2-en-1-yl-diphosphate:oxidized flavodoxin oxidoreductase	2 RFER[c] + 2MECDP[c] --> H2O[c] + 3 H[c] + 2 OFER[c] + H2MB4P[c]	+2
+bm01198	2-oxoacid oxidoreductase (ferredoxin)	PYR[c] + 3 H[c] + COA[c] + 2 OFER[c] --> CO2[c] + ACCOA[c] + 2 RFER[c]	-2
+bm01250	lipoyl synthase	2 SAM[c] + 2 SULDO[c] + C16236[c] --> 2 MET[c] + 2 DAD5[c] + C16237[c]	+2
+bm01549	UDP-N-acetyl-D-glucosamine 2-epimerase|UDP-N-acetyl-D-glucosamine 2-epimerase (Hydrolysis)	H2O[c] + UDPNAG[c] <=> H[c] + UDP[c] + NAMA[c]	+1
+bm01622	FACOAL140(ISO)|fatty-acid--CoA ligase (Iso-C14:0)	IPP[c] + C04217[c] --> PPI[c] + C01230[c]	+1
+bm01623	FACOAL150(anteiso)|fatty-acid--CoA ligase (anteiso-C15:0)	H[c] + ATP[c] + COA[c] + cpd11430[c] --> AMP[c] + PPI[c] + cpd11435[c]	-1
+bm01624	FACOAL150(ISO)|fatty-acid--CoA ligase (Iso-C15:0)	H[c] + ATP[c] + COA[c] + cpd11438[c] --> AMP[c] + PPI[c] + cpd11439[c]	-1
+bm01625	FACOAL160(ISO)|fatty-acid--CoA ligase (Iso-C16:0)	H[c] + ATP[c] + COA[c] + cpd11436[c] --> AMP[c] + PPI[c] + cpd11437[c]	-1
+bm01626	FACOAL170(anteiso)|fatty-acid--CoA ligase (anteiso-C17:0)	H[c] + ATP[c] + COA[c] + cpd11440[c] --> AMP[c] + PPI[c] + cpd11441[c]	-1
+bm01627	FACOAL170(ISO)|fatty-acid--CoA ligase (Iso-C17:0)	H[c] + ATP[c] + COA[c] + cpd11433[c] --> AMP[c] + PPI[c] + cpd11434[c]	-1
+bm01628	GGTT|geranylgeranyltranstransferase	H[c] + ATP[c] + COA[c] + cpd11431[c] --> AMP[c] + PPI[c] + cpd11432[c]	-1
+bm01634	acyl-CoA dehydrogenase (hexanoyl-CoA)	NADH[c] + H[c] + C6DCOA[c] --> NAD[c] + C60COA[c]	-1
+bm01670	salicin transport- PEP mechanism	PEP[c] + SALI[c] --> PYR[c] + SALCN6P[c]	-1

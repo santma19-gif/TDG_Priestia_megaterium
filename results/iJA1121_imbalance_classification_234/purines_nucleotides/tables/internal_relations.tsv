@@ -1,0 +1,3 @@
+reaction_a	reaction_b	shared_metabolite	relation	producer	consumer	producer_direction	consumer_direction	direction_allowed_by_model	scale	net_equation	net_delta_elements	net_delta_charge	net_equivalent_in_model
+bm00804	bm00803	C15667[c]	consecutiva	bm00804	bm00803	directa	directa	True	1:1	1 ATP[c] + 1 HCO3[c] + 1 AIR[c] => 1 H[c] + 1 ADP[c] + 1 PI[c] + 1 CAIR[c]	H-1	-1	
+bm00804	bm00803	C15667[c]	consecutiva	bm00803	bm00804	inversa	inversa	False	1:1	1 CAIR[c] + 1 H[c] + 1 ADP[c] + 1 PI[c] => 1 ATP[c] + 1 HCO3[c] + 1 AIR[c]	H+1	1	

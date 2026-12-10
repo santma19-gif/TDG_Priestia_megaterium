@@ -1,0 +1,43 @@
+reaction_id	name	equation	delta_elements	delta_charge	contains_CMP	contains_PS	contains_CDPDAG	delta_charge_CMP_minus2	delta_elements_with_PS_chebi	delta_charge_with_PS_and_CMP_chebi
+bm00528	isoheptadecanoyl-phosphatidate cytidylyltransferase	cpd15677[c] + CTP[c] <=> PPI[c] + cpd15683[c]	0	0	False	False	True	0	0	0
+bm00529	anteisoheptadecanoyl-phosphatidate cytidylyltransferase	cpd15678[c] + CTP[c] <=> PPI[c] + cpd15684[c]	0	0	False	False	True	0	0	0
+bm00530	isotetradecanoyl-phosphatidate cytidylyltransferase	cpd15679[c] + CTP[c] <=> PPI[c] + cpd15685[c]	0	0	False	False	True	0	0	0
+bm00531	isopentadecanoyl-phosphatidate cytidylyltransferase	cpd15680[c] + CTP[c] <=> PPI[c] + cpd15686[c]	0	0	False	False	True	0	0	0
+bm00532	anteisopentadecanoyl-phosphatidate cytidylyltransferase	cpd15681[c] + CTP[c] <=> PPI[c] + cpd15687[c]	0	0	False	False	True	0	0	0
+bm00533	isohexadecanoyl-phosphatidate cytidylyltransferase	cpd15682[c] + CTP[c] <=> PPI[c] + cpd15688[c]	0	0	False	False	True	0	0	0
+bm00540	isoheptadecanoyl-phosphatidylserine decarboxylase	2 H[c] + cpd15689[c] <=> CO2[c] + cpd15695[c]	0	0	False	True	False	0	H-1	-1
+bm00541	anteisoheptadecanoyl-phosphatidylserine decarboxylase	2 H[c] + cpd15690[c] <=> CO2[c] + cpd15696[c]	0	0	False	True	False	0	H-1	-1
+bm00542	isotetradecanoyl-phosphatidylserine decarboxylase	2 H[c] + cpd15691[c] <=> CO2[c] + cpd15697[c]	0	0	False	True	False	0	H-1	-1
+bm00543	isopentadecanoyl-phosphatidylserine decarboxylase	2 H[c] + cpd15692[c] <=> CO2[c] + cpd15698[c]	0	0	False	True	False	0	H-1	-1
+bm00544	anteisopentadecanoyl-phosphatidylserine decarboxylase	2 H[c] + cpd15693[c] <=> CO2[c] + cpd15699[c]	0	0	False	True	False	0	H-1	-1
+bm00545	isohexadecanoyl-phosphatidylserine decarboxylase	2 H[c] + cpd15694[c] <=> CO2[c] + cpd15700[c]	0	0	False	True	False	0	H-1	-1
+bm00567	isoheptadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	GL3P[c] + cpd15683[c] <=> CMP[c] + cpd15716[c]	0	0	True	False	True	-1	0	-1
+bm00568	anteisoheptadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	GL3P[c] + cpd15684[c] <=> CMP[c] + cpd15717[c]	0	0	True	False	True	-1	0	-1
+bm00569	isotetradecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	GL3P[c] + cpd15685[c] <=> CMP[c] + cpd15718[c]	0	0	True	False	True	-1	0	-1
+bm00570	isopentadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	GL3P[c] + cpd15686[c] <=> CMP[c] + cpd15719[c]	0	0	True	False	True	-1	0	-1
+bm00571	anteisopentadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	GL3P[c] + cpd15687[c] <=> CMP[c] + cpd15720[c]	0	0	True	False	True	-1	0	-1
+bm00572	isohexadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	GL3P[c] + cpd15688[c] <=> CMP[c] + cpd15721[c]	0	0	True	False	True	-1	0	-1
+bm00608	CDP-diacylglycerol synthetase (n-C16:0)	cpd15522[c] + CTP[c] <=> PPI[c] + cpd15423[c]	0	0	False	False	True	0	0	0
+bm00609	CDP-diacylglycerol synthetase (n-C18:0)	cpd15524[c] + CTP[c] <=> PPI[c] + cpd15419[c]	0	0	False	False	True	0	0	0
+bm00610	phosphatidate phosphatase (n-C14:0)|Phosphatidate phosphatase (periplasmic, n-C14:0)	cpd15526[c] + CTP[c] <=> PPI[c] + cpd15421[c]	0	0	False	False	True	0	0	0
+bm00617	phosphatidylglycerol synthase (n-C16:0)	GL3P[c] + cpd15423[c] <=> CMP[c] + cpd15543[c]	0	0	True	False	True	-1	0	-1
+bm00618	phosphatidylglycerol synthase (n-C18:0)	GL3P[c] + cpd15419[c] <=> CMP[c] + cpd15545[c]	0	0	True	False	True	-1	0	-1
+bm00619	phosphatidylserine decarboxylase (n-C14:0)	GL3P[c] + cpd15421[c] <=> CMP[c] + cpd15547[c]	0	0	True	False	True	-1	0	-1
+bm00620	phosphatidylserine decarboxylase (n-C16:0)	2 H[c] + cpd15553[c] <=> CO2[c] + cpd15529[c]	0	0	False	True	False	0	H-1	-1
+bm00621	phosphatidylserine decarboxylase (n-C18:0)	2 H[c] + cpd15555[c] <=> CO2[c] + cpd15531[c]	0	0	False	True	False	0	H-1	-1
+bm00622	phosphatidylserine syntase (n-C14:0)	2 H[c] + cpd15557[c] <=> CO2[c] + cpd15533[c]	0	0	False	True	False	0	H-1	-1
+bm00675	phosphopantothenoylcysteine decarboxylase / phosphopantothenate-cysteine ligase	CYS[c] + CTP[c] + 4PPNTO[c] --> H[c] + PPI[c] + CMP[c] + 4PPNCYS[c]	0	+1	True	False	False	0	0	0
+bm00883	uridine kinase	ATP[c] + CYTD[c] --> H[c] + ADP[c] + CMP[c]	0	+1	True	False	False	0	0	0
+bm00884	GTP:cytidine 5'-phosphotransferase	GTP[c] + CYTD[c] --> H[c] + CMP[c] + GDP[c]	0	0	True	False	False	-1	0	-1
+bm00885	ITP:cytidine 5'-phosphotransferase	ITP[c] + CYTD[c] --> H[c] + CMP[c] + IDP[c]	0	+1	True	False	False	0	0	0
+bm00887	pyrimidine-5-nucleotide nucleosidase	H2O[c] + CMP[c] --> CYTS[c] + R5P[c]	0	-1	True	False	False	0	0	0
+bm00893	cytidylate kinase	ADP[c] + CDP[c] <=> ATP[c] + CMP[c]	0	+1	True	False	False	0	0	0
+bm00915	cytidine-5'-monophosphate phosphohydrolase	H2O[c] + CMP[c] --> PI[c] + CYTD[c]	0	-1	True	False	False	0	0	0
+bm00922	uridine kinase	DATP[c] + CYTD[c] --> H[c] + CMP[c] + DADP[c]	0	+1	True	False	False	0	0	0
+bm00923	uridine kinase	UTP[c] + CYTD[c] --> H[c] + CMP[c] + UDP[c]	0	+2	True	False	False	+1	0	+1
+bm00924	uridine kinase	CYTD[c] + DUTP[c] --> H[c] + CMP[c] + DUDP[c]	0	+1	True	False	False	0	0	0
+bm00925	uridine kinase	DGTP[c] + CYTD[c] --> H[c] + CMP[c] + DGDP[c]	0	+1	True	False	False	0	0	0
+bm00926	uridine kinase	CYTD[c] + DTTP[c] --> H[c] + CMP[c] + DTDP[c]	0	0	True	False	False	-1	0	-1
+bm00927	uridine kinase	CYTD[c] + DCTP[c] --> H[c] + CMP[c] + DCDP[c]	0	+1	True	False	False	0	0	0
+bm01124	2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase	2P4C2ME[c] --> CMP[c] + 2MECDP[c]	0	+1	True	False	False	0	0	0
+bm01551	CTP:sn-glycerol-3-phosphate cytidylyltransferase|glycerol-3-phosphate cytidylyltransferase	GL3P[c] + CTP[c] <=> PPI[c] + CDPGL[c]	H+1	0	False	False	False	0	H+1	0

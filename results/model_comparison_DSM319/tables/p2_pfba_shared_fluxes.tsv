@@ -1,0 +1,1083 @@
+iJA1121	gapseq	capa	categoria	central	orientacion_ok	subsistema_iJA1121	nombre	pfba_iJA1121_pct	pfba_gapseq_pct	dif_pct	activa	fva_iJA1121_pct	fva_gapseq_pct	diferencia_forzada
+Re_bm00265	rxn05647_c0	1	transporte	si	si	Exchange reaction	Protein-N(pai)-phosphohistidine:sugar N(pai)-phosphotransferase	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+Re_bm00267	EX_cpd01030_e0	intercambio	intercambio	no	si	Carbohydrate metabolism	Exrxn202	0.0	0.0	0.0	ninguno			
+Re_bm00986	rxn05226_c0	1	transporte	si	si	Exchange reaction	PTS system, glucose-specific IIA component	99.236	93.894	-5.342	ambos	0.0 a 99.2	0.0 a 100.0	no
+Re_bm01271	EX_cpd00210_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn19	0.0	0.0	0.0	ninguno			
+Re_bm01272	EX_cpd00179_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn20	0.0	0.0	0.0	ninguno			
+Re_bm01273	EX_cpd00027_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn21	-100.0	-100.0	0.0	ambos			
+Re_bm01274	EX_cpd00224_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn22	0.0	0.0	0.0	ninguno			
+Re_bm01275	EX_cpd00208_e0;EX_cpd01354_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn23	0.0	0.0	0.0	ninguno			
+Re_bm01276	EX_cpd00048_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn24	0.0	-2.265	-2.265	solo_gapseq			
+Re_bm01277	EX_cpd00080_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn25	0.0	0.0	0.0	ninguno			
+Re_bm01278	EX_cpd00105_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn26	0.0	0.0	0.0	ninguno			
+Re_bm01279	EX_cpd00268_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn27	0.0	0.0	0.0	ninguno			
+Re_bm01280	EX_cpd00540_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn28	0.0	0.0	0.0	ninguno			
+Re_bm01281	EX_cpd00129_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn29	0.0	0.0	0.0	ninguno			
+Re_bm01282	EX_cpd00098_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn30	0.0	0.0	0.0	ninguno			
+Re_bm01284	EX_cpd00034_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn32	0.0	-0.073	-0.073	solo_gapseq			
+Re_bm01285	EX_cpd03724_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn33	0.0	0.0	0.0	ninguno			
+Re_bm01286	EX_cpd00971_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn34	0.0	0.0	0.0	ninguno			
+Re_bm01292	EX_cpd00264_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn40	0.0	0.0	0.0	ninguno			
+Re_bm01293	EX_cpd00118_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn41	0.0	0.0	0.0	ninguno			
+Re_bm01294	EX_cpd00063_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn42	-0.145	-0.073	0.072	ambos			
+Re_bm01295	EX_cpd00149_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn44	0.0	-0.073	-0.073	solo_gapseq			
+Re_bm01296	EX_cpd00082_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn47	0.0	0.0	0.0	ninguno			
+Re_bm01297	EX_cpd00314_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn48	0.0	0.0	0.0	ninguno			
+Re_bm01298	EX_cpd00122_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn49	0.0	0.0	0.0	ninguno			
+Re_bm01299	EX_cpd00794_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn50	0.0	0.0	0.0	ninguno			
+Re_bm01300	EX_cpd00011_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn52	431.816	200.359	-231.456	ambos			
+Re_bm01301	EX_cpd00001_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn53	506.559	418.715	-87.844	ambos			
+Re_bm01302	EX_cpd00007_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn54	-422.231	-166.063	256.167	ambos			
+Re_bm01303	EX_cpd00073_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn55	0.0	0.0	0.0	ninguno			
+Re_bm01304	EX_cpd00013_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn56	-36.745	-84.85	-48.104	ambos			
+Re_bm01306	EX_cpd00205_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn59	-1.803	-0.073	1.73	ambos			
+Re_bm01307	EX_cpd00254_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn61	-0.46	-0.073	0.388	ambos			
+Re_bm01308	EX_cpd10515_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn62	-0.016	-0.161	-0.145	ambos			
+Re_bm01309	EX_cpd00067_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn66	168.886	63.665	-105.22	ambos			
+Re_bm01310	EX_cpd04098_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn68	0.0	0.0	0.0	ninguno			
+Re_bm01311	EX_cpd00528_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn70	0.0	0.0	0.0	ninguno			
+Re_bm01313	EX_cpd00009_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn72	-4.711	-13.262	-8.551	ambos			
+Re_bm01315	EX_cpd00209_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn74	0.0	0.0	0.0	ninguno			
+Re_bm01316	EX_cpd00047_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn76	0.0	0.0	0.0	ninguno			
+Re_bm01317	EX_cpd00221_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn77	0.0	0.0	0.0	ninguno			
+Re_bm01319	EX_cpd00211_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn79	0.0	0.0	0.0	ninguno			
+Re_bm01320	EX_cpd00029_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn80	0.0	0.0	0.0	ninguno			
+Re_bm01323	EX_cpd03198_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn83	0.0	0.0	0.0	ninguno			
+Re_bm01324	EX_cpd00100_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn85	0.0	0.0	0.0	ninguno			
+Re_bm01325	EX_cpd00108_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn86	0.0	0.0	0.0	ninguno			
+Re_bm01326	EX_cpd00121_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn87	0.0	0.0	0.0	ninguno			
+Re_bm01327	EX_cpd00154_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn88	0.0	0.0	0.0	ninguno			
+Re_bm01328	EX_cpd00222_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn89	0.0	0.0	0.0	ninguno			
+Re_bm01329	EX_cpd00609_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn90	0.0	0.0	0.0	ninguno			
+Re_bm01331	EX_cpd00653_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn93	0.0	0.0	0.0	ninguno			
+Re_bm01332	EX_cpd00138_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn94	0.0	0.0	0.0	ninguno			
+Re_bm01335	EX_cpd00393_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn97	0.0	0.0	0.0	ninguno			
+Re_bm01337	EX_cpd00363_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn99	0.0	0.0	0.0	ninguno			
+Re_bm01341	EX_cpd00382_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn103	0.0	0.0	0.0	ninguno			
+Re_bm01343	EX_cpd00281_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn105	0.0	0.0	0.0	ninguno			
+Re_bm01344	EX_cpd00020_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn107	0.0	0.0	0.0	ninguno			
+Re_bm01345	EX_cpd00137_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn108	0.0	0.0	0.0	ninguno			
+Re_bm01346	EX_cpd00130_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn110	0.0	0.0	0.0	ninguno			
+Re_bm01347	EX_cpd00036_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn112	0.0	0.0	0.0	ninguno			
+Re_bm01348	EX_cpd00106_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn113	0.0	0.0	0.0	ninguno			
+Re_bm01350	EX_cpd00024_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn115	0.0	0.0	0.0	ninguno			
+Re_bm01351	EX_cpd00033_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn116	0.0	0.0	0.0	ninguno			
+Re_bm01352	EX_cpd00035_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn117	0.0	0.0	0.0	ninguno			
+Re_bm01353	EX_cpd00117_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn118	0.0	0.0	0.0	ninguno			
+Re_bm01354	EX_cpd00039_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn119	0.0	0.0	0.0	ninguno			
+Re_bm01355	EX_cpd00041_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn121	0.0	0.0	0.0	ninguno			
+Re_bm01356	EX_cpd00550_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn122	0.0	0.0	0.0	ninguno			
+Re_bm01357	EX_cpd00023_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn123	0.0	0.0	0.0	ninguno			
+Re_bm01358	EX_cpd00053_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn125	0.0	0.0	0.0	ninguno			
+Re_bm01359	EX_cpd00084_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn126	0.0	0.0	0.0	ninguno			
+Re_bm01360	EX_cpd00119_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn127	0.0	0.0	0.0	ninguno			
+Re_bm01361	EX_cpd00132_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn128	0.0	0.0	0.0	ninguno			
+Re_bm01362	EX_cpd00051_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn129	0.0	0.0	0.0	ninguno			
+Re_bm01363	EX_cpd00064_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn130	0.0	0.0	0.0	ninguno			
+Re_bm01364	EX_cpd00322_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn131	0.0	0.0	0.0	ninguno			
+Re_bm01365	EX_cpd00107_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn132	0.0	0.0	0.0	ninguno			
+Re_bm01366	EX_cpd00156_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn133	0.0	0.0	0.0	ninguno			
+Re_bm01367	EX_cpd00161_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn135	0.0	0.0	0.0	ninguno			
+Re_bm01368	EX_cpd00054_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn137	0.0	0.0	0.0	ninguno			
+Re_bm01369	EX_cpd00066_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn138	0.0	0.0	0.0	ninguno			
+Re_bm01370	EX_cpd00069_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn139	0.0	0.0	0.0	ninguno			
+Re_bm01371	EX_cpd00065_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn140	0.0	0.0	0.0	ninguno			
+Re_bm01372	EX_cpd00092_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn141	0.0	0.0	0.0	ninguno			
+Re_bm01374	EX_cpd00309_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn143	0.0	0.0	0.0	ninguno			
+Re_bm01375	EX_cpd00367_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn144	0.0	0.0	0.0	ninguno			
+Re_bm01380	EX_cpd00182_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn149	0.0	0.0	0.0	ninguno			
+Re_bm01382	EX_cpd00246_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn151	0.0	0.0	0.0	ninguno			
+Re_bm01387	EX_cpd00307_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn156	0.0	0.0	0.0	ninguno			
+Re_bm01390	EX_cpd00311_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn159	0.0	0.0	0.0	ninguno			
+Re_bm01393	EX_cpd00104_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn162	0.0	0.0	0.0	ninguno			
+Re_bm01394	EX_cpd00220_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn163	0.0	0.0	0.0	ninguno			
+Re_bm01399	EX_cpd00305_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn168	0.0	0.0	0.0	ninguno			
+Re_bm01652	EX_cpd00076_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn327	0.0	0.0	0.0	ninguno			
+Re_bm01654	EX_cpd01133_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn329	0.0	0.0	0.0	ninguno			
+Re_bm01657	EX_cpd00588_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn331	0.0	0.0	0.0	ninguno			
+Re_bm01666	EX_cpd00141_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn337	0.0	0.0	0.0	ninguno			
+Re_bm01667	EX_cpd03561_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn338	0.0	0.0	0.0	ninguno			
+Re_bm01669	EX_cpd90003_e0;EX_cpd90004_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn340	0.0	0.0	0.0	ninguno			
+Re_bm01675	EX_cpd00116_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn343	0.0	0.0	0.0	ninguno			
+Re_bm01684	EX_cpd00060_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn347	0.0	0.0	0.0	ninguno			
+Re_bm01691	EX_cpd90003_e0;EX_cpd90004_e0	intercambio	intercambio	no	si	Exchange reaction	ExSTAR	0.0	0.0	0.0	ninguno			
+Re_bm01708	EX_cpd00150_e0	intercambio	intercambio	no	si	Exchange reaction	Exrxn_hcn	0.0	0.0	0.0	ninguno			
+Rt_bm00960	rxn05172_c0	1	transporte	no	si	Transporting system	Putative taurine ABC transporter, ATP-binding protein	0.0	0.0	0.0	ninguno			
+Rt_bm00961	rxn05170_c0	1	transporte	no	si	Transporting system	Maltose-ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00962	rxn05147_c0	1	transporte	no	si	Transporting system	D-Glucose-ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00963	rxn05173_c0	1	transporte	no	si	Transporting system	L-Arabinose-ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00964	rxn05598_c0;rxn90005_c0	1	transporte	no	si	Transporting system	Lactose-ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00965	rxn05153_c0	1	transporte	no	si	Transporting system	Sulfate-ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00966	rxn05158_c0	1	transporte	no	si	Transporting system	sn-Glycerol ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00967	rxn05160_c0	1	transporte	no	si	Transporting system	D-Ribose ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00968	rxn05176_c0	1	transporte	no	si	Transporting system	Thiosulfate-ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00969	rxn05181_c0	1	transporte	no	si	Transporting system	Glycine betaine-ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00970	rxn05165_c0	1	transporte	no	si	Transporting system	L-Proline-ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00971	rxn05159_c0	1	transporte	no	si	Transporting system	Choline-ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00973	rxn05150_c0	1	transporte	no	si	Transporting system	Zinc-ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00974	rxn05188_c0	1	transporte	no	si	Transporting system	Ferrichrome ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00981	rxn05175_c0	1	transporte	no	si	Transporting system	Spermidine-ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00982	rxn05163_c0	1	transporte	no	si	Transporting system	Putrescine-ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00983	rxn10447_c0	1	transporte	no	si	Transporting system	Calcium -ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00984	rxn09389_c0	2	transporte	no	si	Transporting system	Zinc transport	0.0	0.073	0.073	solo_gapseq			
+Rt_bm00985	rxn05166_c0	1	transporte	no	si	Transporting system	Cobalt -ABC transport	0.0	0.0	0.0	ninguno			
+Rt_bm00989	rxn05560_c0	1	transporte	si	si	Transporting system	PTS system, fructose-specific IIC component	0.764	6.106	5.342	ambos	0.8 a 95.2	0.0 a 51.8	no
+Rt_bm00990	rxn05617_c0	1	transporte	si	si	Transporting system	PTS system, mannitol-specific IIC component	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+Rt_bm00991	rxn05485_c0	1	transporte	si	si	Transporting system	PTS system, N-acetylglucosamine-specific IIC component	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+Rt_bm00992	rxn02005_c0	1	transporte	si	si	Transporting system	PTS system, trehalose-specific IIC component	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+Rt_bm00993	rxn10865_c0	1	transporte	si	si	Transporting system	Protein-N(pai)-phosphohistidine:sugar N(pai)-phosphotransferase	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+Rt_bm00994	rxn05467_c0	1	transporte	no	si	Transporting system	CO2 transport via diffusion	-431.816	-200.359	231.456	ambos			
+Rt_bm00996	rxn05468_c0	1	transporte	no	si	Transporting system	O2 transport via diffusion	422.231	166.063	-256.167	ambos			
+Rt_bm00997	rxn05667_c0	1	transporte	no	si	Transporting system	Urea transport via facilitate diffusion	0.0	0.0	0.0	ninguno			
+Rt_bm00998	rxn05466_c0	1	transporte	no	si	Transporting system	Ammonia transport via diffusion	36.745	84.85	48.104	ambos			
+Rt_bm01002	rxn08240_c0	2	transporte	no	si	Transporting system	cobalt transport in/out via permease (no H+)	0.0	0.073	0.073	solo_gapseq			
+Rt_bm01003	rxn08921_c0	2	transporte	no	si	Transporting system	magnesium transport in/out via permease (no H+)	0.46	0.073	-0.388	ambos			
+Rt_bm01004	rxn08473_c0;rxn08474_c0;rxn12504_c0	2	transporte	no	si	Transporting system	FE2+ transport	0.016	0.161	0.145	ambos			
+Rt_bm01006	rxn05514_c0	2	transporte	no	si	Transporting system	calcium transport in/out via proton antiporter	-0.145	-0.073	0.072	ambos			
+Rt_bm01008	rxn05595_c0	1	transporte	no	si	Transporting system	potassium transport out via proton antiport	0.0	-0.073	-0.073	solo_gapseq			
+Rt_bm01009	rxn05595_c0	2	transporte	no	si	Transporting system	Potassium uptake	1.803	0.073	-1.73	ambos			
+Rt_bm01010	rxn05595_c0	2	transporte	no	si	Transporting system	potassium ion uptake (ktr)	0.0	0.073	0.073	solo_gapseq			
+Rt_bm01011	rxn05507_c0	1	transporte	no	si	Transporting system	transport arsenite	0.0	0.0	0.0	ninguno			
+Rt_bm01012	rxn05618_c0	2	transporte	no	si	Transporting system	manganese transport in via proton symport	0.0	0.073	0.073	solo_gapseq			
+Rt_bm01013	rxn10577_c0	1	transporte	no	si	Transporting system	transport nitrogen	0.0	0.0	0.0	ninguno			
+Rt_bm01015	rxn05312_c0	2	transporte	no	si	Transporting system	phosphate transporter	-4.711	-13.262	-8.551	ambos			
+Rt_bm01016	rxn05145_c0	1	transporte	no	si	Transporting system	phosphate ABC transporter permease protein	0.0	0.0	0.0	ninguno			
+Rt_bm01018	rxn05627_c0;rxn12431_c0;rxn10977_c0	1;2	transporte	no	si	Transporting system	nitrate transport in via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01020	rxn08350_c0;rxn12366_c0	1	transporte	no	si	Transporting system	L-lactate permease	0.0	0.0	0.0	ninguno			
+Rt_bm01022	rxn05683_c0	1	transporte	no	si	Transporting system	butanoate transport in via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01023	rxn05488_c0	1	transporte	no	si	Transporting system	acetate transport in/out via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01027	rxn05573_c0	1	transporte	no	si	Transporting system	glucose:H(+) symporter	0.764	6.106	5.342	ambos			
+Rt_bm01028	rxn05581_c0;rxn12529_c0	1;2	transporte	no	si	Transporting system	glycerol uptake facilitator protein	0.0	0.0	0.0	ninguno			
+Rt_bm01029	rxn05566_c0	1	transporte	no	si	Transporting system	D-galactose transport in via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01030	rxn05593_c0	1	transporte	no	si	Transporting system	inositol transport in via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01031	rxn05671_c0	1	transporte	no	si	Transporting system	D-xylose transport in via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01032	rxn05571_c0	1	transporte	no	si	Transporting system	Gluconate permease	0.0	0.0	0.0	ninguno			
+Rt_bm01033	rxn05572_c0	1	transporte	no	si	Transporting system	D-glucarate permease	0.0	0.0	0.0	ninguno			
+Rt_bm01035	rxn05500_c0;rxn08141_c0	1;2	transporte	no	si	Transporting system	L-arabinose transport via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01036	rxn08578_c0	1	transporte	no	si	Transporting system	glucarate transporter	0.0	0.0	0.0	ninguno			
+Rt_bm01037	rxn05611_c0	1	transporte	no	si	Transporting system	D-mannose transport in via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01045	rxn05564_c0;rxn12377_c0	1	transporte	no	si	Transporting system	GABA permease	0.0	0.0	0.0	ninguno			
+Rt_bm01047	rxn05469_c0	1	transporte	no	si	Transporting system	pyruvate reversible transport via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01048	rxn12371_c0;rxn05211_c0	1;2	transporte	no	si	Transporting system	citrate transporter	0.0	0.0	0.0	ninguno			
+Rt_bm01050	rxn12446_c0;rxn05605_c0	1;2	transporte	no	si	Transporting system	L-malate transport in via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01052	rxn05654_c0;rxn09270_c0	2	transporte	no	si	Transporting system	succinate transporter in/out via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01053	rxn12423_c0;rxn05561_c0;rxn10901_c0	1;2	transporte	no	si	Transporting system	fumarate transport in/out via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01055	rxn05493_c0	2	transporte	no	si	Transporting system	2-oxoglutarate transport in via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01056	rxn05582_c0	1	transporte	no	si	Transporting system	glycine transport	0.0	0.0	0.0	ninguno			
+Rt_bm01057	rxn05215_c0	1	transporte	no	si	Transporting system	Sodium-alanine symporter	0.0	0.0	0.0	ninguno			
+Rt_bm01058	rxn05494_c0	1	transporte	no	si	Transporting system	D-serine/D-alanine/glycine transporter	0.0	0.0	0.0	ninguno			
+Rt_bm01059	rxn08854_c0;rxn05305_c0	1;2	transporte	no	si	Transporting system	lysine-specific permease	0.0	0.0	0.0	ninguno			
+Rt_bm01060	rxn05305_c0;rxn08854_c0	1;2	transporte	no	si	Transporting system	L-Lysine Exporter	0.0	0.0	0.0	ninguno			
+Rt_bm01061	rxn05217_c0	1	transporte	no	si	Transporting system	Aspartate-proton symporter (L-aspartate transporter)	0.0	0.0	0.0	ninguno			
+Rt_bm01062	rxn05649_c0	1	transporte	no	si	Transporting system	D-serine/D-alanine/glycine transporter	0.0	0.0	0.0	ninguno			
+Rt_bm01063	rxn05297_c0	1	transporte	no	si	Transporting system	Proton/sodium-glutamate symport protein	0.0	0.0	0.0	ninguno			
+Rt_bm01064	rxn05298_c0	1	transporte	no	si	Transporting system	Proton/sodium-glutamate symport protein	0.0	0.0	0.0	ninguno			
+Rt_bm01065	rxn05216_c0	1	transporte	no	si	Transporting system	sodium/glutamine symporter	0.0	0.0	0.0	ninguno			
+Rt_bm01066	rxn09690_c0	1	transporte	no	si	Transporting system	transport of cysteine	0.0	0.0	0.0	ninguno			
+Rt_bm01067	rxn05299_c0;rxn13314_c0	1;2	transporte	no	si	Transporting system	L-histidine transport in via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01068	rxn05508_c0;rxn13229_c0	1;2	transporte	no	si	Transporting system	L-asparagine transport in via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01069	rxn05303_c0;rxn08154_c0	1;2	transporte	no	si	Transporting system	L-arginine transport in via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01071	rxn05244_c0;rxn13321_c0	1;2	transporte	no	si	Transporting system	Branched chain amino acid:H+ symporter (Isoleucine)	0.0	0.0	0.0	ninguno			
+Rt_bm01072	rxn05243_c0;rxn13339_c0	1;2	transporte	no	si	Transporting system	Branched chain amino acid:H+ symporter (leucine)	0.0	0.0	0.0	ninguno			
+Rt_bm01073	rxn05669_c0	1	transporte	no	si	Transporting system	Branched chain amino acid:H+ symporter (valine)	0.0	0.0	0.0	ninguno			
+Rt_bm01074	rxn05221_c0	1	transporte	no	si	Transporting system	L-proline transport in via sodium symport	0.0	0.0	0.0	ninguno			
+Rt_bm01075	rxn05300_c0;rxn09304_c0;rxn12456_c0	1;2	transporte	no	si	Transporting system	L-threonine transport in via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01076	rxn09304_c0;rxn12456_c0;rxn05300_c0	1;2	transporte	no	si	Transporting system	homoserine/threonine resistance transporter	0.0	0.0	0.0	ninguno			
+Rt_bm01077	rxn05307_c0	1	transporte	no	si	Transporting system	L-serine transport in via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01078	rxn05306_c0	1	transporte	no	si	Transporting system	Phenylalanine:H+ symporter	0.0	0.0	0.0	ninguno			
+Rt_bm01079	rxn05301_c0;rxn12459_c0;rxn13411_c0	1;2	transporte	no	si	Transporting system	L-tyrosine transport in/out via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01080	rxn05663_c0	1	transporte	no	si	Transporting system	L-tryptophan transport in via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01081	rxn05197_c0;rxn12368_c0	1	transporte	no	si	Transporting system	Uracil ion-coupled transport	0.0	0.0	0.0	ninguno			
+Rt_bm01083	rxn05202_c0;rxn12440_c0	1	transporte	no	si	Transporting system	Xanthine ion-coupled transport	0.0	0.0	0.0	ninguno			
+Rt_bm01084	rxn05198_c0	1	transporte	no	si	Transporting system	Cytidine ion-coupled transport	0.0	0.0	0.0	ninguno			
+Rt_bm01089	rxn05318_c0;rxn12381_c0	1	transporte	no	si	Transporting system	adenosine transport	0.0	0.0	0.0	ninguno			
+Rt_bm01091	rxn05316_c0;rxn12445_c0	1	transporte	no	si	Transporting system	Inosine transport	0.0	0.0	0.0	ninguno			
+Rt_bm01096	rxn05527_c0;rxn12428_c0	1	transporte	no	si	Transporting system	purine-cytosine permease	0.0	0.0	0.0	ninguno			
+Rt_bm01099	rxn05204_c0;rxn12427_c0	2	transporte	no	si	Transporting system	transport guanosine	0.0	0.0	0.0	ninguno			
+Rt_bm01102	rxn05645_c0;rxn05224_c0	1;2	transporte	no	si	Transporting system	riboflavin transport in/out via proton symport	0.0	0.0	0.0	ninguno			
+Rt_bm01651	rxn05655_c0	1	transporte	si	si	Transporting system	PTS- systemsucrose transport	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+Rt_bm01665	rxn05634_c0	1	transporte	no	si	Transporting system	propanoate transport	0.0	0.0	0.0	ninguno			
+Rt_bm01692	rxn09681_c0	1	transporte	no	si	Transporting system	fructose transport	0.764	6.106	5.342	ambos			
+Rt_bm01697	rxn12585_c0	1	transporte	no	si	Transporting system	Tr11	0.0	0.0	0.0	ninguno			
+Rt_bm01704	rxn05648_c0	1	transporte	no	si	Transporting system	Tr4	0.0	0.0	0.0	ninguno			
+Rt_bm01707	rxn08276_c0	2	transporte	no	si	Transporting system	hcn_tr	0.0	0.0	0.0	ninguno			
+bm00001	rxn00278_c0	1	interna	no	si	Amino acid metabolism	alanine dehydrogenase (ald)	0.0	0.0	0.0	ninguno			
+bm00002	rxn00347_c0	1	interna	no	si	Amino acid metabolism	aspartate ammonia-lyase (aspA)	0.0	0.0	0.0	ninguno			
+bm00003	rxn00416_c0	1	interna	no	si	Amino acid metabolism	asparagine synthase (glutamine-hydrolysing, asnB)	0.0	0.0	0.0	ninguno			
+bm00004	rxn00340_c0	1	interna	no	si	Amino acid metabolism	asparagine synthase (glutamine-hydrolysing, asnB)	0.667	1.715	1.048	ambos			
+bm00005	rxn00342_c0	1	interna	no	si	Amino acid metabolism	L-asparaginase (ansA, ansB)	0.0	0.0	0.0	ninguno			
+bm00006	rxn00260_c0	1	interna	si	si	Amino acid metabolism	aspartate aminotransferase (aspB)	-9.031	-26.499	-17.467	ambos	-20000.0 a -9.0	-20000.0 a 19973.5	no
+bm00007	rxn00262_c0	1	interna	no	si	Amino acid metabolism	L-aspartate oxidase (nadB)	0.0	0.0	0.0	ninguno			
+bm00008	rxn00194_c0	1	interna	no	si	Amino acid metabolism	glutamate decarboxylase	0.0	0.0	0.0	ninguno			
+bm00009	rxn01204_c0	1	interna	no	si	Amino acid metabolism	4-aminobutyrate aminotransferase (gabT) / (S)-3-amino-2-methylpropionate transaminase (puuE)	0.0	0.0	0.0	ninguno			
+bm00010	rxn00509_c0;rxn00508_c0	1;2	interna	no	si	Amino acid metabolism	succinate-semialdehyde dehydrogenase (NADP) (gabD)	0.0	0.0	0.0	ninguno			
+bm00011	rxn00182_c0;rxn00184_c0	1;2	interna	no	si	Amino acid metabolism	glutamate dehydrogenase (NAD) (gudB, rocG)	0.0	-67.159	-67.159	solo_gapseq			
+bm00012	rxn00085_c0	1	interna	no	si	Amino acid metabolism	glutamate synthase (gltB:gltD)	25.744	0.0	-25.744	solo_iJA1121			
+bm00013	rxn00085_c0	2	interna	no	si	Amino acid metabolism	glutamate synthase (NADPH/NADH)	0.0	0.0	0.0	ninguno			
+bm00014	rxn02928_c0;rxn02929_c0	1;2	interna	no	si	Amino acid metabolism	2,3,4,5-tetrahydrodipicolinate:NAD+ 4-oxidoreductase	0.0	0.019	0.019	solo_gapseq			
+bm00015	rxn02929_c0;rxn02928_c0	1;2	interna	no	si	Carbohydrate metabolism	2,3,4,5-tetrahydrodipicolinate:NADP+ 4-oxidoreductase	2.036	0.019	-2.017	ambos			
+bm00016	rxn00869_c0	1	interna	no	si	Amino acid metabolism	butanal:NAD+ oxidoreductase (CoA-acylating)	0.0	0.0	0.0	ninguno			
+bm00017	rxn00171_c0	1	interna	no	si	Amino acid metabolism	acetaldehyde:NAD+ oxidoreductase (CoA-acetylating)	-0.22	0.0	0.22	solo_iJA1121			
+bm00018	rxn03654_c0	1	interna	no	si	Amino acid metabolism	2-hydroxy-5-methyl-cis,cis-muconic semialdehyde:NAD+ 6-oxidoreductase	0.0	0.0	0.0	ninguno			
+bm00019	rxn01993_c0	1	interna	no	si	Amino acid metabolism	2-hydroxymuconate semialdehyde:NAD+ 6-oxidoreductase	0.0	0.0	0.0	ninguno			
+bm00020	rxn00184_c0;rxn00182_c0	1;2	interna	no	si	Amino acid metabolism	glutamate dehydrogenase(NADP)	0.0	-67.159	-67.159	solo_gapseq			
+bm00021	rxn00187_c0	1	interna	no	si	Amino acid metabolism	glutamine synthetase (glnA)	0.0	10.472	10.472	solo_gapseq			
+bm00022	rxn00189_c0	1	interna	no	si	Amino acid metabolism	glutaminase (glsA)	0.0	0.0	0.0	ninguno			
+bm00023	rxn07456_c0	1	interna	no	si	Amino acid metabolism	carbamoyl-phosphate synthase (carA:carB)	1.252	0.0	-1.252	solo_iJA1121			
+bm00024	rxn00337_c0	1	interna	no	si	Amino acid metabolism	aspartate kinase (lysC)	4.603	3.537	-1.066	ambos			
+bm00025	rxn01643_c0	1	interna	no	si	Amino acid metabolism	aspartate-semialdehyde dehydrogenase	4.603	3.537	-1.066	ambos			
+bm00026	rxn01302_c0;rxn01301_c0	1;2	interna	no	si	Amino acid metabolism	homoserine dehydrogenase	2.566	3.518	0.952	ambos			
+bm00027	rxn04786_c0	1	interna	no	si	Amino acid metabolism	diaminobutyrate-2-oxoglutarate transaminase	0.0	0.0	0.0	ninguno			
+bm00028	rxn01300_c0	1	interna	no	si	Amino acid metabolism	homoserine kinase	0.84	2.161	1.321	ambos			
+bm00029	rxn01069_c0	1	interna	no	si	Amino acid metabolism	threonine synthase ( thrC)	0.84	2.161	1.321	ambos			
+bm00030	rxn00737_c0	1	interna	no	si	Amino acid metabolism	L-threonine ammonia-lyase (2-oxobutanoate-forming)	0.0	0.0	0.0	ninguno			
+bm00031	rxn01101_c0	1	interna	no	si	Amino acid metabolism	D-3-phosphoglycerate dehydrogenase (serA)	4.474	4.684	0.209	ambos			
+bm00032	rxn02914_c0	1	interna	no	si	Amino acid metabolism	phosphoserine aminotransferase	4.474	4.684	0.209	ambos			
+bm00033	rxn00420_c0	1	interna	no	si	Amino acid metabolism	phosphoserine phosphatase (rsbP)	4.474	4.684	0.209	ambos			
+bm00034	rxn00165_c0	1	interna	no	si	Amino acid metabolism	L-serine dehydratase (sdaA) or threonine dehydratase ( ilvA, tdcB)	0.0	0.0	0.0	ninguno			
+bm00035	rxn00166_c0	1	interna	no	si	Amino acid metabolism	D-serine dehydratase (dsdA)	0.0	0.0	0.0	ninguno			
+bm00037	rxn00692_c0	1	interna	no	si	Amino acid metabolism	glycine hydroxymethyltransferase	2.75	6.817	4.067	ambos			
+bm00038	rxn00274_c0	1	interna	no	si	Amino acid metabolism	glycine C-acetyltransferase	0.0	0.0	0.0	ninguno			
+bm00039	rxn06377_c0	1	interna	no	si	Amino acid metabolism	glycine dehydrogenase	0.007	0.0	-0.007	solo_iJA1121			
+bm00040	rxn06600_c0	1	interna	no	si	Amino acid metabolism	aminomethyltransferase	0.007	0.0	-0.007	solo_iJA1121			
+bm00041	rxn06493_c0	1	interna	no	si	Amino acid metabolism	dihydrolipoamide dehydrogenase	0.007	0.0	-0.007	solo_iJA1121			
+bm00042	rxn00426_c0	1	interna	no	si	Amino acid metabolism	L-serine hydro-lyase	0.0	0.0	0.0	ninguno			
+bm00043	rxn00423_c0	1	interna	no	si	Amino acid metabolism	serine O-acetyltransferase	0.0	0.835	0.835	solo_gapseq			
+bm00044	rxn00649_c0	1	interna	no	si	Amino acid metabolism	cysteine synthase A (cysK)	0.0	0.835	0.835	solo_gapseq			
+bm00045	rxn00647_c0	1	interna	no	si	Amino acid metabolism	aspartate aminotransferase	0.0	0.0	0.0	ninguno			
+bm00046	rxn00566_c0	1	interna	no	si	Amino acid metabolism	cystathionine beta-lyase (metC)	0.0	0.0	0.0	ninguno			
+bm00048	rxn02228_c0	1	interna	no	si	Amino acid metabolism	L-lactate dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00050	rxn01304_c0	1	interna	no	si	Amino acid metabolism	homoserine O-succinyltransferase	0.0	1.357	1.357	solo_gapseq			
+bm00051	rxn01816_c0	1	interna	no	si	Amino acid metabolism	cystathionine gamma-synthase (metB)	0.0	0.0	0.0	ninguno			
+bm00053	rxn05957_c0	1	interna	no	si	Amino acid metabolism	cystathionine gamma-synthase (metB)	0.0	1.357	1.357	solo_gapseq			
+bm00054	rxn00950_c0	1	interna	no	si	Amino acid metabolism	cystathionine beta-lyase (metC)	0.0	0.0	0.0	ninguno			
+bm00056	rxn03052_c0	1	interna	no	si	Amino acid metabolism	5-methyltetrahydropteroyltriglutamate-homocysteine methyltransferase	0.0	0.0	0.0	ninguno			
+bm00057	rxn00126_c0	1	interna	no	si	Amino acid metabolism	S-adenosylmethionine synthetase	0.0	0.221	0.221	solo_gapseq			
+bm00059	rxn00143_c0	1	interna	no	si	Amino acid metabolism	S-adenosylhomocysteine/5'-methylthioadenosine nucleosidase (mtnN)	0.0	0.133	0.133	solo_gapseq			
+bm00060	rxn05958_c0	1	interna	no	si	Amino acid metabolism	S-ribosylhomocysteine lyase	0.0	0.0	0.0	ninguno			
+bm00061	rxn00127_c0	1	interna	no	si	Amino acid metabolism	S-adenosylmethionine decarboxylase	0.0	0.044	0.044	solo_gapseq			
+bm00062	rxn02061_c0	1	interna	no	si	Amino acid metabolism	spermidine synthase (speE)	0.0	0.0	0.0	ninguno			
+bm00063	rxn00653_c0	1	interna	no	si	Amino acid metabolism	3-aminopropanal:NAD+ oxidoreductase	0.0	0.0	0.0	ninguno			
+bm00064	rxn01406_c0	1	interna	no	si	Amino acid metabolism	spermidine synthase (speE)	0.0	0.044	0.044	solo_gapseq			
+bm00065	rxn01021_c0	1	interna	no	si	Amino acid metabolism	S-adenosylhomocysteine/5'-methylthioadenosine nucleosidase (mtnN)	0.0	0.0	0.0	ninguno			
+bm00066	rxn02894_c0	1	interna	no	si	Amino acid metabolism	ATP:S5-methyl-5-thio-D-ribose 1-phosphotransferase	0.0	0.0	0.0	ninguno			
+bm00067	rxn03057_c0	1	interna	no	si	Amino acid metabolism	5-Methylthio-5-deoxy-D-ribose-1-phosphate ketol-isomerase	0.0	0.044	0.044	solo_gapseq			
+bm00068	rxn05104_c0	1	interna	no	si	Amino acid metabolism	imidazoleglycerol-phosphate dehydratase (hisB)	0.0	0.044	0.044	solo_gapseq			
+bm00069	rxn05105_c0	1	interna	no	si	Amino acid metabolism	2,3-diketo-5-methylthiopentyl-1-phosphate enolase (mtnW)	0.0	0.0	0.0	ninguno			
+bm00070	rxn05106_c0	1	interna	no	si	Amino acid metabolism	2-hydroxy-3-keto-5-methylthiopentenyl-1-phosphate phosphatase (mtnX)	0.0	0.0	0.0	ninguno			
+bm00071	rxn05092_c0	1	interna	no	si	Amino acid metabolism	1,2-dihydroxy-5-(methylthio)pent-1-en-3-one:oxygen oxidoreductase	0.0	0.044	0.044	solo_gapseq			
+bm00072	rxn00456_c0	1	interna	no	si	Amino acid metabolism	L-methionine methanethiol-lyase (deaminating;2-oxobutanoate-forming)	0.0	0.0	0.0	ninguno			
+bm00074	rxn02749_c0	1	interna	no	si	Amino acid metabolism	3-isopropylmalate/(R)-2-methylmalate dehydratase	0.0	3.971	3.971	solo_gapseq			
+bm00075	rxn02751_c0	1	interna	no	si	Amino acid metabolism	3-isopropylmalate/(R)-2-methylmalate dehydratase	0.0	3.971	3.971	solo_gapseq			
+bm00076	rxn00735_c0	1	interna	no	si	Amino acid metabolism	3-isopropylmalate dehydrogenase	0.0	3.971	3.971	solo_gapseq			
+bm00077	rxn15021_c0	1	interna	no	si	Amino acid metabolism	acetolactate synthase	14.777	0.0	-14.777	solo_iJA1121			
+bm00078	rxn08043_c0	1	interna	no	si	Amino acid metabolism	acetolactate synthase	1.216	3.971	2.755	ambos			
+bm00079	rxn03436_c0	1	interna	no	si	Amino acid metabolism	ketol-acid reductoisomerase	1.216	0.0	-1.216	solo_iJA1121			
+bm00080	rxn15511_c0	1	interna	no	si	Amino acid metabolism	ketol-acid reductoisomerase	0.0	0.0	0.0	ninguno			
+bm00082	rxn03068_c0	1	interna	no	si	Amino acid metabolism	ketol-acid reductoisomerase	0.0	0.0	0.0	ninguno			
+bm00084	rxn15467_c0	1	interna	no	si	Metabolism of cofactors and vitamins	dihydroxy-acid dehydratase II	14.777	0.0	-14.777	solo_iJA1121			
+bm00085	rxn00898_c0	1	interna	no	si	Amino acid metabolism	dihydroxy-acid dehydratase III	0.0	8.509	8.509	solo_gapseq			
+bm00086	rxn01575_c0	1	interna	no	si	Amino acid metabolism	branched-chain amino acid aminotransferase	0.0	3.128	3.128	solo_gapseq			
+bm00088	rxn00903_c0	1	interna	no	si	Amino acid metabolism	L-valine:2-oxoglutarate aminotransferase	0.0	3.559	3.559	solo_gapseq			
+bm00090	rxn00904_c0	1	interna	no	si	Amino acid metabolism	valine-pyruvate aminotransferase (avtA)	0.0	0.0	0.0	ninguno			
+bm00091	rxn00902_c0	1	interna	no	si	Amino acid metabolism	2-isopropylmalate synthase (leuA)	1.812	4.862	3.05	ambos			
+bm00092	rxn02789_c0	1	interna	no	si	Amino acid metabolism	3-isopropylmalate/(R)-2-methylmalate dehydratase (leuC and leuD)	1.812	0.0	-1.812	solo_iJA1121			
+bm00093	rxn02811_c0	1	interna	no	si	Amino acid metabolism	3-isopropylmalate/(R)-2-methylmalate dehydratase (leuC and leuD)	1.812	0.0	-1.812	solo_iJA1121			
+bm00094	rxn03062_c0	1	interna	no	si	Amino acid metabolism	3-isopropylmalate dehydrogenase (leuB)	1.812	0.0	-1.812	solo_iJA1121			
+bm00095	rxn01208_c0	1	interna	no	si	Amino acid metabolism	spontaneous	1.812	0.0	-1.812	solo_iJA1121			
+bm00096	rxn00806_c0	1	interna	no	si	Amino acid metabolism	branched-chain amino acid aminotransferase	0.0	4.018	4.018	solo_gapseq			
+bm00099	rxn02268_c0	1	interna	no	si	Amino acid metabolism	acyl-CoA dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00100	rxn02934_c0	1	interna	no	si	Amino acid metabolism	enoyl-CoA hydratase	-0.471	0.0	0.471	solo_iJA1121			
+bm00101	rxn02933_c0	1	interna	no	si	Amino acid metabolism	3-hydroxyacyl-CoA dehydrogenase	-0.471	0.0	0.471	solo_iJA1121			
+bm00102	rxn00676_c0	1	interna	no	si	Amino acid metabolism	acetyl-CoA acyltransferase (fadA)	-0.471	-0.0	0.471	solo_iJA1121			
+bm00103	rxn01923_c0	1	interna	no	si	Amino acid metabolism	acyl-CoA dehydrogenase	5.691	0.0	-5.691	solo_iJA1121			
+bm00104	rxn02949_c0	1	interna	no	si	Amino acid metabolism	enoyl-CoA hydratase	11.381	0.0	-11.381	solo_iJA1121			
+bm00105	rxn02866_c0	1	interna	no	si	Amino acid metabolism	acyl-CoA dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00106	rxn03433_c0	1	interna	no	si	Amino acid metabolism	3-hydroxyisobutyryl-CoA hydrolase	11.381	0.0	-11.381	solo_iJA1121			
+bm00108	rxn15094_c0	1	interna	no	si	Amino acid metabolism	malonate-semialdehyde dehydrogenase (acetylating) / methylmalonate-semialdehyde dehydrogenase	0.471	0.0	-0.471	solo_iJA1121			
+bm00109	rxn01355_c0	1	interna	no	si	Amino acid metabolism	propionyl-CoA carboxylase	0.0	0.0	0.0	ninguno			
+bm00110	rxn01996_c0	1	interna	no	si	Amino acid metabolism	(R)-2-Methyl-3-oxopropanoyl-CoA 2-epimerase	0.0	0.0	0.0	ninguno			
+bm00111	rxn00602_c0	1	interna	no	si	Amino acid metabolism	methylmalonyl-CoA mutase	10.91	-0.0	-10.91	solo_iJA1121			
+bm00115	rxn03030_c0	1	interna	no	si	Amino acid metabolism	tetrahydrodipicolinate N-acetyltransferase	2.036	0.0	-2.036	solo_iJA1121			
+bm00116	rxn03086_c0	1	interna	no	si	Amino acid metabolism	aminotransferase (patA)	2.036	0.0	-2.036	solo_iJA1121			
+bm00118	rxn01972_c0	1	interna	no	si	Amino acid metabolism	N6-Acetyl-LL-2,6-diaminoheptanedioate amidohydrolase	2.036	0.0	-2.036	solo_iJA1121			
+bm00119	rxn01974_c0	1	interna	no	si	Amino acid metabolism	diaminopimelate epimerase	2.036	0.019	-2.017	ambos			
+bm00120	rxn00313_c0	1	interna	no	si	Amino acid metabolism	diaminopimelate decarboxylase	1.465	0.0	-1.465	solo_iJA1121			
+bm00121	rxn00321_c0	1	interna	no	si	Amino acid metabolism	lysine 2,3-aminomutase (kamA)	0.0	0.0	0.0	ninguno			
+bm00122	rxn00192_c0	1	interna	no	si	Amino acid metabolism	glutamate N-acetyltransferase / amino-acid N-acetyltransferase	0.0	0.0	0.0	ninguno			
+bm00123	rxn01917_c0	1	interna	no	si	Amino acid metabolism	acetylglutamate kinase	0.667	0.0	-0.667	solo_iJA1121			
+bm00124	rxn02465_c0	1	interna	no	si	Amino acid metabolism	N-acetyl-gamma-glutamyl-phosphate reductase	0.667	0.0	-0.667	solo_iJA1121			
+bm00125	rxn01637_c0	1	interna	no	si	Amino acid metabolism	acetylornithine aminotransferase	0.667	0.0	-0.667	solo_iJA1121			
+bm00127	rxn01636_c0	1	interna	no	si	Amino acid metabolism	glutamate N-acetyltransferase / amino-acid N-acetyltransferase	0.667	-0.0	-0.667	solo_iJA1121			
+bm00128	rxn01019_c0	1	interna	no	si	Amino acid metabolism	ornithine carbamoyltransferase	0.667	2.325	1.658	ambos			
+bm00129	rxn01434_c0	1	interna	no	si	Amino acid metabolism	argininosuccinate synthase (argG)	0.667	2.325	1.658	ambos			
+bm00130	rxn00802_c0	1	interna	no	si	Amino acid metabolism	argininosuccinate lyase (argH)	0.667	2.325	1.658	ambos			
+bm00131	rxn00394_c0	1	interna	no	si	Amino acid metabolism	arginase (rocF)	0.0	0.0	0.0	ninguno			
+bm00132	rxn00405_c0	1	interna	no	si	Amino acid metabolism	arginine decarboxylase/L-arginine carboxylyase	0.0	0.088	0.088	solo_gapseq			
+bm00134	rxn00560_c0	1	interna	no	si	Amino acid metabolism	Urea:carbon-dioxide ligase (ADP-forming)	0.0	0.0	0.0	ninguno			
+bm00135	rxn00002_c0	1	interna	no	si	Amino acid metabolism	allophanate hydrolase	0.0	0.0	0.0	ninguno			
+bm00136	rxn00467_c0	1	interna	no	si	Amino acid metabolism	ornithine-oxo-acid transaminase	0.0	-2.325	-2.325	solo_gapseq			
+bm00137	rxn00183_c0	1	interna	no	si	Amino acid metabolism	1-pyrroline-5-carboxylate dehydrogenase (putA)	-0.724	0.0	0.724	solo_iJA1121			
+bm00138	rxn00179_c0	1	interna	no	si	Amino acid metabolism	glutamate 5-kinase (ProB)	0.0	4.187	4.187	solo_gapseq			
+bm00139	rxn02373_c0	1	interna	no	si	Amino acid metabolism	glutamate-5-semialdehyde dehydrogenase (proA)	0.0	4.187	4.187	solo_gapseq			
+bm00140	rxn02374_c0	1	interna	no	si	Amino acid metabolism	non enzymatic	0.724	1.862	1.138	ambos			
+bm00141	rxn00503_c0;rxn00504_c0	1;2	interna	no	si	Amino acid metabolism	1-pyrroline-5-carboxylate dehydrogenase (putA)	0.0	0.0	0.0	ninguno			
+bm00142	rxn13741_c0	2	interna	no	si	Amino acid metabolism	proline dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00143	rxn00931_c0;rxn00929_c0	1;2	interna	no	si	Amino acid metabolism	pyrroline-5-carboxylate reductase (proC)	0.724	1.862	1.138	ambos			
+bm00144	rxn00929_c0;rxn00931_c0	1;2	interna	no	si	Amino acid metabolism	pyrroline-5-carboxylate reductase (proC)	0.0	1.862	1.862	solo_gapseq			
+bm00146	rxn01851_c0;rxn01459_c0	1;2	interna	no	si	Amino acid metabolism	aldehyde dehydrogenase (NAD+)	0.0	0.0	0.0	ninguno			
+bm00148	rxn02358_c0;rxn02356_c0	1;2	interna	no	si	Amino acid metabolism	pyrroline-5-carboxylate reductase (proC) / NADP	0.0	0.0	0.0	ninguno			
+bm00149	rxn02356_c0;rxn02358_c0	1;2	interna	no	si	Amino acid metabolism	pyrroline-5-carboxylate reductase (proC)	0.0	0.0	0.0	ninguno			
+bm00150	rxn00504_c0;rxn00503_c0	1;2	interna	no	si	Amino acid metabolism	1-pyrroline-5-carboxylate dehydrogenase (putA)	0.0	0.0	0.0	ninguno			
+bm00153	rxn15507_c0	1	interna	no	si	Amino acid metabolism	aspartate aminotransferase	0.0	0.0	0.0	ninguno			
+bm00155	rxn15044_c0	1	interna	si	si	Amino acid metabolism	2-dehydro-3-deoxyphosphogluconate aldolase / 4-hydroxy-2-oxoglutarate aldolase	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+bm00156	rxn00856_c0;rxn07225_c0	1	interna	no	si	Amino acid metabolism	putrescine aminotransferase	0.0	0.0	0.0	ninguno			
+bm00157	rxn01459_c0;rxn01851_c0	1;2	interna	no	si	Amino acid metabolism	aldehyde dehydrogenase (NAD+)	0.0	0.0	0.0	ninguno			
+bm00158	rxn00858_c0	1	interna	no	si	Amino acid metabolism	agmatinase (speB)	0.0	-0.088	-0.088	solo_gapseq			
+bm00160	rxn00789_c0	1	interna	no	si	Amino acid metabolism	ATP phosphoribosyltransferase	-0.368	-0.948	-0.58	ambos			
+bm00161	rxn02834_c0	1	interna	no	si	Amino acid metabolism	phosphoribosyl-ATP pyrophosphohydrolase / phosphoribosyl-AMP cyclohydrolase (hisIE)	0.368	0.948	0.58	ambos			
+bm00162	rxn02835_c0	1	interna	no	si	Amino acid metabolism	phosphoribosyl-ATP pyrophosphohydrolase / phosphoribosyl-AMP cyclohydrolase (hisIE)	0.368	0.948	0.58	ambos			
+bm00163	rxn03175_c0	1	interna	no	si	Amino acid metabolism	phosphoribosylformimino-5-aminoimidazole carboxamide ribotide isomerase	0.368	0.948	0.58	ambos			
+bm00164	rxn03135_c0	1	interna	no	si	Amino acid metabolism	glutamine amidotransferase (hisH):cyclase (hisF)	0.368	0.948	0.58	ambos			
+bm00165	rxn02473_c0	1	interna	no	si	Amino acid metabolism	imidazoleglycerol-phosphate dehydratase	0.368	0.948	0.58	ambos			
+bm00166	rxn02320_c0	1	interna	no	si	Amino acid metabolism	histidinol-phosphate aminotransferase (hisC)	0.368	0.948	0.58	ambos			
+bm00167	rxn02160_c0	1	interna	no	si	Amino acid metabolism	histidinol-phosphatase (PHP family)	0.368	0.948	0.58	ambos			
+bm00168	rxn00859_c0	1	interna	no	si	Amino acid metabolism	histidinol dehydrogenase (hisD)	0.368	0.948	0.58	ambos			
+bm00169	rxn00867_c0	1	interna	no	si	Amino acid metabolism	L-Histidine ammonia-lyase	0.0	0.0	0.0	ninguno			
+bm00170	rxn02085_c0	1	interna	no	si	Amino acid metabolism	urocanate hydratase	0.0	0.0	0.0	ninguno			
+bm00171	rxn01642_c0	1	interna	no	si	Amino acid metabolism	imidazolonepropionase	0.0	0.0	0.0	ninguno			
+bm00172	rxn01332_c0	1	interna	si	si	Amino acid metabolism	3-deoxy-7-phosphoheptulonate synthase (aroA)	1.54	4.173	2.633	ambos	1.5 a 1.5	4.2 a 4.2	si
+bm00173	rxn02212_c0	1	interna	no	si	Amino acid metabolism	3-dehydroquinate synthase (aroC)	1.54	4.173	2.633	ambos			
+bm00174	rxn02213_c0	1	interna	no	si	Amino acid metabolism	3-dehydroquinate dehydratase I/II	1.54	4.173	2.633	ambos			
+bm00175	rxn01740_c0;rxn04662_c0	1;2	interna	no	si	Amino acid metabolism	shikimate 5-dehydrogenase	1.54	4.173	2.633	ambos			
+bm00176	rxn01739_c0	1	interna	no	si	Amino acid metabolism	shikimate kinase	1.54	4.173	2.633	ambos			
+bm00177	rxn02476_c0	1	interna	no	si	Amino acid metabolism	3-phosphoshikimate 1-carboxyvinyltransferase (aroA)	1.54	4.173	2.633	ambos			
+bm00178	rxn01255_c0	1	interna	no	si	Amino acid metabolism	chorismate synthase	1.54	4.173	2.633	ambos			
+bm00179	rxn00727_c0	1	interna	no	si	Amino acid metabolism	anthranilate synthase component I	-34.444	0.0	34.444	solo_iJA1121			
+bm00180	rxn00791_c0	1	interna	no	si	Amino acid metabolism	anthranilate phosphoribosyltransferase	0.245	0.63	0.385	ambos			
+bm00181	rxn02508_c0	1	interna	no	si	Amino acid metabolism	phosphoribosylanthranilate isomerase	0.245	0.63	0.385	ambos			
+bm00182	rxn02507_c0	1	interna	no	si	Amino acid metabolism	indole-3-glycerol phosphate synthase	0.245	0.63	0.385	ambos			
+bm00183	rxn01964_c0	1	interna	no	si	Amino acid metabolism	tryptophan synthase	0.245	0.63	0.385	ambos			
+bm00184	rxn00474_c0	1	interna	no	si	Amino acid metabolism	L-serine hydro-lyase (adding indole; L-tryptophan-forming)	0.0	0.0	0.0	ninguno			
+bm00186	rxn01256_c0	1	interna	no	si	Amino acid metabolism	3-deoxy-7-phosphoheptulonate synthase / chorismate mutase (aroG, aroA)	1.292	3.322	2.03	ambos			
+bm00187	rxn01000_c0	1	interna	no	si	Amino acid metabolism	prephenate hydro-lyase (decarboxylating; phenylpyruvate-forming)	0.793	0.0	-0.793	solo_iJA1121			
+bm00188	rxn00493_c0	1	interna	no	si	Amino acid metabolism	histidinol-phosphate aminotransferase (hisC)/aspartate aminotransferase (aspB)	0.793	0.0	-0.793	solo_iJA1121			
+bm00189	rxn01268_c0	1	interna	no	si	Amino acid metabolism	prephenate dehydrogenase (tyrA2)	0.499	1.284	0.785	ambos			
+bm00190	rxn00527_c0	1	interna	no	si	Amino acid metabolism	histidinol-phosphate aminotransferase (hisC)/aspartate aminotransferase (aspB)	0.499	1.284	0.785	ambos			
+bm00191	rxn01156_c0	1	interna	no	si	Amino acid metabolism	D-alanine transaminase	0.0	0.0	0.0	ninguno			
+bm00193	rxn01003_c0	1	interna	no	si	Amino acid metabolism	phenylpyruvate carboxy-lyase (phenylacetaldehyde-forming)	0.0	0.0	0.0	ninguno			
+bm00194	rxn01840_c0;rxn01841_c0	1;2	interna	no	si	Amino acid metabolism	Phenylacetaldehyde:NAD+ oxidoreductase	0.0	0.0	0.0	ninguno			
+bm00195	rxn00478_c0	1	interna	no	si	Amino acid metabolism	L-tryptophan:oxygen 2,3-oxidoreductase (decyclizing)	0.0	0.0	0.0	ninguno			
+bm00196	rxn02767_c0	1	interna	no	si	Amino acid metabolism	formylkynurenine hydrolase	0.0	0.0	0.0	ninguno			
+bm00197	rxn00728_c0	1	interna	no	si	Amino acid metabolism	L-kynurenine hydrolase	0.0	0.0	0.0	ninguno			
+bm00198	rxn00269_c0	1	interna	no	si	Amino acid metabolism	glycine oxidase	0.0	0.0	0.0	ninguno			
+bm00199	rxn00433_c0	1	interna	no	si	Amino acid metabolism	sarcosine oxidase	0.0	0.0	0.0	ninguno			
+bm00202	rxn00671_c0	1	interna	no	si	Amino acid metabolism	malonate-semialdehyde dehydrogenase (acetylating) / methylmalonate-semialdehyde dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00203	rxn00429_c0	1	interna	no	si	Amino acid metabolism	aldehyde dehydrogenase (formaldehyde, NAD) formaldehyde dehydrogenase	-0.002	0.0	0.002	solo_iJA1121			
+bm00204	rxn06443_c0	1	interna	no	si	Amino acid metabolism	methionyl-tRNA synthetase	0.0	0.0	0.0	ninguno			
+bm00206	rxn01867_c0;rxn01868_c0	1;2	interna	no	si	Amino acid metabolism	betaine-aldehyde dehydrogenase (betB, gbsA)	0.0	0.0	0.0	ninguno			
+bm00207	rxn00742_c0	1	interna	no	si	Amino acid metabolism	L-cystathionine lysteine-lyase	1.982	0.0	-1.982	solo_iJA1121			
+bm00208	rxn12643_c0	1	interna	no	si	Amino acid metabolism	aminopeptidase	0.0	0.0	0.0	ninguno			
+bm00210	rxn00272_c0	1	interna	si	si	Amino acid metabolism	L-Alanine:glyoxylate aminotransferase	0.0	6.498	6.498	solo_gapseq	0.0 a 19991.1	0.0 a 11.2	no
+bm00212	rxn05108_c0	1	interna	no	si	Amino acid metabolism	aminotransferase	0.0	0.044	0.044	solo_gapseq			
+bm00213	rxn00726_c0	1	interna	no	si	Amino acid metabolism	anthranilate synthase component I	34.689	0.63	-34.058	ambos			
+bm00214	rxn00490_c0	1	interna	no	si	Amino acid metabolism	L-arogenate hydro-lyase (decarboxylating; L-phenylalanine-forming)	0.0	2.038	2.038	solo_gapseq			
+bm00216	rxn00468_c0	1	interna	no	si	Amino acid metabolism	ornithine-oxo-acid transaminase	0.0	0.0	0.0	ninguno			
+bm00218	rxn02302_c0	1	interna	no	si	Amino acid metabolism	cystathionine gamma-synthase (metB)	1.727	0.0	-1.727	solo_iJA1121			
+bm00220	rxn04092_c0	1	interna	no	si	Amino acid metabolism	glycine oxidase	0.0	0.0	0.0	ninguno			
+bm00221	rxn00657_c0	1	interna	no	si	Amino acid metabolism	4-aminobutyrate aminotransferase (gabT) / (S)-3-amino-2-methylpropionate transaminase (puuE)	0.0	0.0	0.0	ninguno			
+bm00222	rxn00673_c0	1	interna	no	si	Amino acid metabolism	acyl-CoA dehydrogenase	0.0	4.086	4.086	solo_gapseq			
+bm00223	rxn02181_c0	1	interna	no	si	Amino acid metabolism	enoyl-CoA hydratase	0.0	0.0	0.0	ninguno			
+bm00224	rxn00283_c0	1	interna	no	si	Amino acid metabolism	alanine racemase	1.791	2.244	0.454	ambos			
+bm00225	rxn01231_c0	1	interna	no	si	Amino acid metabolism	3-Sulfo-L-alanine carboxy-lyase (taurine-forming)	0.0	0.0	0.0	ninguno			
+bm00226	rxn03373_c0	1	interna	no	si	Amino acid metabolism	sulfate adenylyltransferase	0.0	0.0	0.0	ninguno			
+bm00231	rxn03379_c0	1	interna	no	si	Amino acid metabolism	cystathionine beta-lyase	0.0	0.0	0.0	ninguno			
+bm00232	rxn16206_c0	1	interna	no	si	Amino acid metabolism	5-methyltetrahydrofolate-homocysteine methyltransferase/5-methyltetrahydropteroyltriglutamate-homocysteine methyltransferase	0.0	0.0	0.0	ninguno			
+bm00233	rxn03263_c0	1	interna	no	si	Amino acid metabolism	methionine-gamma-lyase	0.0	0.0	0.0	ninguno			
+bm00240	rxn01153_c0	1	interna	no	si	Amino acid metabolism	glutaminase (glsA)	0.0	0.0	0.0	ninguno			
+bm00243	rxn00650_c0	1	interna	no	si	Amino acid metabolism	L-cysteinylglycine dipeptidase	0.0	0.0	0.0	ninguno			
+bm00244	rxn12639_c0	1	interna	no	si	Amino acid metabolism	aminopeptidase	0.0	0.0	0.0	ninguno			
+bm00245	rxn12642_c0	1	interna	no	si	Amino acid metabolism	aminopeptidase	0.0	0.0	0.0	ninguno			
+bm00246	rxn12633_c0	1	interna	no	si	Amino acid metabolism	aminopeptidase	0.0	0.0	0.0	ninguno			
+bm00247	rxn08775_c0	1	interna	no	si	Amino acid metabolism	aminopeptidase	0.0	0.0	0.0	ninguno			
+bm00250	rxn12637_c0	1	interna	no	si	Amino acid metabolism	aminopeptidase	0.0	0.0	0.0	ninguno			
+bm00251	rxn12646_c0	1	interna	no	si	Amino acid metabolism	aminopeptidase	0.0	0.0	0.0	ninguno			
+bm00254	rxn12635_c0	1	interna	no	si	Amino acid metabolism	aminopeptidase	0.0	0.0	0.0	ninguno			
+bm00256	rxn12641_c0	1	interna	no	si	Carbohydrate metabolism	aminopeptidase	0.0	0.0	0.0	ninguno			
+bm00259	rxn00558_c0;rxn02380_c0;rxn15364_c0	1	interna	si	si	Carbohydrate metabolism	D-glucose-6-phosphate aldose-ketose-isomerase	97.996	90.669	-7.327	ambos	-1.2 a 20000.0	-40000.0 a 40000.0	no
+bm00260	rxn00558_c0;rxn02380_c0;rxn15364_c0	1	interna	si	si	Carbohydrate metabolism	beta-D-Glucose 6-phosphate ketol-isomerase	0.0	90.669	90.669	solo_gapseq	-20000.0 a 99.2	-40000.0 a 40000.0	no
+bm00261	rxn00545_c0;rxn15493_c0	1	interna	si	si	Carbohydrate metabolism	6-phosphofructokinase	94.393	45.622	-48.771	ambos	0.0 a 94.4	0.0 a 103.6	no
+bm00262	rxn00549_c0;rxn15494_c0;rxn33589_c0	1	interna	si	si	Carbohydrate metabolism	fructose-bisphosphatase	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+bm00263	rxn00786_c0;rxn15116_c0	1	interna	si	si	Carbohydrate metabolism	fructose-bisphosphate aldolase	94.393	83.679	-10.715	ambos	-0.0 a 94.4	-0.0 a 179.9	no
+bm00269	rxn00704_c0;rxn12204_c0	1	interna	no	si	Carbohydrate metabolism	alpha-D-Glucose 1-phosphate 1,6-phosphomutase	1.24	3.225	1.985	ambos			
+bm00270	rxn00216_c0;rxn01169_c0;rxn15249_c0	1	interna	si	si	Carbohydrate metabolism	glucokinase	0.0	0.0	0.0	ninguno	0.0 a 99.2	0.0 a 0.0	no
+bm00271	rxn00747_c0	1	interna	si	si	Carbohydrate metabolism	triosephosphate isomerase (TIM)	-92.491	-79.674	12.817	ambos	-186.9 a -92.5	-89.7 a -76.0	si
+bm00272	rxn00781_c0;rxn00782_c0	1;2	interna	si	si	Carbohydrate metabolism	glyceraldehyde 3-phosphate dehydrogenase (gapA)	185.221	158.367	-26.853	ambos	180.7 a 185.2	-19692.8 a 20000.0	no
+bm00273	rxn01100_c0	1	interna	si	si	Carbohydrate metabolism	phosphoglycerate kinase (pgk)	185.221	158.367	-26.853	ambos	180.7 a 185.2	153.6 a 164.8	si
+bm00274	rxn00779_c0;rxn23850_c0	1;2	interna	si	si	Carbohydrate metabolism	glyceraldehyde-3-phosphate dehydrogenase (NADP) (gapN)	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+bm00275	rxn01106_c0	1	interna	si	si	Carbohydrate metabolism	phosphoglycerate mutase	-180.747	-153.684	27.063	ambos	-185.2 a -180.7	-161.1 a -153.6	si
+bm00276	rxn00459_c0	1	interna	si	si	Carbohydrate metabolism	enolase (eno)	180.747	153.684	-27.063	ambos	180.7 a 185.2	153.6 a 161.1	si
+bm00277	rxn00148_c0;rxn00304_c0	1;2	interna	si	si	Carbohydrate metabolism	pyruvate kinase (pyk)	73.73	2.798	-70.932	ambos	0.0 a 867.3	0.0 a 35.0	no
+bm00278	rxn00500_c0	1	interna	no	si	Carbohydrate metabolism	L-lactate dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00279	rxn00175_c0	1	interna	si	si	Carbohydrate metabolism	acetyl-CoA synthetase (acs)	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 51.8	no
+bm00280	rxn00543_c0;rxn00536_c0	1;2	interna	no	si	Carbohydrate metabolism	alcohol dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00281	rxn00250_c0	1	interna	si	si	Carbohydrate metabolism	pyruvate carboxylase	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+bm00282	rxn00247_c0	1	interna	si	si	Carbohydrate metabolism	phosphoenolpyruvate carboxykinase	0.0	-35.167	-35.167	solo_gapseq	0.0 a 694.3	-52.7 a -35.2	si
+bm00283	rxn00256_c0	1	interna	si	si	Carbohydrate metabolism	citrate synthase (gltA)	131.637	59.051	-72.586	ambos	-562.6 a 136.1	0.0 a 67.3	no
+bm00284	rxn00973_c0;rxn15171_c0;rxn15172_c0	1	interna	si	si	Carbohydrate metabolism	aconitate hydratase 1	131.637	59.051	-72.586	ambos	-562.6 a 136.1	-60000.0 a 60000.0	no
+bm00285	rxn00199_c0	1	interna	no	si	Carbohydrate metabolism	isocitrate dehydrogenase (icd)	131.637	0.0	-131.637	solo_iJA1121			
+bm00286	rxn01387_c0;rxn15278_c0;rxn15279_c0	1	interna	no	si	Carbohydrate metabolism	isocitrate:NADP+ oxidoreductase	131.637	0.0	-131.637	solo_iJA1121			
+bm00288	rxn00441_c0	1	interna	no	si	Carbohydrate metabolism	oxoglutarate dehydrogenase (succinyl-transferring)	0.0	0.0	0.0	ninguno			
+bm00290	rxn15694_c0	1	interna	no	si	Carbohydrate metabolism	enzyme N6-(dihydrolipoyl)lysine:NAD+ oxidoreductase	11.833	0.0	-11.833	solo_iJA1121			
+bm00291	rxn31312_c0	1	interna	si	si	Carbohydrate metabolism	2-oxoacid oxidoreductase (ferredoxin)	0.0	0.115	0.115	solo_gapseq	-20000.0 a 0.0	-156.6 a 45.0	no
+bm00292	rxn00285_c0;rxn00306_c0	1;2	interna	si	si	Carbohydrate metabolism	succinyl-CoA synthetase	-138.236	-41.9	96.336	ambos	-138.7 a -133.8	-20000.0 a 40000.0	no
+bm00293	rxn08527_c0;rxn08528_c0;rxn09272_c0;rxn09417_c0;rxn10619_c0	2	interna	si	si	Carbohydrate metabolism	succinate:acceptor oxidoreductase	138.821	44.313	-94.508	ambos	138.8 a 143.8	44.2 a 51.7	si
+bm00294	rxn00799_c0	1	interna	si	si	Carbohydrate metabolism	fumarate hydratase	140.668	50.382	-90.286	ambos	140.7 a 20000.0	50.3 a 20000.0	no
+bm00295	rxn00248_c0	1	interna	si	si	Carbohydrate metabolism	malate dehydrogenase	140.668	50.382	-90.286	ambos	-553.6 a 20000.0	40.2 a 20000.0	no
+bm00296	rxn00604_c0;rxn01975_c0;rxn15072_c0;rxn10902_c0	1;2	interna	si	si	Carbohydrate metabolism	glucose-6-phosphate 1-dehydrogenase (zwf)	0.0	0.0	0.0	ninguno	0.0 a 0.0	-60000.0 a 80000.0	no
+bm00297	rxn01476_c0	1	interna	si	si	Carbohydrate metabolism	6-phosphogluconolactonase	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+bm00298	rxn01115_c0;rxn11040_c0	1;2	interna	si	si	Carbohydrate metabolism	6-phosphogluconate dehydrogenase (gnd)	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+bm00299	rxn03644_c0	1	interna	no	si	Carbohydrate metabolism	6-phospho-3-hexuloisomerase	-0.002	0.149	0.151	ambos			
+bm00300	rxn03643_c0	1	interna	no	si	Carbohydrate metabolism	3-hexulose-6-phosphate synthase (hxlA)	-0.002	0.149	0.151	ambos			
+bm00301	rxn00785_c0;rxn15271_c0	1	interna	si	si	Carbohydrate metabolism	transketolase (tktA, tktB)	-1.68	-4.47	-2.79	ambos	-1.7 a -1.7	-40000.0 a 39998.4	no
+bm00302	rxn01333_c0	1	interna	si	si	Carbohydrate metabolism	transaldolase	-0.141	-0.297	-0.156	ambos	-0.1 a -0.1	-52.1 a 3.4	no
+bm00303	rxn01200_c0;rxn15228_c0	1	interna	si	si	Carbohydrate metabolism	transketolase (tktA, tktB)	-0.141	-0.297	-0.156	ambos	-0.1 a -0.1	-40000.0 a 40000.0	no
+bm00304	rxn01116_c0	1	interna	si	si	Carbohydrate metabolism	ribulose-phosphate 3-epimerase	-1.821	-4.767	-2.946	ambos	-1.8 a -1.8	-4.9 a 2.6	no
+bm00305	rxn00777_c0;rxn15114_c0	1	interna	si	si	Carbohydrate metabolism	D-Ribose-5-phosphate ketol-isomerase	-1.82	-4.695	-2.876	ambos	-1.8 a -1.8	-40000.0 a 39990.7	no
+bm00306	rxn00770_c0;rxn15108_c0	1	interna	no	si	Carbohydrate metabolism	ribose-phosphate pyrophosphokinase	0.0	5.09	5.09	solo_gapseq			
+bm00307	rxn01987_c0	1	interna	no	si	Carbohydrate metabolism	ribokinase	0.0	0.0	0.0	ninguno			
+bm00308	rxn00778_c0;rxn15115_c0	1	interna	no	si	Carbohydrate metabolism	phosphoglucomutase	1.96	-0.098	-2.058	ambos			
+bm00309	rxn00784_c0	1	interna	no	si	Carbohydrate metabolism	deoxyribose-phosphate aldolase	-0.22	-0.142	0.077	ambos			
+bm00310	rxn00772_c0	1	interna	no	si	Carbohydrate metabolism	ATP:D-ribose 5-phosphotransferase	0.0	0.0	0.0	ninguno			
+bm00311	rxn01986_c0	1	interna	no	si	Carbohydrate metabolism	phosphopentomutase (deoB)	0.22	0.142	-0.077	ambos			
+bm00312	rxn01109_c0;rxn04945_c0;rxn15662_c0	2	interna	no	si	Carbohydrate metabolism	glucose 1-dehydrogenase (gdh)	0.0	0.0	0.0	ninguno			
+bm00313	rxn01107_c0;rxn12197_c0	1;2	interna	no	si	Carbohydrate metabolism	D-Glucono-1,5-lactone lactonohydrolase	0.0	0.0	0.0	ninguno			
+bm00314	rxn01275_c0	1	interna	no	si	Carbohydrate metabolism	gluconokinase	0.0	0.0	0.0	ninguno			
+bm00315	rxn01123_c0	1	interna	no	si	Carbohydrate metabolism	2-dehydro-3-deoxygluconokinase	0.0	0.0	0.0	ninguno			
+bm00316	rxn03884_c0	1	interna	si	si	Carbohydrate metabolism	2-dehydro-3-deoxyphosphogluconate aldolase / 4-hydroxy-2-oxoglutarate aldolase (eda)	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+bm00317	rxn01457_c0	1	interna	no	si	Carbohydrate metabolism	glucuronate isomerase (uxaC)	0.0	0.0	0.0	ninguno			
+bm00318	rxn01080_c0	1	interna	no	si	Carbohydrate metabolism	glucuronate isomerase (uxaC)	0.0	0.0	0.0	ninguno			
+bm00321	rxn00213_c0	1	interna	no	si	Carbohydrate metabolism	UTP-glucose-1-phosphate uridylyltransferase (galU)	1.24	3.225	1.985	ambos			
+bm00322	rxn00211_c0	1	interna	no	si	Carbohydrate metabolism	UDPglucose 6-dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00323	rxn01044_c0	1	interna	no	si	Carbohydrate metabolism	xylose isomerase	0.0	0.0	0.0	ninguno			
+bm00324	rxn01199_c0	1	interna	no	si	Carbohydrate metabolism	xylulokinase	0.0	0.0	0.0	ninguno			
+bm00325	rxn04082_c0	1	interna	no	si	Carbohydrate metabolism	L-ribulose-5-phosphate 4-epimerase (araD)	0.0	0.0	0.0	ninguno			
+bm00326	rxn01292_c0	1	interna	no	si	Carbohydrate metabolism	L-arabinose isomerase	0.0	0.0	0.0	ninguno			
+bm00329	rxn00546_c0;rxn15354_c0	1	interna	no	si	Carbohydrate metabolism	mannitol-1-phosphate 5-dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00331	rxn01329_c0	1	interna	no	si	Carbohydrate metabolism	phosphomannomutase	0.0	0.0	0.0	ninguno			
+bm00333	rxn01492_c0	1	interna	no	si	Carbohydrate metabolism	1-phosphofructokinase	0.0	0.0	0.0	ninguno			
+bm00334	rxn01870_c0	1	interna	no	si	Carbohydrate metabolism	fructose-bisphosphate aldolase	0.764	6.106	5.342	ambos			
+bm00335	rxn01385_c0	1	interna	no	si	Carbohydrate metabolism	Sorbitol dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00336	rxn00547_c0;rxn15081_c0	1	interna	no	si	Carbohydrate metabolism	fructokinase (scrK)	0.0	0.0	0.0	ninguno			
+bm00337	rxn00808_c0;rxn15121_c0	1	interna	no	si	Carbohydrate metabolism	galactokinase	0.0	0.0	0.0	ninguno			
+bm00338	rxn00701_c0	1	interna	no	si	Carbohydrate metabolism	glucokinase	0.0	0.0	0.0	ninguno			
+bm00339	rxn00214_c0	1	interna	no	si	Carbohydrate metabolism	UDP-glucose 4-epimerase (galE)	0.0	0.0	0.0	ninguno			
+bm00340	rxn00817_c0;rxn15138_c0;rxn15139_c0	1	interna	no	si	Carbohydrate metabolism	alpha-galactosidase	0.0	0.0	0.0	ninguno			
+bm00341	rxn03838_c0;rxn15541_c0	1	interna	no	si	Carbohydrate metabolism	alpha-galactosidase	0.0	0.0	0.0	ninguno			
+bm00342	rxn02596_c0;rxn15418_c0	1	interna	no	si	Carbohydrate metabolism	alpha-galactosidase	0.0	0.0	0.0	ninguno			
+bm00343	rxn02597_c0	1	interna	no	si	Carbohydrate metabolism	beta-fructofuranosidase (sacA)	0.0	0.0	0.0	ninguno			
+bm00344	rxn00818_c0;rxn15141_c0	1	interna	no	si	Carbohydrate metabolism	alpha-galactosidase	0.0	0.0	0.0	ninguno			
+bm00345	rxn01737_c0	1	interna	no	si	Carbohydrate metabolism	beta-fructofuranosidase (sacA)	0.0	0.0	0.0	ninguno			
+bm00346	rxn00575_c0;rxn15067_c0;rxn15068_c0	1	interna	no	si	Carbohydrate metabolism	alpha-glucosidase/beta-fructofuranosidase (sacA)	0.0	0.0	0.0	ninguno			
+bm00347	rxn02760_c0	1	interna	no	si	Carbohydrate metabolism	beta-fructofuranosidase (sacA)	0.0	0.0	0.0	ninguno			
+bm00348	rxn02093_c0;rxn15380_c0	1	interna	no	si	Carbohydrate metabolism	alpha-galactosidase	0.0	0.0	0.0	ninguno			
+bm00349	rxn00977_c0	1	interna	no	si	Carbohydrate metabolism	alpha-galactosidase	0.0	0.0	0.0	ninguno			
+bm00350	rxn00819_c0;rxn15143_c0	1	interna	no	si	Carbohydrate metabolism	alpha-galactosidase	0.0	0.0	0.0	ninguno			
+bm00351	rxn00890_c0;rxn15153_c0	1	interna	no	si	Carbohydrate metabolism	alpha-galactosidase	0.0	0.0	0.0	ninguno			
+bm00352	rxn00606_c0;rxn15074_c0	1	interna	si	si	Carbohydrate metabolism	trehalose-6-phosphate hydrolase	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+bm00358	rxn08044_c0	1	interna	no	si	Carbohydrate metabolism	N-acetylmuramic acid 6-phosphate etherase	0.0	0.0	0.0	ninguno			
+bm00359	rxn01484_c0	1	interna	no	si	Carbohydrate metabolism	N-acetylglucosamine-6-phosphate deacetylase	0.0	0.0	0.0	ninguno			
+bm00360	rxn01485_c0	1	interna	no	si	Carbohydrate metabolism	phosphoglycerate mutase (gpm)	1.783	2.075	0.291	ambos			
+bm00361	rxn03638_c0	1	interna	no	si	Carbohydrate metabolism	bifunctional UDP-N-acetylglucosamine pyrophosphorylase / Glucosamine-1-phosphate N-acetyltransferase	1.783	2.075	0.291	ambos			
+bm00362	rxn00293_c0	1	interna	no	si	Carbohydrate metabolism	bifunctional UDP-N-acetylglucosamine pyrophosphorylase / Glucosamine-1-phosphate N-acetyltransferase	1.783	2.075	0.291	ambos			
+bm00363	rxn00297_c0	1	interna	no	si	Carbohydrate metabolism	UDP-N-acetylglucosamine 2-epimerase (wecB)	0.044	0.057	0.012	ambos			
+bm00366	rxn00461_c0	1	interna	no	si	Carbohydrate metabolism	UDP-N-acetylglucosamine 1-carboxyvinyltransferase (murA)	0.571	0.019	-0.552	ambos			
+bm00367	rxn02285_c0;rxn02284_c0	1;2	interna	no	si	Carbohydrate metabolism	UDP-N-acetylmuramate dehydrogenase	0.571	0.019	-0.552	ambos			
+bm00368	rxn00552_c0;rxn15061_c0	1	interna	no	si	Carbohydrate metabolism	glucosamine-6-phosphate deaminase (nagB)	0.0	0.0	0.0	ninguno			
+bm00369	rxn00555_c0;rxn15064_c0	1	interna	no	si	Carbohydrate metabolism	glucosamine-fructose-6-phosphate aminotransferase (isomerizing) (glmS)	1.783	2.075	0.291	ambos			
+bm00370	rxn00159_c0;rxn00161_c0	1;2	interna	si	si	Carbohydrate metabolism	malate dehydrogenase (oxaloacetate-decarboxylating)	0.0	0.0	0.0	ninguno	0.0 a 694.3	0.0 a 35.0	no
+bm00371	rxn00330_c0	1	interna	si	si	Carbohydrate metabolism	malate synthase	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+bm00372	rxn00251_c0	1	interna	si	si	Carbohydrate metabolism	phosphoenolpyruvate carboxylase	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+bm00373	rxn00147_c0	1	interna	si	si	Carbohydrate metabolism	pyruvate, water dikinase	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+bm00375	rxn00173_c0	1	interna	si	si	Carbohydrate metabolism	phosphate acetyltransferase (pta)	-144.729	0.0	144.729	solo_iJA1121	-20000.0 a 19996.2	-20000.0 a 20000.0	no
+bm00376	rxn00225_c0	1	interna	si	si	Carbohydrate metabolism	acetate kinase	0.0	0.0	0.0	ninguno	0.0 a 0.0	-20000.0 a 20000.0	no
+bm00380	rxn00336_c0;rxn15045_c0;rxn15046_c0	1	interna	si	si	Carbohydrate metabolism	isocitrate lyase	0.0	0.0	0.0	ninguno	0.0 a 8.9	-60000.0 a 60000.0	no
+bm00386	rxn00371_c0	1	interna	no	si	Carbohydrate metabolism	formate dehydrogenase	0.0	0.53	0.53	solo_gapseq			
+bm00387	rxn01453_c0	1	interna	no	si	Carbohydrate metabolism	acetoacetyl-CoA reductase	0.0	0.0	0.0	ninguno			
+bm00390	rxn00985_c0	1	interna	no	si	Carbohydrate metabolism	acetate kinase	0.0	0.0	0.0	ninguno			
+bm00391	rxn00176_c0	1	interna	no	si	Carbohydrate metabolism	acetate---CoA ligase	0.0	0.0	0.0	ninguno			
+bm00392	rxn00226_c0	1	interna	no	si	Carbohydrate metabolism	acetate---CoA ligase	0.0	0.0	0.0	ninguno			
+bm00393	rxn00675_c0	1	interna	no	si	Carbohydrate metabolism	acetate---CoA ligase	0.0	0.0	0.0	ninguno			
+bm00394	rxn00986_c0	1	interna	no	si	Carbohydrate metabolism	acetate---CoA ligase	0.0	0.0	0.0	ninguno			
+bm00395	rxn00670_c0	1	interna	no	si	Carbohydrate metabolism	phosphate acetyltransferase (pta)	0.0	0.0	0.0	ninguno			
+bm00397	rxn00501_c0;rxn00502_c0	1;2	interna	no	si	Carbohydrate metabolism	malonate-semialdehyde dehydrogenase (acetylating) / methylmalonate-semialdehyde dehydrogenase	67.35	0.0	-67.35	solo_iJA1121			
+bm00398	rxn00875_c0	1	interna	si	si	Carbohydrate metabolism	acetate CoA-transferase	0.0	0.0	0.0	ninguno	0.0 a 0.0	-20000.0 a 20000.0	no
+bm00399	rxn01236_c0	1	interna	no	si	Carbohydrate metabolism	butyrate kinase	0.0	0.0	0.0	ninguno			
+bm00400	rxn00871_c0	1	interna	no	si	Carbohydrate metabolism	phosphate butyryltransferase	0.0	0.0	0.0	ninguno			
+bm00401	rxn01451_c0;rxn01452_c0	1;2	interna	no	si	Carbohydrate metabolism	3-hydroxybutyryl-CoA dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00402	rxn01452_c0;rxn01451_c0	1;2	interna	no	si	Carbohydrate metabolism	3-hydroxybutyryl-CoA dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00404	rxn15383_c0	1	interna	no	si	Carbohydrate metabolism	acetolactate decarboxylase	0.0	0.0	0.0	ninguno			
+bm00406	rxn07243_c0	1	interna	no	si	Carbohydrate metabolism	myo-inositol-phosphate phosphohydrolase	0.0	0.0	0.0	ninguno			
+bm00407	rxn00879_c0	1	interna	no	si	Carbohydrate metabolism	myo-Inositol:NAD+ 2-oxidoreductase	0.0	0.0	0.0	ninguno			
+bm00409	rxn02007_c0	1	interna	no	si	Carbohydrate metabolism	inosose dehydratase	0.0	0.0	0.0	ninguno			
+bm00410	rxn12147_c0	1	interna	no	si	Carbohydrate metabolism	3D-(3,5/4)-trihydroxycyclohexane-1,2-dione acylhydrolase (ring-opening)	0.0	0.0	0.0	ninguno			
+bm00411	rxn12146_c0	1	interna	no	si	Carbohydrate metabolism	5-deoxy-glucuronate isomerase	0.0	0.0	0.0	ninguno			
+bm00414	rxn00506_c0;rxn00507_c0	1;2	interna	no	si	Carbohydrate metabolism	aldehyde dehydrogenase (NAD+)	0.0	0.0	0.0	ninguno			
+bm00415	rxn01763_c0	1	interna	no	si	Carbohydrate metabolism	L-ribulokinase	0.0	0.0	0.0	ninguno			
+bm00416	rxn02314_c0	1	interna	no	si	Carbohydrate metabolism	6-phosphofructokinase (pfk)/1-phosphofructokinase (fruK)	0.0	0.0	0.0	ninguno			
+bm00417	rxn00223_c0;rxn15035_c0;rxn15087_c0	1	interna	no	si	Carbohydrate metabolism	alpha-D-Glucose aldose-ketose-isomerase	0.764	6.106	5.342	ambos			
+bm00418	rxn00695_c0	1	interna	no	si	Carbohydrate metabolism	ADP-glucose synthase	0.0	0.0	0.0	ninguno			
+bm00419	rxn00295_c0	1	interna	no	si	Carbohydrate metabolism	uridine 5'-diphospho-N-acetylglucosamine-4-epimerase	0.548	0.566	0.018	ambos			
+bm00420	rxn01280_c0;rxn01281_c0	1;2	interna	no	si	Carbohydrate metabolism	2-hydroxy-3-oxopropionate reductase	0.0	0.0	0.0	ninguno			
+bm00421	rxn01281_c0;rxn01280_c0	1;2	interna	no	si	Carbohydrate metabolism	2-hydroxy-3-oxopropionate reductase	-0.001	0.0	0.001	solo_iJA1121			
+bm00422	rxn00979_c0	1	interna	no	si	Carbohydrate metabolism	glycolaldehyde dehydrogenase	0.002	0.133	0.131	ambos			
+bm00423	rxn02122_c0	1	interna	no	si	Carbohydrate metabolism	aldehyde dehydrogenase (NAD+)	0.0	0.0	0.0	ninguno			
+bm00424	rxn00787_c0	1	interna	si	si	Carbohydrate metabolism	D-tagatose 1,6-bisphosphate D-glyceraldehyde-3-phosphate-lyase (glycerone-phosphate-forming)	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+bm00425	rxn00908_c0	1	interna	no	si	Carbohydrate metabolism	glycine cleavage system	0.0	0.0	0.0	ninguno			
+bm00426	rxn00816_c0;rxn15230_c0;rxn35560_c0	1	interna	no	si	Carbohydrate metabolism	beta-galactosidase	0.0	0.0	0.0	ninguno			
+bm00428	rxn00022_c0;rxn15010_c0	1	interna	no	si	Carbohydrate metabolism	alpha-glucosidase	0.0	-0.0	-0.0	ninguno			
+bm00430	rxn01011_c0;rxn01013_c0	1;2	interna	no	si	Carbohydrate metabolism	glyoxylate reductase	-0.001	-6.366	-6.365	ambos			
+bm00431	rxn00512_c0;rxn00324_c0	1;2	interna	no	si	Carbohydrate metabolism	glyoxylate reductase	206.081	0.0	-206.081	solo_iJA1121			
+bm00432	rxn00010_c0	1	interna	no	si	Carbohydrate metabolism	glyoxalate carboligase	0.001	0.0	-0.001	solo_iJA1121			
+bm00433	rxn00990_c0	1	interna	si	si	Carbohydrate metabolism	acetate CoA-transferase	0.0	0.0	0.0	ninguno	0.0 a 0.0	-20000.0 a 20000.0	no
+bm00434	rxn02527_c0;rxn02528_c0	1;2	interna	no	si	Carbohydrate metabolism	retinol dehydrogenase 8	0.0	0.0	0.0	ninguno			
+bm00437	rxn01043_c0	1	interna	no	si	Carbohydrate metabolism	aldehyde reductase (Xylitol)	0.0	0.0	0.0	ninguno			
+bm00440	rxn15007_c0	1	interna	no	si	Carbohydrate metabolism	cellobiose beta-glucosidase	0.0	0.0	0.0	ninguno			
+bm00445	rxn08556_c0;rxn08557_c0;rxn08558_c0;rxn13709_c0	2	interna	no	si	Energy metabolism	glycerol-3-phosphate dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00446	rxn08900_c0;rxn08901_c0;rxn10985_c0	2	interna	si	si	Energy metabolism	malate dehydrogenase	0.0	0.0	0.0	ninguno	0.0 a 694.3	0.0 a 0.0	no
+bm00448	rxn08976_c0;rxn08977_c0;rxn08979_c0;rxn10995_c0;rxn36810_c0;rxn36919_c0	2	interna	no	si	Energy metabolism	NADH dehydrogenase (menaquinone-8 & 0 protons)	0.0	0.0	0.0	ninguno			
+bm00450	rxn08287_c0;rxn12494_c0;rxn90021_c0;rxn90145_c0	2	transporte	no	si	Energy metabolism	cytochrome aa3-600 menaquinol oxidase	86.726	165.953	79.227	ambos			
+bm00451	rxn08287_c0;rxn12494_c0;rxn90021_c0;rxn90145_c0	1;2	transporte	no	si	Energy metabolism	cytochrome oxidase bd (menaquinol-8: 2 protons)	52.095	165.953	113.858	ambos			
+bm00452	rxn35347_c0	2	transporte	no	si	Energy metabolism	cytochrome-c oxidase (H+/e- = 2)	0.0	0.0	0.0	ninguno			
+bm00453	rxn00001_c0	1	interna	no	si	Energy metabolism	inorganic pyrophosphatase	9.674	0.0	-9.674	solo_iJA1121			
+bm00454	rxn00104_c0	1	interna	no	si	Energy metabolism	polyphosphate kinase	0.0	-0.044	-0.044	solo_gapseq			
+bm00455	rxn09176_c0	1	interna	no	si	Energy metabolism	polyphosphate kinase	0.0	0.0	0.0	ninguno			
+bm00456	rxn00569_c0	2	interna	no	si	Energy metabolism	nitrite reductase (NAD(P)H)	0.0	0.0	0.0	ninguno			
+bm00459	rxn00102_c0	1	interna	no	si	Energy metabolism	carbonic anhydrase (cynT)	-6.341	0.0	6.341	solo_iJA1121			
+bm00460	rxn00379_c0	1	interna	no	si	Energy metabolism	sulfate adenylyltransferase	0.0	2.192	2.192	solo_gapseq			
+bm00461	rxn00361_c0	1	interna	no	si	Energy metabolism	adenylylsulfate kinase	0.0	0.0	0.0	ninguno			
+bm00462	rxn05239_c0	1	interna	no	si	Energy metabolism	phosphoadenosine phosphosulfate reductase	0.0	0.0	0.0	ninguno			
+bm00463	rxn00623_c0	1	interna	no	si	Energy metabolism	sulfite reductase (NADPH)	0.766	2.192	1.426	ambos			
+bm00465	rxn00193_c0	1	interna	no	si	Cell wall and Capsule	glutamate racemase	0.571	0.019	-0.552	ambos			
+bm00466	rxn02286_c0	1	interna	no	si	Cell wall and Capsule	UDP-N-acetylmuramate-alanine ligase	0.571	0.019	-0.552	ambos			
+bm00467	rxn02008_c0	1	interna	no	si	Cell wall and Capsule	UDP-N-acetylmuramoylalanine-D-glutamate ligase	0.571	0.019	-0.552	ambos			
+bm00468	rxn02011_c0	1	interna	no	si	Cell wall and Capsule	UDP-N-acetylmuramoylalanyl-D-glutamate-2,6-diaminopimelate ligase	0.571	0.019	-0.552	ambos			
+bm00469	rxn00851_c0	1	interna	no	si	Cell wall and Capsule	D-alanineD-Alanine ligase	0.571	0.0	-0.571	solo_iJA1121			
+bm00470	rxn03164_c0	1	interna	no	si	Fatty acid and Lipid	UDP-N-acetylmuramoylalanyl-D-glutamyl-2,6-diaminopimelate-D-alanyl-D-alanine ligase	0.571	0.019	-0.552	ambos			
+bm00471	rxn00533_c0	1	interna	no	si	Fatty acid and Lipid	acetyl-CoA carboxylase	4.185	0.0	-4.185	solo_iJA1121			
+bm00472	rxn05349_c0	1	interna	no	si	Fatty acid and Lipid	3-oxoacyl-[acyl-carrier-protein] synthase III (fabH)	0.0	0.0	0.0	ninguno			
+bm00473	rxn05465_c0	1	interna	no	si	Fatty acid and Lipid	[acyl-carrier-protein] S-malonyltransferase (mdcH)	4.185	1.687	-2.497	ambos			
+bm00474	rxn00946_c0	1	interna	no	si	Fatty acid and Lipid	Palmitoyl-CoA:oxygen 2-oxidoreductase	0.0	0.0	0.0	ninguno			
+bm00475	rxn03240_c0	1	interna	no	si	Fatty acid and Lipid	enoyl-CoA hydratase	-0.124	0.0	0.124	solo_iJA1121			
+bm00476	rxn03239_c0	1	interna	no	si	Fatty acid and Lipid	3-hydroxyacyl-CoA dehydrogenase	-0.124	0.0	0.124	solo_iJA1121			
+bm00477	rxn02804_c0	1	interna	no	si	Fatty acid and Lipid	acetyl-CoA acyltransferase (fadA)	-0.124	0.0	0.124	solo_iJA1121			
+bm00478	rxn02803_c0	1	interna	no	si	Fatty acid and Lipid	acyl-CoA dehydrogenase	0.0	-0.844	-0.844	solo_gapseq			
+bm00479	rxn03241_c0	1	interna	no	si	Fatty acid and Lipid	enoyl-CoA hydratase	-0.147	-0.844	-0.697	ambos			
+bm00480	rxn06777_c0	1	interna	no	si	Fatty acid and Lipid	3-hydroxyacyl-CoA dehydrogenase	-0.147	-0.844	-0.697	ambos			
+bm00481	rxn06510_c0	1	interna	no	si	Fatty acid and Lipid	acetyl-CoA acyltransferase (fadA)	-0.147	-0.844	-0.697	ambos			
+bm00482	rxn02720_c0	1	interna	no	si	Fatty acid and Lipid	acyl-CoA dehydrogenase	0.0	-0.844	-0.844	solo_gapseq			
+bm00483	rxn02911_c0	1	interna	no	si	Fatty acid and Lipid	enoyl-CoA hydratase	-0.147	-0.844	-0.697	ambos			
+bm00484	rxn03242_c0	1	interna	no	si	Fatty acid and Lipid	3-hydroxyacyl-CoA dehydrogenase	-0.147	-0.844	-0.697	ambos			
+bm00485	rxn03243_c0	1	interna	no	si	Fatty acid and Lipid	acetyl-CoA acyltransferase (fadA)	-0.147	-0.844	-0.697	ambos			
+bm00486	rxn03253_c0	1	interna	no	si	Fatty acid and Lipid	acyl-CoA dehydrogenase	0.0	-0.844	-0.844	solo_gapseq			
+bm00487	rxn03245_c0	1	interna	no	si	Fatty acid and Lipid	enoyl-CoA hydratase	-0.147	-0.844	-0.697	ambos			
+bm00488	rxn03244_c0	1	interna	no	si	Fatty acid and Lipid	3-hydroxyacyl-CoA dehydrogenase	-0.147	-0.844	-0.697	ambos			
+bm00489	rxn02680_c0	1	interna	no	si	Fatty acid and Lipid	acetyl-CoA acyltransferase (fadA)	0.0	-0.844	-0.844	solo_gapseq			
+bm00490	rxn02679_c0	1	interna	no	si	Fatty acid and Lipid	acyl-CoA dehydrogenase	0.0	-0.844	-0.844	solo_gapseq			
+bm00491	rxn03247_c0	1	interna	no	si	Fatty acid and Lipid	enoyl-CoA hydratase	-0.147	-0.844	-0.697	ambos			
+bm00492	rxn03246_c0	1	interna	no	si	Fatty acid and Lipid	3-hydroxyacyl-CoA dehydrogenase	-0.147	-0.844	-0.697	ambos			
+bm00493	rxn03248_c0	1	interna	no	si	Fatty acid and Lipid	acetyl-CoA acyltransferase (fadA)	-0.147	-0.844	-0.697	ambos			
+bm00494	rxn03251_c0	1	interna	no	si	Fatty acid and Lipid	acyl-CoA dehydrogenase	0.0	-0.844	-0.844	solo_gapseq			
+bm00495	rxn03250_c0	1	interna	no	si	Fatty acid and Lipid	enoyl-CoA hydratase	-0.147	-0.844	-0.697	ambos			
+bm00496	rxn03249_c0	1	interna	no	si	Fatty acid and Lipid	3-hydroxyacyl-CoA dehydrogenase	-0.147	-0.844	-0.697	ambos			
+bm00497	rxn00874_c0	1	interna	no	si	Fatty acid and Lipid	acetyl-CoA C-acetyltransferase (atoB)/acetyl-CoA acyltransferase (fadA)	-0.147	-0.844	-0.697	ambos			
+bm00498	rxn00872_c0	1	interna	no	si	Fatty acid and Lipid	acyl-CoA dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00499	rxn02167_c0	1	interna	no	si	Fatty acid and Lipid	enoyl-CoA hydratase	0.0	0.0	0.0	ninguno			
+bm00500	rxn00178_c0	1	interna	no	si	Fatty acid and Lipid	acetyl-CoA C-acetyltransferase (atoB)	0.0	-0.844	-0.844	solo_gapseq			
+bm00502	rxn00991_c0	1	interna	no	si	Fatty acid and Lipid	hydroxymethylglutaryl-CoA lyase	0.0	0.0	0.0	ninguno			
+bm00505	rxn00762_c0	1	interna	no	si	Fatty acid and Lipid	glycerol dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00506	rxn01286_c0	1	interna	no	si	Fatty acid and Lipid	aldehyde dehydrogenase (NAD+)	0.0	6.366	6.366	solo_gapseq			
+bm00507	rxn00765_c0;rxn00763_c0	1;2	interna	no	si	Fatty acid and Lipid	alcohol dehydrogenase (NADP+)	0.764	-0.26	-1.024	ambos			
+bm00508	rxn00615_c0	1	interna	no	si	Fatty acid and Lipid	glycerol kinase	0.0	0.0	0.0	ninguno			
+bm00509	rxn00611_c0;rxn00612_c0	1;2	interna	no	si	Fatty acid and Lipid	glycerol-3-phosphate dehydrogenase	-2.588	-10.022	-7.434	ambos			
+bm00513	rxn10205_c0	1	interna	no	si	Fatty acid and Lipid	isoheptadecanoyl-glycerol-3-phosphate O-acyltransferase	0.034	0.422	0.388	ambos			
+bm00514	rxn10206_c0	1	interna	no	si	Fatty acid and Lipid	anteisoheptadecanoyl-glycerol-3-phosphate O-acyltransferase	0.08	0.422	0.342	ambos			
+bm00519	rxn10211_c0	1	interna	no	si	Fatty acid and Lipid	palmitoyl-1-acylglycerol-3-phosphate O-acyltransferase	0.046	0.0	-0.046	solo_iJA1121			
+bm00520	rxn10212_c0	1	interna	no	si	Fatty acid and Lipid	myristoyl-1-acylglycerol-3-phosphate O-acyltransferase	0.011	0.844	0.832	ambos			
+bm00521	rxn10213_c0	1	interna	no	si	Fatty acid and Lipid	stearoyl-1-acylglycerol-3-phosphate O-acyltransferase	0.016	0.0	-0.016	solo_iJA1121			
+bm00522	rxn10214_c0	1	interna	no	si	Fatty acid and Lipid	isoheptadecanoyl-1-acylglycerol-3-phosphate O-acyltransferase	0.034	0.422	0.388	ambos			
+bm00523	rxn10215_c0	1	interna	no	si	Fatty acid and Lipid	anteisoheptadecanoyl-1-acylglycerol-3-phosphate O-acyltransferase	0.08	0.422	0.342	ambos			
+bm00524	rxn10216_c0	1	interna	no	si	Fatty acid and Lipid	isotetradecanoyl-1-acylglycerol-3-phosphate O-acyltransferase	0.005	0.0	-0.005	solo_iJA1121			
+bm00525	rxn10217_c0	1	interna	no	si	Fatty acid and Lipid	isopentadecanoyl-1-acylglycerol-3-phosphate O-acyltransferase	0.092	0.0	-0.092	solo_iJA1121			
+bm00526	rxn10218_c0	1	interna	no	si	Fatty acid and Lipid	anteisopentadecanoyl-1-acylglycerol-3-phosphate O-acyltransferase	0.156	0.0	-0.156	solo_iJA1121			
+bm00527	rxn10219_c0	1	interna	no	si	Fatty acid and Lipid	isohexadecanoyl-1-acylglycerol-3-phosphate O-acyltransferase	0.022	0.0	-0.022	solo_iJA1121			
+bm00528	rxn10220_c0	1	interna	no	si	Fatty acid and Lipid	isoheptadecanoyl-phosphatidate cytidylyltransferase	0.025	0.346	0.321	ambos			
+bm00529	rxn10221_c0	1	interna	no	si	Fatty acid and Lipid	anteisoheptadecanoyl-phosphatidate cytidylyltransferase	0.059	0.346	0.287	ambos			
+bm00530	rxn10222_c0	1	interna	no	si	Fatty acid and Lipid	isotetradecanoyl-phosphatidate cytidylyltransferase	0.004	0.0	-0.004	solo_iJA1121			
+bm00531	rxn10223_c0	1	interna	no	si	Fatty acid and Lipid	isopentadecanoyl-phosphatidate cytidylyltransferase	0.068	0.0	-0.068	solo_iJA1121			
+bm00532	rxn10224_c0	1	interna	no	si	Fatty acid and Lipid	anteisopentadecanoyl-phosphatidate cytidylyltransferase	0.116	0.0	-0.116	solo_iJA1121			
+bm00533	rxn10225_c0	1	interna	no	si	Fatty acid and Lipid	isohexadecanoyl-phosphatidate cytidylyltransferase	0.016	0.0	-0.016	solo_iJA1121			
+bm00534	rxn10226_c0	1	interna	no	si	Fatty acid and Lipid	isoheptadecanoyl-CDPdiacylglycerol-serine O-phosphatidyltransferase	0.018	0.087	0.068	ambos			
+bm00535	rxn10227_c0	1	interna	no	si	Fatty acid and Lipid	anteisoheptadecanoyl-CDPdiacylglycerol-serine O-phosphatidyltransferase	0.043	0.087	0.043	ambos			
+bm00540	rxn10232_c0	1	interna	no	si	Fatty acid and Lipid	isoheptadecanoyl-phosphatidylserine decarboxylase	0.018	0.087	0.068	ambos			
+bm00541	rxn10233_c0	1	interna	no	si	Fatty acid and Lipid	anteisoheptadecanoyl-phosphatidylserine decarboxylase	0.043	0.087	0.043	ambos			
+bm00542	rxn10234_c0	1	interna	no	si	Fatty acid and Lipid	isotetradecanoyl-phosphatidylserine decarboxylase	0.003	0.0	-0.003	solo_iJA1121			
+bm00543	rxn10235_c0	1	interna	no	si	Fatty acid and Lipid	isopentadecanoyl-phosphatidylserine decarboxylase	0.05	0.0	-0.05	solo_iJA1121			
+bm00544	rxn10236_c0	1	interna	no	si	Fatty acid and Lipid	anteisopentadecanoyl-phosphatidylserine decarboxylase	0.085	0.0	-0.085	solo_iJA1121			
+bm00545	rxn10237_c0	1	interna	no	si	Fatty acid and Lipid	isohexadecanoyl-phosphatidylserine decarboxylase	0.012	0.0	-0.012	solo_iJA1121			
+bm00546	rxn10238_c0	1	interna	no	si	Fatty acid and Lipid	isoheptadecanoyl-phosphatidic acid phosphatase	0.0	0.075	0.075	solo_gapseq			
+bm00547	rxn10239_c0	1	interna	no	si	Fatty acid and Lipid	anteisoheptadecanoyl-phosphatidic acid phosphatase	0.0	0.075	0.075	solo_gapseq			
+bm00561	rxn10253_c0	1	interna	no	si	Fatty acid and Lipid	isoheptadecanoyl-Diacylglycerol kinase	-0.009	0.0	0.009	solo_iJA1121			
+bm00562	rxn10254_c0	1	interna	no	si	Fatty acid and Lipid	anteisoheptadecanoyl-Diacylglycerol kinase	-0.021	0.0	0.021	solo_iJA1121			
+bm00563	rxn10255_c0	1	interna	no	si	Fatty acid and Lipid	isotetradecanoyl-Diacylglycerol kinase	-0.001	0.0	0.001	solo_iJA1121			
+bm00564	rxn10256_c0	1	interna	no	si	Fatty acid and Lipid	isopentadecanoyl-Diacylglycerol kinase	-0.023	0.0	0.023	solo_iJA1121			
+bm00565	rxn10257_c0	1	interna	no	si	Fatty acid and Lipid	anteisopentadecanoyl-Diacylglycerol kinase	-0.04	0.0	0.04	solo_iJA1121			
+bm00566	rxn10258_c0	1	interna	no	si	Fatty acid and Lipid	isohexadecanoyl-Diacylglycerol kinase	-0.006	0.0	0.006	solo_iJA1121			
+bm00567	rxn10259_c0	1	interna	no	si	Fatty acid and Lipid	isoheptadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	0.007	0.26	0.253	ambos			
+bm00568	rxn10260_c0	1	interna	no	si	Fatty acid and Lipid	anteisoheptadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	0.016	0.26	0.244	ambos			
+bm00569	rxn10261_c0	1	interna	no	si	Fatty acid and Lipid	isotetradecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	0.001	0.0	-0.001	solo_iJA1121			
+bm00570	rxn10262_c0	1	interna	no	si	Fatty acid and Lipid	isopentadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	0.018	0.0	-0.018	solo_iJA1121			
+bm00571	rxn10263_c0	1	interna	no	si	Fatty acid and Lipid	anteisopentadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	0.031	0.0	-0.031	solo_iJA1121			
+bm00572	rxn10264_c0	1	interna	no	si	Fatty acid and Lipid	isohexadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	0.004	0.0	-0.004	solo_iJA1121			
+bm00573	rxn10265_c0	1	interna	no	si	Fatty acid and Lipid	isoheptadecanoyl-Phosphatidylglycerophosphate phosphohydrolase	0.007	0.26	0.253	ambos			
+bm00574	rxn10266_c0	1	interna	no	si	Fatty acid and Lipid	anteisoheptadecanoyl-Phosphatidylglycerophosphate phosphohydrolase	0.016	0.26	0.244	ambos			
+bm00575	rxn10267_c0	1	interna	no	si	Fatty acid and Lipid	isotetradecanoyl-Phosphatidylglycerophosphate phosphohydrolase	0.001	0.0	-0.001	solo_iJA1121			
+bm00576	rxn10268_c0	1	interna	no	si	Fatty acid and Lipid	isopentadecanoyl-Phosphatidylglycerophosphate phosphohydrolase	0.018	0.0	-0.018	solo_iJA1121			
+bm00577	rxn10269_c0	1	interna	no	si	Fatty acid and Lipid	anteisopentadecanoyl-Phosphatidylglycerophosphate phosphohydrolase	0.031	0.0	-0.031	solo_iJA1121			
+bm00578	rxn10270_c0	1	interna	no	si	Fatty acid and Lipid	isohexadecanoyl-Phosphatidylglycerophosphate phosphohydrolase	0.004	0.0	-0.004	solo_iJA1121			
+bm00581	rxn10282_c0	1	interna	no	si	Fatty acid and Lipid	stearoyl-UDP-glucosyltransferase (monoglucosyl)	0.004	0.075	0.071	ambos			
+bm00582	rxn10283_c0	1	interna	no	si	Fatty acid and Lipid	isoheptadecanoyl-UDP-glucosyltransferase (monoglucosyl)	0.009	0.075	0.067	ambos			
+bm00583	rxn10284_c0	1	interna	no	si	Fatty acid and Lipid	anteisoheptadecanoyl-UDP-glucosyltransferase (monoglucosyl)	0.021	0.075	0.055	ambos			
+bm00605	rxn08295_c0	1	interna	no	si	Fatty acid and Lipid	diacylglycerol kinase (n-C16:0)	-0.003	0.0	0.003	solo_iJA1121			
+bm00606	rxn08297_c0	1	interna	no	si	Fatty acid and Lipid	diacylglycerol kinase (n-C18:0)	-0.012	0.0	0.012	solo_iJA1121			
+bm00607	rxn08299_c0	1	interna	no	si	Fatty acid and Lipid	CDP-diacylglycerol synthetase (n-C14:0)	-0.004	0.0	0.004	solo_iJA1121			
+bm00608	rxn08307_c0	1	interna	no	si	Fatty acid and Lipid	CDP-diacylglycerol synthetase (n-C16:0)	0.009	0.0	-0.009	solo_iJA1121			
+bm00609	rxn08309_c0	1	interna	no	si	Fatty acid and Lipid	CDP-diacylglycerol synthetase (n-C18:0)	0.034	0.0	-0.034	solo_iJA1121			
+bm00610	rxn08311_c0	1	interna	no	si	Fatty acid and Lipid	phosphatidate phosphatase (n-C14:0)|Phosphatidate phosphatase (periplasmic, n-C14:0)	0.012	0.346	0.335	ambos			
+bm00613	rxn09067_c0	1	interna	no	si	Fatty acid and Lipid	phosphatidylglycerol phosphate phosphatase (n-C14:0)|phosphatidylglycerol phosphate phosphatase (periplasm, n-C14:0)	0.0	0.075	0.075	solo_gapseq			
+bm00614	rxn09102_c0	1	interna	no	si	Fatty acid and Lipid	phosphatidylglycerol phosphate phosphatase (n-C16:0)|phosphatidylglycerol phosphate phosphatase (periplasm, n-C16:0)	0.002	0.0	-0.002	solo_iJA1121			
+bm00615	rxn09104_c0	1	interna	no	si	Fatty acid and Lipid	phosphatidylglycerol phosphate phosphatase (n-C18:0)|phosphatidylglycerol phosphate phosphatase (periplasm, n-C18:0)	0.009	0.0	-0.009	solo_iJA1121			
+bm00616	rxn09106_c0	1	interna	no	si	Fatty acid and Lipid	phosphatidylglycerol synthase (n-C14:0)	0.003	0.26	0.257	ambos			
+bm00617	rxn09109_c0	1	interna	no	si	Fatty acid and Lipid	phosphatidylglycerol synthase (n-C16:0)	0.002	0.0	-0.002	solo_iJA1121			
+bm00618	rxn09111_c0	1	interna	no	si	Fatty acid and Lipid	phosphatidylglycerol synthase (n-C18:0)	0.009	0.0	-0.009	solo_iJA1121			
+bm00619	rxn09113_c0	1	interna	no	si	Fatty acid and Lipid	phosphatidylserine decarboxylase (n-C14:0)	0.003	0.26	0.257	ambos			
+bm00620	rxn09198_c0	1	interna	no	si	Fatty acid and Lipid	phosphatidylserine decarboxylase (n-C16:0)	0.006	0.0	-0.006	solo_iJA1121			
+bm00621	rxn09200_c0	1	interna	no	si	Fatty acid and Lipid	phosphatidylserine decarboxylase (n-C18:0)	0.025	0.0	-0.025	solo_iJA1121			
+bm00622	rxn09202_c0	1	interna	no	si	Fatty acid and Lipid	phosphatidylserine syntase (n-C14:0)	0.008	0.087	0.078	ambos			
+bm00625	rxn09210_c0	1	interna	no	si	Fatty acid and Lipid	phosphatidylserine syntase (n-C18:0)	0.008	0.087	0.078	ambos			
+bm00626	rxn00758_c0	1	interna	no	si	Fatty acid and Lipid	glycerophosphoryl diester phosphodiesterase (glpQ)	0.0	0.0	0.0	ninguno			
+bm00627	rxn01073_c0	1	interna	no	si	Fatty acid and Lipid	glycerophosphoryl diester phosphodiesterase (glpQ)	0.0	0.0	0.0	ninguno			
+bm00628	rxn00539_c0	1	interna	no	si	Fatty acid and Lipid	ethanolamine ammonia-lyase (acetaldehyde-forming)	0.0	0.0	0.0	ninguno			
+bm00629	rxn06023_c0	1	interna	no	si	Fatty acid and Lipid	acyl-carrier protein synthase	0.0	0.044	0.044	solo_gapseq			
+bm00631	rxn10770_c0	1	interna	no	si	Fatty acid and Lipid	choline dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00632	rxn10770_c0	2	interna	no	si	Metabolism of cofactors and vitamins	choline dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00634	rxn02484_c0	1	interna	no	si	Metabolism of cofactors and vitamins	hydroxymethylpyrimidine/phosphomethylpyrimidine kinase	0.0	0.0	0.0	ninguno			
+bm00635	rxn03108_c0	1	interna	no	si	Metabolism of cofactors and vitamins	hydroxymethylpyrimidine/phosphomethylpyrimidine kinase	0.0	0.044	0.044	solo_gapseq			
+bm00637	rxn03075_c0	1	interna	no	si	Metabolism of cofactors and vitamins	hydroxyethylthiazole kinase	0.0	0.0	0.0	ninguno			
+bm00638	rxn02305_c0	1	interna	no	si	Metabolism of cofactors and vitamins	thiamine-phosphate pyrophosphorylase	0.0	0.0	0.0	ninguno			
+bm00639	rxn23042_c0	1	interna	no	si	Metabolism of cofactors and vitamins	thiamine phosphate synthase	0.0	0.044	0.044	solo_gapseq			
+bm00640	rxn01537_c0	1	interna	no	si	Metabolism of cofactors and vitamins	thiaminase (transcriptional activator TenA)	0.0	0.0	0.0	ninguno			
+bm00642	rxn00440_c0	1	interna	no	si	Metabolism of cofactors and vitamins	thiamine pyrophosphokinase	0.0	0.044	0.044	solo_gapseq			
+bm00643	rxn00437_c0	1	interna	no	si	Metabolism of cofactors and vitamins	thiamine pyrophosphokinase	0.0	0.0	0.0	ninguno			
+bm00644	rxn00436_c0	1	interna	no	si	Metabolism of cofactors and vitamins	thiamin diphosphate phosphohydrolase	0.0	0.0	0.0	ninguno			
+bm00645	rxn01539_c0	1	interna	no	si	Metabolism of cofactors and vitamins	thiamin monophosphate phosphohydrolase	0.0	0.044	0.044	solo_gapseq			
+bm00646	rxn00300_c0	1	interna	no	si	Metabolism of cofactors and vitamins	GTP cyclohydrolase II	0.0	0.088	0.088	solo_gapseq			
+bm00647	rxn02475_c0	1	interna	no	si	Metabolism of cofactors and vitamins	diaminohydroxyphosphoribosylaminopyrimidine deaminase	0.0	0.088	0.088	solo_gapseq			
+bm00648	rxn02474_c0	1	interna	no	si	Metabolism of cofactors and vitamins	5-amino-6-(5-phosphoribosylamino)uracil reductase	0.0	0.088	0.088	solo_gapseq			
+bm00649	rxn05039_c0	1	interna	no	si	Metabolism of cofactors and vitamins	cca; tRNA nucleotidyltransferase (CCA-adding enzyme)	0.0	0.088	0.088	solo_gapseq			
+bm00650	rxn05040_c0	1	interna	no	si	Metabolism of cofactors and vitamins	GTP cyclohydrolase II (ribA)	0.0	0.177	0.177	solo_gapseq			
+bm00651	rxn03080_c0	1	interna	no	si	Metabolism of cofactors and vitamins	6,7-dimethyl-8-ribityllumazine synthase	0.0	0.177	0.177	solo_gapseq			
+bm00652	rxn00048_c0	1	interna	no	si	Metabolism of cofactors and vitamins	riboflavin synthase alpha chain	0.0	0.088	0.088	solo_gapseq			
+bm00653	rxn00392_c0	1	interna	no	si	Metabolism of cofactors and vitamins	riboflavin kinase / FMN adenylyltransferase	0.0	0.044	0.044	solo_gapseq			
+bm00654	rxn03975_c0;rxn03974_c0	1;2	interna	no	si	Metabolism of cofactors and vitamins	FMN reductase	0.0	0.0	0.0	ninguno			
+bm00655	rxn00122_c0	1	interna	no	si	Metabolism of cofactors and vitamins	riboflavin kinase / FMN adenylyltransferase	0.0	0.044	0.044	solo_gapseq			
+bm00657	rxn00338_c0	1	interna	no	si	Metabolism of cofactors and vitamins	L-aspartate oxidase	0.078	0.0	-0.078	solo_iJA1121			
+bm00658	rxn02988_c0	1	interna	no	si	Metabolism of cofactors and vitamins	quinolinate synthase	0.078	0.088	0.011	ambos			
+bm00659	rxn02402_c0	1	interna	no	si	Metabolism of cofactors and vitamins	nicotinate-nucleotide pyrophosphorylase (carboxylating)	0.078	0.088	0.011	ambos			
+bm00660	rxn02155_c0	1	interna	no	si	Metabolism of cofactors and vitamins	nicotinate-nucleotide adenylyltransferase (nadD)	0.078	0.088	0.011	ambos			
+bm00661	rxn00138_c0	1	interna	no	si	Metabolism of cofactors and vitamins	NAD+ synthase (nadE)	0.078	0.088	0.011	ambos			
+bm00662	rxn00077_c0	1	interna	no	si	Metabolism of cofactors and vitamins	NAD+ kinase	0.005	0.044	0.039	ambos			
+bm00663	rxn00105_c0	1	interna	no	si	Metabolism of cofactors and vitamins	ATP:nicotinamide-nucleotide adenylyltransferase	0.0	0.0	0.0	ninguno			
+bm00664	rxn01670_c0	1	interna	no	si	Metabolism of cofactors and vitamins	nicotinamide ribonucleotide phosphohydrolase	0.0	0.0	0.0	ninguno			
+bm00665	rxn01646_c0	1	interna	no	si	Metabolism of cofactors and vitamins	purine-nucleoside phosphorylase	0.0	0.0	0.0	ninguno			
+bm00666	rxn00938_c0	1	interna	no	si	Metabolism of cofactors and vitamins	nicotinamide amidohydrolase	0.0	0.0	0.0	ninguno			
+bm00667	rxn01265_c0	1	interna	no	si	Metabolism of cofactors and vitamins	nicotinate phosphoribosyltransferase	0.0	0.044	0.044	solo_gapseq			
+bm00668	rxn00942_c0	1	interna	no	si	Metabolism of cofactors and vitamins	purine nucleosidase	0.0	0.0	0.0	ninguno			
+bm00669	rxn15466_c0	1	interna	no	si	Metabolism of cofactors and vitamins	ketol-acid reductoisomerase	14.777	0.0	-14.777	solo_iJA1121			
+bm00670	rxn00912_c0	1	interna	no	si	Metabolism of cofactors and vitamins	3-methyl-2-oxobutanoate hydroxymethyltransferase	0.0	0.0	0.0	ninguno			
+bm00671	rxn01790_c0	1	interna	no	si	Metabolism of cofactors and vitamins	2-dehydropantoate 2-reductase (panE, apbA)	0.0	0.088	0.088	solo_gapseq			
+bm00672	rxn00346_c0	1	interna	no	si	Metabolism of cofactors and vitamins	glutamate decarboxylase (gadB)/aspartate 1-decarboxylase (panD)	0.0	11.9	11.9	solo_gapseq			
+bm00673	rxn01791_c0	1	interna	no	si	Metabolism of cofactors and vitamins	pantoate-beta-alanine ligase	0.0	0.088	0.088	solo_gapseq			
+bm00674	rxn12510_c0	1	interna	no	si	Metabolism of cofactors and vitamins	type III pantothenate kinase	0.0	0.088	0.088	solo_gapseq			
+bm00675	rxn09177_c0	1	interna	no	si	Metabolism of cofactors and vitamins	phosphopantothenoylcysteine decarboxylase / phosphopantothenate-cysteine ligase	0.0	0.0	0.0	ninguno			
+bm00676	rxn12512_c0	1	interna	no	si	Metabolism of cofactors and vitamins	phosphopantothenoylcysteine decarboxylase / phosphopantothenate-cysteine ligase	0.0	0.088	0.088	solo_gapseq			
+bm00677	rxn02128_c0	1	interna	no	si	Metabolism of cofactors and vitamins	pantetheine kinase	0.0	0.0	0.0	ninguno			
+bm00678	rxn02341_c0	1	interna	no	si	Metabolism of cofactors and vitamins	phosphopantothenoylcysteine decarboxylase / phosphopantothenate-cysteine ligase	0.0	0.088	0.088	solo_gapseq			
+bm00679	rxn02175_c0	1	interna	no	si	Metabolism of cofactors and vitamins	ATP:pantetheine-4'-phosphate adenylyltransferase	0.0	0.088	0.088	solo_gapseq			
+bm00680	rxn00100_c0	1	interna	no	si	Metabolism of cofactors and vitamins	dephospho-CoA kinase (coaE)	0.0	0.088	0.088	solo_gapseq			
+bm00692	rxn02297_c0	1	interna	no	si	Metabolism of cofactors and vitamins	8-amino-7-oxononanoate synthase	0.0	0.0	0.0	ninguno			
+bm00693	rxn02312_c0	1	interna	no	si	Metabolism of cofactors and vitamins	adenosylmethionine-8-amino-7-oxononanoate transaminase	0.0	0.0	0.0	ninguno			
+bm00694	rxn02277_c0	1	interna	no	si	Metabolism of cofactors and vitamins	dethiobiotin synthetase	0.0	0.0	0.0	ninguno			
+bm00697	rxn00302_c0	1	interna	no	si	Metabolism of cofactors and vitamins	GTP cyclohydrolase I	0.002	0.0	-0.002	solo_iJA1121			
+bm00698	rxn03419_c0	1	interna	no	si	Metabolism of cofactors and vitamins	GTP cyclohydrolase I	0.002	0.0	-0.002	solo_iJA1121			
+bm00699	rxn03421_c0	1	interna	no	si	Metabolism of cofactors and vitamins	GTP cyclohydrolase I	0.002	0.0	-0.002	solo_iJA1121			
+bm00700	rxn03174_c0	1	interna	no	si	Metabolism of cofactors and vitamins	GTP cyclohydrolase I	0.002	0.0	-0.002	solo_iJA1121			
+bm00702	rxn00743_c0	1	interna	no	si	Metabolism of cofactors and vitamins	alkaline phosphatase D	0.0	0.0	0.0	ninguno			
+bm00703	rxn03167_c0	1	interna	no	si	Metabolism of cofactors and vitamins	alkaline phosphatase D (phoD)	0.0	0.133	0.133	solo_gapseq			
+bm00704	rxn02504_c0	1	interna	no	si	Metabolism of cofactors and vitamins	dihydroneopterin aldolase	0.002	0.133	0.131	ambos			
+bm00706	rxn01257_c0	1	interna	no	si	Metabolism of cofactors and vitamins	para-aminobenzoate synthetase	0.002	0.133	0.131	ambos			
+bm00707	rxn03841_c0	1	interna	no	si	Metabolism of cofactors and vitamins	4-amino-4-deoxychorismate pyruvate-lyase	0.002	0.133	0.131	ambos			
+bm00708	rxn02200_c0	1	interna	no	si	Metabolism of cofactors and vitamins	dihydropteroate synthase (folP)	0.002	0.133	0.131	ambos			
+bm00709	rxn02201_c0	1	interna	no	si	Metabolism of cofactors and vitamins	dihydropteroate synthase	0.0	0.0	0.0	ninguno			
+bm00710	rxn01603_c0	1	interna	no	si	Metabolism of cofactors and vitamins	dihydrofolate synthase / folylpolyglutamate synthase	0.002	0.133	0.131	ambos			
+bm00711	rxn01602_c0;rxn01601_c0	1;2	interna	no	si	Metabolism of cofactors and vitamins	dihydrofolate reductase	0.0	0.0	0.0	ninguno			
+bm00712	rxn00686_c0;rxn00684_c0	1;2	interna	no	si	Metabolism of cofactors and vitamins	dihydrofolate reductase	0.07	0.133	0.063	ambos			
+bm00713	rxn00689_c0	1	interna	no	si	Metabolism of cofactors and vitamins	folylpolyglutamate synthase	0.0	0.0	0.0	ninguno			
+bm00716	rxn01652_c0	1	interna	no	si	Metabolism of cofactors and vitamins	aminomethyltransferase	0.0	0.0	0.0	ninguno			
+bm00717	rxn00693_c0	1	interna	no	si	Metabolism of cofactors and vitamins	5-methyltetrahydrofolate-homocysteine methyltransferase	0.511	1.489	0.979	ambos			
+bm00718	rxn01520_c0	1	interna	no	si	Metabolism of cofactors and vitamins	thymidylate synthase	0.068	0.0	-0.068	solo_iJA1121			
+bm00720	rxn00690_c0	1	interna	no	si	Metabolism of cofactors and vitamins	Formate:tetrahydrofolate ligase (ADP-forming)	0.0	0.0	0.0	ninguno			
+bm00721	rxn01211_c0	1	interna	no	si	Metabolism of cofactors and vitamins	methylenetetrahydrofolate dehydrogenase (NADP+) / methenyltetrahydrofolate cyclohydrolase	-1.274	-5.202	-3.928	ambos			
+bm00722	rxn00907_c0	1	interna	no	si	Metabolism of cofactors and vitamins	methylenetetrahydrofolate dehydrogenase (NADP+) / methenyltetrahydrofolate cyclohydrolase	-2.178	-5.202	-3.024	ambos			
+bm00723	rxn00910_c0;rxn04954_c0	1;2	interna	no	si	Metabolism of cofactors and vitamins	5,10-methylenetetrahydrofolate reductase	0.511	1.534	1.023	ambos			
+bm00724	rxn04954_c0;rxn00910_c0	1;2	interna	no	si	Metabolism of cofactors and vitamins	5,10-methylenetetrahydrofolate reductase	0.0	1.534	1.534	solo_gapseq			
+bm00725	rxn06937_c0	1	interna	no	si	Metabolism of cofactors and vitamins	nondiscriminating glutamyl-tRNA synthetase	0.0	0.707	0.707	solo_gapseq			
+bm00726	rxn06591_c0	1	interna	no	si	Metabolism of cofactors and vitamins	glutamyl-tRNA reductase	0.0	0.707	0.707	solo_gapseq			
+bm00727	rxn01629_c0	1	interna	no	si	Metabolism of cofactors and vitamins	glutamate-1-semialdehyde 2,1-aminomutase	0.0	0.707	0.707	solo_gapseq			
+bm00728	rxn00029_c0	1	interna	no	si	Metabolism of cofactors and vitamins	5-Aminolevulinate hydro-lyase(adding 5-aminolevulinate|porphobilinogen synthase	0.0	0.354	0.354	solo_gapseq			
+bm00729	rxn00060_c0	1	interna	no	si	Metabolism of cofactors and vitamins	hydroxymethylbilane synthase	0.0	0.088	0.088	solo_gapseq			
+bm00731	rxn03384_c0	1	interna	no	si	Metabolism of cofactors and vitamins	uroporphyrinogen decarboxylase	0.0	0.0	0.0	ninguno			
+bm00732	rxn02264_c0	1	interna	no	si	Metabolism of cofactors and vitamins	uroporphyrinogen-III synthase	0.0	0.088	0.088	solo_gapseq			
+bm00733	rxn02288_c0	1	interna	no	si	Metabolism of cofactors and vitamins	uroporphyrinogen decarboxylase	0.0	0.044	0.044	solo_gapseq			
+bm00734	rxn04704_c0	1	interna	no	si	Metabolism of cofactors and vitamins	oxygen-independent coproporphyrinogen III oxidase	0.0	0.0	0.0	ninguno			
+bm00735	rxn02304_c0;rxn09179_c0	1	interna	no	si	Metabolism of cofactors and vitamins	oxygen-dependent protoporphyrinogen oxidase	0.0	0.0	0.0	ninguno			
+bm00737	rxn00224_c0	1	interna	no	si	Metabolism of cofactors and vitamins	ferrochelatase	0.0	0.044	0.044	solo_gapseq			
+bm00738	rxn46036_c0	1	interna	no	si	Metabolism of cofactors and vitamins	coproporphyrin ferrochelatase	0.0	0.0	0.0	ninguno			
+bm00741	rxn02287_c0	1	interna	no	si	Metabolism of cofactors and vitamins	uroporphyrinogen methyltransferase	0.0	0.044	0.044	solo_gapseq			
+bm00742	rxn02774_c0	1	interna	no	si	Metabolism of cofactors and vitamins	S-Adenosyl-L-methionine:uroporphyrin-III C-methyltransferase	0.0	0.044	0.044	solo_gapseq			
+bm00746	rxn04047_c0	1	interna	no	si	Metabolism of cofactors and vitamins	precorrin-3B C17-methyltransferase (cbiH)	0.0	0.0	0.0	ninguno			
+bm00749	rxn07587_c0	1	interna	no	si	Metabolism of cofactors and vitamins	cobalt-precorrin-5B (C1)-methyltransferase (cbiD)	0.0	0.0	0.0	ninguno			
+bm00754	rxn06979_c0	1	interna	no	si	Metabolism of cofactors and vitamins	cobyrinic acid a,c-diamide synthase (cbia)	0.0	0.0	0.0	ninguno			
+bm00757	rxn03513_c0	1	interna	no	si	Metabolism of cofactors and vitamins	S-Adenosyl-L-methionine:precorrin-3B C17-methyltransferase (cobJ)	0.0	0.0	0.0	ninguno			
+bm00763	rxn06887_c0	1	interna	no	si	Metabolism of cofactors and vitamins	Cobyrinic acid A,C-diamide synthase (cboB)	0.0	0.0	0.0	ninguno			
+bm00765	rxn11650_c0	1	interna	no	si	Metabolism of cofactors and vitamins	cob(II)yrinic acid a,c-diamide reductase	0.0	0.0	0.0	ninguno			
+bm00766	rxn03535_c0	1	interna	no	si	Metabolism of cofactors and vitamins	cob(I)alamin adenosyltransferase	0.0	0.0	0.0	ninguno			
+bm00767	rxn03540_c0	1	interna	no	si	Metabolism of cofactors and vitamins	adenosylcobyric acid synthase	0.0	0.0	0.0	ninguno			
+bm00768	rxn05054_c0	1	interna	no	si	Metabolism of cofactors and vitamins	adenosylcobyric acid:(R)-1-aminopropan-2-ol ligase (ADP-forming)	0.0	0.0	0.0	ninguno			
+bm00769	rxn05029_c0	1	interna	no	si	Metabolism of cofactors and vitamins	cob(I)yrinic acid a,c-diamide adenosyltransferase	0.0	0.044	0.044	solo_gapseq			
+bm00770	rxn03536_c0	2	interna	no	si	Metabolism of cofactors and vitamins	adenosylcobinamide kinase	0.0	0.044	0.044	solo_gapseq			
+bm00771	rxn03536_c0	1	interna	no	si	Metabolism of cofactors and vitamins	adenosylcobinamide kinase	0.0	0.044	0.044	solo_gapseq			
+bm00772	rxn03537_c0	1	interna	no	si	Metabolism of cofactors and vitamins	adenosylcobinamide kinase	0.0	0.044	0.044	solo_gapseq			
+bm00774	rxn04385_c0	1	interna	no	si	Metabolism of cofactors and vitamins	L-threonine-O-3-phosphate carboxy-lyase	0.0	0.0	0.0	ninguno			
+bm00775	rxn04384_c0	1	interna	no	si	Metabolism of cofactors and vitamins	adenosylcobyric acid:(R)-1-aminopropan-2-yl phosphate ligase	0.0	0.0	0.0	ninguno			
+bm00776	rxn02897_c0	1	interna	no	si	Metabolism of cofactors and vitamins	nicotinate-nucleotide-dimethylbenzimidazole phosphoribosyltransferase	0.0	0.044	0.044	solo_gapseq			
+bm00777	rxn03150_c0	1	interna	no	si	Metabolism of cofactors and vitamins	alpha-ribazole 5-phosphate phosphatase	0.0	0.044	0.044	solo_gapseq			
+bm00778	rxn03538_c0	1	interna	no	si	Metabolism of cofactors and vitamins	adenosylcobalamin (5'-phosphate) synthase	0.0	0.044	0.044	solo_gapseq			
+bm00779	rxn01258_c0	1	interna	no	si	Metabolism of cofactors and vitamins	chorismate hydroxymutase	0.001	0.088	0.087	ambos			
+bm00780	rxn11702_c0	1	interna	no	si	Metabolism of cofactors and vitamins	2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase	0.001	0.0	-0.001	solo_iJA1121			
+bm00781	rxn11703_c0	1	interna	no	si	Metabolism of cofactors and vitamins	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase	0.001	0.0	-0.001	solo_iJA1121			
+bm00782	rxn02832_c0	1	interna	no	si	Metabolism of cofactors and vitamins	O-succinylbenzoate synthase	0.001	0.088	0.087	ambos			
+bm00783	rxn02831_c0	1	interna	no	si	Metabolism of cofactors and vitamins	O-succinylbenzoic acid-CoA ligase	0.001	0.088	0.087	ambos			
+bm00784	rxn05024_c0	1	interna	no	si	Metabolism of cofactors and vitamins	naphthoate synthase	0.001	0.0	-0.001	solo_iJA1121			
+bm00785	rxn05023_c0	1	interna	no	si	Metabolism of cofactors and vitamins	1,4-dihydroxy-2-naphthoyl-CoA hydrolase	0.001	0.0	-0.001	solo_iJA1121			
+bm00786	rxn08333_c0	1	interna	no	si	Metabolism of cofactors and vitamins	1,4-dihydroxy-2-naphthoate octaprenyltransferase	0.001	0.088	0.087	ambos			
+bm00787	rxn08130_c0	1	interna	no	si	Metabolism of cofactors and vitamins	ubiquinone/menaquinone biosynthesis methyltransferase	0.001	0.044	0.043	ambos			
+bm00789	rxn04674_c0	1	interna	no	si	Metabolism of cofactors and vitamins	ubiquinone/menaquinone biosynthesis methyltransferase	0.0	0.0	0.0	ninguno			
+bm00790	rxn02056_c0	1	interna	no	si	Metabolism of cofactors and vitamins	sirohydrochlorin ferrochelatase	0.0	0.044	0.044	solo_gapseq			
+bm00791	rxn01647_c0	1	interna	no	si	Metabolism of cofactors and vitamins	purine-nucleoside phosphorylase	0.0	0.0	0.0	ninguno			
+bm00792	rxn02400_c0	1	interna	no	si	Metabolism of cofactors and vitamins	5-nucleotidase	0.0	0.0	0.0	ninguno			
+bm00793	rxn05144_c0	1	interna	si	si	Metabolism of cofactors and vitamins	pyridoxine biosynthesis protein	0.0	0.044	0.044	solo_gapseq	0.0 a 0.0	0.0 a 0.0	si
+bm00794	rxn00124_c0	1	interna	no	si	Metabolism of cofactors and vitamins	pyridoxine kinase	0.0	0.0	0.0	ninguno			
+bm00795	rxn01807_c0	1	interna	no	si	Metabolism of cofactors and vitamins	pyridoxine kinase	0.0	0.0	0.0	ninguno			
+bm00796	rxn01396_c0	1	interna	no	si	Nucleotide metabolism	pyridoxine kinase	0.0	0.0	0.0	ninguno			
+bm00798	rxn00790_c0	1	interna	no	si	Nucleotide metabolism	amidophosphoribosyltransferase	0.904	2.127	1.223	ambos			
+bm00799	rxn02895_c0	1	interna	no	si	Nucleotide metabolism	5-Phospho-D-ribosylamine:glycine ligase (ADP-forming)	0.904	2.127	1.223	ambos			
+bm00800	rxn03004_c0	1	interna	no	si	Nucleotide metabolism	phosphoribosylglycinamide formyltransferase 1	0.0	2.127	2.127	solo_gapseq			
+bm00801	rxn03084_c0	1	interna	no	si	Nucleotide metabolism	phosphoribosylformylglycinamidine synthase	0.904	2.127	1.223	ambos			
+bm00802	rxn02937_c0	1	interna	no	si	Nucleotide metabolism	phosphoribosylformylglycinamidine cyclo-ligase	0.904	2.127	1.223	ambos			
+bm00803	rxn05115_c0	1	interna	no	si	Nucleotide metabolism	5-(carboxyamino)imidazole ribonucleotide mutase	0.904	0.0	-0.904	solo_iJA1121			
+bm00804	rxn05114_c0	1	interna	no	si	Nucleotide metabolism	5-(carboxyamino)imidazole ribonucleotide mutase	0.904	0.0	-0.904	solo_iJA1121			
+bm00805	rxn03147_c0	1	interna	no	si	Nucleotide metabolism	phosphoribosylaminoimidazole-succinocarboxamide synthase (purC)	0.904	2.083	1.179	ambos			
+bm00806	rxn03136_c0	1	interna	no	si	Nucleotide metabolism	adenylosuccinate lyase (purB)	0.904	2.083	1.179	ambos			
+bm00807	rxn03039_c0;rxn12778_c0	1	interna	no	si	Nucleotide metabolism	adenine phosphoribosyltransferase	0.0	0.0	0.0	ninguno			
+bm00808	rxn03137_c0	1	interna	no	si	Nucleotide metabolism	phosphoribosylaminoimidazolecarboxamide formyltransferase / IMP cyclohydrolase	1.272	3.031	1.758	ambos			
+bm00809	rxn00832_c0	1	interna	no	si	Nucleotide metabolism	phosphoribosylaminoimidazolecarboxamide formyltransferase / IMP cyclohydrolase	1.272	3.031	1.758	ambos			
+bm00810	rxn00834_c0	1	interna	no	si	Nucleotide metabolism	IMP dehydrogenase (guaB)	0.411	1.148	0.737	ambos			
+bm00811	rxn00916_c0	1	interna	no	si	Nucleotide metabolism	xanthosine-5'-phosphate:ammonia ligase (AMP-forming)	0.411	1.148	0.737	ambos			
+bm00812	rxn00917_c0	1	interna	no	si	Nucleotide metabolism	Xanthosine-5'-phosphate:L-glutamine amido-ligase (AMP-forming)	0.0	0.0	0.0	ninguno			
+bm00813	rxn00836_c0	1	interna	no	si	Nucleotide metabolism	hypoxanthine phosphoribosyltransferase	0.0	0.0	0.0	ninguno			
+bm00814	rxn01358_c0	1	interna	no	si	Nucleotide metabolism	purine-nucleoside phosphorylase	0.0	0.0	0.0	ninguno			
+bm00815	rxn01299_c0	1	interna	no	si	Nucleotide metabolism	purine nucleosidase	0.0	0.0	0.0	ninguno			
+bm00816	rxn01649_c0	1	interna	no	si	Nucleotide metabolism	purine-nucleoside phosphorylase	0.0	0.0	0.0	ninguno			
+bm00817	rxn00838_c0	1	interna	no	si	Nucleotide metabolism	adenylosuccinate synthase	0.861	1.883	1.021	ambos			
+bm00818	rxn00800_c0	1	interna	no	si	Nucleotide metabolism	adenylosuccinate lyase	0.861	1.883	1.021	ambos			
+bm00819	rxn01220_c0	1	interna	no	si	Nucleotide metabolism	deoxycytidine kinase	0.0	0.0	0.0	ninguno			
+bm00820	rxn00134_c0	1	interna	no	si	Nucleotide metabolism	deoxycytidine kinase	1.959	0.034	-1.925	ambos			
+bm00824	rxn01138_c0	1	interna	no	si	Nucleotide metabolism	purine-nucleoside phosphorylase	-1.959	-0.034	1.925	ambos			
+bm00825	rxn00927_c0	1	interna	no	si	Nucleotide metabolism	purine nucleosidase	0.0	0.0	0.0	ninguno			
+bm00826	rxn00926_c0	1	interna	no	si	Nucleotide metabolism	ade; adenine deaminase	0.0	0.0	0.0	ninguno			
+bm00827	rxn00139_c0	1	interna	no	si	Nucleotide metabolism	hypoxanthine phosphoribosyltransferase/xanthine phosphoribosyltransferase	-5.282	0.0	5.282	solo_iJA1121			
+bm00828	rxn01859_c0	1	interna	no	si	Nucleotide metabolism	purine-nucleoside phosphorylase	-3.323	-0.142	3.181	ambos			
+bm00829	rxn01985_c0	1	interna	no	si	Nucleotide metabolism	purine-nucleoside phosphorylase	0.0	0.0	0.0	ninguno			
+bm00830	rxn01127_c0	1	interna	no	si	Nucleotide metabolism	adenylate kinase	3.323	0.142	-3.181	ambos			
+bm00831	rxn00839_c0	1	interna	no	si	Nucleotide metabolism	nucleoside-diphosphate kinase	0.0	0.142	0.142	solo_gapseq			
+bm00832	rxn00840_c0	1	interna	si	si	Nucleotide metabolism	pyruvate kinase	-3.324	0.0	3.324	solo_iJA1121	-870.6 a -3.3	-17.5 a 0.0	no
+bm00833	rxn01508_c0	1	interna	no	si	Nucleotide metabolism	ATP:deoxyadenosine 5'-phosphotransferase	3.323	0.142	-3.181	ambos			
+bm00834	rxn00515_c0	1	interna	no	si	Nucleotide metabolism	nucleoside-diphosphate kinase	0.0	0.0	0.0	ninguno			
+bm00835	rxn01544_c0	1	interna	no	si	Nucleotide metabolism	hypoxanthine phosphoribosyltransferase/xanthine phosphoribosyltransferase	0.0	0.0	0.0	ninguno			
+bm00836	rxn01545_c0	1	interna	no	si	Nucleotide metabolism	purine nucleosidase	0.0	0.0	0.0	ninguno			
+bm00837	rxn00239_c0	1	interna	no	si	Nucleotide metabolism	guanylate kinase	3.511	1.192	-2.319	ambos			
+bm00838	rxn01509_c0	1	interna	no	si	Nucleotide metabolism	guanylate kinase	-3.102	0.0	3.102	solo_iJA1121			
+bm00840	rxn00915_c0	1	interna	no	si	Nucleotide metabolism	adenine phosphoribosyltransferase/hypoxanthine phosphoribosyltransferase/xanthine phosphoribosyltransferase	3.102	0.0	-3.102	solo_iJA1121			
+bm00841	rxn01548_c0	1	interna	no	si	Nucleotide metabolism	purine-nucleoside phosphorylase	0.0	0.0	0.0	ninguno			
+bm00842	rxn01446_c0	1	interna	no	si	Nucleotide metabolism	purine-nucleoside phosphorylase	3.102	0.0	-3.102	solo_iJA1121			
+bm00843	rxn00237_c0	1	interna	no	si	Nucleotide metabolism	nucleoside-diphosphate kinase	1.226	0.0	-1.226	solo_iJA1121			
+bm00844	rxn05233_c0	1	interna	no	si	Nucleotide metabolism	ribonucleoside-diphosphate reductase	3.145	0.277	-2.868	ambos			
+bm00845	rxn01353_c0	1	interna	no	si	Nucleotide metabolism	nucleoside-diphosphate kinase	0.0	0.277	0.277	solo_gapseq			
+bm00846	rxn01354_c0	1	interna	si	si	Nucleotide metabolism	pyruvate kinase	-0.043	0.0	0.043	solo_iJA1121	-1.5 a 0.0	-17.5 a 0.0	no
+bm00847	rxn01444_c0	1	interna	no	si	Nucleotide metabolism	deoxyguanosine kinase	-3.102	0.0	3.102	solo_iJA1121			
+bm00848	rxn00303_c0	1	interna	no	si	Nucleotide metabolism	GTP pyrophosphokinase	0.0	0.0	0.0	ninguno			
+bm00849	rxn02449_c0	1	interna	no	si	Nucleotide metabolism	Guanosine 3'-diphosphate 5'-triphosphate 5'-phosphohydrolase	0.0	0.0	0.0	ninguno			
+bm00850	rxn02517_c0	1	interna	no	si	Nucleotide metabolism	nucleoside-diphosphate kinase	0.0	0.0	0.0	ninguno			
+bm00851	rxn02518_c0	1	interna	no	si	Nucleotide metabolism	dITP/XTP pyrophosphatase	0.0	0.0	0.0	ninguno			
+bm00852	rxn01962_c0	1	interna	no	si	Nucleotide metabolism	XTP/dITP diphosphatase	0.0	0.0	0.0	ninguno			
+bm00866	rxn15334_c0	1	interna	no	si	Nucleotide metabolism	allantoinase	0.0	0.0	0.0	ninguno			
+bm00867	rxn01747_c0	1	interna	no	si	Nucleotide metabolism	allantoate deiminase (allC)	0.0	0.0	0.0	ninguno			
+bm00869	rxn00101_c0	1	interna	no	si	Nucleotide metabolism	urease	0.0	0.088	0.088	solo_gapseq			
+bm00870	rxn00414_c0	1	interna	no	si	Nucleotide metabolism	carbamoyl-phosphate synthase (carA:carB)	0.0	0.0	0.0	ninguno			
+bm00871	rxn01018_c0	1	interna	no	si	Nucleotide metabolism	carbamoyl-phosphate:L-aspartate carbamoyltransferase	0.585	1.253	0.668	ambos			
+bm00872	rxn01465_c0	1	interna	no	si	Nucleotide metabolism	dihydroorotase	-0.585	-1.253	-0.668	ambos			
+bm00873	rxn13251_c0	1	interna	si	si	Nucleotide metabolism	dihydroorotate oxidase	0.585	0.0	-0.585	solo_iJA1121	0.6 a 0.6	0.0 a 0.0	si
+bm00874	rxn01362_c0	1	interna	no	si	Nucleotide metabolism	orotate phosphoribosyltransferase	0.585	1.253	0.668	ambos			
+bm00875	rxn00710_c0	1	interna	no	si	Nucleotide metabolism	orotidine-5'-phosphate decarboxylase	0.585	1.253	0.668	ambos			
+bm00876	rxn00709_c0;rxn00713_c0	1;2	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00877	rxn00713_c0;rxn00709_c0	1;2	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00878	rxn00715_c0	1	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00879	rxn00711_c0	1	interna	no	si	Nucleotide metabolism	uracil phosphoribosyltransferase	0.0	0.0	0.0	ninguno			
+bm00880	rxn00119_c0	1	interna	no	si	Nucleotide metabolism	cytidylate kinase/uridylate kinase	1.748	1.894	0.145	ambos			
+bm00881	rxn01368_c0	1	interna	no	si	Nucleotide metabolism	cytidine deaminase	0.0	0.0	0.0	ninguno			
+bm00883	rxn00365_c0;rxn00369_c0	1;2	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00884	rxn00369_c0;rxn00365_c0	1;2	interna	no	si	Nucleotide metabolism	GTP:cytidine 5'-phosphotransferase	0.0	0.0	0.0	ninguno			
+bm00885	rxn00707_c0	1	interna	no	si	Nucleotide metabolism	ITP:cytidine 5'-phosphotransferase	0.0	0.0	0.0	ninguno			
+bm00886	rxn01648_c0	1	interna	no	si	Nucleotide metabolism	pyrimidine-nucleoside phosphorylase	0.001	0.0	-0.001	solo_iJA1121			
+bm00888	rxn01799_c0	1	interna	no	si	Nucleotide metabolism	purine-nucleoside phosphorylase	0.0	0.0	0.0	ninguno			
+bm00889	rxn00117_c0	1	interna	no	si	Nucleotide metabolism	nucleoside-diphosphate kinase	3.54	0.0	-3.54	solo_iJA1121			
+bm00890	rxn00410_c0	1	interna	no	si	Nucleotide metabolism	CTP synthase	0.276	0.678	0.401	ambos			
+bm00891	rxn00412_c0	1	interna	no	si	Nucleotide metabolism	CTP synthase	0.0	0.0	0.0	ninguno			
+bm00892	rxn00409_c0	1	interna	no	si	Nucleotide metabolism	nucleoside-diphosphate kinase	2.338	8.711	6.372	ambos			
+bm00893	rxn00364_c0	1	interna	no	si	Nucleotide metabolism	cytidylate kinase	-2.382	-9.931	-7.549	ambos			
+bm00894	rxn05231_c0	1	interna	no	si	Nucleotide metabolism	ribonucleoside-diphosphate reductase	0.0	0.0	0.0	ninguno			
+bm00895	rxn01673_c0	1	interna	no	si	Nucleotide metabolism	nucleoside-diphosphate kinase	0.043	0.277	0.234	ambos			
+bm00896	rxn01219_c0	1	interna	no	si	Nucleotide metabolism	cytidylate kinase	0.0	0.0	0.0	ninguno			
+bm00897	rxn01800_c0	1	interna	no	si	Nucleotide metabolism	cytidine deaminase	0.0	0.0	0.0	ninguno			
+bm00898	rxn01217_c0	1	interna	no	si	Nucleotide metabolism	dCMP deaminase	0.0	0.0	0.0	ninguno			
+bm00899	rxn01518_c0	1	interna	no	si	Nucleotide metabolism	thymidine kinase	0.0	0.0	0.0	ninguno			
+bm00900	rxn01517_c0	1	interna	no	si	Nucleotide metabolism	dTMP kinase	-0.068	-0.142	-0.074	ambos			
+bm00901	rxn01678_c0	1	interna	no	si	Nucleotide metabolism	nucleoside-diphosphate kinase	-0.0	0.0	0.0	ninguno			
+bm00902	rxn06075_c0	1	interna	no	si	Nucleotide metabolism	ribonucleoside-diphosphate reductase	0.068	0.142	0.074	ambos			
+bm00903	rxn01513_c0	1	interna	no	si	Nucleotide metabolism	dTMP kinase	0.067	0.142	0.075	ambos			
+bm00904	rxn01143_c0	1	interna	no	si	Nucleotide metabolism	thymidine kinase	0.0	0.0	0.0	ninguno			
+bm00905	rxn01512_c0	1	interna	no	si	Nucleotide metabolism	nucleoside-diphosphate kinase	0.067	0.142	0.075	ambos			
+bm00907	rxn01028_c0	1	interna	no	si	Nucleotide metabolism	Dihydropyrimidine dehydrogenase	0.0	0.0	0.0	ninguno			
+bm00908	rxn01146_c0	1	interna	no	si	Nucleotide metabolism	thymidine phosphorylase	-0.001	0.0	0.001	solo_iJA1121			
+bm00909	rxn01961_c0	1	interna	no	si	Nucleotide metabolism	xanthosine 5'-phosphate phosphohydrolase	0.0	0.0	0.0	ninguno			
+bm00910	rxn00913_c0	1	interna	no	si	Nucleotide metabolism	guanosine 5'-monophosphate phosphohydrolase	0.0	0.0	0.0	ninguno			
+bm00911	rxn01445_c0	1	interna	no	si	Nucleotide metabolism	2'-deoxyguanosine 5'-monophosphate phosphohydrolase	0.0	0.0	0.0	ninguno			
+bm00912	rxn00132_c0	1	interna	no	si	Nucleotide metabolism	adenosine 5'-monophosphate phosphohydrolase	0.0	0.0	0.0	ninguno			
+bm00913	rxn01507_c0	1	interna	no	si	Nucleotide metabolism	2'-deoxyadenosine 5'-monophosphate phosphohydrolase	0.0	0.0	0.0	ninguno			
+bm00914	rxn01145_c0	1	interna	no	si	Nucleotide metabolism	thymidylate 5'-phosphohydrolase	0.001	0.0	-0.001	solo_iJA1121			
+bm00915	rxn00363_c0	1	interna	no	si	Nucleotide metabolism	cytidine-5'-monophosphate phosphohydrolase	0.0	0.0	0.0	ninguno			
+bm00916	rxn06076_c0	1	interna	no	si	Nucleotide metabolism	ribonucleoside-diphosphate reductase	0.043	0.277	0.234	ambos			
+bm00917	rxn01521_c0	1	interna	no	si	Nucleotide metabolism	2'-deoxyuridine 5'-monophosphate phosphohydrolase	0.0	0.0	0.0	ninguno			
+bm00918	rxn00708_c0	1	interna	no	si	Nucleotide metabolism	uridine 5'-monophosphate phosphohydrolase	0.0	0.0	0.0	ninguno			
+bm00919	rxn01218_c0	1	interna	no	si	Nucleotide metabolism	5'-nucleotidase (dCMP)	0.0	0.0	0.0	ninguno			
+bm00920	rxn01226_c0	1	interna	no	si	Nucleotide metabolism	purine nucleosidase	0.0	0.0	0.0	ninguno			
+bm00921	rxn00831_c0	1	interna	no	si	Nucleotide metabolism	inosine 5'-monophosphate phosphohydrolase	0.0	0.0	0.0	ninguno			
+bm00922	rxn01128_c0	1	interna	no	si	Nucleotide metabolism	uridine kinase	0.001	0.0	-0.001	solo_iJA1121			
+bm00923	rxn00368_c0	1	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00924	rxn01706_c0	1	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00925	rxn01510_c0	1	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00926	rxn01515_c0	1	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00927	rxn01705_c0	1	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00928	rxn01129_c0	1	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00929	rxn00712_c0	1	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00930	rxn01370_c0	1	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00931	rxn01516_c0	1	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00932	rxn01674_c0	1	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00933	rxn01679_c0	1	interna	no	si	Nucleotide metabolism	uridine kinase	0.0	0.0	0.0	ninguno			
+bm00934	rxn00137_c0	1	interna	no	si	Nucleotide metabolism	adenosine 3',5'-bisphosphate 3'-phosphohydrolase	0.0	0.044	0.044	solo_gapseq			
+bm00939	rxn00720_c0	1	interna	no	si	Nucleotide metabolism	dihydropyrimidine dehydrogenase (NADP+)	0.0	0.0	0.0	ninguno			
+bm00940	rxn01626_c0	1	interna	no	si	Nucleotide metabolism	Dihydropyrimidinase	0.0	0.0	0.0	ninguno			
+bm00941	rxn00654_c0	1	interna	no	si	Nucleotide metabolism	Beta-ureidopropionase	0.0	0.0	0.0	ninguno			
+bm01111	rxn00006_c0	1	interna	no	si	Other metabolic function	catalase	0.0	0.022	0.022	solo_gapseq			
+bm01114	rxn00062_c0;rxn00241_c0;rxn08173_c0;rxn13766_c0	1;2	interna	no	si	Other metabolic function	ATP maintenance	0.0	-185.081	-185.081	solo_gapseq			
+bm01120	rxn03909_c0	1	interna	si	si	Other metabolic function	1-deoxy-D-xylulose-5-phosphate synthase	0.009	0.959	0.95	ambos	0.0 a 0.0	1.0 a 1.0	si
+bm01121	rxn03958_c0	1	interna	no	si	Other metabolic function	1-deoxy-D-xylulose-5-phosphate reductoisomerase	0.009	0.915	0.906	ambos			
+bm01122	rxn03907_c0	1	interna	no	si	Other metabolic function	2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase	0.009	0.915	0.906	ambos			
+bm01123	rxn03908_c0	1	interna	no	si	Other metabolic function	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase	0.009	0.915	0.906	ambos			
+bm01124	rxn03910_c0	1	interna	no	si	Other metabolic function	2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase	0.009	0.915	0.906	ambos			
+bm01125	rxn05293_c0	1	interna	no	si	Other metabolic function	(E)-4-hydroxy-3-methylbut-2-enyl-diphosphate synthase	0.009	0.0	-0.009	solo_iJA1121			
+bm01126	rxn08756_c0;rxn04113_c0	1;2	interna	no	si	Other metabolic function	4-hydroxy-3-methylbut-2-enyl diphosphate reductase	0.007	0.807	0.8	ambos			
+bm01127	rxn08352_c0;rxn04996_c0	1;2	interna	no	si	Other metabolic function	4-hydroxy-3-methylbut-2-enyl diphosphate reductase	0.001	0.107	0.106	ambos			
+bm01128	rxn00830_c0	1	interna	no	si	Other metabolic function	isopentenyl-diphosphate delta-isomerase	0.0	0.0	0.0	ninguno			
+bm01129	rxn01213_c0	1	interna	no	si	Other metabolic function	geranylgeranyl diphosphate synthase, type II	0.001	0.107	0.106	ambos			
+bm01130	rxn01466_c0	1	interna	no	si	Other metabolic function	geranylgeranyl diphosphate synthase, type II	0.001	0.107	0.106	ambos			
+bm01131	rxn01486_c0	1	interna	no	si	Other metabolic function	geranylgeranyl diphosphate synthase, type II	0.0	0.0	0.0	ninguno			
+bm01132	rxn09345_c0	1	interna	no	si	Other metabolic function	undecaprenyl diphosphate synthase	0.0	0.019	0.019	solo_gapseq			
+bm01134	rxn09037_c0	1	interna	no	si	Other metabolic function	(2E,6E)-farnesyl-diphosphate:isopentenyl-diphosphate farnesyltranstransferase (adding 5 isopentenyl units)	0.001	0.088	0.087	ambos			
+bm01136	rxn00498_c0	1	interna	no	si	Other metabolic function	Farnesyl-diphosphate:farnesyl-diphosphate farnesyltransferase	0.0	0.0	0.0	ninguno			
+bm01137	rxn02062_c0	1	interna	no	si	Other metabolic function	Presqualene diphosphate:farnesyl-diphosphate farnesyltransferase	0.0	0.0	0.0	ninguno			
+bm01138	rxn00598_c0	1	interna	si	si	Other metabolic function	acetyl-CoA acyltransferase (fadA)	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+bm01140	rxn02900_c0	1	interna	no	si	Carbohydrate metabolism	2-aminoethylphosphonate---pyruvate transaminase	0.0	0.0	0.0	ninguno			
+bm01141	rxn05899_c0	1	interna	no	si	Metabolism of cofactors and vitamins	protein-Npi-phosphohistidine---sucrose phosphotransferase	0.0	0.0	0.0	ninguno			
+bm01146	rxn03167_c0	1	interna	no	si	Amino acid metabolism	alkaline phosphatase	0.002	0.133	0.131	ambos			
+bm01147	rxn00537_c0	1	interna	no	si	Carbohydrate metabolism	phosphonoacetaldehyde hydrolase	0.0	0.0	0.0	ninguno			
+bm01150	rxn00254_c0	1	interna	no	si	Amino acid metabolism	omega-amidase	0.0	0.0	0.0	ninguno			
+bm01151	rxn00200_c0	1	interna	no	si	Amino acid metabolism	omega-amidase	3.565	0.0	-3.565	solo_iJA1121			
+bm01153	rxn01437_c0	1	interna	no	si	Amino acid metabolism	arylformamidase	0.0	0.0	0.0	ninguno			
+bm01154	rxn03362_c0	1	interna	no	si	Carbohydrate metabolism	arylformamidase	0.0	0.0	0.0	ninguno			
+bm01155	rxn00691_c0	1	interna	no	si	Amino acid metabolism	formyltetrahydrofolate deformylase	0.0	0.0	0.0	ninguno			
+bm01157	rxn03675_c0	1	interna	no	si	Amino acid metabolism	2-oxo-3-hexenedioate decarboxylase	0.0	0.0	0.0	ninguno			
+bm01158	rxn01644_c0	1	interna	no	si	Carbohydrate metabolism	4-hydroxy-tetrahydrodipicolinate synthase	2.036	0.019	-2.017	ambos			
+bm01159	rxn02788_c0;rxn24985_c0	1	interna	no	si	Amino acid metabolism	2-hydroxymuconate tautomerase	0.0	0.0	0.0	ninguno			
+bm01162	rxn00502_c0;rxn00501_c0	1;2	interna	no	si	Carbohydrate metabolism	malonate-semialdehyde dehydrogenase (acetylating)	-67.35	0.0	67.35	solo_iJA1121			
+bm01163	rxn00540_c0	1	interna	no	si	Carbohydrate metabolism	4-hydroxy-2-oxovalerate aldolase	0.0	0.0	0.0	ninguno			
+bm01165	rxn14044_c0	1	interna	no	si	Carbohydrate metabolism	D-threo-aldose 1-dehydrogenase	0.0	0.0	0.0	ninguno			
+bm01166	rxn01124_c0	1	interna	no	si	Carbohydrate metabolism	2-dehydro-3-deoxy-D-gluconate 5-dehydrogenase	0.0	0.0	0.0	ninguno			
+bm01167	rxn11040_c0;rxn01115_c0	1;2	interna	si	si	Carbohydrate metabolism	phosphogluconate dehydrogenase (NAD+-dependent, decarboxylating)	0.0	0.0	0.0	ninguno	0.0 a 0.0	0.0 a 0.0	no
+bm01169	rxn00160_c0	1	interna	no	si	Carbohydrate metabolism	D-malate dehydrogenase (decarboxylating)	0.0	0.0	0.0	ninguno			
+bm01170	rxn00587_c0	1	interna	no	si	Amino acid metabolism	catechol 2,3-dioxygenase	0.0	0.0	0.0	ninguno			
+bm01171	rxn03607_c0	1	interna	no	si	Amino acid metabolism	catechol 2,3-dioxygenase	0.0	0.0	0.0	ninguno			
+bm01172	rxn03704_c0	1	interna	no	si	Amino acid metabolism	catechol 2,3-dioxygenase	0.0	0.0	0.0	ninguno			
+bm01173	rxn03706_c0	1	interna	no	si	Amino acid metabolism	catechol 2,3-dioxygenase	0.0	0.0	0.0	ninguno			
+bm01174	rxn05091_c0	1	interna	no	si	Amino acid metabolism	acireductone dioxygenase (Ni2+-requiring)	0.0	0.0	0.0	ninguno			
+bm01177	rxn00311_c0	1	interna	no	si	Amino acid metabolism	L-lysine N6-monooxygenase (NADPH)	0.0	0.0	0.0	ninguno			
+bm01178	rxn13961_c0	1	interna	no	si	Amino acid metabolism	unspecific monooxygenase	0.0	0.0	0.0	ninguno			
+bm01179	rxn06427_c0	1	interna	no	si	Amino acid metabolism	unspecific monooxygenase	0.0	0.0	0.0	ninguno			
+bm01180	rxn06596_c0	1	interna	no	si	Fatty acid and Lipid	unspecific monooxygenase	0.0	0.0	0.0	ninguno			
+bm01184	rxn26477_c0	1	interna	no	si	Carbohydrate metabolism	(E)-4-hydroxy-3-methylbut-2-en-1-yl-diphosphate:oxidized flavodoxin oxidoreductase	0.0	0.915	0.915	solo_gapseq			
+bm01185	rxn01729_c0	1	interna	no	si	Amino acid metabolism	glutarate-semialdehyde dehydrogenase	0.0	0.0	0.0	ninguno			
+bm01186	rxn00011_c0	1	interna	no	si	Carbohydrate metabolism	pyruvate dehydrogenase (acetyl-transferring)	0.0	0.0	0.0	ninguno			
+bm01188	rxn01418_c0	1	interna	no	si	Carbohydrate metabolism	oxoglutarate dehydrogenase (succinyl-transferring)	0.0	0.0	0.0	ninguno			
+bm01192	rxn07434_c0	1	interna	no	si	Carbohydrate metabolism	3-methyl-2-oxobutanoate dehydrogenase (2-methylpropanoyl-transferring)	0.0	0.0	0.0	ninguno			
+bm01194	rxn07430_c0	1	interna	no	si	Carbohydrate metabolism	3-methyl-2-oxobutanoate dehydrogenase (2-methylpropanoyl-transferring)	11.582	0.0	-11.582	solo_iJA1121			
+bm01196	rxn07432_c0	1	interna	no	si	Carbohydrate metabolism	3-methyl-2-oxobutanoate dehydrogenase (2-methylpropanoyl-transferring)	0.252	0.0	-0.252	solo_iJA1121			
+bm01198	rxn05938_c0	1	interna	si	si	Carbohydrate metabolism	2-oxoacid oxidoreductase (ferredoxin)	0.0	0.0	0.0	ninguno	0.0 a 20000.0	-45.8 a 99.6	no
+bm01199	rxn02284_c0;rxn02285_c0	1;2	interna	no	si	Carbohydrate metabolism	UDP-N-acetylmuramate dehydrogenase	0.0	0.019	0.019	solo_gapseq			
+bm01200	rxn47796_c0	1	interna	no	si	Metabolism of cofactors and vitamins	coproporphyrinogen III oxidase (coproporphyrin-forming)	0.0	0.0	0.0	ninguno			
+bm01203	rxn03974_c0;rxn03975_c0	1;2	interna	no	si	Metabolism of cofactors and vitamins	FMN reductase [NAD(P)H]	0.0	0.0	0.0	ninguno			
+bm01217	rxn15166_c0	1	interna	no	si	Amino acid metabolism	Deleted entry	0.0	0.0	0.0	ninguno			
+bm01219	rxn15395_c0	1	interna	no	si	Amino acid metabolism	cystathionine gamma-synthase	0.0	0.0	0.0	ninguno			
+bm01221	rxn03087_c0	1	interna	no	si	Amino acid metabolism	succinyldiaminopimelate transaminase	0.0	0.0	0.0	ninguno			
+bm01222	rxn08647_c0	1	interna	no	si	Carbohydrate metabolism	glycerate 2-kinase	0.0	0.0	0.0	ninguno			
+bm01227	rxn00994_c0	1	interna	no	si	Amino acid metabolism	butyrate---acetoacetate CoA-transferase	0.0	0.0	0.0	ninguno			
+bm01234	rxn03869_c0	1	interna	no	si	Amino acid metabolism	phosphoribosyl 1,2-cyclic phosphate phosphodiesterase	0.0	0.0	0.0	ninguno			
+bm01236	rxn02845_c0	1	interna	no	si	Amino acid metabolism	phosphonopyruvate decarboxylase	0.0	0.0	0.0	ninguno			
+bm01237	rxn07465_c0	1	interna	no	si	Amino acid metabolism	diaminobutyrate decarboxylase	0.0	0.0	0.0	ninguno			
+bm01243	rxn00216_c0;rxn01169_c0;rxn15249_c0	1	interna	si	si	Carbohydrate metabolism	glucokinase	0.0	0.0	0.0	ninguno	0.0 a 99.2	0.0 a 0.0	no
+bm01247	rxn16823_c0	1	interna	no	si	Metabolism of cofactors and vitamins	thiazole tautomerase	0.0	0.044	0.044	solo_gapseq			
+bm01248	rxn00462_c0	1	interna	no	si	Amino acid metabolism	phosphoenolpyruvate mutase	0.0	0.0	0.0	ninguno			
+bm01251	rxn00792_c0	1	interna	no	si	Metabolism of cofactors and vitamins	biotin---[biotin carboxyl-carrier protein] ligase	0.0	0.0	0.0	ninguno			
+bm01410	rxn05360_c0	1	interna	no	si	Fatty acid and Lipid	4-methyl-trans-hex-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.471	0.0	-0.471	solo_iJA1121			
+bm01414	rxn05364_c0	1	interna	no	si	Fatty acid and Lipid	6-methyl-trans-oct-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.471	0.0	-0.471	solo_iJA1121			
+bm01418	rxn05368_c0	1	interna	no	si	Fatty acid and Lipid	8-methyl-trans-dec-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.471	0.0	-0.471	solo_iJA1121			
+bm01422	rxn05372_c0	1	interna	no	si	Fatty acid and Lipid	10-methyl-trans-dodec-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.471	0.0	-0.471	solo_iJA1121			
+bm01426	rxn05376_c0	1	interna	no	si	Fatty acid and Lipid	12-methyl-trans-tetra-dec-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.471	0.0	-0.471	solo_iJA1121			
+bm01430	rxn05380_c0	1	interna	no	si	Fatty acid and Lipid	14-methyl-trans-hexa-dec-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.16	0.0	-0.16	solo_iJA1121			
+bm01435	rxn05385_c0	1	interna	no	si	Fatty acid and Lipid	5-methyl-trans-hex-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.252	0.0	-0.252	solo_iJA1121			
+bm01439	rxn05389_c0	1	interna	no	si	Fatty acid and Lipid	7-methyl-trans-oct-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.252	0.0	-0.252	solo_iJA1121			
+bm01443	rxn05393_c0	1	interna	no	si	Fatty acid and Lipid	9-methyl-trans-dec-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.252	0.0	-0.252	solo_iJA1121			
+bm01447	rxn05397_c0	1	interna	no	si	Fatty acid and Lipid	11-methyl-trans-dodec-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.252	0.0	-0.252	solo_iJA1121			
+bm01451	rxn05401_c0	1	interna	no	si	Fatty acid and Lipid	13-methyl-trans-tetra-dec-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.252	0.0	-0.252	solo_iJA1121			
+bm01455	rxn05405_c0	1	interna	no	si	Fatty acid and Lipid	15-methyl-trans-hexa-dec-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.068	0.0	-0.068	solo_iJA1121			
+bm01460	rxn05410_c0	1	interna	no	si	Fatty acid and Lipid	4-methyl-trans-pent-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.054	0.0	-0.054	solo_iJA1121			
+bm01464	rxn05414_c0	1	interna	no	si	Fatty acid and Lipid	6-methyl-trans-hept-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.054	0.0	-0.054	solo_iJA1121			
+bm01468	rxn05418_c0	1	interna	no	si	Fatty acid and Lipid	8-methyl-trans-non-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.054	0.0	-0.054	solo_iJA1121			
+bm01472	rxn05422_c0	1	interna	no	si	Fatty acid and Lipid	10-methyl-trans-undec-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.054	0.0	-0.054	solo_iJA1121			
+bm01476	rxn05426_c0	1	interna	no	si	Fatty acid and Lipid	12-methyl-trans-tridec-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.054	0.0	-0.054	solo_iJA1121			
+bm01480	rxn05430_c0	1	interna	no	si	Fatty acid and Lipid	14-methyl-trans-pentadec-2-enoyl-ACP:NADP+ oxidoreductase (A-specific)	0.043	0.0	-0.043	solo_iJA1121			
+bm01510	rxn05461_c0	1	interna	no	si	Fatty acid and Lipid	Octodecanoyl-ACP:NADP+ oxidoreductase (A-specific)	0.031	0.0	-0.031	solo_iJA1121			
+bm01515	rxn05322_c0;rxn05353_c0	1;2	interna	no	si	Fatty acid and Lipid	aldehyde reductase	0.0	0.0	0.0	ninguno			
+bm01516	rxn05323_c0;rxn05351_c0	1;2	interna	no	si	Fatty acid and Lipid	aldehyde reductase	0.0	0.0	0.0	ninguno			
+bm01517	rxn05325_c0;rxn05352_c0	1;2	interna	no	si	Fatty acid and Lipid	Hexanoyl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing)|enoyl-[acyl-carrier-protein] reductase (NADH) (n-C6:0)|2enoyl-acp reductase (c6:0)	0.0	0.0	0.0	ninguno			
+bm01518	rxn05326_c0;rxn05357_c0	1;2	interna	no	si	Fatty acid and Lipid	Decanoyl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing)|enoyl-[acyl-carrier-protein] reductase (NADH) (n-C10:0)|2enoyl-acp reductase (c10:0)	0.0	0.0	0.0	ninguno			
+bm01519	rxn05327_c0;rxn05356_c0	1;2	interna	no	si	Fatty acid and Lipid	Hexadecanoyl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing)|2enoyl-acp reductase (c16:0)	0.0	0.0	0.0	ninguno			
+bm01520	rxn05328_c0;rxn05354_c0	1;2	interna	no	si	Fatty acid and Lipid	(3R)-3-Hydroxybutanoyl-[acyl-carrier-protein] hydro-lyase|3hydroxyacyl-acp dehydratase (c4:0)	0.0	0.0	0.0	ninguno			
+bm01521	rxn05329_c0	1	interna	no	si	Fatty acid and Lipid	(3R)-3-Hydroxybutanoyl-[acyl-carrier-protein] hydro-lyase|3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C6:0)|3hydroxyacyl-acp dehydratase (c6:0)	0.0	0.0	0.0	ninguno			
+bm01522	rxn05330_c0	1	interna	no	si	Fatty acid and Lipid	(3R)-3-Hydroxybutanoyl-[acyl-carrier-protein] hydro-lyase|3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C10:0)|(3R)-3-Hydroxydecanoyl-[acyl-carrier protein] hydro-lyase|3hydroxyacyl-acp dehydratase (c10:0)	0.0	0.0	0.0	ninguno			
+bm01524	rxn05332_c0	1	interna	no	si	Fatty acid and Lipid	(3R)-3-Hydroxybutanoyl-[acyl-carrier-protein] hydro-lyase|3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C12:0)|3hydroxyacyl-acp dehydratase (c12:0)	0.0	0.844	0.844	solo_gapseq			
+bm01525	rxn05333_c0	1	interna	no	si	Fatty acid and Lipid	(3R)-3-Hydroxybutanoyl-[acyl-carrier-protein] hydro-lyase|(3R)-3-Hydroxyoctanoyl-[acyl-carrier-protein] hydro-lyase|3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C8:0)|3hydroxyacyl-acp dehydratase (c8:0)	0.0	0.0	0.0	ninguno			
+bm01526	rxn05334_c0	1	interna	no	si	Fatty acid and Lipid	(3R)-3-Hydroxypalmitoyl-[acyl-carrier-protein] hydro-lyase|3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C14:0)	0.0	0.0	0.0	ninguno			
+bm01527	rxn05335_c0	1	interna	no	si	Fatty acid and Lipid	(3R)-3-Hydroxypalmitoyl-[acyl-carrier-protein]:NADP+ oxidoreductase|3-oxoacyl-[acyl-carrier-protein] reductase (n-C16:0)|3oxoacyl-acp reductase (c16:0)	0.0	0.0	0.0	ninguno			
+bm01528	rxn05336_c0	1	interna	no	si	Fatty acid and Lipid	(3R)-3-Hydroxyhexanoyl-[acyl-carrier-protein]:NADP+ oxidoreductase|3-oxoacyl-[acyl-carrier-protein] reductase (n-C6:0)|3oxoacyl-acp reductase (c6:0)	0.0	-0.844	-0.844	solo_gapseq			
+bm01529	rxn05337_c0	1	interna	no	si	Fatty acid and Lipid	(3R)-3-Hydroxydecanoyl-[acyl-carrier-protein]:NADP+ oxidoreductase|3-oxoacyl-[acyl-carrier-protein] reductase (n-C10:0)|3oxoacyl-acp reductase (c10:0)	0.0	0.0	0.0	ninguno			
+bm01530	rxn05338_c0	1	interna	no	si	Fatty acid and Lipid	(3R)-3-Hydroxybutanoyl-[acyl-carrier protein]:NADP+ oxidoreductase|3oxoacyl-acp reductase (c4:0)	0.0	0.0	0.0	ninguno			
+bm01531	rxn05339_c0	1	interna	no	si	Fatty acid and Lipid	(3R)-3-Hydroxydodecanoyl-[acyl-carrier-protein]:NADP+ oxidoreductase|3-oxoacyl-[acyl-carrier-protein] reductase (n-C12:0)|3oxoacyl-acp reductase (c12:0)	0.0	0.0	0.0	ninguno			
+bm01532	rxn05340_c0	1	interna	no	si	Fatty acid and Lipid	(3R)-3-Hydroxyoctanoyl-[acyl-carrier-protein]:NADP+ oxidoreductase|3-oxoacyl-[acyl-carrier-protein] reductase (n-C8:0)|3oxoacyl-acp reductase (c8:0)	0.0	0.0	0.0	ninguno			
+bm01533	rxn05341_c0	1	interna	no	si	Fatty acid and Lipid	(3R)-3-Hydroxytetradecanoyl-[acyl-carrier-protein]:NADP+|oxidoreductase|3-oxoacyl-[acyl-carrier-protein] reductase (n-C14:0)|3oxoacyl-acp reductase (c14:0)	0.0	0.0	0.0	ninguno			
+bm01534	rxn05342_c0	1	interna	no	si	Fatty acid and Lipid	Octanoyl-[acyl-carrier protein]:malonyl-[acyl-carrier-protein]|C-acyltransferase (decarboxylating)|3-oxoacyl-[acyl-carrier-protein] synthase (n-C10:0)|3oxoacyl-acp synthase (c10:0)	0.0	0.0	0.0	ninguno			
+bm01535	rxn05343_c0	1	interna	no	si	Fatty acid and Lipid	Tetradecanoyl-[acyl-carrier protein]:malonyl-[acyl-carrier-protein]|C-acyltransferase (decarboxylating)|3-oxoacyl-[acyl-carrier-protein] synthase (n-C16:0)|3oxoacyl-acp synthase (c16:0)	0.0	0.0	0.0	ninguno			
+bm01536	rxn05344_c0	1	interna	no	si	Fatty acid and Lipid	dodecanoyl-[acyl-carrier-protein]:malonyl-[acyl-carrier-protein]|C-acyltransferase (decarboxylating)|3-oxoacyl-[acyl-carrier-protein] synthase (n-C14:0)|3oxoacyl-acp synthase (c14:0)	0.0	0.844	0.844	solo_gapseq			
+bm01537	rxn05345_c0	1	interna	no	si	Fatty acid and Lipid	butyryl-[acyl-carrier protein]:malonyl-[acyl-carrier-protein]|C-acyltransferase (decarboxylating)|3-oxoacyl-[acyl-carrier-protein] synthase (n-C6:0)|3oxoacyl-acp synthase (c6:0)	0.0	0.0	0.0	ninguno			
+bm01538	rxn05346_c0	1	interna	no	si	Fatty acid and Lipid	Acyl-[acyl-carrier-protein]:malonyl-[acyl-carrier-protein]|C-acyltransferase (decarboxylating)|beta-ketoacyl-ACP synthase|b-ketoacyl synthase|KAS14|beta-ketoacyl-ACPsynthase|3oxoacyl-acp synthase (c4:0)	0.0	0.0	0.0	ninguno			
+bm01539	rxn05347_c0	1	interna	no	si	Fatty acid and Lipid	Decanoyl-[acyl-carrier protein]:malonyl-[acyl-carrier-protein]|C-acyltransferase (decarboxylating)|3-oxoacyl-[acyl-carrier-protein] synthase (n-C12:0)|3oxoacyl-acp synthase (c12:0)	0.0	0.0	0.0	ninguno			
+bm01540	rxn05348_c0	1	interna	no	si	Fatty acid and Lipid	acetyl-CoA:[acyl-carrier-protein] S-acetyltransferase|Acetyl-CoA ACP transacylase|Acetyl-CoA ACP transacylase, mitochondrial|ACOATA|Acetyl-CoAACPtransacylase	0.0	0.0	0.0	ninguno			
+bm01541	rxn05350_c0	1	interna	no	si	Fatty acid and Lipid	Tetradecanoyl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing and|thioester-hydrolysing)|enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C14:0)	0.0	0.0	0.0	ninguno			
+bm01542	rxn05351_c0;rxn05323_c0	1;2	interna	no	si	Fatty acid and Lipid	Octanoyl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing and|thioester-hydrolysing)|enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C8:0)	0.0	0.0	0.0	ninguno			
+bm01543	rxn05352_c0;rxn05325_c0	1;2	interna	no	si	Fatty acid and Lipid	Butyryl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing and|thioester-hydrolysing)|enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C4:0)	0.0	0.0	0.0	ninguno			
+bm01544	rxn05353_c0;rxn05322_c0	1;2	interna	no	si	Fatty acid and Lipid	Hexadecanoyl-[acyl-carrier protein:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing and|thioester-hydrolysing)	0.0	0.0	0.0	ninguno			
+bm01545	rxn05354_c0;rxn05328_c0	1;2	interna	no	si	Fatty acid and Lipid	Dodecanoyl-[acyl-carrier protein]: malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing and|thioester-hydrolysing)|enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C12:0)	0.0	0.0	0.0	ninguno			
+bm01546	rxn05355_c0;rxn05324_c0	1;2	interna	no	si	Fatty acid and Lipid	Decanoyl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing and|thioester-hydrolysing)|enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C10:0)	0.0	0.0	0.0	ninguno			
+bm01547	rxn05356_c0;rxn05327_c0	1;2	interna	no	si	Fatty acid and Lipid	Hexanoyl-[acyl-carrier protein]:oxoacyl- and enoyl-reducing and|thioester-hydrolysing)|enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C6:0)	0.0	0.0	0.0	ninguno			
+bm01548	rxn05357_c0;rxn05326_c0	1;2	interna	no	si	Fatty acid and Lipid	UDP-N-acetyl-D-glucosamine 2-epimerase|UDP-N-acetyl-D-glucosamine 2-epimerase (Hydrolysis)	0.0	0.0	0.0	ninguno			
+bm01549	rxn00292_c0	1	interna	no	si	Cell wall and Capsule	UDP-N-acetyl-D-glucosamine 2-epimerase|UDP-N-acetyl-D-glucosamine 2-epimerase (Hydrolysis)	0.0	0.0	0.0	ninguno			
+bm01550	rxn00293_c0	1	interna	no	si	Cell wall and Capsule	UTP:N-acetyl-alpha-D-glucosamine-1-phosphate uridylyltransferase|UDP-N-acetylglucosamine diphosphorylase|UTP:N-acetyl-alpha-D-glucosamine-1-phosphate uridylyltransferase|UAGDP|UDP-N-acetylglucosamine pyrophosphorylase|UDP-N-acetylglucosaminediphosphorylase|udp-n-acetylglucosamine pyrophosphorylase	0.0	2.075	2.075	solo_gapseq			
+bm01551	rxn00621_c0	1	interna	no	si	Cell wall and Capsule	CTP:sn-glycerol-3-phosphate cytidylyltransferase|glycerol-3-phosphate cytidylyltransferase	2.034	7.977	5.943	ambos			
+bm01554	rxn03408_c0	1	interna	no	si	Cell wall and Capsule	UDP-N-acetylglucosamine-N-acetylmuramyl-(pentapeptide)pyrophosphoryl-undecaprenol N-acetylglucosamine transferase|UAGPT3|UDP-N-acetylglucosamine-N-acetylmuramyl--pentapeptidepyrophosphoryl-undecaprenolN-acetylglucosaminetransferase|udp-n-acetylglucosamine:n-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol n-acetylglucosamine transferase	0.571	0.019	-0.552	ambos			
+bm01555	rxn03638_c0	1	interna	no	si	Cell wall and Capsule	Acetyl-CoA:D-glucosamine-1-phosphate N-acetyltransferase|glucosamine-1-phosphate N-acetyltransferase|Acetyl-CoA:D-glucosamine-1-phosphate N-acetyltransferase|G1PACT|acetyltransferase|glucosamine-1-phosphateN-acetyltransferase	0.0	2.075	2.075	solo_gapseq			
+bm01556	rxn03852_c0	1	interna	no	si	Cell wall and Capsule	UDP-N-acetyl-D-mannosamine:N-acetyl-beta-D-|glucosaminyldiphosphoundecaprenol|beta-1,4-N-acetylmannosaminyltransferase	0.044	0.057	0.012	ambos			
+bm01557	rxn03901_c0	1	interna	no	si	Cell wall and Capsule	UDPMurAc(oyl-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala):undecaprenyl-|phosphate phospho-N-acetylmuramoyl-pentapeptide-transferase|phospho-N-acetylmuramoyl-pentapeptide-transferase (meso-2,6-diaminopimelate)|phosphate phospho-N-acetylmuramoyl-pentapeptide-transferase|PAPPT3|phospho-N-acetylmuramoyl-pentapeptide-transferase-meso-2-6-diaminopimelate|phospho-n-acetylmuramoyl-pentapeptide transferase	0.571	0.019	-0.552	ambos			
+bm01558	rxn03904_c0	1	interna	no	si	Cell wall and Capsule	Undecaprenyl-diphosphate phosphohydrolase|undecaprenyl-diphosphatase|undecaprenyl-diphosphatase (periplasm)|Undecaprenyl-diphosphate phosphohydrolase|UDCPDP|Undecaprenyl-diphosphatase	0.571	0.019	-0.552	ambos			
+bm01559	rxn05324_c0;rxn05355_c0	1;2	interna	no	si	Cell wall and Capsule	Dodecanoyl-[acyl-carrier protein]:malonyl-CoA|C-acyltransferase(decarboxylating, oxoacyl- and enoyl-reducing)|enoyl-[acyl-carrier-protein] reductase (NADH) (n-C12:0)|2enoyl-acp reductase (c12:0)	0.0	0.0	0.0	ninguno			
+bm01561	rxn08040_c0	1	interna	no	si	Cell wall and Capsule	UDP-N-acetylglucosamine:undecaprenylphosphate N-acetylglucosamine -1-phosphate transferase	0.044	0.057	0.012	ambos			
+bm01562	rxn10191_c0	1	interna	no	si	Cell wall and Capsule	D-alanine-poly(phosphoribitol) ligase	0.014	0.019	0.005	ambos			
+bm01563	rxn10192_c0	1	interna	no	si	Cell wall and Capsule	CDP-glycerol:poly(glycerophosphate) glycerophosphotransferase	0.044	0.057	0.012	ambos			
+bm01564	rxn10193_c0	1	interna	no	si	Cell wall and Capsule	Poly(glycerol-phosphate) alpha-glucosyltransferase	0.01	0.019	0.009	ambos			
+bm01565	rxn10194_c0	1	interna	no	si	Cell wall and Capsule	Teichoic acid (unsubstituted) export	0.02	0.019	-0.001	ambos			
+bm01566	rxn10195_c0	1	interna	no	si	Cell wall and Capsule	Teichoic acid (glucose substituted) export	0.01	0.019	0.009	ambos			
+bm01567	rxn10196_c0	1	interna	no	si	Cell wall and Capsule	Teichoic acid (D-alanine substituted) export	0.014	0.019	0.005	ambos			
+bm01568	rxn10197_c0	1	interna	no	si	Cell wall and Capsule	TECA4S|minor teichoic acid synthesis (n=30)	0.018	0.019	0.001	ambos			
+bm01570	rxn10199_c0	1	interna	no	si	Cell wall and Capsule	Peptidoglycan subunit synthesis|pentapeptide:peptidoglycan|N-acetylmuranoyl-N-acetyl-D-glucosaminyltransferase	0.571	0.019	-0.552	ambos			
+bm01573	rxn10273_c0	1	interna	no	si	Cell wall and Capsule	stearoyl-UDP-glucosyltransferase (diglucosyl)	0.003	0.075	0.073	ambos			
+bm01574	rxn10274_c0	1	interna	no	si	Cell wall and Capsule	isoheptadecanoyl-UDP-glucosyltransferase (diglucosyl)	0.006	0.075	0.069	ambos			
+bm01575	rxn10275_c0	1	interna	no	si	Cell wall and Capsule	anteisoheptadecanoyl-UDP-glucosyltransferase (diglucosyl)	0.014	0.075	0.061	ambos			
+bm01582	rxn10291_c0	1	interna	no	si	Cell wall and Capsule	stearoyl-lipoteichoic acid synthesis (n=24), linked, unsubstituted	0.0	0.075	0.075	ambos			
+bm01583	rxn10292_c0	1	interna	no	si	Cell wall and Capsule	isoheptadecanoyl-lipoteichoic acid synthesis (n=24), linked, unsubstituted	0.0	0.075	0.075	ambos			
+bm01584	rxn10293_c0	1	interna	no	si	Cell wall and Capsule	anteisoheptadecanoyl-lipoteichoic acid synthesis (n=24), linked, unsubstituted	0.0	0.075	0.075	ambos			
+bm01591	rxn10300_c0	1	interna	no	si	Cell wall and Capsule	stearoyl-lipoteichoic acid synthesis (n=24), linked, glucose substituted	0.0	0.019	0.019	solo_gapseq			
+bm01592	rxn10301_c0	1	interna	no	si	Cell wall and Capsule	isoheptadecanoyl-lipoteichoic acid synthesis (n=24), linked, glucose substituted	0.0	0.019	0.019	solo_gapseq			
+bm01593	rxn10302_c0	1	interna	no	si	Cell wall and Capsule	anteisoheptadecanoyl-lipoteichoic acid synthesis (n=24), linked, glucose substituted	0.0	0.019	0.019	ambos			
+bm01600	rxn10309_c0	1	interna	no	si	Cell wall and Capsule	stearoyl-lipoteichoic acid synthesis (n=24), linked, N-acetylglucosamine substituted	0.0	0.019	0.019	solo_gapseq			
+bm01601	rxn10310_c0	1	interna	no	si	Cell wall and Capsule	isoheptadecanoyl-lipoteichoic acid synthesis (n=24), linked, N-acetylglucosamine substituted	0.0	0.019	0.019	solo_gapseq			
+bm01602	rxn10311_c0	1	interna	no	si	Cell wall and Capsule	anteisoheptadecanoyl-lipoteichoic acid synthesis (n=24), linked, N-acetylglucosamine substituted	0.0	0.019	0.019	ambos			
+bm01609	rxn10318_c0	1	interna	no	si	Cell wall and Capsule	stearoyl-lipoteichoic acid synthesis (n=24), unlinked, D-alanine substituted	0.0	0.019	0.019	ambos			
+bm01610	rxn10319_c0	1	interna	no	si	Cell wall and Capsule	isoheptadecanoyl-lipoteichoic acid synthesis (n=24), unlinked, D-alanine substituted	0.0	0.019	0.019	ambos			
+bm01611	rxn10320_c0	1	interna	no	si	Cell wall and Capsule	anteisoheptadecanoyl-lipoteichoic acid synthesis (n=24), unlinked, D-alanine substituted	0.0	0.019	0.019	ambos			
+bm01618	rxn00947_c0	1	interna	no	si	Fatty acid and Lipid	glycolaldehyde:NAD+ oxidoreductase|Glycolaldehyde dehydrogenase|glycolaldehyde:NAD+ oxidoreductase|GCALDDr|Glycolaldehydedehydrogenase|glycolaldehyde dehydrogenase	0.0	0.0	0.0	ninguno			
+bm01620	rxn01480_c0	1	interna	no	si	Fatty acid and Lipid	trans,trans-Farnesyl-diphosphate:isopentenyl-diphosphate|farnesyltranstransferase	0.0	0.0	0.0	ninguno			
+bm01623	rxn05247_c0	1	interna	no	si	Fatty acid and Lipid	FACOAL150(anteiso)|fatty-acid--CoA ligase (anteiso-C15:0)	0.0	0.0	0.0	ninguno			
+bm01624	rxn05248_c0	1	interna	no	si	Fatty acid and Lipid	FACOAL150(ISO)|fatty-acid--CoA ligase (Iso-C15:0)	0.0	0.0	0.0	ninguno			
+bm01625	rxn05249_c0	1	interna	no	si	Fatty acid and Lipid	FACOAL160(ISO)|fatty-acid--CoA ligase (Iso-C16:0)	0.0	0.0	0.0	ninguno			
+bm01626	rxn05250_c0	1	interna	no	si	Fatty acid and Lipid	FACOAL170(anteiso)|fatty-acid--CoA ligase (anteiso-C17:0)	0.0	0.0	0.0	ninguno			
+bm01627	rxn05251_c0	1	interna	no	si	Fatty acid and Lipid	FACOAL170(ISO)|fatty-acid--CoA ligase (Iso-C17:0)	0.0	0.844	0.844	solo_gapseq			
+bm01628	rxn05252_c0	1	interna	no	si	Fatty acid and Lipid	GGTT|geranylgeranyltranstransferase	0.0	0.844	0.844	solo_gapseq			
+bm01633	rxn06673_c0	1	interna	no	si	Fatty acid and Lipid	Acetyl-CoA:carbon-dioxide ligase (ADP-forming)	0.0	0.0	0.0	ninguno			
+bm01641	rxn10336_c0	1	interna	no	si	Fatty acid and Lipid	stearoyl-cardiolipin synthase	0.0	0.087	0.087	solo_gapseq			
+bm01642	rxn10337_c0	1	interna	no	si	Fatty acid and Lipid	isoheptadecanoyl-cardiolipin synthase	0.0	0.087	0.087	solo_gapseq			
+bm01643	rxn10338_c0	1	interna	no	si	Fatty acid and Lipid	anteisoheptadecanoyl-cardiolipin synthase	0.0	0.087	0.087	solo_gapseq			
+bm01649	rxn06672_c0	1	interna	no	si	Fatty acid and Lipid	acetyl-CoA:carbon-dioxide ligase (ADP-forming)	0.0	0.0	0.0	ninguno			
+bm01662	rxn01363_c0;rxn04661_c0	1;2	interna	no	si	Amino acid metabolism	quinic acid dehydrogenase	0.0	0.0	0.0	ninguno			
+bm01671	rxn00634_c0	1	interna	no	si	Carbohydrate metabolism	NAD+-dependent sorbitol dehydrogenase	0.0	0.0	0.0	ninguno			
+bm01680	rxn00186_c0	1	interna	no	si	Amino acid metabolism	5-oxo-L-proline amidohydrolase (ATP-hydrolysing)	0.0	0.0	0.0	ninguno			
+bm01688	rxn08094_c0	1	interna	si	si	Carbohydrate metabolism	2-oxoglutarate dehydrogenase	127.326	43.977	-83.349	ambos	0.0 a 20000.0	0.0 a 141.7	no
+bm01693	rxn00154_c0	1	interna	si	si	Carbohydrate metabolism	pyruvate dehydrogenase	0.0	79.324	79.324	solo_gapseq	0.0 a 20000.0	0.0 a 141.7	no

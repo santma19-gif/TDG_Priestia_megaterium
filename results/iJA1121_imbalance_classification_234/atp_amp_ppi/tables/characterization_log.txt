@@ -1,0 +1,11 @@
+reacciones 19
+subgrupos {'Lys_PG': 9, 'DAla_WTA_n45': 1, 'DAla_LTA_n24': 7, 'DAla_LTA_n24_variante': 2}
+firma_H_igual_carga 19
+residuo_correcto 17
+producto_coincide_formula 17
+producto_coincide_carga 17
+delta_carga_cambia_con_ATP_PPI 0
+comparadores 20 balanceados_masa 18
+metabolitos_lys_tRNA []
+metabolitos_tRNA ['C03294[c]', 'C06481[c]', 'C06482[c]', 'ETRNA[c]', 'LGLUTRNA[c]', 'LMETTRNA[c]', 'MTRNA[c]']
+metabolitos_ala_carrier_tRNA []

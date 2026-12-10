@@ -1,0 +1,20 @@
+ENTRY       R11612                      Reaction
+NAME        CDP-glycerol:4-O-[(2R)-1-glycerophospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol glycerophosphotransferase
+DEFINITION  CDP-glycerol + 4-O-[(2R)-1-Glycerophospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol <=> CMP + 4-O-Di[(2R)-1-glycerophospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol
+EQUATION    C00513 + C21464 <=> C00055 + C21502
+REMARK      Same as: R12868
+ENZYME      2.7.8.45
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.45
+                 R11612  CDP-glycerol + 4-O-[(2R)-1-Glycerophospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol <=> CMP + 4-O-Di[(2R)-1-glycerophospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol
+ORTHOLOGY   K21591  teichoic acid glycerol-phosphate transferase [EC:2.7.8.45]
+REFERENCE   1  [PMID:18215769]
+  AUTHORS   Brown S, Zhang YH, Walker S
+  TITLE     A revised pathway proposed for Staphylococcus aureus wall teichoic acid biosynthesis based on in vitro reconstitution of the intracellular steps.
+  JOURNAL   Chem Biol 15:12-21 (2008)
+            DOI:10.1016/j.chembiol.2007.11.011
+DBLINKS     RHEA: 50883
+///

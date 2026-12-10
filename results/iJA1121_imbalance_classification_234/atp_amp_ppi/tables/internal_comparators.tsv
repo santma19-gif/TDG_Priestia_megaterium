@@ -1,0 +1,21 @@
+reaction_id	name	equation	delta_elements	delta_charge	h_coefficient_net	in_234	signature	ec	delta_charge_ATP_minus4_PPI_minus3	bond_class
+bm00003	asparagine synthase (glutamine-hydrolysing, asnB)	H2O[c] + ASP[c] + ATP[c] + GLN[c] --> H[c] + AMP[c] + PPI[c] + ASN[c] + GLU[c]	0	0	1	False		6.3.5.4	0	amida o C-N
+bm00004	asparagine synthase (glutamine-hydrolysing, asnB)	NH3[c] + ASP[c] + ATP[c] --> H[c] + AMP[c] + PPI[c] + ASN[c]	0	0	1	False		6.3.5.4	0	amida o C-N
+bm00129	argininosuccinate synthase (argG)	ASP[c] + ATP[c] + CITR[c] --> H[c] + AMP[c] + PPI[c] + ARGSUCC[c]	0	0	1	False		6.3.4.5	0	amida o C-N
+bm00204	methionyl-tRNA synthetase	ATP[c] + MET[c] + MTRNA[c] --> AMP[c] + PPI[c] + LMETTRNA[c]	0	0	0	False		6.1.1.10	0	aminoacil
+bm00279	acetyl-CoA synthetase (acs)	ATP[c] + COA[c] + AC[c] --> AMP[c] + PPI[c] + ACCOA[c]	0	0	0	False		6.2.1.1	0	tioéster
+bm00661	NAD+ synthase (nadE)	NH3[c] + ATP[c] + DNAD[c] --> NAD[c] + H[c] + AMP[c] + PPI[c]	0	0	1	False		6.3.1.5	0	amida o C-N
+bm00673	pantoate-beta-alanine ligase	ATP[c] + bALA[c] + PANT[c] --> H[c] + AMP[c] + PPI[c] + PNTO[c]	0	0	1	False		6.3.2.1	0	amida o C-N
+bm00676	phosphopantothenoylcysteine decarboxylase / phosphopantothenate-cysteine ligase	ATP[c] + CYS[c] + 4PPNTO[c] --> H[c] + AMP[c] + PPI[c] + 4PPNCYS[c]	0	0	1	False		6.3.2.5	0	amida o C-N
+bm00725	nondiscriminating glutamyl-tRNA synthetase	ATP[c] + GLU[c] + ETRNA[c] --> AMP[c] + PPI[c] + LGLUTRNA[c]	0	0	0	False		6.1.1.24	0	aminoacil
+bm00783	O-succinylbenzoic acid-CoA ligase	ATP[c] + COA[c] + SUCBEN[c] --> AMP[c] + PPI[c] + SUCBENCO[c]	0	-1	0	False		6.2.1.26	-1	tioéster
+bm00811	xanthosine-5'-phosphate:ammonia ligase (AMP-forming)	NH3[c] + ATP[c] + XMP[c] --> 2 H[c] + AMP[c] + PPI[c] + GMP[c]	0	0	2	False		6.3.5.2	0	amida o C-N
+bm00812	Xanthosine-5'-phosphate:L-glutamine amido-ligase (AMP-forming)	H2O[c] + ATP[c] + GLN[c] + XMP[c] --> 2 H[c] + AMP[c] + PPI[c] + GLU[c] + GMP[c]	0	0	2	False		6.3.5.2	0	amida o C-N
+bm01249	lipoate---protein ligase	ATP[c] + C16241[c] + C16240[c] --> AMP[c] + PPI[c] + C16237[c]	H-1	-1	0	True	+AMP[c]|+PPI[c]|-ATP[c]	6.3.1.20	-1	amida o C-N
+bm01618	glycolaldehyde:NAD+ oxidoreductase|Glycolaldehyde dehydrogenase|glycolaldehyde:NAD+ oxidoreductase|GCALDDr|Glycolaldehydedehydrogenase|glycolaldehyde dehydrogenase	H[c] + ATP[c] + COA[c] + C00249[c] --> AMP[c] + PPI[c] + PMTCOA[c]	H-2	-2	-1	True	+AMP[c]|+PPI[c]|-ATP[c]|-COA[c]	6.2.1.3	-2	tioéster
+bm01623	FACOAL150(anteiso)|fatty-acid--CoA ligase (anteiso-C15:0)	H[c] + ATP[c] + COA[c] + cpd11430[c] --> AMP[c] + PPI[c] + cpd11435[c]	0	-1	-1	False		6.2.1.3	-1	tioéster
+bm01624	FACOAL150(ISO)|fatty-acid--CoA ligase (Iso-C15:0)	H[c] + ATP[c] + COA[c] + cpd11438[c] --> AMP[c] + PPI[c] + cpd11439[c]	0	-1	-1	False		6.2.1.3	-1	tioéster
+bm01625	FACOAL160(ISO)|fatty-acid--CoA ligase (Iso-C16:0)	H[c] + ATP[c] + COA[c] + cpd11436[c] --> AMP[c] + PPI[c] + cpd11437[c]	0	-1	-1	False		6.2.1.3	-1	tioéster
+bm01626	FACOAL170(anteiso)|fatty-acid--CoA ligase (anteiso-C17:0)	H[c] + ATP[c] + COA[c] + cpd11440[c] --> AMP[c] + PPI[c] + cpd11441[c]	0	-1	-1	False		6.2.1.3	-1	tioéster
+bm01627	FACOAL170(ISO)|fatty-acid--CoA ligase (Iso-C17:0)	H[c] + ATP[c] + COA[c] + cpd11433[c] --> AMP[c] + PPI[c] + cpd11434[c]	0	-1	-1	False		6.2.1.3	-1	tioéster
+bm01628	GGTT|geranylgeranyltranstransferase	H[c] + ATP[c] + COA[c] + cpd11431[c] --> AMP[c] + PPI[c] + cpd11432[c]	0	-1	-1	False		6.2.1.3	-1	tioéster

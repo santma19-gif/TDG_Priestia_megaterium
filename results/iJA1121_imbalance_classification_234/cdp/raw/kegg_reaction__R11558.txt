@@ -1,0 +1,15 @@
+ENTRY       R11558                      Reaction
+NAME        CDP-glycerol:N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol glycerophosphotransferase
+DEFINITION  CDP-glycerol + N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol <=> CMP + 4-O-[(2R)-1-Glycerophospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol
+EQUATION    C00513 + C04881 <=> C00055 + C21464
+REMARK      Same as: R12860
+RCLASS      RC00078  C04881_C21464
+ENZYME      2.7.8.44
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.44
+                 R11558  CDP-glycerol + N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol <=> CMP + 4-O-[(2R)-1-Glycerophospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol
+ORTHOLOGY   K21285  teichoic acid glycerol-phosphate primase [EC:2.7.8.44]
+///

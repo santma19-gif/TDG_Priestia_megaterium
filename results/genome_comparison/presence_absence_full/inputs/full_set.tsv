@@ -1,0 +1,1096 @@
+protein_id	cepa_origen	genoma_destino	replicon	tipo_replicon	longitud_aa	clase_longitud	grupo	conjunto	categoria_v3	locus_tag	product	socio_RBH_A_forward
+QCY23232.1	NBRC	DSM	CP035094.1	cromosoma	37	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_00790	50S ribosomal protein L36	
+QCY23250.1	NBRC	DSM	CP035094.1	cromosoma	66	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_00880	hypothetical protein	
+QCY23279.1	NBRC	DSM	CP035094.1	cromosoma	170	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_01085	FMN-binding protein	
+QCY23311.1	NBRC	DSM	CP035094.1	cromosoma	595	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_01335	sigma-54-dependent transcriptional regulator	
+QCY23312.1	NBRC	DSM	CP035094.1	cromosoma	416	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_01340	four-carbon acid sugar kinase family protein	
+QCY23315.1	NBRC	DSM	CP035094.1	cromosoma	349	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_01355	4-hydroxythreonine-4-phosphate dehydrogenase PdxA	
+QCY23316.1	NBRC	DSM	CP035094.1	cromosoma	388	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_01360	exo-alpha-sialidase	
+QCY23317.1	NBRC	DSM	CP035094.1	cromosoma	429	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_01365	membrane transport protein	
+QCY23318.1	NBRC	DSM	CP035094.1	cromosoma	325	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_01370	alpha/beta hydrolase	
+QCY23355.1	NBRC	DSM	CP035094.1	cromosoma	912	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_01585	hypothetical protein	
+QCY28168.1	NBRC	DSM	CP035094.1	cromosoma	56	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_01985	DUF3237 family protein	
+QCY23480.1	NBRC	DSM	CP035094.1	cromosoma	62	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_02330	hypothetical protein	
+QCY23682.1	NBRC	DSM	CP035094.1	cromosoma	83	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_03510	hypothetical protein	
+QCY23691.1	NBRC	DSM	CP035094.1	cromosoma	66	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_03555	hypothetical protein	
+QCY23735.1	NBRC	DSM	CP035094.1	cromosoma	59	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_03780	hypothetical protein	
+QCY28176.1	NBRC	DSM	CP035094.1	cromosoma	128	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_03980	hypothetical protein	
+QCY23785.1	NBRC	DSM	CP035094.1	cromosoma	54	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_04050	aspartyl-phosphate phosphatase Spo0E family protein	
+QCY23843.1	NBRC	DSM	CP035094.1	cromosoma	76	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_04350	hypothetical protein	
+QCY23931.1	NBRC	DSM	CP035094.1	cromosoma	79	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_04810	hypothetical protein	
+QCY24027.1	NBRC	DSM	CP035094.1	cromosoma	226	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05300	hypothetical protein	
+QCY24028.1	NBRC	DSM	CP035094.1	cromosoma	537	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05305	hypothetical protein	
+QCY24029.1	NBRC	DSM	CP035094.1	cromosoma	118	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05310	hypothetical protein	
+QCY24030.1	NBRC	DSM	CP035094.1	cromosoma	225	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05315	hypothetical protein	
+QCY24063.1	NBRC	DSM	CP035094.1	cromosoma	72	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05495	hypothetical protein	
+QCY24068.1	NBRC	DSM	CP035094.1	cromosoma	828	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05525	EAL domain-containing protein	
+QCY24069.1	NBRC	DSM	CP035094.1	cromosoma	500	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05530	glycosyltransferase family 2 protein	
+QCY24070.1	NBRC	DSM	CP035094.1	cromosoma	617	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05535	alginate lyase family protein	
+QCY24071.1	NBRC	DSM	CP035094.1	cromosoma	546	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05540	flagellin	
+QCY24072.1	NBRC	DSM	CP035094.1	cromosoma	76	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05550	hypothetical protein	
+QCY24073.1	NBRC	DSM	CP035094.1	cromosoma	66	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05555	putative motility protein	
+QCY24077.1	NBRC	DSM	CP035094.1	cromosoma	733	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05575	DUF2974 domain-containing protein	
+QCY24078.1	NBRC	DSM	CP035094.1	cromosoma	71	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05580	hypothetical protein	
+QCY24079.1	NBRC	DSM	CP035094.1	cromosoma	285	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05585	zinc ribbon domain-containing protein	
+QCY24080.1	NBRC	DSM	CP035094.1	cromosoma	437	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05590	DUF87 domain-containing protein	
+QCY24081.1	NBRC	DSM	CP035094.1	cromosoma	424	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05595	hypothetical protein	
+QCY24083.1	NBRC	DSM	CP035094.1	cromosoma	274	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05610	hypothetical protein	
+QCY24087.1	NBRC	DSM	CP035094.1	cromosoma	386	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05630	acyltransferase	
+QCY24089.1	NBRC	DSM	CP035094.1	cromosoma	210	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05640	polysaccharide biosynthesis tyrosine autokinase	
+QCY24091.1	NBRC	DSM	CP035094.1	cromosoma	316	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05650	NAD-dependent epimerase/dehydratase family protein	
+QCY24092.1	NBRC	DSM	CP035094.1	cromosoma	481	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05655	sugar translocase	
+QCY24093.1	NBRC	DSM	CP035094.1	cromosoma	400	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05660	O-antigen ligase domain-containing protein	
+QCY24094.1	NBRC	DSM	CP035094.1	cromosoma	261	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05665	glycosyltransferase family 2 protein	
+QCY24095.1	NBRC	DSM	CP035094.1	cromosoma	355	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05670	glycosyltransferase family 1 protein	
+QCY24096.1	NBRC	DSM	CP035094.1	cromosoma	507	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05675	hypothetical protein	
+QCY24097.1	NBRC	DSM	CP035094.1	cromosoma	76	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05680	hypothetical protein	
+QCY24098.1	NBRC	DSM	CP035094.1	cromosoma	136	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05685	hypothetical protein	
+QCY24099.1	NBRC	DSM	CP035094.1	cromosoma	718	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05690	hypothetical protein	
+QCY24100.1	NBRC	DSM	CP035094.1	cromosoma	710	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05695	glycosyltransferase family 1 protein	
+QCY24101.1	NBRC	DSM	CP035094.1	cromosoma	665	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05700	hypothetical protein	
+QCY24102.1	NBRC	DSM	CP035094.1	cromosoma	337	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05705	hypothetical protein	
+QCY24104.1	NBRC	DSM	CP035094.1	cromosoma	267	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05715	ABC transporter permease	
+QCY24105.1	NBRC	DSM	CP035094.1	cromosoma	319	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05720	teichoic acids export ABC transporter ATP-binding subunit TagH	
+QCY24106.1	NBRC	DSM	CP035094.1	cromosoma	128	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05725	hypothetical protein	
+QCY24107.1	NBRC	DSM	CP035094.1	cromosoma	143	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05730	VanZ family protein	
+QCY24109.1	NBRC	DSM	CP035094.1	cromosoma	313	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05750	GDP-L-fucose synthase	
+QCY24110.1	NBRC	DSM	CP035094.1	cromosoma	359	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05755	GDP-mannose 4,6-dehydratase	
+QCY24111.1	NBRC	DSM	CP035094.1	cromosoma	421	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05760	glycosyltransferase WbuB	
+QCY24112.1	NBRC	DSM	CP035094.1	cromosoma	185	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05765	acyltransferase	
+QCY24113.1	NBRC	DSM	CP035094.1	cromosoma	368	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05770	acyltransferase	
+QCY24114.1	NBRC	DSM	CP035094.1	cromosoma	302	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05775	glycosyltransferase family 2 protein	
+QCY24115.1	NBRC	DSM	CP035094.1	cromosoma	380	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05780	glycosyltransferase	
+QCY24116.1	NBRC	DSM	CP035094.1	cromosoma	262	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05785	glycosyltransferase	
+QCY24117.1	NBRC	DSM	CP035094.1	cromosoma	195	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05790	acyltransferase	
+QCY24118.1	NBRC	DSM	CP035094.1	cromosoma	423	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05795	oligosaccharide repeat unit polymerase	
+QCY24119.1	NBRC	DSM	CP035094.1	cromosoma	387	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05800	glycosyltransferase family 1 protein	
+QCY24120.1	NBRC	DSM	CP035094.1	cromosoma	480	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05805	flippase	
+QCY24122.1	NBRC	DSM	CP035094.1	cromosoma	462	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05815	cupin domain-containing protein	
+QCY24123.1	NBRC	DSM	CP035094.1	cromosoma	365	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05820	hypothetical protein	
+QCY24124.1	NBRC	DSM	CP035094.1	cromosoma	336	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05825	mannose-6-phosphate isomerase, class I	
+QCY24130.1	NBRC	DSM	CP035094.1	cromosoma	417	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05855	glycosyltransferase WbuB	
+QCY24131.1	NBRC	DSM	CP035094.1	cromosoma	427	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05860	glycosyltransferase	
+QCY24149.1	NBRC	DSM	CP035094.1	cromosoma	108	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_05950	hypothetical protein	
+QCY28190.1	NBRC	DSM	CP035094.1	cromosoma	62	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_06315	hypothetical protein	
+QCY24391.1	NBRC	DSM	CP035094.1	cromosoma	492	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_07210	sodium/proline symporter PutP	
+QCY24448.1	NBRC	DSM	CP035094.1	cromosoma	60	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_07530	hypothetical protein	
+QCY24558.1	NBRC	DSM	CP035094.1	cromosoma	143	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08080	MarR family transcriptional regulator	
+QCY24564.1	NBRC	DSM	CP035094.1	cromosoma	607	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08115	group II intron reverse transcriptase/maturase	
+QCY24565.1	NBRC	DSM	CP035094.1	cromosoma	358	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08125	peptidase	
+QCY24577.1	NBRC	DSM	CP035094.1	cromosoma	64	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08200	hypothetical protein	
+QCY24578.1	NBRC	DSM	CP035094.1	cromosoma	130	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08205	VOC family protein	
+QCY24579.1	NBRC	DSM	CP035094.1	cromosoma	174	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08210	hypothetical protein	
+QCY24580.1	NBRC	DSM	CP035094.1	cromosoma	104	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08215	hypothetical protein	
+QCY24582.1	NBRC	DSM	CP035094.1	cromosoma	78	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08225	hypothetical protein	
+QCY24585.1	NBRC	DSM	CP035094.1	cromosoma	93	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08240	hypothetical protein	
+QCY24596.1	NBRC	DSM	CP035094.1	cromosoma	76	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08295	DUF3923 family protein	
+QCY24597.1	NBRC	DSM	CP035094.1	cromosoma	116	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08300	hypothetical protein	
+QCY24598.1	NBRC	DSM	CP035094.1	cromosoma	110	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08305	hypothetical protein	
+QCY24603.1	NBRC	DSM	CP035094.1	cromosoma	153	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08345	GNAT family N-acetyltransferase	
+QCY24604.1	NBRC	DSM	CP035094.1	cromosoma	77	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08350	hypothetical protein	
+QCY24610.1	NBRC	DSM	CP035094.1	cromosoma	297	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08390	AraC family transcriptional regulator	
+QCY24611.1	NBRC	DSM	CP035094.1	cromosoma	195	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08395	NDxxF motif lipoprotein	
+QCY28200.1	NBRC	DSM	CP035094.1	cromosoma	162	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08400	hypothetical protein	
+QCY24612.1	NBRC	DSM	CP035094.1	cromosoma	60	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08405	hypothetical protein	
+QCY24613.1	NBRC	DSM	CP035094.1	cromosoma	133	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08410	hypothetical protein	
+QCY24614.1	NBRC	DSM	CP035094.1	cromosoma	504	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08415	hypothetical protein	
+QCY24637.1	NBRC	DSM	CP035094.1	cromosoma	264	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08530	hypothetical protein	
+QCY24638.1	NBRC	DSM	CP035094.1	cromosoma	170	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08535	hypothetical protein	
+QCY24642.1	NBRC	DSM	CP035094.1	cromosoma	158	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08555	hypothetical protein	
+QCY24643.1	NBRC	DSM	CP035094.1	cromosoma	161	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08560	hypothetical protein	
+QCY24644.1	NBRC	DSM	CP035094.1	cromosoma	100	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08565	hypothetical protein	
+QCY24646.1	NBRC	DSM	CP035094.1	cromosoma	63	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08575	hypothetical protein	
+QCY24660.1	NBRC	DSM	CP035094.1	cromosoma	283	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08650	3-keto-5-aminohexanoate cleavage protein	
+QCY24663.1	NBRC	DSM	CP035094.1	cromosoma	93	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08665	hypothetical protein	
+QCY24673.1	NBRC	DSM	CP035094.1	cromosoma	71	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08720	hypothetical protein	
+QCY24676.1	NBRC	DSM	CP035094.1	cromosoma	462	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08735	PLP-dependent aminotransferase family protein	
+QCY24679.1	NBRC	DSM	CP035094.1	cromosoma	297	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08750	fumarylacetoacetate hydrolase	
+QCY24683.1	NBRC	DSM	CP035094.1	cromosoma	662	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08770	YjhG/YagF family D-xylonate dehydratase	
+QCY24690.1	NBRC	DSM	CP035094.1	cromosoma	193	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08805	MarR family transcriptional regulator	
+QCY24694.1	NBRC	DSM	CP035094.1	cromosoma	157	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08830	stress protein	
+QCY24705.1	NBRC	DSM	CP035094.1	cromosoma	65	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08885	hypothetical protein	
+QCY24707.1	NBRC	DSM	CP035094.1	cromosoma	155	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08895	hypothetical protein	
+QCY24708.1	NBRC	DSM	CP035094.1	cromosoma	163	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08900	DinB family protein	
+QCY24710.1	NBRC	DSM	CP035094.1	cromosoma	188	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08910	serine hydrolase family protein	
+QCY24712.1	NBRC	DSM	CP035094.1	cromosoma	174	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08920	GNAT family N-acetyltransferase	
+QCY24713.1	NBRC	DSM	CP035094.1	cromosoma	133	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08925	hypothetical protein	
+QCY24716.1	NBRC	DSM	CP035094.1	cromosoma	280	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08940	PLDc_N domain-containing protein	
+QCY24717.1	NBRC	DSM	CP035094.1	cromosoma	132	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08945	hypothetical protein	
+QCY28202.1	NBRC	DSM	CP035094.1	cromosoma	144	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08960	aspartyl-phosphate phosphatase Spo0E family protein	
+QCY24720.1	NBRC	DSM	CP035094.1	cromosoma	561	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08970	hypothetical protein	
+QCY24721.1	NBRC	DSM	CP035094.1	cromosoma	47	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08975	DNA-binding anti-repressor SinI	
+QCY24725.1	NBRC	DSM	CP035094.1	cromosoma	61	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_08995	hypothetical protein	
+QCY24732.1	NBRC	DSM	CP035094.1	cromosoma	74	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09030	hypothetical protein	
+QCY24737.1	NBRC	DSM	CP035094.1	cromosoma	79	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09055	hypothetical protein	
+QCY24739.1	NBRC	DSM	CP035094.1	cromosoma	146	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09065	aspartyl-phosphate phosphatase Spo0E family protein	
+QCY24740.1	NBRC	DSM	CP035094.1	cromosoma	60	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09070	hypothetical protein	
+QCY28203.1	NBRC	DSM	CP035094.1	cromosoma	94	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09135	hypothetical protein	
+QCY24753.1	NBRC	DSM	CP035094.1	cromosoma	383	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09140	IS3 family transposase	
+QCY24755.1	NBRC	DSM	CP035094.1	cromosoma	87	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09150	hypothetical protein	
+QCY24756.1	NBRC	DSM	CP035094.1	cromosoma	237	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09155	DUF4386 domain-containing protein	
+QCY24757.1	NBRC	DSM	CP035094.1	cromosoma	389	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09165	transposase	
+QCY24758.1	NBRC	DSM	CP035094.1	cromosoma	711	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09170	transposase	
+QCY24759.1	NBRC	DSM	CP035094.1	cromosoma	131	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09175	transposase	
+QCY24763.1	NBRC	DSM	CP035094.1	cromosoma	318	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09200	carbon-nitrogen hydrolase family protein	
+QCY24768.1	NBRC	DSM	CP035094.1	cromosoma	433	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09230	aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme	
+QCY24771.1	NBRC	DSM	CP035094.1	cromosoma	139	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09250	hypothetical protein	
+QCY24773.1	NBRC	DSM	CP035094.1	cromosoma	74	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09265	DUF1450 domain-containing protein	
+QCY24774.1	NBRC	DSM	CP035094.1	cromosoma	320	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09270	cupin	
+QCY24781.1	NBRC	DSM	CP035094.1	cromosoma	370	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09310	DUF1311 domain-containing protein	
+QCY24786.1	NBRC	DSM	CP035094.1	cromosoma	58	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09355	aspartyl-phosphate phosphatase Spo0E family protein	
+QCY28204.1	NBRC	DSM	CP035094.1	cromosoma	185	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09365	hypothetical protein	
+QCY24790.1	NBRC	DSM	CP035094.1	cromosoma	421	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09380	Y-family DNA polymerase	
+QCY24791.1	NBRC	DSM	CP035094.1	cromosoma	110	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09385	YolD-like family protein	
+QCY24792.1	NBRC	DSM	CP035094.1	cromosoma	150	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09395	hypothetical protein	
+QCY24794.1	NBRC	DSM	CP035094.1	cromosoma	127	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09405	hypothetical protein	
+QCY24799.1	NBRC	DSM	CP035094.1	cromosoma	51	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09435	aspartyl-phosphate phosphatase Spo0E family protein	
+QCY24817.1	NBRC	DSM	CP035094.1	cromosoma	444	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09530	DUF1446 domain-containing protein	
+QCY24818.1	NBRC	DSM	CP035094.1	cromosoma	103	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09535	hypothetical protein	
+QCY24819.1	NBRC	DSM	CP035094.1	cromosoma	368	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09540	peptidase	
+QCY24849.1	NBRC	DSM	CP035094.1	cromosoma	1119	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09700	glycosyltransferase	
+QCY24863.1	NBRC	DSM	CP035094.1	cromosoma	233	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09770	hypothetical protein	
+QCY28208.1	NBRC	DSM	CP035094.1	cromosoma	169	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09775	hypothetical protein	
+QCY24890.1	NBRC	DSM	CP035094.1	cromosoma	80	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09920	hypothetical protein	
+QCY24891.1	NBRC	DSM	CP035094.1	cromosoma	65	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_09925	hypothetical protein	
+QCY24993.1	NBRC	DSM	CP035094.1	cromosoma	69	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_10455	hypothetical protein	
+QCY25013.1	NBRC	DSM	CP035094.1	cromosoma	121	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_10555	diaminopimelate epimerase	
+QCY25015.1	NBRC	DSM	CP035094.1	cromosoma	93	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_10570	phospholipase	
+QCY25036.1	NBRC	DSM	CP035094.1	cromosoma	454	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_10675	HAMP domain-containing histidine kinase	
+QCY25037.1	NBRC	DSM	CP035094.1	cromosoma	235	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_10685	permease	
+QCY25038.1	NBRC	DSM	CP035094.1	cromosoma	244	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_10690	hypothetical protein	
+QCY25105.1	NBRC	DSM	CP035094.1	cromosoma	156	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11045	DinB family protein	
+QCY25121.1	NBRC	DSM	CP035094.1	cromosoma	371	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11130	site-specific integrase	
+QCY25122.1	NBRC	DSM	CP035094.1	cromosoma	96	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11135	DUF1827 family protein	
+QCY28218.1	NBRC	DSM	CP035094.1	cromosoma	141	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11140	hypothetical protein	
+QCY25123.1	NBRC	DSM	CP035094.1	cromosoma	116	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11145	XRE family transcriptional regulator	
+QCY25124.1	NBRC	DSM	CP035094.1	cromosoma	89	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11150	XRE family transcriptional regulator	
+QCY25125.1	NBRC	DSM	CP035094.1	cromosoma	89	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11155	group-specific protein	
+QCY25126.1	NBRC	DSM	CP035094.1	cromosoma	239	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11160	phage regulatory protein	
+QCY25128.1	NBRC	DSM	CP035094.1	cromosoma	62	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11175	DUF4177 domain-containing protein	
+QCY28220.1	NBRC	DSM	CP035094.1	cromosoma	145	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11195	transcriptional regulator	
+QCY25132.1	NBRC	DSM	CP035094.1	cromosoma	121	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11200	hypothetical protein	
+QCY25133.1	NBRC	DSM	CP035094.1	cromosoma	62	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11205	hypothetical protein	
+QCY25134.1	NBRC	DSM	CP035094.1	cromosoma	176	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11210	hypothetical protein	
+QCY28221.1	NBRC	DSM	CP035094.1	cromosoma	144	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11215	hypothetical protein	
+QCY25136.1	NBRC	DSM	CP035094.1	cromosoma	75	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11230	hypothetical protein	
+QCY25137.1	NBRC	DSM	CP035094.1	cromosoma	106	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11235	HNH endonuclease	
+QCY25138.1	NBRC	DSM	CP035094.1	cromosoma	111	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11240	hypothetical protein	
+QCY25139.1	NBRC	DSM	CP035094.1	cromosoma	552	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11245	terminase large subunit	
+QCY28222.1	NBRC	DSM	CP035094.1	cromosoma	368	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11250	phage portal protein	
+QCY25140.1	NBRC	DSM	CP035094.1	cromosoma	260	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11255	Clp protease ClpP	
+QCY25141.1	NBRC	DSM	CP035094.1	cromosoma	383	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11260	phage major capsid protein	
+QCY25142.1	NBRC	DSM	CP035094.1	cromosoma	99	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11265	phage gp6-like head-tail connector protein	
+QCY25143.1	NBRC	DSM	CP035094.1	cromosoma	122	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11270	phage head-tail adapter protein	
+QCY25144.1	NBRC	DSM	CP035094.1	cromosoma	130	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11275	hypothetical protein	
+QCY25145.1	NBRC	DSM	CP035094.1	cromosoma	124	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11280	hypothetical protein	
+QCY25146.1	NBRC	DSM	CP035094.1	cromosoma	202	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11285	phage tail protein	
+QCY25147.1	NBRC	DSM	CP035094.1	cromosoma	63	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11290	hypothetical protein	
+QCY25148.1	NBRC	DSM	CP035094.1	cromosoma	118	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11295	hypothetical protein	
+QCY25149.1	NBRC	DSM	CP035094.1	cromosoma	62	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11300	hypothetical protein	
+QCY25150.1	NBRC	DSM	CP035094.1	cromosoma	1243	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11305	hypothetical protein	
+QCY25151.1	NBRC	DSM	CP035094.1	cromosoma	157	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11310	hypothetical protein	
+QCY25152.1	NBRC	DSM	CP035094.1	cromosoma	485	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11315	hypothetical protein	
+QCY25153.1	NBRC	DSM	CP035094.1	cromosoma	498	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11320	hypothetical protein	
+QCY25154.1	NBRC	DSM	CP035094.1	cromosoma	358	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11325	hypothetical protein	
+QCY25155.1	NBRC	DSM	CP035094.1	cromosoma	898	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11330	hypothetical protein	
+QCY25156.1	NBRC	DSM	CP035094.1	cromosoma	193	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11335	hypothetical protein	
+QCY25157.1	NBRC	DSM	CP035094.1	cromosoma	172	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11340	holin	
+QCY25158.1	NBRC	DSM	CP035094.1	cromosoma	334	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11345	LysM peptidoglycan-binding domain-containing protein	
+QCY25159.1	NBRC	DSM	CP035094.1	cromosoma	272	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11350	toll/interleukin-1 receptor domain-containing protein	
+QCY25161.1	NBRC	DSM	CP035094.1	cromosoma	267	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11360	hypothetical protein	
+QCY25162.1	NBRC	DSM	CP035094.1	cromosoma	311	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11365	hypothetical protein	
+QCY25164.1	NBRC	DSM	CP035094.1	cromosoma	293	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11385	GNAT family N-acetyltransferase	
+QCY25184.1	NBRC	DSM	CP035094.1	cromosoma	369	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11495	spore gernimation protein	
+QCY25187.1	NBRC	DSM	CP035094.1	cromosoma	94	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11510	hypothetical protein	
+QCY25196.1	NBRC	DSM	CP035094.1	cromosoma	85	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11585	hypothetical protein	
+QCY25198.1	NBRC	DSM	CP035094.1	cromosoma	86	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11595	hypothetical protein	
+QCY25200.1	NBRC	DSM	CP035094.1	cromosoma	184	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11605	hypothetical protein	
+QCY25201.1	NBRC	DSM	CP035094.1	cromosoma	252	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11610	hypothetical protein	
+QCY25202.1	NBRC	DSM	CP035094.1	cromosoma	70	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11615	hypothetical protein	
+QCY25203.1	NBRC	DSM	CP035094.1	cromosoma	82	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11620	hypothetical protein	
+QCY25204.1	NBRC	DSM	CP035094.1	cromosoma	234	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11625	glycosyltransferase family 2 protein	
+QCY25205.1	NBRC	DSM	CP035094.1	cromosoma	379	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11630	glycosyltransferase family 1 protein	
+QCY25251.1	NBRC	DSM	CP035094.1	cromosoma	75	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11870	spore coat protein	
+QCY25273.1	NBRC	DSM	CP035094.1	cromosoma	72	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_11985	hypothetical protein	
+QCY25378.1	NBRC	DSM	CP035094.1	cromosoma	133	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_12525	hypothetical protein	
+QCY25381.1	NBRC	DSM	CP035094.1	cromosoma	835	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_12540	FtsX-like permease family protein	
+QCY25398.1	NBRC	DSM	CP035094.1	cromosoma	510	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_12635	ISL3 family transposase	
+QCY25415.1	NBRC	DSM	CP035094.1	cromosoma	74	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_12730	hypothetical protein	
+QCY25432.1	NBRC	DSM	CP035094.1	cromosoma	167	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_12820	peroxiredoxin family protein	
+QCY25437.1	NBRC	DSM	CP035094.1	cromosoma	246	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_12855	SDR family oxidoreductase	
+QCY25438.1	NBRC	DSM	CP035094.1	cromosoma	287	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_12870	SDR family oxidoreductase	
+QCY25442.1	NBRC	DSM	CP035094.1	cromosoma	259	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_12895	hypothetical protein	
+QCY25448.1	NBRC	DSM	CP035094.1	cromosoma	64	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_12940	hypothetical protein	
+QCY25449.1	NBRC	DSM	CP035094.1	cromosoma	218	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_12945	PRK06696 family protein	
+QCY25450.1	NBRC	DSM	CP035094.1	cromosoma	72	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_12950	hypothetical protein	
+QCY25452.1	NBRC	DSM	CP035094.1	cromosoma	84	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_12960	hypothetical protein	
+QCY25460.1	NBRC	DSM	CP035094.1	cromosoma	132	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_13020	MerR family transcriptional regulator	
+QCY28233.1	NBRC	DSM	CP035094.1	cromosoma	95	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_13050	hypothetical protein	
+QCY25466.1	NBRC	DSM	CP035094.1	cromosoma	79	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_13055	hypothetical protein	
+QCY25467.1	NBRC	DSM	CP035094.1	cromosoma	43	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_13060	DNA-binding anti-repressor SinI	
+QCY25468.1	NBRC	DSM	CP035094.1	cromosoma	237	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_13065	hypothetical protein	
+QCY25472.1	NBRC	DSM	CP035094.1	cromosoma	78	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_13085	hypothetical protein	
+QCY25474.1	NBRC	DSM	CP035094.1	cromosoma	221	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_13100	hypothetical protein	
+QCY25499.1	NBRC	DSM	CP035094.1	cromosoma	75	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_13235	hypothetical protein	
+QCY25517.1	NBRC	DSM	CP035094.1	cromosoma	449	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_13330	ethanolamine permease	
+QCY25546.1	NBRC	DSM	CP035094.1	cromosoma	383	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_13480	IS3 family transposase	
+QCY25567.1	NBRC	DSM	CP035094.1	cromosoma	75	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_13585	hypothetical protein	
+QCY25577.1	NBRC	DSM	CP035094.1	cromosoma	99	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_13640	hypothetical protein	
+QCY25657.1	NBRC	DSM	CP035094.1	cromosoma	138	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14055	tetratricopeptide repeat protein	
+QCY25658.1	NBRC	DSM	CP035094.1	cromosoma	139	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14060	hypothetical protein	
+QCY25660.1	NBRC	DSM	CP035094.1	cromosoma	264	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14070	hypothetical protein	
+QCY25662.1	NBRC	DSM	CP035094.1	cromosoma	125	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14080	hypothetical protein	
+QCY28236.1	NBRC	DSM	CP035094.1	cromosoma	162	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14090	DUF600 family protein	
+QCY25664.1	NBRC	DSM	CP035094.1	cromosoma	238	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14105	SMI1/KNR4 family protein	
+QCY28237.1	NBRC	DSM	CP035094.1	cromosoma	162	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14120	SMI1/KNR4 family protein	
+QCY25665.1	NBRC	DSM	CP035094.1	cromosoma	92	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14125	hypothetical protein	
+QCY25666.1	NBRC	DSM	CP035094.1	cromosoma	154	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14130	hypothetical protein	
+QCY28238.1	NBRC	DSM	CP035094.1	cromosoma	161	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14135	hypothetical protein	
+QCY25710.1	NBRC	DSM	CP035094.1	cromosoma	235	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14365	peptidase E	
+QCY25716.1	NBRC	DSM	CP035094.1	cromosoma	180	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14400	SecY-interacting protein Syd	
+QCY25717.1	NBRC	DSM	CP035094.1	cromosoma	148	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14405	SMI1/KNR4 family protein	
+QCY25718.1	NBRC	DSM	CP035094.1	cromosoma	134	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14410	hypothetical protein	
+QCY25719.1	NBRC	DSM	CP035094.1	cromosoma	163	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14415	hypothetical protein	
+QCY25722.1	NBRC	DSM	CP035094.1	cromosoma	708	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14440	hypothetical protein	
+QCY25728.1	NBRC	DSM	CP035094.1	cromosoma	160	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14475	hypothetical protein	
+QCY25730.1	NBRC	DSM	CP035094.1	cromosoma	162	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14485	damage-inducible protein DinB	
+QCY25732.1	NBRC	DSM	CP035094.1	cromosoma	147	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14505	SMI1/KNR4 family protein	
+QCY28241.1	NBRC	DSM	CP035094.1	cromosoma	147	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14515	SMI1/KNR4 family protein	
+QCY25733.1	NBRC	DSM	CP035094.1	cromosoma	142	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14520	SMI1/KNR4 family protein	
+QCY25734.1	NBRC	DSM	CP035094.1	cromosoma	151	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14525	SMI1/KNR4 family protein	
+QCY25735.1	NBRC	DSM	CP035094.1	cromosoma	143	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14530	SMI1/KNR4 family protein	
+QCY25736.1	NBRC	DSM	CP035094.1	cromosoma	93	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14535	hypothetical protein	
+QCY25737.1	NBRC	DSM	CP035094.1	cromosoma	95	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14540	hypothetical protein	
+QCY25738.1	NBRC	DSM	CP035094.1	cromosoma	112	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14545	hypothetical protein	
+QCY28242.1	NBRC	DSM	CP035094.1	cromosoma	68	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14555	hypothetical protein	
+QCY25741.1	NBRC	DSM	CP035094.1	cromosoma	90	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14570	hypothetical protein	
+QCY25756.1	NBRC	DSM	CP035094.1	cromosoma	282	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14655	N-acyl homoserine lactonase family protein	
+QCY25761.1	NBRC	DSM	CP035094.1	cromosoma	33	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14680	hypothetical protein	
+QCY25762.1	NBRC	DSM	CP035094.1	cromosoma	68	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14685	hypothetical protein	
+QCY25763.1	NBRC	DSM	CP035094.1	cromosoma	115	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14690	hypothetical protein	
+QCY25767.1	NBRC	DSM	CP035094.1	cromosoma	206	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14760	NAAT family transporter	
+QCY25769.1	NBRC	DSM	CP035094.1	cromosoma	227	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14770	hypothetical protein	
+QCY25790.1	NBRC	DSM	CP035094.1	cromosoma	70	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14900	hypothetical protein	
+QCY25791.1	NBRC	DSM	CP035094.1	cromosoma	130	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14905	DUF3888 domain-containing protein	
+QCY25792.1	NBRC	DSM	CP035094.1	cromosoma	156	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14910	hypothetical protein	
+QCY28246.1	NBRC	DSM	CP035094.1	cromosoma	63	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14930	CGP-CTERM sorting domain-containing protein	
+QCY25798.1	NBRC	DSM	CP035094.1	cromosoma	115	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_14950	DUF805 domain-containing protein	
+QCY28249.1	NBRC	DSM	CP035094.1	cromosoma	165	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_15195	spore coat protein	
+QCY25844.1	NBRC	DSM	CP035094.1	cromosoma	66	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_15200	spore coat protein	
+QCY25866.1	NBRC	DSM	CP035094.1	cromosoma	198	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_15320	mechanosensitive ion channel	
+QCY28250.1	NBRC	DSM	CP035094.1	cromosoma	97	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_15345	DUF4183 domain-containing protein	
+QCY25871.1	NBRC	DSM	CP035094.1	cromosoma	84	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_15350	DUF4183 domain-containing protein	
+QCY28252.1	NBRC	DSM	CP035094.1	cromosoma	507	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_15615	AbgT family transporter	
+QCY25951.1	NBRC	DSM	CP035094.1	cromosoma	510	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_15770	ISL3 family transposase	
+QCY25991.1	NBRC	DSM	CP035094.1	cromosoma	174	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_15980	hypothetical protein	
+QCY26115.1	NBRC	DSM	CP035094.1	cromosoma	79	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_16620	hypothetical protein	
+QCY26158.1	NBRC	DSM	CP035094.1	cromosoma	84	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_16840	hypothetical protein	
+QCY26168.1	NBRC	DSM	CP035094.1	cromosoma	114	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_16890	bh protein	
+QCY26171.1	NBRC	DSM	CP035094.1	cromosoma	423	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_16905	PTS galactitol transporter subunit IIC	
+QCY26172.1	NBRC	DSM	CP035094.1	cromosoma	94	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_16910	PTS galactitol transporter subunit IIB	
+QCY26173.1	NBRC	DSM	CP035094.1	cromosoma	98	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_16915	PTS galactitol transporter subunit IIB	
+QCY26174.1	NBRC	DSM	CP035094.1	cromosoma	161	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_16920	PTS sugar transporter subunit IIA	
+QCY26175.1	NBRC	DSM	CP035094.1	cromosoma	680	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_16925	BglG family transcription antiterminator	
+QCY26214.1	NBRC	DSM	CP035094.1	cromosoma	328	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17120	glycerophosphodiester phosphodiesterase	
+QCY26215.1	NBRC	DSM	CP035094.1	cromosoma	181	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17130	GNAT family N-acetyltransferase	
+QCY26224.1	NBRC	DSM	CP035094.1	cromosoma	183	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17175	shikimate kinase	
+QCY26225.1	NBRC	DSM	CP035094.1	cromosoma	151	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17180	hypothetical protein	
+QCY28257.1	NBRC	DSM	CP035094.1	cromosoma	72	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17550	hypothetical protein	
+QCY26297.1	NBRC	DSM	CP035094.1	cromosoma	175	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17555	hypothetical protein	
+QCY26301.1	NBRC	DSM	CP035094.1	cromosoma	139	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17575	hypothetical protein	
+QCY26305.1	NBRC	DSM	CP035094.1	cromosoma	627	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17595	PTS beta-glucoside transporter subunit EIIBCA	
+QCY26317.1	NBRC	DSM	CP035094.1	cromosoma	526	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17660	diguanylate cyclase	
+QCY26345.1	NBRC	DSM	CP035094.1	cromosoma	69	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17810	hypothetical protein	
+QCY26354.1	NBRC	DSM	CP035094.1	cromosoma	67	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17855	hypothetical protein	
+QCY26355.1	NBRC	DSM	CP035094.1	cromosoma	152	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17860	CPBP family intramembrane metalloprotease	
+QCY26362.1	NBRC	DSM	CP035094.1	cromosoma	85	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17905	hypothetical protein	
+QCY28260.1	NBRC	DSM	CP035094.1	cromosoma	232	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17920	carbonate dehydratase	
+QCY26376.1	NBRC	DSM	CP035094.1	cromosoma	358	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_17990	DUF4030 domain-containing protein	
+QCY28263.1	NBRC	DSM	CP035094.1	cromosoma	243	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18095	hypothetical protein	
+QCY26396.1	NBRC	DSM	CP035094.1	cromosoma	197	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18100	hypothetical protein	
+QCY26412.1	NBRC	DSM	CP035094.1	cromosoma	81	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18190	hypothetical protein	
+QCY26413.1	NBRC	DSM	CP035094.1	cromosoma	519	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18195	sodium:proline symporter	
+QCY26424.1	NBRC	DSM	CP035094.1	cromosoma	162	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18250	DUF2500 domain-containing protein	
+QCY26425.1	NBRC	DSM	CP035094.1	cromosoma	65	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18255	hypothetical protein	
+QCY26427.1	NBRC	DSM	CP035094.1	cromosoma	203	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18265	transglutaminase domain-containing protein	
+QCY26431.1	NBRC	DSM	CP035094.1	cromosoma	79	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18285	hypothetical protein	
+QCY28264.1	NBRC	DSM	CP035094.1	cromosoma	261	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18315	metallophosphoesterase	
+QCY26448.1	NBRC	DSM	CP035094.1	cromosoma	401	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18375	hypothetical protein	
+QCY26460.1	NBRC	DSM	CP035094.1	cromosoma	283	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18475	recombinase XerC	
+QCY26498.1	NBRC	DSM	CP035094.1	cromosoma	66	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18690	hypothetical protein	
+QCY26499.1	NBRC	DSM	CP035094.1	cromosoma	302	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18695	DMT family transporter	
+QCY26500.1	NBRC	DSM	CP035094.1	cromosoma	263	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18700	amidohydrolase	
+QCY26502.1	NBRC	DSM	CP035094.1	cromosoma	408	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18710	MFS transporter	
+QCY26503.1	NBRC	DSM	CP035094.1	cromosoma	278	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18715	XRE family transcriptional regulator	
+QCY26504.1	NBRC	DSM	CP035094.1	cromosoma	232	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18720	aspartate/glutamate racemase family protein	
+QCY26505.1	NBRC	DSM	CP035094.1	cromosoma	347	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18725	PAS domain S-box protein	
+QCY26507.1	NBRC	DSM	CP035094.1	cromosoma	510	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18735	ISL3 family transposase	
+QCY26508.1	NBRC	DSM	CP035094.1	cromosoma	528	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18740	IS21 family transposase	
+QCY26509.1	NBRC	DSM	CP035094.1	cromosoma	255	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18745	ATP-binding protein	
+QCY26510.1	NBRC	DSM	CP035094.1	cromosoma	510	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18750	ISL3 family transposase	
+QCY26511.1	NBRC	DSM	CP035094.1	cromosoma	79	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18755	hypothetical protein	
+QCY28266.1	NBRC	DSM	CP035094.1	cromosoma	99	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18760	hypothetical protein	
+QCY26515.1	NBRC	DSM	CP035094.1	cromosoma	70	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18780	hypothetical protein	
+QCY26516.1	NBRC	DSM	CP035094.1	cromosoma	246	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18785	alpha/beta hydrolase	
+QCY26519.1	NBRC	DSM	CP035094.1	cromosoma	102	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18805	hypothetical protein	
+QCY26520.1	NBRC	DSM	CP035094.1	cromosoma	163	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18810	DinB family protein	
+QCY26521.1	NBRC	DSM	CP035094.1	cromosoma	185	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18815	isochorismatase family protein	
+QCY26523.1	NBRC	DSM	CP035094.1	cromosoma	85	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18825	hypothetical protein	
+QCY26536.1	NBRC	DSM	CP035094.1	cromosoma	92	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18900	transcriptional regulator	
+QCY26538.1	NBRC	DSM	CP035094.1	cromosoma	139	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18910	MarR family transcriptional regulator	
+QCY26540.1	NBRC	DSM	CP035094.1	cromosoma	66	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18920	hypothetical protein	
+QCY26542.1	NBRC	DSM	CP035094.1	cromosoma	96	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18930	hypothetical protein	
+QCY26543.1	NBRC	DSM	CP035094.1	cromosoma	55	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_18940	hypothetical protein	
+QCY26565.1	NBRC	DSM	CP035094.1	cromosoma	228	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19070	hypothetical protein	
+QCY26570.1	NBRC	DSM	CP035094.1	cromosoma	353	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19100	mechanosensitive ion channel	
+QCY26571.1	NBRC	DSM	CP035094.1	cromosoma	100	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19105	hypothetical protein	
+QCY28269.1	NBRC	DSM	CP035094.1	cromosoma	127	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19140	hypothetical protein	
+QCY26578.1	NBRC	DSM	CP035094.1	cromosoma	106	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19145	hypothetical protein	
+QCY26580.1	NBRC	DSM	CP035094.1	cromosoma	382	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19155	galactonate dehydratase	
+QCY26584.1	NBRC	DSM	CP035094.1	cromosoma	249	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19180	ABC transporter permease	
+QCY26586.1	NBRC	DSM	CP035094.1	cromosoma	117	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19190	DUF1048 domain-containing protein	
+QCY26587.1	NBRC	DSM	CP035094.1	cromosoma	99	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19200	hypothetical protein	
+QCY26588.1	NBRC	DSM	CP035094.1	cromosoma	99	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19205	hypothetical protein	
+QCY26589.1	NBRC	DSM	CP035094.1	cromosoma	223	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19210	hypothetical protein	
+QCY26590.1	NBRC	DSM	CP035094.1	cromosoma	70	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19215	hypothetical protein	
+QCY26594.1	NBRC	DSM	CP035094.1	cromosoma	194	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19235	lysine transporter LysE	
+QCY28272.1	NBRC	DSM	CP035094.1	cromosoma	24	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19310	hypothetical protein	
+QCY26630.1	NBRC	DSM	CP035094.1	cromosoma	257	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19430	alpha/beta hydrolase	
+QCY26655.1	NBRC	DSM	CP035094.1	cromosoma	112	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19565	hypothetical protein	
+QCY26673.1	NBRC	DSM	CP035094.1	cromosoma	77	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19655	hypothetical protein	
+QCY26683.1	NBRC	DSM	CP035094.1	cromosoma	65	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19710	hypothetical protein	
+QCY26688.1	NBRC	DSM	CP035094.1	cromosoma	90	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19745	DUF3973 domain-containing protein	
+QCY26691.1	NBRC	DSM	CP035094.1	cromosoma	98	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19760	helix-turn-helix domain-containing protein	
+QCY26692.1	NBRC	DSM	CP035094.1	cromosoma	295	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19765	IS3 family transposase	
+QCY26716.1	NBRC	DSM	CP035094.1	cromosoma	186	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19890	histidine phosphatase family protein	
+QCY26731.1	NBRC	DSM	CP035094.1	cromosoma	66	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_19970	hypothetical protein	
+QCY28277.1	NBRC	DSM	CP035094.1	cromosoma	34	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_20285	YjcZ family sporulation protein	
+QCY26816.1	NBRC	DSM	CP035094.1	cromosoma	413	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_20425	ABC transporter substrate-binding protein	
+QCY26817.1	NBRC	DSM	CP035094.1	cromosoma	706	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_20430	amylo-alpha-1,6-glucosidase	
+QCY26824.1	NBRC	DSM	CP035094.1	cromosoma	680	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_20465	catalase	
+QCY26833.1	NBRC	DSM	CP035094.1	cromosoma	7157	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_20510	DUF1416 domain-containing protein	
+QCY26911.1	NBRC	DSM	CP035094.1	cromosoma	84	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_20910	hypothetical protein	
+QCY28280.1	NBRC	DSM	CP035094.1	cromosoma	72	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_20935	hypothetical protein	
+QCY26928.1	NBRC	DSM	CP035094.1	cromosoma	61	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_21000	YjcZ family sporulation protein	
+QCY26936.1	NBRC	DSM	CP035094.1	cromosoma	72	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_21050	hypothetical protein	
+QCY26941.1	NBRC	DSM	CP035094.1	cromosoma	409	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_21075	IS110 family transposase	
+QCY26953.1	NBRC	DSM	CP035094.1	cromosoma	80	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_21135	hypothetical protein	
+QCY28285.1	NBRC	DSM	CP035094.1	cromosoma	26	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_21910	stage V sporulation protein SpoVM	
+QCY27174.1	NBRC	DSM	CP035094.1	cromosoma	104	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_22275	hypothetical protein	
+QCY27346.1	NBRC	DSM	CP035094.1	cromosoma	601	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23145	vitamin B12-dependent ribonucleotide reductase	
+QCY27347.1	NBRC	DSM	CP035094.1	cromosoma	263	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23150	ribonucleotide reductase	
+QCY27362.1	NBRC	DSM	CP035094.1	cromosoma	117	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23230	hypothetical protein	
+QCY27363.1	NBRC	DSM	CP035094.1	cromosoma	141	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23235	hypothetical protein	
+QCY27364.1	NBRC	DSM	CP035094.1	cromosoma	196	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23240	hypothetical protein	
+QCY27365.1	NBRC	DSM	CP035094.1	cromosoma	455	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23245	hypothetical protein	
+QCY27366.1	NBRC	DSM	CP035094.1	cromosoma	74	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23250	XRE family transcriptional regulator	
+QCY27367.1	NBRC	DSM	CP035094.1	cromosoma	239	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23255	TIGR04255 family protein	
+QCY27368.1	NBRC	DSM	CP035094.1	cromosoma	169	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23260	hypothetical protein	
+QCY27369.1	NBRC	DSM	CP035094.1	cromosoma	120	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23265	hypothetical protein	
+QCY28290.1	NBRC	DSM	CP035094.1	cromosoma	200	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23270	LysM peptidoglycan-binding domain-containing protein	
+QCY27370.1	NBRC	DSM	CP035094.1	cromosoma	79	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23275	PTS mannose transporter subunit IID	
+QCY27371.1	NBRC	DSM	CP035094.1	cromosoma	92	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23280	protein xhlA	
+QCY27372.1	NBRC	DSM	CP035094.1	cromosoma	65	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23285	hypothetical protein	
+QCY27373.1	NBRC	DSM	CP035094.1	cromosoma	326	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23290	hypothetical protein	
+QCY27374.1	NBRC	DSM	CP035094.1	cromosoma	731	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23295	SGNH/GDSL hydrolase family protein	
+QCY27375.1	NBRC	DSM	CP035094.1	cromosoma	205	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23300	hypothetical protein	
+QCY27376.1	NBRC	DSM	CP035094.1	cromosoma	380	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23305	baseplate J/gp47 family protein	
+QCY27377.1	NBRC	DSM	CP035094.1	cromosoma	117	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23310	DUF2634 domain-containing protein	
+QCY27378.1	NBRC	DSM	CP035094.1	cromosoma	110	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23315	hypothetical protein	
+QCY27379.1	NBRC	DSM	CP035094.1	cromosoma	275	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23320	hypothetical protein	
+QCY27380.1	NBRC	DSM	CP035094.1	cromosoma	115	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23325	hypothetical protein	
+QCY27381.1	NBRC	DSM	CP035094.1	cromosoma	180	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23330	LysM domain-containing protein	
+QCY27382.1	NBRC	DSM	CP035094.1	cromosoma	1504	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23335	hypothetical protein	
+QCY27383.1	NBRC	DSM	CP035094.1	cromosoma	94	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23340	hypothetical protein	
+QCY27384.1	NBRC	DSM	CP035094.1	cromosoma	132	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23345	DUF3277 domain-containing protein	
+QCY27385.1	NBRC	DSM	CP035094.1	cromosoma	337	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23350	DUF3383 family protein	
+QCY27386.1	NBRC	DSM	CP035094.1	cromosoma	161	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23355	hypothetical protein	
+QCY27387.1	NBRC	DSM	CP035094.1	cromosoma	121	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23360	hypothetical protein	
+QCY28291.1	NBRC	DSM	CP035094.1	cromosoma	197	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23365	hypothetical protein	
+QCY27388.1	NBRC	DSM	CP035094.1	cromosoma	111	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23370	DUF4054 domain-containing protein	
+QCY27389.1	NBRC	DSM	CP035094.1	cromosoma	110	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23375	hypothetical protein	
+QCY27390.1	NBRC	DSM	CP035094.1	cromosoma	299	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23380	DUF2184 domain-containing protein	
+QCY27391.1	NBRC	DSM	CP035094.1	cromosoma	153	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23385	hypothetical protein	
+QCY27392.1	NBRC	DSM	CP035094.1	cromosoma	360	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23390	DUF2213 domain-containing protein	
+QCY27393.1	NBRC	DSM	CP035094.1	cromosoma	287	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23395	phage head morphogenesis protein	
+QCY27394.1	NBRC	DSM	CP035094.1	cromosoma	444	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23400	DUF1073 domain-containing protein	
+QCY27395.1	NBRC	DSM	CP035094.1	cromosoma	486	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23405	hypothetical protein	
+QCY27396.1	NBRC	DSM	CP035094.1	cromosoma	229	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23410	terminase small subunit	
+QCY27397.1	NBRC	DSM	CP035094.1	cromosoma	58	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23415	DUF2642 domain-containing protein	
+QCY27398.1	NBRC	DSM	CP035094.1	cromosoma	81	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23420	hypothetical protein	
+QCY27399.1	NBRC	DSM	CP035094.1	cromosoma	107	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23425	hypothetical protein	
+QCY27400.1	NBRC	DSM	CP035094.1	cromosoma	126	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23430	ArpU family transcriptional regulator	
+QCY27401.1	NBRC	DSM	CP035094.1	cromosoma	236	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23435	HNH endonuclease	
+QCY27402.1	NBRC	DSM	CP035094.1	cromosoma	64	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23440	DUF3954 domain-containing protein	
+QCY27403.1	NBRC	DSM	CP035094.1	cromosoma	69	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23445	hypothetical protein	
+QCY27404.1	NBRC	DSM	CP035094.1	cromosoma	126	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23450	hypothetical protein	
+QCY27405.1	NBRC	DSM	CP035094.1	cromosoma	145	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23455	hypothetical protein	
+QCY27406.1	NBRC	DSM	CP035094.1	cromosoma	256	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23460	Rha family transcriptional regulator	
+QCY27407.1	NBRC	DSM	CP035094.1	cromosoma	210	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23465	hypothetical protein	
+QCY27408.1	NBRC	DSM	CP035094.1	cromosoma	201	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23470	hypothetical protein	
+QCY27409.1	NBRC	DSM	CP035094.1	cromosoma	47	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23475	Fur-regulated basic protein FbpA	
+QCY27410.1	NBRC	DSM	CP035094.1	cromosoma	64	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23480	hypothetical protein	
+QCY27411.1	NBRC	DSM	CP035094.1	cromosoma	315	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23485	ATP-binding protein IstB	
+QCY27412.1	NBRC	DSM	CP035094.1	cromosoma	251	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23490	DnaD domain protein	
+QCY28292.1	NBRC	DSM	CP035094.1	cromosoma	245	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23495	hypothetical protein	
+QCY27413.1	NBRC	DSM	CP035094.1	cromosoma	311	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23500	hypothetical protein	
+QCY27414.1	NBRC	DSM	CP035094.1	cromosoma	72	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23505	hypothetical protein	
+QCY27415.1	NBRC	DSM	CP035094.1	cromosoma	87	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23510	hypothetical protein	
+QCY27416.1	NBRC	DSM	CP035094.1	cromosoma	180	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23515	XRE family transcriptional regulator	
+QCY27417.1	NBRC	DSM	CP035094.1	cromosoma	60	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23520	hypothetical protein	
+QCY27418.1	NBRC	DSM	CP035094.1	cromosoma	155	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23525	hypothetical protein	
+QCY27419.1	NBRC	DSM	CP035094.1	cromosoma	72	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23530	hypothetical protein	
+QCY27420.1	NBRC	DSM	CP035094.1	cromosoma	76	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23535	XRE family transcriptional regulator	
+QCY27422.1	NBRC	DSM	CP035094.1	cromosoma	163	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23545	ImmA/IrrE family metallo-endopeptidase	
+QCY27423.1	NBRC	DSM	CP035094.1	cromosoma	189	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23550	DUF4352 domain-containing protein	
+QCY27424.1	NBRC	DSM	CP035094.1	cromosoma	117	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23555	XRE family transcriptional regulator	
+QCY27425.1	NBRC	DSM	CP035094.1	cromosoma	486	larga	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23560	recombinase family protein	
+QCY27470.1	NBRC	DSM	CP035094.1	cromosoma	47	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_23815	YqzL family protein	
+QCY27646.1	NBRC	DSM	CP035094.1	cromosoma	80	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_24725	hypothetical protein	
+QCY27827.1	NBRC	DSM	CP035094.1	cromosoma	82	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_25765	hypothetical protein	
+QCY27875.1	NBRC	DSM	CP035094.1	cromosoma	38	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_26015	methionine/alanine import family NSS transporter small subunit	
+QCY27908.1	NBRC	DSM	CP035094.1	cromosoma	84	corta	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_26185	hypothetical protein	
+QCY28022.1	NBRC	DSM	CP035094.1	cromosoma	140	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_26785	XRE family transcriptional regulator	
+QCY28308.1	NBRC	DSM	CP035094.1	cromosoma	230	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_27205	glycosyltransferase family 2 protein	
+QCY28104.1	NBRC	DSM	CP035094.1	cromosoma	116	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_27210	DUF2304 domain-containing protein	
+QCY28105.1	NBRC	DSM	CP035094.1	cromosoma	122	intermedia	cand_NBRC_cromosoma	completo	sin_correspondencia_detectable	EQG57_27215	hypothetical protein	
+QCY28309.1	NBRC	DSM	CP035095.1	plasmido	198	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27520	hypothetical protein	
+QCY28310.1	NBRC	DSM	CP035095.1	plasmido	157	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27525	stress protein	
+QCY28312.1	NBRC	DSM	CP035095.1	plasmido	181	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27535	recombinase family protein	
+QCY28313.1	NBRC	DSM	CP035095.1	plasmido	37	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27540	DNA-binding anti-repressor SinI	
+QCY28595.1	NBRC	DSM	CP035095.1	plasmido	42	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27545	DNA-binding anti-repressor SinI	
+QCY28314.1	NBRC	DSM	CP035095.1	plasmido	253	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27550	pirin	
+QCY28317.1	NBRC	DSM	CP035095.1	plasmido	145	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27565	Hsp20/alpha crystallin family protein	
+QCY28318.1	NBRC	DSM	CP035095.1	plasmido	510	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27570	ISL3 family transposase	
+QCY28319.1	NBRC	DSM	CP035095.1	plasmido	68	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27575	hypothetical protein	
+QCY28320.1	NBRC	DSM	CP035095.1	plasmido	80	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27580	hypothetical protein	
+QCY28321.1	NBRC	DSM	CP035095.1	plasmido	600	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27585	hypothetical protein	
+QCY28322.1	NBRC	DSM	CP035095.1	plasmido	103	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27590	hypothetical protein	
+QCY28325.1	NBRC	DSM	CP035095.1	plasmido	131	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27605	hypothetical protein	
+QCY28326.1	NBRC	DSM	CP035095.1	plasmido	143	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27610	hypothetical protein	
+QCY28327.1	NBRC	DSM	CP035095.1	plasmido	65	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27615	hypothetical protein	
+QCY28330.1	NBRC	DSM	CP035095.1	plasmido	107	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27630	hypothetical protein	
+QCY28596.1	NBRC	DSM	CP035095.1	plasmido	73	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27635	hypothetical protein	
+QCY28332.1	NBRC	DSM	CP035095.1	plasmido	131	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27645	transposase	
+QCY28333.1	NBRC	DSM	CP035095.1	plasmido	711	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27650	transposase	
+QCY28334.1	NBRC	DSM	CP035095.1	plasmido	389	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27655	transposase	
+QCY28335.1	NBRC	DSM	CP035095.1	plasmido	212	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27665	restriction endonuclease	
+QCY28336.1	NBRC	DSM	CP035095.1	plasmido	331	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27670	DUF3991 domain-containing protein	
+QCY28337.1	NBRC	DSM	CP035095.1	plasmido	344	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27675	hypothetical protein	
+QCY28338.1	NBRC	DSM	CP035095.1	plasmido	447	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27680	ImmA/IrrE family metallo-endopeptidase	
+QCY28339.1	NBRC	DSM	CP035095.1	plasmido	91	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27685	hypothetical protein	
+QCY28340.1	NBRC	DSM	CP035095.1	plasmido	146	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27690	hypothetical protein	
+QCY28341.1	NBRC	DSM	CP035095.1	plasmido	398	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27695	hypothetical protein	
+QCY28342.1	NBRC	DSM	CP035095.1	plasmido	125	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27700	hypothetical protein	
+QCY28343.1	NBRC	DSM	CP035095.1	plasmido	85	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27705	hypothetical protein	
+QCY28344.1	NBRC	DSM	CP035095.1	plasmido	295	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27710	hypothetical protein	
+QCY28345.1	NBRC	DSM	CP035095.1	plasmido	194	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27715	MerR family transcriptional regulator	
+QCY28346.1	NBRC	DSM	CP035095.1	plasmido	409	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27720	IS110 family transposase	
+QCY28347.1	NBRC	DSM	CP035095.1	plasmido	371	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27725	hypothetical protein	
+QCY28597.1	NBRC	DSM	CP035095.1	plasmido	643	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27730	type IV secretion system protein VirB4	
+QCY28348.1	NBRC	DSM	CP035095.1	plasmido	214	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27735	hypothetical protein	
+QCY28349.1	NBRC	DSM	CP035095.1	plasmido	96	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27740	hypothetical protein	
+QCY28350.1	NBRC	DSM	CP035095.1	plasmido	953	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27745	hypothetical protein	
+QCY28351.1	NBRC	DSM	CP035095.1	plasmido	68	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27750	hypothetical protein	
+QCY28352.1	NBRC	DSM	CP035095.1	plasmido	302	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27755	hypothetical protein	
+QCY28353.1	NBRC	DSM	CP035095.1	plasmido	607	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27760	group II intron reverse transcriptase/maturase	
+QCY28354.1	NBRC	DSM	CP035095.1	plasmido	588	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27765	hypothetical protein	
+QCY28355.1	NBRC	DSM	CP035095.1	plasmido	168	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27770	hypothetical protein	
+QCY28356.1	NBRC	DSM	CP035095.1	plasmido	290	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27775	DEAD/DEAH box helicase	
+QCY28357.1	NBRC	DSM	CP035095.1	plasmido	371	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27780	hypothetical protein	
+QCY28358.1	NBRC	DSM	CP035095.1	plasmido	101	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27785	hypothetical protein	
+QCY28359.1	NBRC	DSM	CP035095.1	plasmido	82	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27790	hypothetical protein	
+QCY28360.1	NBRC	DSM	CP035095.1	plasmido	154	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27795	hypothetical protein	
+QCY28361.1	NBRC	DSM	CP035095.1	plasmido	409	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27800	IS110 family transposase	
+QCY28362.1	NBRC	DSM	CP035095.1	plasmido	82	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27805	hypothetical protein	
+QCY28598.1	NBRC	DSM	CP035095.1	plasmido	68	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27810	XRE family transcriptional regulator	
+QCY28363.1	NBRC	DSM	CP035095.1	plasmido	136	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27815	XRE family transcriptional regulator	
+QCY28599.1	NBRC	DSM	CP035095.1	plasmido	186	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27820	response regulator transcription factor	
+QCY28600.1	NBRC	DSM	CP035095.1	plasmido	465	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27825	HAMP domain-containing histidine kinase	
+QCY28364.1	NBRC	DSM	CP035095.1	plasmido	326	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27830	abhydrolase domain-containing 18	
+QCY28365.1	NBRC	DSM	CP035095.1	plasmido	77	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27835	hypothetical protein	
+QCY28366.1	NBRC	DSM	CP035095.1	plasmido	181	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27840	DUF3967 domain-containing protein	
+QCY28367.1	NBRC	DSM	CP035095.1	plasmido	433	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27845	replication protein	
+QCY28368.1	NBRC	DSM	CP035095.1	plasmido	262	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27850	plasmid stabilization protein	
+QCY28370.1	NBRC	DSM	CP035095.1	plasmido	75	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27860	XRE family transcriptional regulator	
+QCY28371.1	NBRC	DSM	CP035095.1	plasmido	231	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27865	hypothetical protein	
+QCY28372.1	NBRC	DSM	CP035095.1	plasmido	377	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27870	chromosome partitioning protein ParA	
+QCY28373.1	NBRC	DSM	CP035095.1	plasmido	99	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27875	hypothetical protein	
+QCY28375.1	NBRC	DSM	CP035095.1	plasmido	1018	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27885	DNA helicase	
+QCY28376.1	NBRC	DSM	CP035095.1	plasmido	111	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27890	YolD-like family protein	
+QCY28377.1	NBRC	DSM	CP035095.1	plasmido	421	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27895	damage repair protein	
+QCY28378.1	NBRC	DSM	CP035095.1	plasmido	415	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27900	RES domain-containing protein	
+QCY28379.1	NBRC	DSM	CP035095.1	plasmido	389	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27905	3'-5' exonuclease	
+QCY28380.1	NBRC	DSM	CP035095.1	plasmido	291	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27910	DUF4263 domain-containing protein	
+QCY28381.1	NBRC	DSM	CP035095.1	plasmido	599	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27915	ATP-dependent helicase	
+QCY28382.1	NBRC	DSM	CP035095.1	plasmido	708	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27920	DUF2813 domain-containing protein	
+QCY28383.1	NBRC	DSM	CP035095.1	plasmido	272	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27925	hypothetical protein	
+QCY28384.1	NBRC	DSM	CP035095.1	plasmido	178	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27930	restriction endonuclease	
+QCY28388.1	NBRC	DSM	CP035095.1	plasmido	233	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27950	hypothetical protein	
+QCY28391.1	NBRC	DSM	CP035095.1	plasmido	294	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27970	AraC family transcriptional regulator	
+QCY28392.1	NBRC	DSM	CP035095.1	plasmido	235	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27975	ABC transporter permease	
+QCY28394.1	NBRC	DSM	CP035095.1	plasmido	368	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27985	ATP-binding cassette domain-containing protein	
+QCY28395.1	NBRC	DSM	CP035095.1	plasmido	366	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27990	hypothetical protein	
+QCY28396.1	NBRC	DSM	CP035095.1	plasmido	96	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_27995	hypothetical protein	
+QCY28398.1	NBRC	DSM	CP035095.1	plasmido	68	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28005	type 2 lantibiotic	
+QCY28399.1	NBRC	DSM	CP035095.1	plasmido	61	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28010	type 2 lantibiotic	
+QCY28400.1	NBRC	DSM	CP035095.1	plasmido	236	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28015	flavodoxin family protein	
+QCY28401.1	NBRC	DSM	CP035095.1	plasmido	1016	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28020	type 2 lantipeptide synthetase LanM	
+QCY28402.1	NBRC	DSM	CP035095.1	plasmido	709	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28025	peptidase domain-containing ABC transporter	
+QCY28403.1	NBRC	DSM	CP035095.1	plasmido	451	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28030	peptidase S8	
+QCY28404.1	NBRC	DSM	CP035095.1	plasmido	77	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28035	hypothetical protein	
+QCY28406.1	NBRC	DSM	CP035095.1	plasmido	205	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28045	SMI1/KNR4 family protein	
+QCY28407.1	NBRC	DSM	CP035095.1	plasmido	221	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28050	DUF2711 family protein	
+QCY28408.1	NBRC	DSM	CP035095.1	plasmido	409	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28055	IS110 family transposase	
+QCY28409.1	NBRC	DSM	CP035095.1	plasmido	160	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28060	hypothetical protein	
+QCY28410.1	NBRC	DSM	CP035095.1	plasmido	179	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28065	DUF2812 domain-containing protein	
+QCY28411.1	NBRC	DSM	CP035095.1	plasmido	111	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28070	PadR family transcriptional regulator	
+QCY28412.1	NBRC	DSM	CP035095.1	plasmido	549	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28075	group II intron reverse transcriptase/maturase	
+QCY28413.1	NBRC	DSM	CP035095.1	plasmido	72	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28080	hypothetical protein	
+QCY28602.1	NBRC	DSM	CP035095.1	plasmido	391	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28090	esterase-like activity of phytase family protein	
+QCY28415.1	NBRC	DSM	CP035095.1	plasmido	168	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28095	hypothetical protein	
+QCY28416.1	NBRC	DSM	CP035095.1	plasmido	72	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28100	hypothetical protein	
+QCY28603.1	NBRC	DSM	CP035095.1	plasmido	179	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28115	DUF1697 domain-containing protein	
+QCY28419.1	NBRC	DSM	CP035095.1	plasmido	172	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28120	DinB family protein	
+QCY28420.1	NBRC	DSM	CP035095.1	plasmido	98	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28125	helix-turn-helix domain-containing protein	
+QCY28421.1	NBRC	DSM	CP035095.1	plasmido	293	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28130	IS3 family transposase	
+QCY28604.1	NBRC	DSM	CP035095.1	plasmido	67	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28135	hypothetical protein	
+QCY28422.1	NBRC	DSM	CP035095.1	plasmido	144	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28140	GNAT family N-acetyltransferase	
+QCY28424.1	NBRC	DSM	CP035095.1	plasmido	488	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28155	serine hydrolase	
+QCY28425.1	NBRC	DSM	CP035095.1	plasmido	134	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28160	cytidine deaminase	
+QCY28426.1	NBRC	DSM	CP035095.1	plasmido	289	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28165	alpha/beta hydrolase	
+QCY28429.1	NBRC	DSM	CP035095.1	plasmido	138	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28180	carboxymuconolactone decarboxylase family protein	
+QCY28430.1	NBRC	DSM	CP035095.1	plasmido	60	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28185	hypothetical protein	
+QCY28431.1	NBRC	DSM	CP035095.1	plasmido	332	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28190	formamidase	
+QCY28432.1	NBRC	DSM	CP035095.1	plasmido	138	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28200	hypothetical protein	
+QCY28433.1	NBRC	DSM	CP035095.1	plasmido	347	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28205	ArsR family transcriptional regulator	
+QCY28434.1	NBRC	DSM	CP035095.1	plasmido	410	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28210	MFS transporter	
+QCY28436.1	NBRC	DSM	CP035095.1	plasmido	383	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28220	IS3 family transposase	
+QCY28437.1	NBRC	DSM	CP035095.1	plasmido	306	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28225	hypothetical protein	
+QCY28438.1	NBRC	DSM	CP035095.1	plasmido	180	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28230	sigma-70 family RNA polymerase sigma factor	
+QCY28440.1	NBRC	DSM	CP035095.1	plasmido	143	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28240	GNAT family N-acetyltransferase	
+QCY28441.1	NBRC	DSM	CP035095.1	plasmido	248	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28245	class I SAM-dependent methyltransferase	
+QCY28442.1	NBRC	DSM	CP035095.1	plasmido	150	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28250	hypothetical protein	
+QCY28445.1	NBRC	DSM	CP035095.1	plasmido	87	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28265	hypothetical protein	
+QCY28448.1	NBRC	DSM	CP035095.1	plasmido	157	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28280	stress protein	
+QCY28450.1	NBRC	DSM	CP035095.1	plasmido	181	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28290	recombinase family protein	
+QCY28451.1	NBRC	DSM	CP035095.1	plasmido	37	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28295	DNA-binding anti-repressor SinI	
+QCY28606.1	NBRC	DSM	CP035095.1	plasmido	42	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28300	DNA-binding anti-repressor SinI	
+QCY28452.1	NBRC	DSM	CP035095.1	plasmido	253	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28305	pirin	
+QCY28455.1	NBRC	DSM	CP035095.1	plasmido	145	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28320	Hsp20/alpha crystallin family protein	
+QCY28456.1	NBRC	DSM	CP035095.1	plasmido	510	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28325	ISL3 family transposase	
+QCY28457.1	NBRC	DSM	CP035095.1	plasmido	435	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28330	ISL3 family transposase	
+QCY28458.1	NBRC	DSM	CP035095.1	plasmido	70	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28350	hypothetical protein	
+QCY28460.1	NBRC	DSM	CP035095.1	plasmido	67	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28360	DUF1657 domain-containing protein	
+QCY28461.1	NBRC	DSM	CP035095.1	plasmido	157	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28365	hypothetical protein	
+QCY28465.1	NBRC	DSM	CP035095.1	plasmido	68	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28385	DUF1657 domain-containing protein	
+QCY28467.1	NBRC	DSM	CP035095.1	plasmido	188	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28400	recombinase family protein	
+QCY28468.1	NBRC	DSM	CP035095.1	plasmido	154	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28405	hypothetical protein	
+QCY28470.1	NBRC	DSM	CP035095.1	plasmido	235	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28420	IS6 family transposase	
+QCY28474.1	NBRC	DSM	CP035095.1	plasmido	385	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28445	IS3 family transposase	
+QCY28479.1	NBRC	DSM	CP035095.1	plasmido	172	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28480	DJ-1 family protein	
+QCY28481.1	NBRC	DSM	CP035095.1	plasmido	317	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28490	IS3 family transposase	
+QCY28482.1	NBRC	DSM	CP035095.1	plasmido	323	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28495	DNA-binding protein	
+QCY28483.1	NBRC	DSM	CP035095.1	plasmido	382	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28500	site-specific integrase	
+QCY28485.1	NBRC	DSM	CP035095.1	plasmido	300	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28510	AraC family transcriptional regulator	
+QCY28486.1	NBRC	DSM	CP035095.1	plasmido	145	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28520	GreA/GreB family elongation factor	
+QCY28489.1	NBRC	DSM	CP035095.1	plasmido	315	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28545	dihydrodipicolinate synthase family protein	
+QCY28607.1	NBRC	DSM	CP035095.1	plasmido	452	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28555	MFS transporter	
+QCY28492.1	NBRC	DSM	CP035095.1	plasmido	80	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28565	hypothetical protein	
+QCY28493.1	NBRC	DSM	CP035095.1	plasmido	121	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28570	DUF3888 domain-containing protein	
+QCY28494.1	NBRC	DSM	CP035095.1	plasmido	58	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28575	aspartyl-phosphate phosphatase Spo0E family protein	
+QCY28495.1	NBRC	DSM	CP035095.1	plasmido	231	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28580	hypothetical protein	
+QCY28496.1	NBRC	DSM	CP035095.1	plasmido	377	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28585	chromosome partitioning protein ParA	
+QCY28497.1	NBRC	DSM	CP035095.1	plasmido	99	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28590	hypothetical protein	
+QCY28500.1	NBRC	DSM	CP035095.1	plasmido	695	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28605	methyl-accepting chemotaxis protein	
+QCY28501.1	NBRC	DSM	CP035095.1	plasmido	47	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28610	DNA-binding anti-repressor SinI	
+QCY28503.1	NBRC	DSM	CP035095.1	plasmido	142	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28620	MarR family transcriptional regulator	
+QCY28504.1	NBRC	DSM	CP035095.1	plasmido	147	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28625	MarR family transcriptional regulator	
+QCY28505.1	NBRC	DSM	CP035095.1	plasmido	510	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28630	ISL3 family transposase	
+QCY28506.1	NBRC	DSM	CP035095.1	plasmido	80	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28635	hypothetical protein	
+QCY28507.1	NBRC	DSM	CP035095.1	plasmido	68	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28640	hypothetical protein	
+QCY28509.1	NBRC	DSM	CP035095.1	plasmido	504	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28650	BCCT family transporter	
+QCY28608.1	NBRC	DSM	CP035095.1	plasmido	45	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28660	hypothetical protein	
+QCY28511.1	NBRC	DSM	CP035095.1	plasmido	324	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28665	alcohol dehydrogenase	
+QCY28512.1	NBRC	DSM	CP035095.1	plasmido	87	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28670	hypothetical protein	
+QCY28514.1	NBRC	DSM	CP035095.1	plasmido	194	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28685	lysine transporter LysE	
+QCY28610.1	NBRC	DSM	CP035095.1	plasmido	140	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28705	hypothetical protein	
+QCY28517.1	NBRC	DSM	CP035095.1	plasmido	279	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28710	MBL fold metallo-hydrolase	
+QCY28518.1	NBRC	DSM	CP035095.1	plasmido	109	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28715	chaperone CsaA	
+QCY28519.1	NBRC	DSM	CP035095.1	plasmido	198	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28720	hypothetical protein	
+QCY28520.1	NBRC	DSM	CP035095.1	plasmido	1114	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28725	hypothetical protein	
+QCY28521.1	NBRC	DSM	CP035095.1	plasmido	138	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28735	hypothetical protein	
+QCY28522.1	NBRC	DSM	CP035095.1	plasmido	88	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28740	hypothetical protein	
+QCY28523.1	NBRC	DSM	CP035095.1	plasmido	143	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28745	hypothetical protein	
+QCY28524.1	NBRC	DSM	CP035095.1	plasmido	130	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28750	hypothetical protein	
+QCY28525.1	NBRC	DSM	CP035095.1	plasmido	62	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28755	hypothetical protein	
+QCY28526.1	NBRC	DSM	CP035095.1	plasmido	89	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28760	hypothetical protein	
+QCY28527.1	NBRC	DSM	CP035095.1	plasmido	167	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28765	hypothetical protein	
+QCY28528.1	NBRC	DSM	CP035095.1	plasmido	150	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28770	hypothetical protein	
+QCY28529.1	NBRC	DSM	CP035095.1	plasmido	252	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28775	hypothetical protein	
+QCY28530.1	NBRC	DSM	CP035095.1	plasmido	142	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28780	DUF3888 domain-containing protein	
+QCY28531.1	NBRC	DSM	CP035095.1	plasmido	178	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28785	hypothetical protein	
+QCY28532.1	NBRC	DSM	CP035095.1	plasmido	157	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28790	hypothetical protein	
+QCY28534.1	NBRC	DSM	CP035095.1	plasmido	170	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28800	HAD-IIIA family hydrolase	
+QCY28535.1	NBRC	DSM	CP035095.1	plasmido	83	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28805	hypothetical protein	
+QCY28537.1	NBRC	DSM	CP035095.1	plasmido	124	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28815	hypothetical protein	
+QCY28538.1	NBRC	DSM	CP035095.1	plasmido	214	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28820	hypothetical protein	
+QCY28540.1	NBRC	DSM	CP035095.1	plasmido	70	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28830	hypothetical protein	
+QCY28541.1	NBRC	DSM	CP035095.1	plasmido	73	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28835	DUF3006 domain-containing protein	
+QCY28542.1	NBRC	DSM	CP035095.1	plasmido	282	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28840	MBL fold metallo-hydrolase	
+QCY28543.1	NBRC	DSM	CP035095.1	plasmido	114	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28845	hypothetical protein	
+QCY28545.1	NBRC	DSM	CP035095.1	plasmido	78	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28855	hypothetical protein	
+QCY28548.1	NBRC	DSM	CP035095.1	plasmido	74	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28870	XRE family transcriptional regulator	
+QCY28549.1	NBRC	DSM	CP035095.1	plasmido	88	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28875	hypothetical protein	
+QCY28550.1	NBRC	DSM	CP035095.1	plasmido	148	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28880	RDD family protein	
+QCY28551.1	NBRC	DSM	CP035095.1	plasmido	115	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28885	hypothetical protein	
+QCY28552.1	NBRC	DSM	CP035095.1	plasmido	139	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28890	hypothetical protein	
+QCY28553.1	NBRC	DSM	CP035095.1	plasmido	128	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28895	SMI1/KNR4 family protein	
+QCY28554.1	NBRC	DSM	CP035095.1	plasmido	259	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28900	plasmid stabilization protein	
+QCY28555.1	NBRC	DSM	CP035095.1	plasmido	433	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28910	replication protein	
+QCY28556.1	NBRC	DSM	CP035095.1	plasmido	191	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28915	MerR family transcriptional regulator	
+QCY28557.1	NBRC	DSM	CP035095.1	plasmido	85	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28920	hypothetical protein	
+QCY28558.1	NBRC	DSM	CP035095.1	plasmido	406	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28925	hypothetical protein	
+QCY28559.1	NBRC	DSM	CP035095.1	plasmido	159	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28930	hypothetical protein	
+QCY28560.1	NBRC	DSM	CP035095.1	plasmido	91	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28935	hypothetical protein	
+QCY28561.1	NBRC	DSM	CP035095.1	plasmido	450	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28940	ImmA/IrrE family metallo-endopeptidase	
+QCY28562.1	NBRC	DSM	CP035095.1	plasmido	343	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28945	hypothetical protein	
+QCY28611.1	NBRC	DSM	CP035095.1	plasmido	317	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28950	DUF3991 domain-containing protein	
+QCY28563.1	NBRC	DSM	CP035095.1	plasmido	221	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28955	restriction endonuclease	
+QCY28564.1	NBRC	DSM	CP035095.1	plasmido	389	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28960	transposase	
+QCY28565.1	NBRC	DSM	CP035095.1	plasmido	711	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28965	transposase	
+QCY28566.1	NBRC	DSM	CP035095.1	plasmido	131	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28970	transposase	
+QCY28568.1	NBRC	DSM	CP035095.1	plasmido	72	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28980	hypothetical protein	
+QCY28569.1	NBRC	DSM	CP035095.1	plasmido	103	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_28985	hypothetical protein	
+QCY28572.1	NBRC	DSM	CP035095.1	plasmido	187	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29000	isoprenylcysteine carboxylmethyltransferase family protein	
+QCY28576.1	NBRC	DSM	CP035095.1	plasmido	65	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29025	hypothetical protein	
+QCY28578.1	NBRC	DSM	CP035095.1	plasmido	318	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29035	proline racemase	
+QCY28579.1	NBRC	DSM	CP035095.1	plasmido	344	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29040	proline racemase	
+QCY28580.1	NBRC	DSM	CP035095.1	plasmido	391	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29045	FAD-binding oxidoreductase	
+QCY28582.1	NBRC	DSM	CP035095.1	plasmido	90	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29055	(2Fe-2S)-binding protein	
+QCY28583.1	NBRC	DSM	CP035095.1	plasmido	110	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29060	(2Fe-2S)-binding protein	
+QCY28584.1	NBRC	DSM	CP035095.1	plasmido	414	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29065	FAD-dependent oxidoreductase	
+QCY28586.1	NBRC	DSM	CP035095.1	plasmido	90	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29080	hypothetical protein	
+QCY28587.1	NBRC	DSM	CP035095.1	plasmido	468	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29085	FMN-binding glutamate synthase family protein	
+QCY28673.1	NBRC	DSM	CP035096.1	plasmido	73	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29130	transcriptional regulator	
+QCY28613.1	NBRC	DSM	CP035096.1	plasmido	157	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29135	MerR family transcriptional regulator	
+QCY28614.1	NBRC	DSM	CP035096.1	plasmido	244	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29140	MerR family transcriptional regulator	
+QCY28615.1	NBRC	DSM	CP035096.1	plasmido	251	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29145	plasmid stabilization protein	
+QCY28616.1	NBRC	DSM	CP035096.1	plasmido	427	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29150	replication protein	
+QCY28617.1	NBRC	DSM	CP035096.1	plasmido	194	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29155	TetR/AcrR family transcriptional regulator	
+QCY28619.1	NBRC	DSM	CP035096.1	plasmido	536	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29165	ABC transporter permease	
+QCY28620.1	NBRC	DSM	CP035096.1	plasmido	42	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29170	DNA-binding anti-repressor SinI	
+QCY28621.1	NBRC	DSM	CP035096.1	plasmido	47	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29175	DNA-binding anti-repressor SinI	
+QCY28625.1	NBRC	DSM	CP035096.1	plasmido	312	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29195	ABC transporter substrate-binding protein	
+QCY28627.1	NBRC	DSM	CP035096.1	plasmido	274	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29205	class I SAM-dependent methyltransferase	
+QCY28628.1	NBRC	DSM	CP035096.1	plasmido	569	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29210	PucR family transcriptional regulator	
+QCY28629.1	NBRC	DSM	CP035096.1	plasmido	332	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29215	hydroxyectoine utilization dehydratase EutB	
+QCY28631.1	NBRC	DSM	CP035096.1	plasmido	394	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29225	M24 family metallopeptidase	
+QCY28632.1	NBRC	DSM	CP035096.1	plasmido	334	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29230	cyclodeaminase	
+QCY28635.1	NBRC	DSM	CP035096.1	plasmido	351	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29245	homoserine dehydrogenase	
+QCY28639.1	NBRC	DSM	CP035096.1	plasmido	60	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29265	hypothetical protein	
+QCY28674.1	NBRC	DSM	CP035096.1	plasmido	14	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29270	hypothetical protein	
+QCY28640.1	NBRC	DSM	CP035096.1	plasmido	290	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29275	methyltransferase domain-containing protein	
+QCY28642.1	NBRC	DSM	CP035096.1	plasmido	150	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29290	hypothetical protein	
+QCY28644.1	NBRC	DSM	CP035096.1	plasmido	383	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29300	IS3 family transposase	
+QCY28645.1	NBRC	DSM	CP035096.1	plasmido	105	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29305	hypothetical protein	
+QCY28676.1	NBRC	DSM	CP035096.1	plasmido	71	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29310	hypothetical protein	
+QCY28646.1	NBRC	DSM	CP035096.1	plasmido	71	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29320	hypothetical protein	
+QCY28650.1	NBRC	DSM	CP035096.1	plasmido	510	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29340	ISL3 family transposase	
+QCY28651.1	NBRC	DSM	CP035096.1	plasmido	528	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29345	IS21 family transposase	
+QCY28652.1	NBRC	DSM	CP035096.1	plasmido	255	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29350	ATP-binding protein	
+QCY28653.1	NBRC	DSM	CP035096.1	plasmido	510	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29355	ISL3 family transposase	
+QCY28654.1	NBRC	DSM	CP035096.1	plasmido	54	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29360	aspartyl-phosphate phosphatase Spo0E family protein	
+QCY28655.1	NBRC	DSM	CP035096.1	plasmido	542	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29365	GHKL domain-containing protein	
+QCY28656.1	NBRC	DSM	CP035096.1	plasmido	550	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29370	thiamine pyrophosphate-binding protein	
+QCY28661.1	NBRC	DSM	CP035096.1	plasmido	87	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29395	hypothetical protein	
+QCY28662.1	NBRC	DSM	CP035096.1	plasmido	324	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29400	alcohol dehydrogenase	
+QCY28666.1	NBRC	DSM	CP035096.1	plasmido	99	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29420	hypothetical protein	
+QCY28667.1	NBRC	DSM	CP035096.1	plasmido	377	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29425	chromosome partitioning protein ParA	
+QCY28668.1	NBRC	DSM	CP035096.1	plasmido	231	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29430	hypothetical protein	
+QCY28669.1	NBRC	DSM	CP035096.1	plasmido	295	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29435	IS3 family transposase	
+QCY28670.1	NBRC	DSM	CP035096.1	plasmido	98	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29440	helix-turn-helix domain-containing protein	
+QCY28671.1	NBRC	DSM	CP035096.1	plasmido	71	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29445	hypothetical protein	
+QCY28672.1	NBRC	DSM	CP035096.1	plasmido	517	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29450	DUF4365 domain-containing protein	
+QCY28679.1	NBRC	DSM	CP035097.1	plasmido	150	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29460	hypothetical protein	
+QCY28680.1	NBRC	DSM	CP035097.1	plasmido	660	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29465	molybdopterin-guanine dinucleotide biosynthesis protein MobA	
+QCY28681.1	NBRC	DSM	CP035097.1	plasmido	103	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29470	hypothetical protein	
+QCY28682.1	NBRC	DSM	CP035097.1	plasmido	428	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29475	replication protein	
+QCY28683.1	NBRC	DSM	CP035097.1	plasmido	179	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29480	hypothetical protein	
+QCY28684.1	NBRC	DSM	CP035097.1	plasmido	196	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29485	MerR family transcriptional regulator	
+QCY28685.1	NBRC	DSM	CP035097.1	plasmido	192	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29490	GNAT family N-acetyltransferase	
+QCY28686.1	NBRC	DSM	CP035097.1	plasmido	68	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29495	hypothetical protein	
+QCY28695.1	NBRC	DSM	CP035098.1	plasmido	182	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29500	DNA-binding protein	
+QCY28687.1	NBRC	DSM	CP035098.1	plasmido	196	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29505	hypothetical protein	
+QCY28688.1	NBRC	DSM	CP035098.1	plasmido	219	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29510	MarR family transcriptional regulator	
+QCY28689.1	NBRC	DSM	CP035098.1	plasmido	405	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29515	relaxase/mobilization nuclease domain-containing protein	
+QCY28690.1	NBRC	DSM	CP035098.1	plasmido	117	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29520	plasmid mobilization relaxosome protein MobC	
+QCY28691.1	NBRC	DSM	CP035098.1	plasmido	61	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29525	hypothetical protein	
+QCY28696.1	NBRC	DSM	CP035098.1	plasmido	165	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29530	HTH domain-containing protein	
+QCY28694.1	NBRC	DSM	CP035098.1	plasmido	180	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29545	hypothetical protein	
+QCY28699.1	NBRC	DSM	CP035099.1	plasmido	160	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29550	MerR family transcriptional regulator	
+QCY28697.1	NBRC	DSM	CP035099.1	plasmido	285	intermedia	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29555	replication initiation protein	
+QCY28698.1	NBRC	DSM	CP035099.1	plasmido	61	corta	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29560	hypothetical protein	
+QCY28700.1	NBRC	DSM	CP035100.1	plasmido	314	larga	cand_NBRC_plasmido	completo	sin_correspondencia_detectable	EQG57_29565	replication protein	
+ADF37006.1	DSM	NBRC	CP001982.1	cromosoma	37	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_0060	hypothetical protein	
+ADF37368.1	DSM	NBRC	CP001982.1	cromosoma	57	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_0482	hypothetical protein	
+ADF37385.1	DSM	NBRC	CP001982.1	cromosoma	39	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_0499	hypothetical protein	
+ADF37395.1	DSM	NBRC	CP001982.1	cromosoma	52	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_0509	hypothetical protein	
+ADF37425.1	DSM	NBRC	CP001982.1	cromosoma	54	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_0539	hypothetical protein	
+ADF37458.1	DSM	NBRC	CP001982.1	cromosoma	52	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_0572	hypothetical protein	
+ADF37538.1	DSM	NBRC	CP001982.1	cromosoma	49	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_0674	conserved hypothetical protein	
+ADF37541.1	DSM	NBRC	CP001982.1	cromosoma	232	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_0677	transcriptional regulator Fnr (anaerobic regulatory protein)	
+ADF37737.1	DSM	NBRC	CP001982.1	cromosoma	97	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_0875	hypothetical protein	
+ADF37738.1	DSM	NBRC	CP001982.1	cromosoma	66	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_0876	hypothetical protein	
+ADF37775.1	DSM	NBRC	CP001982.1	cromosoma	45	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_0914	hypothetical protein	
+ADF37790.1	DSM	NBRC	CP001982.1	cromosoma	41	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_0929	hypothetical protein	
+ADF37811.1	DSM	NBRC	CP001982.1	cromosoma	52	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_0950	hypothetical protein	
+ADF37826.1	DSM	NBRC	CP001982.1	cromosoma	50	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_0965	hypothetical protein	
+ADF37827.1	DSM	NBRC	CP001982.1	cromosoma	37	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_0966	hypothetical protein	
+ADF37856.1	DSM	NBRC	CP001982.1	cromosoma	257	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_0995	hypothetical protein	
+ADF37871.1	DSM	NBRC	CP001982.1	cromosoma	55	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1010	hypothetical protein	
+ADF37897.1	DSM	NBRC	CP001982.1	cromosoma	41	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1036	hypothetical protein	
+ADF37901.1	DSM	NBRC	CP001982.1	cromosoma	120	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1040	hypothetical protein	
+ADF37920.1	DSM	NBRC	CP001982.1	cromosoma	51	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1059	hypothetical protein	
+ADF37924.1	DSM	NBRC	CP001982.1	cromosoma	60	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1063	hypothetical protein	
+ADF37940.1	DSM	NBRC	CP001982.1	cromosoma	37	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1079	hypothetical protein	
+ADF37946.1	DSM	NBRC	CP001982.1	cromosoma	93	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1085	hypothetical protein	
+ADF37957.1	DSM	NBRC	CP001982.1	cromosoma	139	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1096	putative peptidoglycan binding domain protein	
+ADF37958.1	DSM	NBRC	CP001982.1	cromosoma	44	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1097	conserved hypothetical protein	
+ADF37959.1	DSM	NBRC	CP001982.1	cromosoma	242	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1098	flagellin	
+ADF37963.1	DSM	NBRC	CP001982.1	cromosoma	303	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1102	conserved hypothetical protein	
+ADF37970.1	DSM	NBRC	CP001982.1	cromosoma	248	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1109	putative asparagine synthetase	
+ADF37971.1	DSM	NBRC	CP001982.1	cromosoma	97	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1110	hypothetical protein	
+ADF37972.1	DSM	NBRC	CP001982.1	cromosoma	184	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1111	serine acetyltransferase (SAT)	
+ADF37973.1	DSM	NBRC	CP001982.1	cromosoma	129	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1112	hypothetical protein	
+ADF37974.1	DSM	NBRC	CP001982.1	cromosoma	428	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1113	glycosyl hydrolase, family 5	
+ADF37977.1	DSM	NBRC	CP001982.1	cromosoma	374	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1116	putative membrane protein	
+ADF37978.1	DSM	NBRC	CP001982.1	cromosoma	333	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1117	glycosyl transferase, family 2	
+ADF37979.1	DSM	NBRC	CP001982.1	cromosoma	303	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1118	glycosyl transferase, family 2	
+ADF37980.1	DSM	NBRC	CP001982.1	cromosoma	280	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1119	glycosyl transferase, group 1	
+ADF37981.1	DSM	NBRC	CP001982.1	cromosoma	378	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1120	glycosyl transferase, group 1	
+ADF37982.1	DSM	NBRC	CP001982.1	cromosoma	472	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1121	polysaccharide biosynthesis protein	
+ADF38047.1	DSM	NBRC	CP001982.1	cromosoma	44	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1186	hypothetical protein	
+ADF38074.1	DSM	NBRC	CP001982.1	cromosoma	39	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1213	hypothetical protein	
+ADF38079.1	DSM	NBRC	CP001982.1	cromosoma	53	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1218	conserved hypothetical protein	
+ADF38080.1	DSM	NBRC	CP001982.1	cromosoma	57	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1219	conserved hypothetical protein	
+ADF38090.1	DSM	NBRC	CP001982.1	cromosoma	54	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1229	hypothetical protein	
+ADF38113.1	DSM	NBRC	CP001982.1	cromosoma	41	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1252	conserved hypothetical protein	
+ADF38115.1	DSM	NBRC	CP001982.1	cromosoma	55	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1254	hypothetical protein	
+ADF38249.1	DSM	NBRC	CP001982.1	cromosoma	56	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1388	hypothetical protein	
+ADF38250.1	DSM	NBRC	CP001982.1	cromosoma	64	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1389	conserved hypothetical protein	
+ADF38252.1	DSM	NBRC	CP001982.1	cromosoma	48	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1391	conserved hypothetical protein	
+ADF38263.1	DSM	NBRC	CP001982.1	cromosoma	55	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1403	hypothetical protein	
+ADF38265.1	DSM	NBRC	CP001982.1	cromosoma	58	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1405	hypothetical protein	
+ADF38273.1	DSM	NBRC	CP001982.1	cromosoma	46	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1413	hypothetical protein	
+ADF38282.1	DSM	NBRC	CP001982.1	cromosoma	42	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1422	hypothetical protein	
+ADF38294.1	DSM	NBRC	CP001982.1	cromosoma	286	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1434	transcriptional regulator, LysR family	
+ADF38296.1	DSM	NBRC	CP001982.1	cromosoma	49	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1436	hypothetical protein	
+ADF38315.1	DSM	NBRC	CP001982.1	cromosoma	42	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1455	hypothetical protein	
+ADF38328.1	DSM	NBRC	CP001982.1	cromosoma	183	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1469	conserved hypothetical protein	
+ADF38385.1	DSM	NBRC	CP001982.1	cromosoma	350	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1526	pyruvate kinase	
+ADF38394.1	DSM	NBRC	CP001982.1	cromosoma	45	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1535	hypothetical protein	
+ADF38406.1	DSM	NBRC	CP001982.1	cromosoma	44	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1548	hypothetical protein	
+ADF38410.1	DSM	NBRC	CP001982.1	cromosoma	46	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1552	hypothetical protein	
+ADF38413.1	DSM	NBRC	CP001982.1	cromosoma	46	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1555	hypothetical protein	
+ADF38439.1	DSM	NBRC	CP001982.1	cromosoma	466	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1581	amino acid permease	
+ADF38445.1	DSM	NBRC	CP001982.1	cromosoma	38	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1587	hypothetical protein	
+ADF38450.1	DSM	NBRC	CP001982.1	cromosoma	49	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1592	hypothetical protein	
+ADF38463.1	DSM	NBRC	CP001982.1	cromosoma	681	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1605	sigma-54 dependent transcriptional regulator	
+ADF38465.1	DSM	NBRC	CP001982.1	cromosoma	69	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1607	hypothetical protein	
+ADF38467.1	DSM	NBRC	CP001982.1	cromosoma	149	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1610	acetyltransferase, GNAT family	
+ADF38489.1	DSM	NBRC	CP001982.1	cromosoma	39	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1633	hypothetical protein	
+ADF38492.1	DSM	NBRC	CP001982.1	cromosoma	76	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1636	hypothetical protein	
+ADF38502.1	DSM	NBRC	CP001982.1	cromosoma	60	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1646	hypothetical protein	
+ADF38503.1	DSM	NBRC	CP001982.1	cromosoma	147	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1647	hypothetical protein	
+ADF38530.1	DSM	NBRC	CP001982.1	cromosoma	131	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1674	hypothetical protein	
+ADF38531.1	DSM	NBRC	CP001982.1	cromosoma	194	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1675	hypothetical protein	
+ADF38532.1	DSM	NBRC	CP001982.1	cromosoma	213	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1676	bacterial SH3 domain protein	
+ADF38533.1	DSM	NBRC	CP001982.1	cromosoma	136	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1677	hypothetical protein	
+ADF38544.1	DSM	NBRC	CP001982.1	cromosoma	40	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1688	hypothetical protein	
+ADF38546.1	DSM	NBRC	CP001982.1	cromosoma	56	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1690	hypothetical protein	
+ADF38585.1	DSM	NBRC	CP001982.1	cromosoma	53	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1731	hypothetical protein	
+ADF38586.1	DSM	NBRC	CP001982.1	cromosoma	96	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1732	hypothetical protein	
+ADF38588.1	DSM	NBRC	CP001982.1	cromosoma	54	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1734	hypothetical protein	
+ADF38597.1	DSM	NBRC	CP001982.1	cromosoma	399	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1743	putative tetracycline resistance protein	
+ADF38598.1	DSM	NBRC	CP001982.1	cromosoma	148	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1744	transcriptional regulator, MarR family	
+ADF38606.1	DSM	NBRC	CP001982.1	cromosoma	109	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1753	conserved hypothetical protein	
+ADF38608.1	DSM	NBRC	CP001982.1	cromosoma	261	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1755	transcriptional regulator, MerR family	
+ADF38610.1	DSM	NBRC	CP001982.1	cromosoma	150	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1757	trkA-N domain protein	
+ADF38627.1	DSM	NBRC	CP001982.1	cromosoma	444	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1774	major facilitator family transporter	
+ADF38637.1	DSM	NBRC	CP001982.1	cromosoma	134	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1784	conserved hypothetical protein	
+ADF38638.1	DSM	NBRC	CP001982.1	cromosoma	62	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1785	hypothetical protein	
+ADF38639.1	DSM	NBRC	CP001982.1	cromosoma	80	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1786	hypothetical protein	
+ADF38640.1	DSM	NBRC	CP001982.1	cromosoma	103	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1787	putative membrane protein	
+ADF38642.1	DSM	NBRC	CP001982.1	cromosoma	114	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1789	hypothetical protein	
+ADF38651.1	DSM	NBRC	CP001982.1	cromosoma	209	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1798	conserved hypothetical protein	
+ADF38660.1	DSM	NBRC	CP001982.1	cromosoma	212	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1807	hypothetical protein	
+ADF38661.1	DSM	NBRC	CP001982.1	cromosoma	168	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1808	conserved hypothetical protein	
+ADF38662.1	DSM	NBRC	CP001982.1	cromosoma	283	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1809	conserved hypothetical protein	
+ADF38663.1	DSM	NBRC	CP001982.1	cromosoma	289	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1810	permease family protein	
+ADF38664.1	DSM	NBRC	CP001982.1	cromosoma	55	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1811	hypothetical protein	
+ADF38665.1	DSM	NBRC	CP001982.1	cromosoma	321	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1812	conserved hypothetical protein	
+ADF38666.1	DSM	NBRC	CP001982.1	cromosoma	311	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1813	permease family protein	
+ADF38667.1	DSM	NBRC	CP001982.1	cromosoma	111	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1814	putative membrane protein	
+ADF38668.1	DSM	NBRC	CP001982.1	cromosoma	102	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1815	hypothetical protein	
+ADF38669.1	DSM	NBRC	CP001982.1	cromosoma	177	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1816	hypothetical protein	
+ADF38670.1	DSM	NBRC	CP001982.1	cromosoma	705	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1817	putative cadmium-transporting ATPase (cadmium efflux ATPase)	
+ADF38671.1	DSM	NBRC	CP001982.1	cromosoma	196	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1818	hypothetical protein	
+ADF38672.1	DSM	NBRC	CP001982.1	cromosoma	107	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1819	conserved hypothetical protein	
+ADF38674.1	DSM	NBRC	CP001982.1	cromosoma	223	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1821	hypothetical protein	
+ADF38675.1	DSM	NBRC	CP001982.1	cromosoma	119	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1822	hypothetical protein	
+ADF38676.1	DSM	NBRC	CP001982.1	cromosoma	186	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1823	hypothetical protein	
+ADF38680.1	DSM	NBRC	CP001982.1	cromosoma	171	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1827	conserved hypothetical protein	
+ADF38681.1	DSM	NBRC	CP001982.1	cromosoma	125	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1828	conserved hypothetical protein	
+ADF38682.1	DSM	NBRC	CP001982.1	cromosoma	110	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1829	hypothetical protein	
+ADF38684.1	DSM	NBRC	CP001982.1	cromosoma	248	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_1831	putative glutamine amidotransferase	
+ADF38685.1	DSM	NBRC	CP001982.1	cromosoma	512	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1832	oligopeptide ABC transporter, oligopeptide-binding protein	
+ADF38690.1	DSM	NBRC	CP001982.1	cromosoma	335	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_1837	hypothetical protein	
+ADF38696.1	DSM	NBRC	CP001982.1	cromosoma	46	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1843	hypothetical protein	
+ADF38704.1	DSM	NBRC	CP001982.1	cromosoma	41	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1851	hypothetical protein	
+ADF38774.1	DSM	NBRC	CP001982.1	cromosoma	39	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1921	hypothetical protein	
+ADF38775.1	DSM	NBRC	CP001982.1	cromosoma	48	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1922	conserved hypothetical protein	
+ADF38784.1	DSM	NBRC	CP001982.1	cromosoma	54	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1931	hypothetical protein	
+ADF38813.1	DSM	NBRC	CP001982.1	cromosoma	52	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1960	hypothetical protein	
+ADF38839.1	DSM	NBRC	CP001982.1	cromosoma	47	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_1986	hypothetical protein	
+ADF38897.1	DSM	NBRC	CP001982.1	cromosoma	58	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2044	hypothetical protein	
+ADF38899.1	DSM	NBRC	CP001982.1	cromosoma	45	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2046	hypothetical protein	
+ADF38938.1	DSM	NBRC	CP001982.1	cromosoma	46	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2085	hypothetical protein	
+ADF38971.1	DSM	NBRC	CP001982.1	cromosoma	206	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2118	conserved hypothetical protein	
+ADF38982.1	DSM	NBRC	CP001982.1	cromosoma	47	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2129	hypothetical protein	
+ADF39033.1	DSM	NBRC	CP001982.1	cromosoma	42	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2181	hypothetical protein	
+ADF39048.1	DSM	NBRC	CP001982.1	cromosoma	48	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2200	hypothetical protein	
+ADF39057.1	DSM	NBRC	CP001982.1	cromosoma	129	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2209	hypothetical protein	
+ADF39082.1	DSM	NBRC	CP001982.1	cromosoma	42	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2234	hypothetical protein	
+ADF39105.1	DSM	NBRC	CP001982.1	cromosoma	425	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_2257	hypothetical protein	
+ADF39106.1	DSM	NBRC	CP001982.1	cromosoma	163	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2258	hypothetical protein	
+ADF39107.1	DSM	NBRC	CP001982.1	cromosoma	96	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2259	hypothetical protein	
+ADF39108.1	DSM	NBRC	CP001982.1	cromosoma	81	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2260	hypothetical protein	
+ADF39122.1	DSM	NBRC	CP001982.1	cromosoma	91	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2274	hypothetical protein	
+ADF39124.1	DSM	NBRC	CP001982.1	cromosoma	52	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2276	hypothetical protein	
+ADF39154.1	DSM	NBRC	CP001982.1	cromosoma	44	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2306	conserved hypothetical protein	
+ADF39158.1	DSM	NBRC	CP001982.1	cromosoma	108	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2310	conserved hypothetical protein	
+ADF39205.1	DSM	NBRC	CP001982.1	cromosoma	54	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2357	hypothetical protein	
+ADF39214.1	DSM	NBRC	CP001982.1	cromosoma	54	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2366	hypothetical protein	
+ADF39236.1	DSM	NBRC	CP001982.1	cromosoma	308	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_2389	conserved hypothetical protein	
+ADF39237.1	DSM	NBRC	CP001982.1	cromosoma	81	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2390	hypothetical protein	
+ADF39246.1	DSM	NBRC	CP001982.1	cromosoma	42	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2399	hypothetical protein	
+ADF39247.1	DSM	NBRC	CP001982.1	cromosoma	49	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2400	hypothetical protein	
+ADF39253.1	DSM	NBRC	CP001982.1	cromosoma	37	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2407	hypothetical protein	
+ADF39258.1	DSM	NBRC	CP001982.1	cromosoma	51	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2412	hypothetical protein	
+ADF39261.1	DSM	NBRC	CP001982.1	cromosoma	394	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_2415	hypothetical protein	
+ADF39264.1	DSM	NBRC	CP001982.1	cromosoma	50	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2418	hypothetical protein	
+ADF39265.1	DSM	NBRC	CP001982.1	cromosoma	96	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2419	hypothetical protein	
+ADF39267.1	DSM	NBRC	CP001982.1	cromosoma	137	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2421	hypothetical protein	
+ADF39268.1	DSM	NBRC	CP001982.1	cromosoma	63	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2422	hypothetical protein	
+ADF39285.1	DSM	NBRC	CP001982.1	cromosoma	38	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2439	conserved hypothetical protein	
+ADF39286.1	DSM	NBRC	CP001982.1	cromosoma	43	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2440	hypothetical protein	
+ADF39293.1	DSM	NBRC	CP001982.1	cromosoma	653	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_2447	Translation elongation factor G	
+ADF39319.1	DSM	NBRC	CP001982.1	cromosoma	158	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2473	acetyltransferase, GNAT family	
+ADF39320.1	DSM	NBRC	CP001982.1	cromosoma	163	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2474	isochorismatase family protein	
+ADF39323.1	DSM	NBRC	CP001982.1	cromosoma	132	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2477	3-demethylubiquinone-9 3-methyltransferase	
+ADF39324.1	DSM	NBRC	CP001982.1	cromosoma	194	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2478	flavodoxin-like fold family protein	
+ADF39326.1	DSM	NBRC	CP001982.1	cromosoma	203	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2480	putative membrane protein	
+ADF39369.1	DSM	NBRC	CP001982.1	cromosoma	83	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2524	hypothetical protein	
+ADF39382.1	DSM	NBRC	CP001982.1	cromosoma	38	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2537	hypothetical protein	
+ADF39399.1	DSM	NBRC	CP001982.1	cromosoma	39	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2554	hypothetical protein	
+ADF39411.1	DSM	NBRC	CP001982.1	cromosoma	43	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2566	hypothetical protein	
+ADF39453.1	DSM	NBRC	CP001982.1	cromosoma	52	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2608	hypothetical protein	
+ADF39466.1	DSM	NBRC	CP001982.1	cromosoma	483	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_2621	amidohydrolase	
+ADF39467.1	DSM	NBRC	CP001982.1	cromosoma	407	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_2622	Putative Transport Protein (Major Facilitator Superfamily)	
+ADF39491.1	DSM	NBRC	CP001982.1	cromosoma	40	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2647	hypothetical protein	
+ADF39512.1	DSM	NBRC	CP001982.1	cromosoma	288	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2668	hypothetical protein	
+ADF39514.1	DSM	NBRC	CP001982.1	cromosoma	644	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_2670	bacillus transposase family protein	
+ADF39517.1	DSM	NBRC	CP001982.1	cromosoma	50	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2673	hypothetical protein	
+ADF39565.1	DSM	NBRC	CP001982.1	cromosoma	328	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_2722	conserved hypothetical protein	
+ADF39566.1	DSM	NBRC	CP001982.1	cromosoma	293	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2723	conserved hypothetical protein	
+ADF39570.1	DSM	NBRC	CP001982.1	cromosoma	172	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2728	hypothetical protein	
+ADF39572.1	DSM	NBRC	CP001982.1	cromosoma	149	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2730	conserved hypothetical protein	
+ADF39574.1	DSM	NBRC	CP001982.1	cromosoma	234	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2732	hypothetical protein	
+ADF39596.1	DSM	NBRC	CP001982.1	cromosoma	246	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2755	penicillin-binding protein 1F	
+ADF39597.1	DSM	NBRC	CP001982.1	cromosoma	184	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2756	conserved hypothetical protein	
+ADF39600.1	DSM	NBRC	CP001982.1	cromosoma	61	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2759	hypothetical protein	
+ADF39602.1	DSM	NBRC	CP001982.1	cromosoma	140	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2761	hypothetical protein	
+ADF39603.1	DSM	NBRC	CP001982.1	cromosoma	488	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_2762	iron permease, FTR1 family	
+ADF39604.1	DSM	NBRC	CP001982.1	cromosoma	169	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2763	conserved hypothetical protein	
+ADF39605.1	DSM	NBRC	CP001982.1	cromosoma	264	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2764	conserved hypothetical protein	
+ADF39607.1	DSM	NBRC	CP001982.1	cromosoma	121	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2766	flavodoxin-like fold family protein	
+ADF39621.1	DSM	NBRC	CP001982.1	cromosoma	67	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2780	hypothetical protein	
+ADF39629.1	DSM	NBRC	CP001982.1	cromosoma	98	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2788	putative membrane protein	
+ADF39630.1	DSM	NBRC	CP001982.1	cromosoma	210	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2789	methyltransferase	
+ADF39635.1	DSM	NBRC	CP001982.1	cromosoma	72	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2794	cold shock protein	
+ADF39636.1	DSM	NBRC	CP001982.1	cromosoma	189	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2795	hypothetical protein	
+ADF39684.1	DSM	NBRC	CP001982.1	cromosoma	48	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2843	hypothetical protein	
+ADF39702.1	DSM	NBRC	CP001982.1	cromosoma	68	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2861	hypothetical protein	
+ADF39703.1	DSM	NBRC	CP001982.1	cromosoma	61	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2862	conserved hypothetical protein	
+ADF39721.1	DSM	NBRC	CP001982.1	cromosoma	47	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2880	hypothetical protein	
+ADF39727.1	DSM	NBRC	CP001982.1	cromosoma	44	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2886	hypothetical protein	
+ADF39738.1	DSM	NBRC	CP001982.1	cromosoma	44	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2897	conserved hypothetical protein	
+ADF39746.1	DSM	NBRC	CP001982.1	cromosoma	37	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2905	hypothetical protein	
+ADF39781.1	DSM	NBRC	CP001982.1	cromosoma	398	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_2940	putative branched-chain amino acid ABC transporter, permease protein	
+ADF39782.1	DSM	NBRC	CP001982.1	cromosoma	328	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_2941	putative branched-chain amino acid ABC transporter, permease protein	
+ADF39783.1	DSM	NBRC	CP001982.1	cromosoma	391	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_2942	putative branched-chain amino acid ABC transporter, branched-chain amino acid-binding protein	
+ADF39786.1	DSM	NBRC	CP001982.1	cromosoma	53	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2945	hypothetical protein	
+ADF39793.1	DSM	NBRC	CP001982.1	cromosoma	38	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2953	hypothetical protein	
+ADF39817.1	DSM	NBRC	CP001982.1	cromosoma	242	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_2977	hypothetical protein	
+ADF39824.1	DSM	NBRC	CP001982.1	cromosoma	39	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_2984	hypothetical protein	
+ADF39853.1	DSM	NBRC	CP001982.1	cromosoma	39	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3013	hypothetical protein	
+ADF39854.1	DSM	NBRC	CP001982.1	cromosoma	57	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3014	hypothetical protein	
+ADF39863.1	DSM	NBRC	CP001982.1	cromosoma	47	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3023	hypothetical protein	
+ADF39893.1	DSM	NBRC	CP001982.1	cromosoma	52	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3053	hypothetical protein	
+ADF39902.1	DSM	NBRC	CP001982.1	cromosoma	429	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3062	N-acetylmuramoyl-L-alanine amidase cwlB (Cell wall hydrolase) (Autolysin)	
+ADF39908.1	DSM	NBRC	CP001982.1	cromosoma	44	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3068	hypothetical protein	
+ADF39918.1	DSM	NBRC	CP001982.1	cromosoma	53	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3078	hypothetical protein	
+ADF39935.1	DSM	NBRC	CP001982.1	cromosoma	54	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3095	hypothetical protein	
+ADF39937.1	DSM	NBRC	CP001982.1	cromosoma	140	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3097	hypothetical protein	
+ADF39938.1	DSM	NBRC	CP001982.1	cromosoma	147	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3098	HIT domain protein	
+ADF39943.1	DSM	NBRC	CP001982.1	cromosoma	56	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3103	conserved hypothetical protein	
+ADF39954.1	DSM	NBRC	CP001982.1	cromosoma	40	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3114	hypothetical protein	
+ADF39964.1	DSM	NBRC	CP001982.1	cromosoma	50	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3124	hypothetical protein	
+ADF39973.1	DSM	NBRC	CP001982.1	cromosoma	80	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3133	spore germination protein	
+ADF39974.1	DSM	NBRC	CP001982.1	cromosoma	197	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3134	spore germination protein KB	
+ADF40000.1	DSM	NBRC	CP001982.1	cromosoma	50	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3160	hypothetical protein	
+ADF40011.1	DSM	NBRC	CP001982.1	cromosoma	38	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3171	hypothetical protein	
+ADF40013.1	DSM	NBRC	CP001982.1	cromosoma	43	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3173	hypothetical protein	
+ADF40024.1	DSM	NBRC	CP001982.1	cromosoma	41	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3184	hypothetical protein	
+ADF40028.1	DSM	NBRC	CP001982.1	cromosoma	38	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3188	hypothetical protein	
+ADF40037.1	DSM	NBRC	CP001982.1	cromosoma	48	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3197	hypothetical protein	
+ADF40046.1	DSM	NBRC	CP001982.1	cromosoma	82	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3206	hypothetical protein	
+ADF40051.1	DSM	NBRC	CP001982.1	cromosoma	46	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3211	hypothetical protein	
+ADF40062.1	DSM	NBRC	CP001982.1	cromosoma	54	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3222	hypothetical protein	
+ADF40066.1	DSM	NBRC	CP001982.1	cromosoma	109	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3226	putative membrane protein	
+ADF40069.1	DSM	NBRC	CP001982.1	cromosoma	256	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3229	transcriptional regulator, DeoR family	
+ADF40070.1	DSM	NBRC	CP001982.1	cromosoma	369	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3230	2-aminoethylphosphonate--pyruvate transaminase	
+ADF40071.1	DSM	NBRC	CP001982.1	cromosoma	260	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3231	phosphonoacetaldehyde hydrolase	
+ADF40082.1	DSM	NBRC	CP001982.1	cromosoma	39	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3242	hypothetical protein	
+ADF40083.1	DSM	NBRC	CP001982.1	cromosoma	42	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3243	hypothetical protein	
+ADF40099.1	DSM	NBRC	CP001982.1	cromosoma	460	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3259	putative membrane protein	
+ADF40100.1	DSM	NBRC	CP001982.1	cromosoma	96	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3260	conserved hypothetical protein	
+ADF40102.1	DSM	NBRC	CP001982.1	cromosoma	114	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3262	hypothetical protein	
+ADF40103.1	DSM	NBRC	CP001982.1	cromosoma	197	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3263	putative lipoprotein	
+ADF40111.1	DSM	NBRC	CP001982.1	cromosoma	104	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3271	hypothetical protein	
+ADF40127.1	DSM	NBRC	CP001982.1	cromosoma	37	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3287	hypothetical protein	
+ADF40129.1	DSM	NBRC	CP001982.1	cromosoma	37	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3289	hypothetical protein	
+ADF40134.1	DSM	NBRC	CP001982.1	cromosoma	296	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3294	gas vesicle protein GvpT	
+ADF40163.1	DSM	NBRC	CP001982.1	cromosoma	333	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3323	putative taurine ABC transporter, taurine-binding protein	
+ADF40165.1	DSM	NBRC	CP001982.1	cromosoma	311	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3325	Alpha-ketoglutarate-dependent taurine dioxygenase	
+ADF40181.1	DSM	NBRC	CP001982.1	cromosoma	58	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3341	hypothetical protein	
+ADF40200.1	DSM	NBRC	CP001982.1	cromosoma	49	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3360	conserved hypothetical protein	
+ADF40243.1	DSM	NBRC	CP001982.1	cromosoma	56	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3403	hypothetical protein	
+ADF40252.1	DSM	NBRC	CP001982.1	cromosoma	55	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3412	hypothetical protein	
+ADF40257.1	DSM	NBRC	CP001982.1	cromosoma	801	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3417	glycosyl hydrolase, family 31	
+ADF40259.1	DSM	NBRC	CP001982.1	cromosoma	159	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3419	hypothetical protein	
+ADF40260.1	DSM	NBRC	CP001982.1	cromosoma	286	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3420	hypothetical protein	
+ADF40261.1	DSM	NBRC	CP001982.1	cromosoma	256	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3421	putative phosphoribosylaminoimidazole carboxylase	
+ADF40262.1	DSM	NBRC	CP001982.1	cromosoma	269	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3422	conserved hypothetical protein	
+ADF40264.1	DSM	NBRC	CP001982.1	cromosoma	432	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3424	conserved hypothetical protein	
+ADF40265.1	DSM	NBRC	CP001982.1	cromosoma	467	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3425	glucuronate isomerase	
+ADF40267.1	DSM	NBRC	CP001982.1	cromosoma	69	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3427	hypothetical protein	
+ADF40269.1	DSM	NBRC	CP001982.1	cromosoma	213	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3429	putative membrane protein	
+ADF40270.1	DSM	NBRC	CP001982.1	cromosoma	168	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3430	ABC transporter, ATP-binding protein, C-terminal end	
+ADF40275.1	DSM	NBRC	CP001982.1	cromosoma	56	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3435	hypothetical protein	
+ADF40297.1	DSM	NBRC	CP001982.1	cromosoma	300	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3457	transcriptional regulator, AraC family	
+ADF40298.1	DSM	NBRC	CP001982.1	cromosoma	101	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3458	hypothetical protein	
+ADF40300.1	DSM	NBRC	CP001982.1	cromosoma	293	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3460	myo-inositol catabolism protein IolH	
+ADF40301.1	DSM	NBRC	CP001982.1	cromosoma	347	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3461	myo-inositol 2-dehydrogenase	
+ADF40302.1	DSM	NBRC	CP001982.1	cromosoma	395	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3462	putative transporter, major facilitator family	
+ADF40305.1	DSM	NBRC	CP001982.1	cromosoma	272	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3465	5-deoxy-glucuronate isomerase	
+ADF40309.1	DSM	NBRC	CP001982.1	cromosoma	285	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3469	myo-inositol catabolism protein IolI	
+ADF40323.1	DSM	NBRC	CP001982.1	cromosoma	163	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3483	conserved hypothetical protein	
+ADF40326.1	DSM	NBRC	CP001982.1	cromosoma	47	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3486	hypothetical protein	
+ADF40336.1	DSM	NBRC	CP001982.1	cromosoma	56	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3496	hypothetical protein	
+ADF40343.1	DSM	NBRC	CP001982.1	cromosoma	89	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3503	spore germination protein, putative	
+ADF40345.1	DSM	NBRC	CP001982.1	cromosoma	434	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3505	transporter, major facilitator family	
+ADF40346.1	DSM	NBRC	CP001982.1	cromosoma	544	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3506	PEP-utilizing enzyme, mobile domain protein	
+ADF40347.1	DSM	NBRC	CP001982.1	cromosoma	297	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3507	PEP/pyruvate binding domain protein	
+ADF40361.1	DSM	NBRC	CP001982.1	cromosoma	46	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3521	hypothetical protein	
+ADF40363.1	DSM	NBRC	CP001982.1	cromosoma	54	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3523	hypothetical protein	
+ADF40380.1	DSM	NBRC	CP001982.1	cromosoma	55	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3540	conserved hypothetical protein	
+ADF40381.1	DSM	NBRC	CP001982.1	cromosoma	57	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3541	hypothetical protein	
+ADF40387.1	DSM	NBRC	CP001982.1	cromosoma	337	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3547	LD-carboxypeptidase family protein	
+ADF40395.1	DSM	NBRC	CP001982.1	cromosoma	51	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3562	hypothetical protein	
+ADF40432.1	DSM	NBRC	CP001982.1	cromosoma	125	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3599	conserved hypothetical protein	
+ADF40433.1	DSM	NBRC	CP001982.1	cromosoma	167	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3600	MepB family protein	
+ADF40437.1	DSM	NBRC	CP001982.1	cromosoma	39	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3604	neutral protease B	
+ADF40443.1	DSM	NBRC	CP001982.1	cromosoma	221	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3610	shikimate 5-dehydrogenase	
+ADF40451.1	DSM	NBRC	CP001982.1	cromosoma	43	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3618	hypothetical protein	
+ADF40460.1	DSM	NBRC	CP001982.1	cromosoma	65	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3627	arsenate reductase	
+ADF40467.1	DSM	NBRC	CP001982.1	cromosoma	73	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3634	modulator protein RsbR	
+ADF40468.1	DSM	NBRC	CP001982.1	cromosoma	138	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3635	hypothetical protein	
+ADF40472.1	DSM	NBRC	CP001982.1	cromosoma	103	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3639	carboxymuconolactone decarboxylase family protein	
+ADF40474.1	DSM	NBRC	CP001982.1	cromosoma	291	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3641	transcription regulatory protein, putative	
+ADF40475.1	DSM	NBRC	CP001982.1	cromosoma	208	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3642	hypothetical protein	
+ADF40476.1	DSM	NBRC	CP001982.1	cromosoma	178	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3643	hypothetical protein	
+ADF40478.1	DSM	NBRC	CP001982.1	cromosoma	55	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3645	conserved hypothetical protein	
+ADF40488.1	DSM	NBRC	CP001982.1	cromosoma	123	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3655	hypothetical protein	
+ADF40490.1	DSM	NBRC	CP001982.1	cromosoma	137	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3657	ethanolamine utilization protein	
+ADF40491.1	DSM	NBRC	CP001982.1	cromosoma	94	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3658	ethanolamine utilization protein EutN	
+ADF40492.1	DSM	NBRC	CP001982.1	cromosoma	221	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3659	hypothetical protein	
+ADF40493.1	DSM	NBRC	CP001982.1	cromosoma	217	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3660	ethanolamine utilization protein	
+ADF40494.1	DSM	NBRC	CP001982.1	cromosoma	97	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3661	ethanolamine utilization protein EutM	
+ADF40495.1	DSM	NBRC	CP001982.1	cromosoma	509	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3662	acetaldehyde dehydrogenase (acetylating)	
+ADF40496.1	DSM	NBRC	CP001982.1	cromosoma	217	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3663	ethanolamine utilization protein EutL	
+ADF40497.1	DSM	NBRC	CP001982.1	cromosoma	341	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3664	ethanolamine ammonia-lyase, small subunit	
+ADF40500.1	DSM	NBRC	CP001982.1	cromosoma	165	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3667	ethanolamine utilization protein EutP	
+ADF40501.1	DSM	NBRC	CP001982.1	cromosoma	113	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3668	ethanolamine utilization protein EutS	
+ADF40502.1	DSM	NBRC	CP001982.1	cromosoma	429	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3669	ethanolamine utilization protein EutH	
+ADF40503.1	DSM	NBRC	CP001982.1	cromosoma	190	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3670	ethanolamine two-component response regulator	
+ADF40504.1	DSM	NBRC	CP001982.1	cromosoma	477	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3671	ethanolamine two-component sensor histidine kinase	
+ADF40505.1	DSM	NBRC	CP001982.1	cromosoma	41	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3672	hypothetical protein	
+ADF40509.1	DSM	NBRC	CP001982.1	cromosoma	185	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3676	transcriptional regulator, TetR family	
+ADF40513.1	DSM	NBRC	CP001982.1	cromosoma	296	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3680	conserved hypothetical protein	
+ADF40514.1	DSM	NBRC	CP001982.1	cromosoma	226	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3681	S-adenosylmethionine:2-demethylmenaquinone methyltransferase	
+ADF40515.1	DSM	NBRC	CP001982.1	cromosoma	283	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3682	transcriptional regulator family protein (rpiR)	
+ADF40525.1	DSM	NBRC	CP001982.1	cromosoma	45	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3692	conserved hypothetical protein	
+ADF40557.1	DSM	NBRC	CP001982.1	cromosoma	55	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3724	hypothetical protein	
+ADF40562.1	DSM	NBRC	CP001982.1	cromosoma	52	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3729	hypothetical protein	
+ADF40564.1	DSM	NBRC	CP001982.1	cromosoma	186	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3731	conserved hypothetical protein	
+ADF40565.1	DSM	NBRC	CP001982.1	cromosoma	87	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3732	conserved hypothetical protein	
+ADF40571.1	DSM	NBRC	CP001982.1	cromosoma	74	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3738	hypothetical protein	
+ADF40573.1	DSM	NBRC	CP001982.1	cromosoma	172	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3740	putative lipoprotein	
+ADF40586.1	DSM	NBRC	CP001982.1	cromosoma	54	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3753	conserved hypothetical protein	
+ADF40589.1	DSM	NBRC	CP001982.1	cromosoma	52	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3756	conserved hypothetical protein	
+ADF40603.1	DSM	NBRC	CP001982.1	cromosoma	106	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3770	conserved hypothetical protein	
+ADF40607.1	DSM	NBRC	CP001982.1	cromosoma	93	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3774	hypothetical protein	
+ADF40626.1	DSM	NBRC	CP001982.1	cromosoma	39	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3793	hypothetical protein	
+ADF40628.1	DSM	NBRC	CP001982.1	cromosoma	150	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3795	hypothetical protein	
+ADF40643.1	DSM	NBRC	CP001982.1	cromosoma	44	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3810	hypothetical protein	
+ADF40651.1	DSM	NBRC	CP001982.1	cromosoma	50	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3818	hypothetical protein	
+ADF40653.1	DSM	NBRC	CP001982.1	cromosoma	49	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3820	hypothetical protein	
+ADF40657.1	DSM	NBRC	CP001982.1	cromosoma	418	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3824	glycosyl transferase, family 2	
+ADF40659.1	DSM	NBRC	CP001982.1	cromosoma	51	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3826	conserved hypothetical protein	
+ADF40661.1	DSM	NBRC	CP001982.1	cromosoma	449	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3828	hypothetical protein	
+ADF40663.1	DSM	NBRC	CP001982.1	cromosoma	523	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_3830	extracellular solute-binding protein, family 5	
+ADF40670.1	DSM	NBRC	CP001982.1	cromosoma	55	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3837	hypothetical protein	
+ADF40675.1	DSM	NBRC	CP001982.1	cromosoma	56	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3842	hypothetical protein	
+ADF40720.1	DSM	NBRC	CP001982.1	cromosoma	100	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_3887	spore germination protein KB	
+ADF40746.1	DSM	NBRC	CP001982.1	cromosoma	56	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3913	hypothetical protein	
+ADF40790.1	DSM	NBRC	CP001982.1	cromosoma	45	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3959	hypothetical protein	
+ADF40807.1	DSM	NBRC	CP001982.1	cromosoma	47	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3976	hypothetical protein	
+ADF40811.1	DSM	NBRC	CP001982.1	cromosoma	41	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3980	conserved hypothetical protein	
+ADF40812.1	DSM	NBRC	CP001982.1	cromosoma	37	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_3981	hypothetical protein	
+ADF40842.1	DSM	NBRC	CP001982.1	cromosoma	50	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4011	conserved hypothetical protein	
+ADF40845.1	DSM	NBRC	CP001982.1	cromosoma	39	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4014	hypothetical protein	
+ADF40848.1	DSM	NBRC	CP001982.1	cromosoma	54	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4017	hypothetical protein	
+ADF40866.1	DSM	NBRC	CP001982.1	cromosoma	53	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4035	hypothetical protein	
+ADF40871.1	DSM	NBRC	CP001982.1	cromosoma	538	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_4040	two-component sensor histidine kinase	
+ADF40878.1	DSM	NBRC	CP001982.1	cromosoma	52	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4047	hypothetical protein	
+ADF40890.1	DSM	NBRC	CP001982.1	cromosoma	55	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4060	hypothetical protein	
+ADF40909.1	DSM	NBRC	CP001982.1	cromosoma	501	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_4079	putative membrane protein	
+ADF40915.1	DSM	NBRC	CP001982.1	cromosoma	40	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4085	hypothetical protein	
+ADF41020.1	DSM	NBRC	CP001982.1	cromosoma	293	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_4190	DNA protecting protein DprA	
+ADF41163.1	DSM	NBRC	CP001982.1	cromosoma	58	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4333	conserved hypothetical protein	
+ADF41265.1	DSM	NBRC	CP001982.1	cromosoma	39	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4435	hypothetical protein	
+ADF41310.1	DSM	NBRC	CP001982.1	cromosoma	350	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_4481	ComG operon protein	
+ADF41319.1	DSM	NBRC	CP001982.1	cromosoma	58	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4490	hypothetical protein	
+ADF41328.1	DSM	NBRC	CP001982.1	cromosoma	44	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4499	hypothetical protein	
+ADF41333.1	DSM	NBRC	CP001982.1	cromosoma	44	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4509	hypothetical protein	
+ADF41422.1	DSM	NBRC	CP001982.1	cromosoma	45	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4598	hypothetical protein	
+ADF41597.1	DSM	NBRC	CP001982.1	cromosoma	55	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4774	hypothetical protein	
+ADF41618.1	DSM	NBRC	CP001982.1	cromosoma	58	corta	cand_DSM	completo	sin_correspondencia_detectable	BMD_4795	hypothetical protein	
+ADF42006.1	DSM	NBRC	CP001982.1	cromosoma	312	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_5207	glycosyl transferase, family 2	
+ADF42008.1	DSM	NBRC	CP001982.1	cromosoma	111	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_5209	putative membrane protein	
+ADF42009.1	DSM	NBRC	CP001982.1	cromosoma	110	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_5210	putative membrane protein	
+ADF42031.1	DSM	NBRC	CP001982.1	cromosoma	345	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_5232	conserved hypothetical protein	
+ADF42033.1	DSM	NBRC	CP001982.1	cromosoma	481	larga	cand_DSM	completo	sin_correspondencia_detectable	BMD_5234	two-component sensor histidine kinase	
+ADF42034.1	DSM	NBRC	CP001982.1	cromosoma	280	intermedia	cand_DSM	completo	sin_correspondencia_detectable	BMD_5235	putative peptidase	

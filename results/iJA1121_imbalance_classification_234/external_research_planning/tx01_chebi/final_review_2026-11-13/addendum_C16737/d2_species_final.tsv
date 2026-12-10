@@ -1,0 +1,36 @@
+species	preferred_chebi	d2_tx01	d2_structural_review	d2_final_review	d2_current	changed_in_this_update	sbml_pair_registered_in_chebi	note
+C00249[c]	CHEBI:15756	Documentada	Documentada	Documentada	Documentada	False	True	
+C00296[c]	CHEBI:17521	Inferida	Documentada	Documentada	Documentada	False	True	
+C00497[c]	CHEBI:30796	Inferida	Documentada	Documentada	Documentada	False	True	
+C00615[c]	Residuos de histidina	Provisional	Provisional	Provisional	Provisional	False	False	
+C00802[c]	CHEBI:16582	Documentada	Documentada	Documentada	Documentada	False	True	
+C00940[c]	CHEBI:30882	Documentada	Documentada	Documentada	Documentada	False	True	
+C00986[c]	CHEBI:15725	Documentada	Documentada	Documentada	Documentada	False	True	
+C01028[c]	CHEBI:16570	Inferida	Documentada	Documentada	Documentada	False	True	
+C01278[c]	CHEBI:16993	Documentada	Documentada	Documentada	Documentada	False	True	
+C01368[c]	CHEBI:28895	Inferida	Documentada	Documentada	Documentada	False	True	
+C02362[c]	CHEBI:16327	Documentada	Documentada	Documentada	Documentada	False	True	
+C02798[c]	CHEBI:30935	Documentada	Documentada	Documentada	Documentada	False	True	
+C03167[c]	CHEBI:18124	Documentada	Documentada	Documentada	Documentada	False	True	
+C03427[c]	CHEBI:17090	Inferida	Documentada	Documentada	Documentada	False	True	
+C03557[c]	CHEBI:15573	Documentada	Documentada	Documentada	Documentada	False	True	
+C03589[c]	CHEBI:17655	Documentada	Documentada	Documentada	Documentada	False	True	
+C04217[c]	CHEBI:16818	Inferida	Documentada	Documentada	Documentada	False	True	
+C04261[c]	Residuos de fosfohistidina	Provisional	Provisional	Provisional	Provisional	False	False	
+C04349[c]	CHEBI:15623	Inferida	Documentada	Documentada	Documentada	False	True	
+C04462[c]	CHEBI:35266	Inferida	Documentada	Documentada	Documentada	False	True	
+C05172[c]	CHEBI:64331 (representación de KEGG; tautómero 29269 no discriminado en el SBML)	Documentada	Documentada	Documentada	Documentada	False	True	
+C05770[c]	CHEBI:27609	Inferida	Documentada	Documentada	Documentada	False	True	
+C05822[c]	CHEBI:53013	Inferida	Documentada	Documentada	Documentada	False	True	
+C05924[c]	CHEBI:44074	Inferida	Documentada	Documentada	Documentada	False	True	
+C15667[c]	CHEBI:48000	Inferida	Documentada	Documentada	Documentada	False	True	
+C15996[c]	CHEBI:45075	Documentada	Documentada	Documentada	Documentada	False	True	
+C16241[c]	CHEBI:30314	Inferida	Documentada	Documentada	Documentada	False	True	
+C16737[c]	CHEBI:50923	Inferida	Inferida	Inferida	Documentada	True	False	D2 se refiere a la correspondencia de identidad KEGG→ChEBI; el par del SBML (C6H10O6, -1), no registrado en ChEBI, se registra como aspecto separado
+C18237[c]	CHEBI:21437	Provisional	Provisional	Provisional	Provisional	False	False	
+C19848[c]	CHEBI:62728	Inferida	Inferida	Inferida	Inferida	False	True	
+C19871[c]	CHEBI:71343	No establecida	No establecida	No establecida	No establecida	False	False	
+C20239[c]	CHEBI:61032	Inferida	Inferida	Inferida	Inferida	False	False	
+C20247[c]	CHEBI:62912	Inferida	Inferida	Inferida	Inferida	False	True	
+C20248[c]	CHEBI:61125	Inferida	Inferida	Inferida	Inferida	False	True	
+C21485[c]	CHEBI:71353	No establecida	No establecida	No establecida	No establecida	False	False	

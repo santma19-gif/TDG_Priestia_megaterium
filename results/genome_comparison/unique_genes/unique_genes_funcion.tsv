@@ -1,0 +1,1096 @@
+cepa	replicon	tipo_replicon	locus_tag	protein_id	product	start	end	strand	bloque_id	anotado_eggnog	Preferred_name	Description	COG_category	EC	KEGG_ko	rutas_KEGG	KEGG_Module	BiGG_Reaction	metabolico	funcion_en_otra_cepa
+NBRC	CP035094.1	cromosoma	EQG57_00790	QCY23232.1	50S ribosomal protein L36	140764	140877	+		True	rpmJ	Belongs to the bacterial ribosomal protein bL36 family	J		ko:K02919	03010 Ribosome	M00178		False	no
+NBRC	CP035094.1	cromosoma	EQG57_00880	QCY23250.1	hypothetical protein	153549	153749	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_01085	QCY23279.1	FMN-binding protein	190821	191333	-		True		FMN_bind	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_01335	QCY23311.1	sigma-54-dependent transcriptional regulator	226430	228217	-	NBRC_B01_CP035094:226430-237983	True		Propionate catabolism activator	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_01340	QCY23312.1	four-carbon acid sugar kinase family protein	228390	229640	+	NBRC_B01_CP035094:226430-237983	True		Protein conserved in bacteria	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_01355	QCY23315.1	4-hydroxythreonine-4-phosphate dehydrogenase PdxA	231707	232756	+	NBRC_B01_CP035094:226430-237983	True	pdxA	Belongs to the PdxA family	H	1.1.1.408,1.1.1.409	ko:K22024				True	no
+NBRC	CP035094.1	cromosoma	EQG57_01360	QCY23316.1	exo-alpha-sialidase	233141	234307	+	NBRC_B01_CP035094:226430-237983	True		neuraminidase (sialidase)	G						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_01365	QCY23317.1	membrane transport protein	234410	235699	+	NBRC_B01_CP035094:226430-237983	True		Citrate transporter	P						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_01370	QCY23318.1	alpha/beta hydrolase	236044	237021	+	NBRC_B01_CP035094:226430-237983	True		Carboxylesterase family	I						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_01585	QCY23355.1	hypothetical protein	291590	294328	+		True		ATPase. Has a role at an early stage in the morphogenesis of the spore coat	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_01985	QCY28168.1	DUF3237 family protein	378349	378519	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_02330	QCY23480.1	hypothetical protein	432260	432448	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_03510	QCY23682.1	hypothetical protein	669181	669432	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_03555	QCY23691.1	hypothetical protein	677062	677262	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_03780	QCY23735.1	hypothetical protein	724674	724853	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_03980	QCY28176.1	hypothetical protein	761044	761430	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_04050	QCY23785.1	aspartyl-phosphate phosphatase Spo0E family protein	781467	781631	-		True		Spo0E like sporulation regulatory protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_04350	QCY23843.1	hypothetical protein	843579	843809	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_04810	QCY23931.1	hypothetical protein	941614	941853	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05300	QCY24027.1	hypothetical protein	1040577	1041257	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05305	QCY24028.1	hypothetical protein	1041250	1042863	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05310	QCY24029.1	hypothetical protein	1042864	1043220	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05315	QCY24030.1	hypothetical protein	1043327	1044004	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05495	QCY24063.1	hypothetical protein	1083947	1084165	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05525	QCY24068.1	EAL domain-containing protein	1089484	1091970	+	NBRC_B02_CP035094:1088984-1099420	True		Diguanylate cyclase	T						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05530	QCY24069.1	glycosyltransferase family 2 protein	1092012	1093514	-	NBRC_B02_CP035094:1088984-1099420	True		Glycosyl transferase family group 2	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05535	QCY24070.1	alginate lyase family protein	1094048	1095901	-	NBRC_B02_CP035094:1088984-1099420	True		Heparinase II/III N-terminus	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05540	QCY24071.1	flagellin	1096360	1098000	+	NBRC_B02_CP035094:1088984-1099420	True	fliC	Flagellin is the subunit protein which polymerizes to form the filaments of bacterial flagella	N		ko:K02406	02020 Two-component system; 02040 Flagellar assembly			False	sí
+NBRC	CP035094.1	cromosoma	EQG57_05550	QCY24072.1	hypothetical protein	1098969	1099199	+	NBRC_B02_CP035094:1088984-1099420	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05555	QCY24073.1	putative motility protein	1099220	1099420	+	NBRC_B02_CP035094:1088984-1099420	True		Putative motility protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05575	QCY24077.1	DUF2974 domain-containing protein	1102208	1104409	+	NBRC_B03_CP035094:1102208-1116103	True	wprA	Belongs to the peptidase S8 family	O		ko:K13274				False	sí
+NBRC	CP035094.1	cromosoma	EQG57_05580	QCY24078.1	hypothetical protein	1105381	1105596	+	NBRC_B03_CP035094:1102208-1116103	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05585	QCY24079.1	zinc ribbon domain-containing protein	1106814	1107671	+	NBRC_B03_CP035094:1102208-1116103	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05590	QCY24080.1	DUF87 domain-containing protein	1107671	1108984	+	NBRC_B03_CP035094:1102208-1116103	True		Type IV secretory pathway VirD4	U						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05595	QCY24081.1	hypothetical protein	1109040	1110314	+	NBRC_B03_CP035094:1102208-1116103	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05610	QCY24083.1	hypothetical protein	1115279	1116103	+	NBRC_B03_CP035094:1102208-1116103	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05630	QCY24087.1	acyltransferase	1118850	1120010	+	NBRC_B04_CP035094:1118850-1142153	True		Acyltransferase family	I						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05640	QCY24089.1	polysaccharide biosynthesis tyrosine autokinase	1120768	1121400	+	NBRC_B04_CP035094:1118850-1142153	True	ywqD	COG0489 ATPases involved in chromosome partitioning	D						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05650	QCY24091.1	NAD-dependent epimerase/dehydratase family protein	1122083	1123033	+	NBRC_B04_CP035094:1118850-1142153	True		GDP-mannose 4,6 dehydratase	M	5.1.3.2	ko:K01784	00052 Galactose metabolism; 00520 Amino sugar and nucleotide sugar metabolism	M00361,M00362,M00632		True	sí
+NBRC	CP035094.1	cromosoma	EQG57_05655	QCY24092.1	sugar translocase	1123043	1124488	+	NBRC_B04_CP035094:1118850-1142153	True		Polysaccharide biosynthesis protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05660	QCY24093.1	O-antigen ligase domain-containing protein	1124481	1125683	+	NBRC_B04_CP035094:1118850-1142153	True		O-Antigen ligase	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05665	QCY24094.1	glycosyltransferase family 2 protein	1125680	1126465	+	NBRC_B04_CP035094:1118850-1142153	True	tuaG	Glycosyltransferase like family 2	M		ko:K16698				False	no
+NBRC	CP035094.1	cromosoma	EQG57_05670	QCY24095.1	glycosyltransferase family 1 protein	1126479	1127546	+	NBRC_B04_CP035094:1118850-1142153	True		Glycosyl transferases group 1	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05675	QCY24096.1	hypothetical protein	1127653	1129176	+	NBRC_B04_CP035094:1118850-1142153	True		Belongs to the glycosyl hydrolase 28 family	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05680	QCY24097.1	hypothetical protein	1129341	1129571	+	NBRC_B04_CP035094:1118850-1142153	True		histidine kinase HAMP region domain protein	NT		ko:K03406	02020 Two-component system; 02030 Bacterial chemotaxis			False	sí
+NBRC	CP035094.1	cromosoma	EQG57_05685	QCY24098.1	hypothetical protein	1129820	1130230	+	NBRC_B04_CP035094:1118850-1142153	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05690	QCY24099.1	hypothetical protein	1130227	1132383	+	NBRC_B04_CP035094:1118850-1142153	True		DUF based on E. rectale Gene description (DUF3880)	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05695	QCY24100.1	glycosyltransferase family 1 protein	1132395	1134527	+	NBRC_B04_CP035094:1118850-1142153	True		transferase activity, transferring glycosyl groups	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05700	QCY24101.1	hypothetical protein	1134567	1136564	+	NBRC_B04_CP035094:1118850-1142153	True		Serine hydrolase involved in the detoxification of formaldehyde	J						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05705	QCY24102.1	hypothetical protein	1136584	1137597	+	NBRC_B04_CP035094:1118850-1142153	True		Heparinase II/III N-terminus	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05715	QCY24104.1	ABC transporter permease	1138913	1139716	+	NBRC_B04_CP035094:1118850-1142153	True	tagG	Transport permease protein	GM		ko:K09692	02010 ABC transporters	M00251		True	no
+NBRC	CP035094.1	cromosoma	EQG57_05720	QCY24105.1	teichoic acids export ABC transporter ATP-binding subunit TagH	1139733	1140692	+	NBRC_B04_CP035094:1118850-1142153	True	tagH	Part of the ABC transporter complex TagGH involved in teichoic acids export. Responsible for energy coupling to the transport system	GM	3.6.3.40	ko:K09693	02010 ABC transporters	M00251		True	no
+NBRC	CP035094.1	cromosoma	EQG57_05725	QCY24106.1	hypothetical protein	1140721	1141107	+	NBRC_B04_CP035094:1118850-1142153	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05730	QCY24107.1	VanZ family protein	1141722	1142153	+	NBRC_B04_CP035094:1118850-1142153	True		COG4767 Glycopeptide antibiotics resistance protein	V						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05750	QCY24109.1	GDP-L-fucose synthase	1145139	1146080	+	NBRC_B05_CP035094:1145139-1163471	True	fcl	Catalyzes the two-step NADP-dependent conversion of GDP- 4-dehydro-6-deoxy-D-mannose to GDP-fucose, involving an epimerase and a reductase reaction	GM	1.1.1.271	ko:K02377	00051 Fructose and mannose metabolism; 00520 Amino sugar and nucleotide sugar metabolism			True	no
+NBRC	CP035094.1	cromosoma	EQG57_05755	QCY24110.1	GDP-mannose 4,6-dehydratase	1146139	1147218	+	NBRC_B05_CP035094:1145139-1163471	True	gmd	Catalyzes the conversion of GDP-D-mannose to GDP-4- dehydro-6-deoxy-D-mannose	M	4.2.1.47	ko:K01711	00051 Fructose and mannose metabolism; 00520 Amino sugar and nucleotide sugar metabolism			True	no
+NBRC	CP035094.1	cromosoma	EQG57_05760	QCY24111.1	glycosyltransferase WbuB	1147352	1148617	+	NBRC_B05_CP035094:1145139-1163471	True		Glycosyl transferases group 1	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05765	QCY24112.1	acyltransferase	1148652	1149209	+	NBRC_B05_CP035094:1145139-1163471	True		Hexapeptide repeat of succinyl-transferase	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05770	QCY24113.1	acyltransferase	1149221	1150327	+	NBRC_B05_CP035094:1145139-1163471	True		Acyltransferase family	G						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05775	QCY24114.1	glycosyltransferase family 2 protein	1150290	1151198	+	NBRC_B05_CP035094:1145139-1163471	True		Glycosyl transferase family 2	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05780	QCY24115.1	glycosyltransferase	1151227	1152369	+	NBRC_B05_CP035094:1145139-1163471	True		Glycosyltransferase, group 1 family protein	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05785	QCY24116.1	glycosyltransferase	1152473	1153261	+	NBRC_B05_CP035094:1145139-1163471	True		Glycosyl transferase family 2	S		ko:K13002				False	no
+NBRC	CP035094.1	cromosoma	EQG57_05790	QCY24117.1	acyltransferase	1153265	1153852	+	NBRC_B05_CP035094:1145139-1163471	True		Hexapeptide repeat of succinyl-transferase	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05795	QCY24118.1	oligosaccharide repeat unit polymerase	1154161	1155432	+	NBRC_B05_CP035094:1145139-1163471	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05800	QCY24119.1	glycosyltransferase family 1 protein	1155718	1156881	+	NBRC_B05_CP035094:1145139-1163471	True		transferase activity, transferring glycosyl groups	M		ko:K02844	00540 Lipopolysaccharide biosynthesis	M00080		False	no
+NBRC	CP035094.1	cromosoma	EQG57_05805	QCY24120.1	flippase	1156935	1158377	+	NBRC_B05_CP035094:1145139-1163471	True		Polysaccharide biosynthesis protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05815	QCY24122.1	cupin domain-containing protein	1159905	1161293	+	NBRC_B05_CP035094:1145139-1163471	True		mannose-1-phosphate guanylyltransferase	G	2.7.7.13	ko:K00971	00051 Fructose and mannose metabolism; 00520 Amino sugar and nucleotide sugar metabolism	M00114,M00361,M00362		True	sí
+NBRC	CP035094.1	cromosoma	EQG57_05820	QCY24123.1	hypothetical protein	1161343	1162440	+	NBRC_B05_CP035094:1145139-1163471	True		Cell wall formation. Catalyzes the transfer of a GlcNAc subunit on undecaprenyl-pyrophosphoryl-MurNAc-pentapeptide (lipid intermediate I) to form undecaprenyl-pyrophosphoryl-MurNAc- (pentapeptide)GlcNAc (lipid intermediate II)	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05825	QCY24124.1	mannose-6-phosphate isomerase, class I	1162461	1163471	+	NBRC_B05_CP035094:1145139-1163471	True	manA	mannose-6-phosphate isomerase	G	5.3.1.8	ko:K01809	00051 Fructose and mannose metabolism; 00520 Amino sugar and nucleotide sugar metabolism	M00114	iYO844.BSU12020	True	no
+NBRC	CP035094.1	cromosoma	EQG57_05855	QCY24130.1	glycosyltransferase WbuB	1168629	1169882	+		True		Glycosyl transferase group 1 protein	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05860	QCY24131.1	glycosyltransferase	1169879	1171162	+		True		Glycosyl Transferase	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_05950	QCY24149.1	hypothetical protein	1191516	1191842	-		True		Cell division protein FtsJ	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_06315	QCY28190.1	hypothetical protein	1265952	1266140	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_07210	QCY24391.1	sodium/proline symporter PutP	1445088	1446566	-		True	putP	Belongs to the sodium solute symporter (SSF) (TC 2.A.21) family	E		ko:K03307,ko:K11928				True	sí
+NBRC	CP035094.1	cromosoma	EQG57_07530	QCY24448.1	hypothetical protein	1511836	1512018	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08080	QCY24558.1	MarR family transcriptional regulator	1632155	1632586	+		True		Winged helix DNA-binding domain	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08115	QCY24564.1	group II intron reverse transcriptase/maturase	1642746	1644569	+		True		DNA polymerase	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08125	QCY24565.1	peptidase	1645480	1646556	-		True		Belongs to the peptidase S51 family	PQ						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08200	QCY24577.1	hypothetical protein	1656778	1656972	+	NBRC_B06_CP035094:1656389-1661449	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08205	QCY24578.1	VOC family protein	1657066	1657458	-	NBRC_B06_CP035094:1656389-1661449	True		cog cog0346	E						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08210	QCY24579.1	hypothetical protein	1658232	1658756	+	NBRC_B06_CP035094:1656389-1661449	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08215	QCY24580.1	hypothetical protein	1658867	1659181	+	NBRC_B06_CP035094:1656389-1661449	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08225	QCY24582.1	hypothetical protein	1659702	1659938	+	NBRC_B06_CP035094:1656389-1661449	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08240	QCY24585.1	hypothetical protein	1661168	1661449	-	NBRC_B06_CP035094:1656389-1661449	True		YesK-like protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08295	QCY24596.1	DUF3923 family protein	1668874	1669104	+		True		Protein of unknown function (DUF3923)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08300	QCY24597.1	hypothetical protein	1669467	1669817	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08305	QCY24598.1	hypothetical protein	1669928	1670260	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08345	QCY24603.1	GNAT family N-acetyltransferase	1677241	1677702	+		True		acetyltransferase	E						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08350	QCY24604.1	hypothetical protein	1678231	1678464	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08390	QCY24610.1	AraC family transcriptional regulator	1688023	1688916	-	NBRC_B07_CP035094:1688023-1693175	True		Bacterial transcription activator, effector binding domain	K		ko:K13653				False	sí
+NBRC	CP035094.1	cromosoma	EQG57_08395	QCY24611.1	NDxxF motif lipoprotein	1689109	1689696	+	NBRC_B07_CP035094:1688023-1693175	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08400	QCY28200.1	hypothetical protein	1689860	1690348	+	NBRC_B07_CP035094:1688023-1693175	True		Psort location CytoplasmicMembrane, score	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08405	QCY24612.1	hypothetical protein	1690510	1690692	+	NBRC_B07_CP035094:1688023-1693175	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08410	QCY24613.1	hypothetical protein	1691001	1691402	+	NBRC_B07_CP035094:1688023-1693175	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08415	QCY24614.1	hypothetical protein	1691661	1693175	-	NBRC_B07_CP035094:1688023-1693175	True		Arylsulfotransferase (ASST)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08530	QCY24637.1	hypothetical protein	1717314	1718108	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08535	QCY24638.1	hypothetical protein	1718150	1718662	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08555	QCY24642.1	hypothetical protein	1720768	1721244	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08560	QCY24643.1	hypothetical protein	1721324	1721809	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08565	QCY24644.1	hypothetical protein	1722150	1722452	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08575	QCY24646.1	hypothetical protein	1723034	1723225	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08650	QCY24660.1	3-keto-5-aminohexanoate cleavage protein	1738182	1739033	+	NBRC_B08_CP035094:1734449-1742640	True		beta-keto acid cleavage enzyme	S	2.3.1.247	ko:K18013	00310 Lysine degradation			True	no
+NBRC	CP035094.1	cromosoma	EQG57_08665	QCY24663.1	hypothetical protein	1742359	1742640	-	NBRC_B08_CP035094:1734449-1742640	True		YesK-like protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08720	QCY24673.1	hypothetical protein	1753703	1753918	+	NBRC_B09_CP035094:1753703-1768994	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08735	QCY24676.1	PLP-dependent aminotransferase family protein	1755807	1757195	+	NBRC_B09_CP035094:1753703-1768994	True		COG1167 Transcriptional regulators containing a DNA-binding HTH domain and an aminotransferase domain (MocR family) and their eukaryotic orthologs	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08750	QCY24679.1	fumarylacetoacetate hydrolase	1760128	1761021	+	NBRC_B09_CP035094:1753703-1768994	True		Fumarylacetoacetate (FAA) hydrolase family	S	4.2.1.141	ko:K14259	00040 Pentose and glucuronate interconversions			True	no
+NBRC	CP035094.1	cromosoma	EQG57_08770	QCY24683.1	YjhG/YagF family D-xylonate dehydratase	1765355	1767343	+	NBRC_B09_CP035094:1753703-1768994	True		Dehydratase family	EG	4.2.1.82	ko:K22396	00040 Pentose and glucuronate interconversions			True	no
+NBRC	CP035094.1	cromosoma	EQG57_08805	QCY24690.1	MarR family transcriptional regulator	1775045	1775626	+		True		helix_turn_helix multiple antibiotic resistance protein	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08830	QCY24694.1	stress protein	1779044	1779517	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08885	QCY24705.1	hypothetical protein	1789091	1789288	+	NBRC_B10_CP035094:1787246-1826866	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08895	QCY24707.1	hypothetical protein	1789636	1790103	+	NBRC_B10_CP035094:1787246-1826866	True		Helix-turn-helix XRE-family like proteins	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08900	QCY24708.1	DinB family protein	1790235	1790726	+	NBRC_B10_CP035094:1787246-1826866	True		Protein of unknown function (DUF664)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08910	QCY24710.1	serine hydrolase family protein	1791351	1791917	+	NBRC_B10_CP035094:1787246-1826866	True		Serine hydrolase	S		ko:K07002				False	no
+NBRC	CP035094.1	cromosoma	EQG57_08920	QCY24712.1	GNAT family N-acetyltransferase	1792847	1793371	+	NBRC_B10_CP035094:1787246-1826866	True	ttr	GCN5 family acetyltransferase	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08925	QCY24713.1	hypothetical protein	1793693	1794094	-	NBRC_B10_CP035094:1787246-1826866	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08940	QCY24716.1	PLDc_N domain-containing protein	1795615	1796457	+	NBRC_B10_CP035094:1787246-1826866	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08945	QCY24717.1	hypothetical protein	1796564	1796962	+	NBRC_B10_CP035094:1787246-1826866	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08960	QCY28202.1	aspartyl-phosphate phosphatase Spo0E family protein	1799511	1799945	+	NBRC_B10_CP035094:1787246-1826866	True		Spo0E like sporulation regulatory protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08970	QCY24720.1	hypothetical protein	1802634	1804319	+	NBRC_B10_CP035094:1787246-1826866	True		Deoxyribonuclease NucA/NucB	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08975	QCY24721.1	DNA-binding anti-repressor SinI	1804551	1804694	+	NBRC_B10_CP035094:1787246-1826866	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_08995	QCY24725.1	hypothetical protein	1808399	1808584	-	NBRC_B10_CP035094:1787246-1826866	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09030	QCY24732.1	hypothetical protein	1815335	1815559	+	NBRC_B10_CP035094:1787246-1826866	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09055	QCY24737.1	hypothetical protein	1822101	1822340	+	NBRC_B10_CP035094:1787246-1826866	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09065	QCY24739.1	aspartyl-phosphate phosphatase Spo0E family protein	1823317	1823757	-	NBRC_B10_CP035094:1787246-1826866	True		Spo0E like sporulation regulatory protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09070	QCY24740.1	hypothetical protein	1825492	1825674	-	NBRC_B10_CP035094:1787246-1826866	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09135	QCY28203.1	hypothetical protein	1835536	1835820	+	NBRC_B11_CP035094:1835536-1864547	True		PFAM Integrase catalytic region	L		ko:K07497				False	no
+NBRC	CP035094.1	cromosoma	EQG57_09140	QCY24753.1	IS3 family transposase	1835813	1836963	+	NBRC_B11_CP035094:1835536-1864547	True		COG2801 Transposase and inactivated derivatives	L		ko:K07497				False	no
+NBRC	CP035094.1	cromosoma	EQG57_09150	QCY24755.1	hypothetical protein	1837595	1837858	-	NBRC_B11_CP035094:1835536-1864547	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09155	QCY24756.1	DUF4386 domain-containing protein	1838760	1839473	+	NBRC_B11_CP035094:1835536-1864547	True		Domain of unknown function (DUF4386)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09165	QCY24757.1	transposase	1840137	1841306	+	NBRC_B11_CP035094:1835536-1864547	True		Phage integrase, N-terminal SAM-like domain	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09170	QCY24758.1	transposase	1841337	1843472	+	NBRC_B11_CP035094:1835536-1864547	True	tnpB	Belongs to the 'phage' integrase family	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09175	QCY24759.1	transposase	1843465	1843860	+	NBRC_B11_CP035094:1835536-1864547	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09200	QCY24763.1	carbon-nitrogen hydrolase family protein	1847745	1848701	+	NBRC_B11_CP035094:1835536-1864547	True		Carbon-nitrogen hydrolase	S	3.5.5.1	ko:K01501	00380 Tryptophan metabolism; 00460 Cyanoamino acid metabolism; 00627 Aminobenzoate degradation; 00643 Styrene degradation; 00910 Nitrogen metabolism			True	no
+NBRC	CP035094.1	cromosoma	EQG57_09230	QCY24768.1	aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme	1855408	1856709	+	NBRC_B11_CP035094:1835536-1864547	True		Aminotransferase class I and II	E					iSB619.SA_RS10050	True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09250	QCY24771.1	hypothetical protein	1859847	1860266	+	NBRC_B11_CP035094:1835536-1864547	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09265	QCY24773.1	DUF1450 domain-containing protein	1862323	1862547	-	NBRC_B11_CP035094:1835536-1864547	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09270	QCY24774.1	cupin	1862596	1863558	-	NBRC_B11_CP035094:1835536-1864547	True		Cupin domain	Q						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09310	QCY24781.1	DUF1311 domain-containing protein	1871456	1872568	-		True		Lysozyme inhibitor LprI	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09355	QCY24786.1	aspartyl-phosphate phosphatase Spo0E family protein	1881347	1881523	+	NBRC_B12_CP035094:1881347-1891050	True		Spo0E like sporulation regulatory protein	S		ko:K06376				False	no
+NBRC	CP035094.1	cromosoma	EQG57_09365	QCY28204.1	hypothetical protein	1882963	1883520	+	NBRC_B12_CP035094:1881347-1891050	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09380	QCY24790.1	Y-family DNA polymerase	1885946	1887211	+	NBRC_B12_CP035094:1881347-1891050	True	polYB	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged DNA at stalled replication forks, which arise in vivo from mismatched or misaligned primer ends. These misaligned primers can be extended by PolIV. Exhibits no 3'-5' exonuclease (proofreading) activity. May be involved in translesional synthesis, in conjunction with the beta clamp from PolIII	L	2.7.7.7	ko:K02346,ko:K03502				True	sí
+NBRC	CP035094.1	cromosoma	EQG57_09385	QCY24791.1	YolD-like family protein	1887226	1887558	+	NBRC_B12_CP035094:1881347-1891050	True		YolD-like protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09395	QCY24792.1	hypothetical protein	1888579	1889031	+	NBRC_B12_CP035094:1881347-1891050	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09405	QCY24794.1	hypothetical protein	1890667	1891050	+	NBRC_B12_CP035094:1881347-1891050	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09435	QCY24799.1	aspartyl-phosphate phosphatase Spo0E family protein	1898726	1898881	-		True		Spo0E like sporulation regulatory protein	S		ko:K06376				False	no
+NBRC	CP035094.1	cromosoma	EQG57_09530	QCY24817.1	DUF1446 domain-containing protein	1920605	1921939	+	NBRC_B13_CP035094:1917597-1923366	True		Pfam:DUF1446	E						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09535	QCY24818.1	hypothetical protein	1921920	1922231	+	NBRC_B13_CP035094:1917597-1923366	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09540	QCY24819.1	peptidase	1922260	1923366	+	NBRC_B13_CP035094:1917597-1923366	True		Putative esterase	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09700	QCY24849.1	glycosyltransferase	1961435	1964794	+		True		Polysaccharide deacetylase	G	3.5.1.104	ko:K22278				True	sí
+NBRC	CP035094.1	cromosoma	EQG57_09770	QCY24863.1	hypothetical protein	1977493	1978194	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09775	QCY28208.1	hypothetical protein	1978267	1978776	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09920	QCY24890.1	hypothetical protein	2006152	2006394	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_09925	QCY24891.1	hypothetical protein	2006926	2007123	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_10455	QCY24993.1	hypothetical protein	2112241	2112450	+		True		Cysteine-rich CWC	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_10555	QCY25013.1	diaminopimelate epimerase	2132154	2132519	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_10570	QCY25015.1	phospholipase	2134756	2135037	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_10675	QCY25036.1	HAMP domain-containing histidine kinase	2153289	2154653	+	NBRC_B14_CP035094:2152624-2157091	True	ybdK	Histidine kinase	T						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_10685	QCY25037.1	permease	2155649	2156356	+	NBRC_B14_CP035094:2152624-2157091	True	bcrB1	Permease	S		ko:K20460	02010 ABC transporters	M00813		False	no
+NBRC	CP035094.1	cromosoma	EQG57_10690	QCY25038.1	hypothetical protein	2156357	2157091	+	NBRC_B14_CP035094:2152624-2157091	True	mrsE1	Protein conserved in bacteria	S		ko:K20461	02010 ABC transporters	M00813		False	no
+NBRC	CP035094.1	cromosoma	EQG57_11045	QCY25105.1	DinB family protein	2224496	2224966	-		True		DinB superfamily	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11130	QCY25121.1	site-specific integrase	2240273	2241388	-	NBRC_B15_CP035094:2240273-2246122	True		Belongs to the 'phage' integrase family	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11135	QCY25122.1	DUF1827 family protein	2241469	2241759	-	NBRC_B15_CP035094:2240273-2246122	True	XK27_09445	Domain of unknown function (DUF1827)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11140	QCY28218.1	hypothetical protein	2241893	2242318	-	NBRC_B15_CP035094:2240273-2246122	True		Zn peptidase	E						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11145	QCY25123.1	XRE family transcriptional regulator	2242381	2242731	-	NBRC_B15_CP035094:2240273-2246122	True		sequence-specific DNA binding	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11150	QCY25124.1	XRE family transcriptional regulator	2242904	2243173	+	NBRC_B15_CP035094:2240273-2246122	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11155	QCY25125.1	group-specific protein	2243166	2243435	+	NBRC_B15_CP035094:2240273-2246122	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11160	QCY25126.1	phage regulatory protein	2243887	2244606	+	NBRC_B15_CP035094:2240273-2246122	True		Phage regulatory protein Rha (Phage_pRha)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11175	QCY25128.1	DUF4177 domain-containing protein	2245934	2246122	-	NBRC_B15_CP035094:2240273-2246122	True		Domain of unknown function (DUF4177)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11195	QCY28220.1	transcriptional regulator	2248297	2248734	+	NBRC_B16_CP035094:2248297-2282933	True		Transcriptional regulator	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11200	QCY25132.1	hypothetical protein	2249495	2249860	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11205	QCY25133.1	hypothetical protein	2249986	2250174	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11210	QCY25134.1	hypothetical protein	2250429	2250959	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11215	QCY28221.1	hypothetical protein	2251827	2252261	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11230	QCY25136.1	hypothetical protein	2253317	2253544	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11235	QCY25137.1	HNH endonuclease	2253544	2253864	+	NBRC_B16_CP035094:2248297-2282933	True		HNH nucleases	V						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11240	QCY25138.1	hypothetical protein	2254002	2254337	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11245	QCY25139.1	terminase large subunit	2254334	2255992	+	NBRC_B16_CP035094:2248297-2282933	True		Terminase	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11250	QCY28222.1	phage portal protein	2256055	2257161	+	NBRC_B16_CP035094:2248297-2282933	True		Phage portal protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11255	QCY25140.1	Clp protease ClpP	2257145	2257927	+	NBRC_B16_CP035094:2248297-2282933	True	clpP	Serine dehydrogenase proteinase	OU	3.4.21.92	ko:K01358	04112 Cell cycle - Caulobacter			True	sí
+NBRC	CP035094.1	cromosoma	EQG57_11260	QCY25141.1	phage major capsid protein	2257946	2259097	+	NBRC_B16_CP035094:2248297-2282933	True		Phage capsid family	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11265	QCY25142.1	phage gp6-like head-tail connector protein	2259112	2259411	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11270	QCY25143.1	phage head-tail adapter protein	2259398	2259766	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11275	QCY25144.1	hypothetical protein	2259763	2260155	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11280	QCY25145.1	hypothetical protein	2260155	2260529	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11285	QCY25146.1	phage tail protein	2260544	2261152	+	NBRC_B16_CP035094:2248297-2282933	True		Phage tail tube protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11290	QCY25147.1	hypothetical protein	2261156	2261347	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11295	QCY25148.1	hypothetical protein	2261403	2261759	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11300	QCY25149.1	hypothetical protein	2261756	2261944	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11305	QCY25150.1	hypothetical protein	2261981	2265712	+	NBRC_B16_CP035094:2248297-2282933	True		Phage tail tape measure protein	D						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11310	QCY25151.1	hypothetical protein	2266206	2266679	+	NBRC_B16_CP035094:2248297-2282933	True		Phage tail tape measure protein	D						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11315	QCY25152.1	hypothetical protein	2266663	2268120	+	NBRC_B16_CP035094:2248297-2282933	True		Phage tail tape measure protein, TP901 family	D						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11320	QCY25153.1	hypothetical protein	2268127	2269623	+	NBRC_B16_CP035094:2248297-2282933	True		Phage minor structural protein	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11325	QCY25154.1	hypothetical protein	2269649	2270725	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11330	QCY25155.1	hypothetical protein	2270781	2273477	+	NBRC_B16_CP035094:2248297-2282933	True		Phage minor structural protein	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11335	QCY25156.1	hypothetical protein	2273499	2274080	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11340	QCY25157.1	holin	2274116	2274634	+	NBRC_B16_CP035094:2248297-2282933	True		Bacteriophage holin family	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11345	QCY25158.1	LysM peptidoglycan-binding domain-containing protein	2274683	2275687	+	NBRC_B16_CP035094:2248297-2282933	True		N-acetylmuramoyl-L-alanine amidase	MV						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11350	QCY25159.1	toll/interleukin-1 receptor domain-containing protein	2275840	2276658	-	NBRC_B16_CP035094:2248297-2282933	True		TIR domain	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11360	QCY25161.1	hypothetical protein	2277095	2277898	-	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11365	QCY25162.1	hypothetical protein	2278457	2279392	+	NBRC_B16_CP035094:2248297-2282933	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11385	QCY25164.1	GNAT family N-acetyltransferase	2282052	2282933	+	NBRC_B16_CP035094:2248297-2282933	True		Acetyltransferase (GNAT) domain	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11495	QCY25184.1	spore gernimation protein	2305796	2306905	-		True		Spore germination protein	E		ko:K06296				True	sí
+NBRC	CP035094.1	cromosoma	EQG57_11510	QCY25187.1	hypothetical protein	2309001	2309285	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11585	QCY25196.1	hypothetical protein	2320350	2320607	-	NBRC_B17_CP035094:2320350-2326638	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11595	QCY25198.1	hypothetical protein	2321448	2321708	+	NBRC_B17_CP035094:2320350-2326638	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11605	QCY25200.1	hypothetical protein	2322358	2322912	-	NBRC_B17_CP035094:2320350-2326638	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11610	QCY25201.1	hypothetical protein	2323245	2324003	-	NBRC_B17_CP035094:2320350-2326638	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11615	QCY25202.1	hypothetical protein	2324161	2324373	-	NBRC_B17_CP035094:2320350-2326638	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11620	QCY25203.1	hypothetical protein	2324370	2324618	-	NBRC_B17_CP035094:2320350-2326638	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11625	QCY25204.1	glycosyltransferase family 2 protein	2324802	2325506	+	NBRC_B17_CP035094:2320350-2326638	True		COG0463, glycosyltransferases involved in cell wall biogenesis	M		ko:K19423				False	no
+NBRC	CP035094.1	cromosoma	EQG57_11630	QCY25205.1	glycosyltransferase family 1 protein	2325499	2326638	+	NBRC_B17_CP035094:2320350-2326638	True		Glycosyl transferase 4-like	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11870	QCY25251.1	spore coat protein	2381141	2381368	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_11985	QCY25273.1	hypothetical protein	2403173	2403391	+		True		Spore germination protein gerPA/gerPF	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_12525	QCY25378.1	hypothetical protein	2515261	2515662	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_12540	QCY25381.1	FtsX-like permease family protein	2517173	2519680	+		True		FtsX-like permease family	V		ko:K02004		M00258		False	sí
+NBRC	CP035094.1	cromosoma	EQG57_12635	QCY25398.1	ISL3 family transposase	2532961	2534493	+		True		IMG reference gene	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_12730	QCY25415.1	hypothetical protein	2554527	2554751	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_12820	QCY25432.1	peroxiredoxin family protein	2571919	2572422	-	NBRC_B18_CP035094:2571036-2597376	True		Redoxin	O						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_12855	QCY25437.1	SDR family oxidoreductase	2578491	2579231	-	NBRC_B18_CP035094:2571036-2597376	True		Enoyl-(Acyl carrier protein) reductase	IQ						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_12870	QCY25438.1	SDR family oxidoreductase	2580593	2581456	-	NBRC_B18_CP035094:2571036-2597376	True		NmrA-like family	GM	1.6.5.2	ko:K19267	00130 Ubiquinone and other terpenoid-quinone biosynthesis			True	sí
+NBRC	CP035094.1	cromosoma	EQG57_12895	QCY25442.1	hypothetical protein	2586172	2586951	-	NBRC_B18_CP035094:2571036-2597376	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_12940	QCY25448.1	hypothetical protein	2594378	2594572	-	NBRC_B18_CP035094:2571036-2597376	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_12945	QCY25449.1	PRK06696 family protein	2594707	2595363	-	NBRC_B18_CP035094:2571036-2597376	True		Phosphoribulokinase / Uridine kinase family	F	2.7.1.48	ko:K00876	00240 Pyrimidine metabolism; 00983 Drug metabolism - other enzymes			True	sí
+NBRC	CP035094.1	cromosoma	EQG57_12950	QCY25450.1	hypothetical protein	2595439	2595657	-	NBRC_B18_CP035094:2571036-2597376	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_12960	QCY25452.1	hypothetical protein	2597122	2597376	-	NBRC_B18_CP035094:2571036-2597376	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_13020	QCY25460.1	MerR family transcriptional regulator	2608407	2608805	-	NBRC_B19_CP035094:2607506-2626270	True		MerR HTH family regulatory protein	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_13050	QCY28233.1	hypothetical protein	2615452	2615739	-	NBRC_B19_CP035094:2607506-2626270	True		peptidyl-tyrosine sulfation	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_13055	QCY25466.1	hypothetical protein	2616078	2616317	+	NBRC_B19_CP035094:2607506-2626270	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_13060	QCY25467.1	DNA-binding anti-repressor SinI	2616369	2616500	-	NBRC_B19_CP035094:2607506-2626270	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_13065	QCY25468.1	hypothetical protein	2616881	2617594	-	NBRC_B19_CP035094:2607506-2626270	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_13085	QCY25472.1	hypothetical protein	2620121	2620357	+	NBRC_B19_CP035094:2607506-2626270	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_13100	QCY25474.1	hypothetical protein	2621516	2622181	+	NBRC_B19_CP035094:2607506-2626270	True		Right handed beta helix region	P						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_13235	QCY25499.1	hypothetical protein	2648643	2648870	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_13330	QCY25517.1	ethanolamine permease	2665910	2667259	-		True		Amino acid permease	E		ko:K16238				True	no
+NBRC	CP035094.1	cromosoma	EQG57_13480	QCY25546.1	IS3 family transposase	2694362	2695512	-		True		Molecular Function DNA binding, Biological Process DNA recombination	L		ko:K07497				False	no
+NBRC	CP035094.1	cromosoma	EQG57_13585	QCY25567.1	hypothetical protein	2711919	2712146	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_13640	QCY25577.1	hypothetical protein	2721203	2721502	-		True		COG1989 Type II secretory pathway, prepilin signal peptidase PulO and related peptidases	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14055	QCY25657.1	tetratricopeptide repeat protein	2802881	2803297	-	NBRC_B20_CP035094:2800411-2812101	True		chaperone-mediated protein folding	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14060	QCY25658.1	hypothetical protein	2803335	2803754	-	NBRC_B20_CP035094:2800411-2812101	True		chaperone-mediated protein folding	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14070	QCY25660.1	hypothetical protein	2804439	2805233	-	NBRC_B20_CP035094:2800411-2812101	True		Immunity protein 47	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14080	QCY25662.1	hypothetical protein	2805904	2806281	-	NBRC_B20_CP035094:2800411-2812101	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14090	QCY28236.1	DUF600 family protein	2806526	2807014	-	NBRC_B20_CP035094:2800411-2812101	True		Protein of unknown function, DUF600	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14105	QCY25664.1	SMI1/KNR4 family protein	2808190	2808906	-	NBRC_B20_CP035094:2800411-2812101	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14120	QCY28237.1	SMI1/KNR4 family protein	2810160	2810648	-	NBRC_B20_CP035094:2800411-2812101	True		SMI1 / KNR4 family	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14125	QCY25665.1	hypothetical protein	2810645	2810923	-	NBRC_B20_CP035094:2800411-2812101	True		SMI1-KNR4 cell-wall	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14130	QCY25666.1	hypothetical protein	2811149	2811613	-	NBRC_B20_CP035094:2800411-2812101	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14135	QCY28238.1	hypothetical protein	2811616	2812101	-	NBRC_B20_CP035094:2800411-2812101	True		nuclease activity	U						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14365	QCY25710.1	peptidase E	2856916	2857623	-		True	ygaJ	Belongs to the peptidase S51 family	E	3.4.13.21	ko:K05995				True	no
+NBRC	CP035094.1	cromosoma	EQG57_14400	QCY25716.1	SecY-interacting protein Syd	2865335	2865877	-	NBRC_B21_CP035094:2865335-2872595	True		Syd protein (SUKH-2)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14405	QCY25717.1	SMI1/KNR4 family protein	2866124	2866570	-	NBRC_B21_CP035094:2865335-2872595	True		SMI1-KNR4 cell-wall	S		ko:K21488				False	no
+NBRC	CP035094.1	cromosoma	EQG57_14410	QCY25718.1	hypothetical protein	2867137	2867541	-	NBRC_B21_CP035094:2865335-2872595	True		Immunity protein 48	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14415	QCY25719.1	hypothetical protein	2867551	2868042	-	NBRC_B21_CP035094:2865335-2872595	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14440	QCY25722.1	hypothetical protein	2870469	2872595	-	NBRC_B21_CP035094:2865335-2872595	True		LXG domain of WXG superfamily	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14475	QCY25728.1	hypothetical protein	2880394	2880876	-	NBRC_B22_CP035094:2877094-2895334	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14485	QCY25730.1	damage-inducible protein DinB	2882022	2882510	+	NBRC_B22_CP035094:2877094-2895334	True	yizA	DinB family	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14505	QCY25732.1	SMI1/KNR4 family protein	2886041	2886484	-	NBRC_B22_CP035094:2877094-2895334	True		SMI1-KNR4 cell-wall	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14515	QCY28241.1	SMI1/KNR4 family protein	2887158	2887601	-	NBRC_B22_CP035094:2877094-2895334	True		SMI1 / KNR4 family	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14520	QCY25733.1	SMI1/KNR4 family protein	2887790	2888218	-	NBRC_B22_CP035094:2877094-2895334	True	yokK	SMI1 / KNR4 family	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14525	QCY25734.1	SMI1/KNR4 family protein	2888859	2889314	-	NBRC_B22_CP035094:2877094-2895334	True		SMI1-KNR4 cell-wall	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14530	QCY25735.1	SMI1/KNR4 family protein	2889499	2889930	-	NBRC_B22_CP035094:2877094-2895334	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14535	QCY25736.1	hypothetical protein	2889930	2890211	-	NBRC_B22_CP035094:2877094-2895334	True		self proteolysis	M		ko:K20276	02024 Quorum sensing			False	no
+NBRC	CP035094.1	cromosoma	EQG57_14540	QCY25737.1	hypothetical protein	2890255	2890542	-	NBRC_B22_CP035094:2877094-2895334	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14545	QCY25738.1	hypothetical protein	2890742	2891080	-	NBRC_B22_CP035094:2877094-2895334	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14555	QCY28242.1	hypothetical protein	2891584	2891790	-	NBRC_B22_CP035094:2877094-2895334	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14570	QCY25741.1	hypothetical protein	2895062	2895334	-	NBRC_B22_CP035094:2877094-2895334	True		Family of unknown function (DUF5344)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14655	QCY25756.1	N-acyl homoserine lactonase family protein	2914790	2915638	+		True		Metallo-beta-lactamase superfamily	S	3.1.1.81	ko:K13075	02024 Quorum sensing			True	no
+NBRC	CP035094.1	cromosoma	EQG57_14680	QCY25761.1	hypothetical protein	2919176	2919277	+	NBRC_B23_CP035094:2919176-2933304	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14685	QCY25762.1	hypothetical protein	2919322	2919528	-	NBRC_B23_CP035094:2919176-2933304	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14690	QCY25763.1	hypothetical protein	2919577	2919924	-	NBRC_B23_CP035094:2919176-2933304	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14760	QCY25767.1	NAAT family transporter	2930402	2931022	+	NBRC_B23_CP035094:2919176-2933304	True	yvbG	UPF0056 membrane protein	U		ko:K05595				False	no
+NBRC	CP035094.1	cromosoma	EQG57_14770	QCY25769.1	hypothetical protein	2932621	2933304	+	NBRC_B23_CP035094:2919176-2933304	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14900	QCY25790.1	hypothetical protein	2959998	2960210	-	NBRC_B24_CP035094:2959998-2969220	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14905	QCY25791.1	DUF3888 domain-containing protein	2960324	2960716	-	NBRC_B24_CP035094:2959998-2969220	True		Protein of unknown function (DUF3888)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14910	QCY25792.1	hypothetical protein	2960998	2961468	-	NBRC_B24_CP035094:2959998-2969220	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14930	QCY28246.1	CGP-CTERM sorting domain-containing protein	2964050	2964241	+	NBRC_B24_CP035094:2959998-2969220	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_14950	QCY25798.1	DUF805 domain-containing protein	2966868	2967215	-	NBRC_B24_CP035094:2959998-2969220	True	yhaH	Protein of unknown function (DUF805)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_15195	QCY28249.1	spore coat protein	3008387	3008884	-		True	cotX	Spore Coat Protein X and V domain	S		ko:K06342				False	no
+NBRC	CP035094.1	cromosoma	EQG57_15200	QCY25844.1	spore coat protein	3009026	3009226	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_15320	QCY25866.1	mechanosensitive ion channel	3034190	3034786	+		True	XK27_10220	Mechanosensitive ion channel	M		ko:K22044				False	sí
+NBRC	CP035094.1	cromosoma	EQG57_15345	QCY28250.1	DUF4183 domain-containing protein	3038146	3038439	-		True		Domain of unknown function (DUF4183)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_15350	QCY25871.1	DUF4183 domain-containing protein	3038562	3038816	+		True		Domain of unknown function (DUF4183)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_15615	QCY28252.1	AbgT family transporter	3090936	3092459	-		True		AbgT putative transporter family	H		ko:K12942				True	no
+NBRC	CP035094.1	cromosoma	EQG57_15770	QCY25951.1	ISL3 family transposase	3121634	3123166	+		True		IMG reference gene	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_15980	QCY25991.1	hypothetical protein	3163012	3163536	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_16620	QCY26115.1	hypothetical protein	3279182	3279421	-		True		Transcriptional regulator	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_16840	QCY26158.1	hypothetical protein	3318383	3318637	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_16890	QCY26168.1	bh protein	3327490	3327834	-	NBRC_B25_CP035094:3327490-3334503	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_16905	QCY26171.1	PTS galactitol transporter subunit IIC	3329987	3331258	-	NBRC_B25_CP035094:3327490-3334503	True	gatC	COG3775 Phosphotransferase system, galactitol-specific IIC component	G		ko:K02775	00052 Galactose metabolism; 02060 Phosphotransferase system (PTS)	M00279		True	no
+NBRC	CP035094.1	cromosoma	EQG57_16910	QCY26172.1	PTS galactitol transporter subunit IIB	3331314	3331598	-	NBRC_B25_CP035094:3327490-3334503	True		COG3414 Phosphotransferase system, galactitol-specific IIB component	G	2.7.1.200	ko:K02774	00052 Galactose metabolism; 02060 Phosphotransferase system (PTS)	M00279		True	no
+NBRC	CP035094.1	cromosoma	EQG57_16915	QCY26173.1	PTS galactitol transporter subunit IIB	3331641	3331937	-	NBRC_B25_CP035094:3327490-3334503	True		COG3414 Phosphotransferase system, galactitol-specific IIB component	G	2.7.1.200	ko:K02774	00052 Galactose metabolism; 02060 Phosphotransferase system (PTS)	M00279		True	no
+NBRC	CP035094.1	cromosoma	EQG57_16920	QCY26174.1	PTS sugar transporter subunit IIA	3331939	3332424	-	NBRC_B25_CP035094:3327490-3334503	True		Phosphoenolpyruvate-dependent sugar phosphotransferase system, EIIA 2	G	2.7.1.200	ko:K02773	00052 Galactose metabolism; 02060 Phosphotransferase system (PTS)	M00279		True	no
+NBRC	CP035094.1	cromosoma	EQG57_16925	QCY26175.1	BglG family transcription antiterminator	3332461	3334503	-	NBRC_B25_CP035094:3327490-3334503	True		COG3711 Transcriptional antiterminator	GKT						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_17120	QCY26214.1	glycerophosphodiester phosphodiesterase	3364289	3365275	+		True		Glycerophosphoryl diester phosphodiesterase family	C	3.1.4.46	ko:K01126	00564 Glycerophospholipid metabolism			True	sí
+NBRC	CP035094.1	cromosoma	EQG57_17130	QCY26215.1	GNAT family N-acetyltransferase	3366032	3366577	+		True		Acetyltransferase (GNAT) domain	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_17175	QCY26224.1	shikimate kinase	3374548	3375099	-		True		Catalyzes the specific phosphorylation of the 3-hydroxyl group of shikimic acid using ATP as a cosubstrate	E						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_17180	QCY26225.1	hypothetical protein	3375111	3375566	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_17550	QCY28257.1	hypothetical protein	3435324	3435542	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_17555	QCY26297.1	hypothetical protein	3435650	3436177	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_17575	QCY26301.1	hypothetical protein	3439270	3439689	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_17595	QCY26305.1	PTS beta-glucoside transporter subunit EIIBCA	3441536	3443419	+		True	bglP	phosphotransferase system	G		ko:K02755,ko:K02756,ko:K02757	02060 Phosphotransferase system (PTS)	M00271		True	no
+NBRC	CP035094.1	cromosoma	EQG57_17660	QCY26317.1	diguanylate cyclase	3454571	3456151	+		True		Diguanylate cyclase	T						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_17810	QCY26345.1	hypothetical protein	3483206	3483415	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_17855	QCY26354.1	hypothetical protein	3493974	3494177	-		True		CAAX protease self-immunity	S		ko:K07052				False	sí
+NBRC	CP035094.1	cromosoma	EQG57_17860	QCY26355.1	CPBP family intramembrane metalloprotease	3494214	3494672	-		True		infection protein	S		ko:K07052				False	sí
+NBRC	CP035094.1	cromosoma	EQG57_17905	QCY26362.1	hypothetical protein	3501823	3502080	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_17920	QCY28260.1	carbonate dehydratase	3503194	3503892	+		True		Bacterial transferase hexapeptide (six repeats)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_17990	QCY26376.1	DUF4030 domain-containing protein	3514850	3515926	-		True		Protein of unknown function (DUF4030)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18095	QCY28263.1	hypothetical protein	3530375	3531106	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18100	QCY26396.1	hypothetical protein	3531307	3531900	-		True		PFAM chemotaxis sensory transducer, histidine kinase HAMP region domain protein	NT		ko:K03406	02020 Two-component system; 02030 Bacterial chemotaxis			False	sí
+NBRC	CP035094.1	cromosoma	EQG57_18190	QCY26412.1	hypothetical protein	3546573	3546818	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18195	QCY26413.1	sodium:proline symporter	3546793	3548352	-		True		Sodium:solute symporter family	E		ko:K20989				True	no
+NBRC	CP035094.1	cromosoma	EQG57_18250	QCY26424.1	DUF2500 domain-containing protein	3556054	3556542	+		True	yhhM	Protein of unknown function (DUF2500)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18255	QCY26425.1	hypothetical protein	3556696	3556893	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18265	QCY26427.1	transglutaminase domain-containing protein	3557753	3558364	-		True		Transglutaminase-like superfamily	E						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18285	QCY26431.1	hypothetical protein	3560498	3560737	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18315	QCY28264.1	metallophosphoesterase	3565973	3566758	-		True		Calcineurin-like phosphoesterase	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18375	QCY26448.1	hypothetical protein	3579795	3581000	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18475	QCY26460.1	recombinase XerC	3592076	3592927	-		True		Belongs to the 'phage' integrase family	L		ko:K03733,ko:K04763				False	sí
+NBRC	CP035094.1	cromosoma	EQG57_18690	QCY26498.1	hypothetical protein	3629888	3630088	-	NBRC_B27_CP035094:3629888-3655990	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18695	QCY26499.1	DMT family transporter	3630620	3631528	+	NBRC_B27_CP035094:3629888-3655990	True	yoaV5	EamA-like transporter family	EG						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18700	QCY26500.1	amidohydrolase	3631776	3632567	-	NBRC_B27_CP035094:3629888-3655990	True		Amidohydrolase	S		ko:K07045				False	no
+NBRC	CP035094.1	cromosoma	EQG57_18710	QCY26502.1	MFS transporter	3632973	3634199	-	NBRC_B27_CP035094:3629888-3655990	True		Major Facilitator Superfamily	EGP						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18715	QCY26503.1	XRE family transcriptional regulator	3634304	3635140	+	NBRC_B27_CP035094:3629888-3655990	True		Helix-turn-helix XRE-family like proteins	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18720	QCY26504.1	aspartate/glutamate racemase family protein	3635477	3636175	+	NBRC_B27_CP035094:3629888-3655990	True	racD	Belongs to the aspartate glutamate racemases family	M	5.1.1.13	ko:K01779	00250 Alanine, aspartate and glutamate metabolism; 01054 Nonribosomal peptide structures			True	no
+NBRC	CP035094.1	cromosoma	EQG57_18725	QCY26505.1	PAS domain S-box protein	3636589	3637632	+	NBRC_B27_CP035094:3629888-3655990	True		Motif C-terminal to PAS motifs (likely to contribute to PAS structural domain)	T						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18735	QCY26507.1	ISL3 family transposase	3638382	3639914	-	NBRC_B27_CP035094:3629888-3655990	True		IMG reference gene	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18740	QCY26508.1	IS21 family transposase	3640095	3641681	+	NBRC_B27_CP035094:3629888-3655990	True		Helix-turn-helix domain of resolvase	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18745	QCY26509.1	ATP-binding protein	3641672	3642439	+	NBRC_B27_CP035094:3629888-3655990	True		IstB-like ATP binding protein	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18750	QCY26510.1	ISL3 family transposase	3642544	3644076	-	NBRC_B27_CP035094:3629888-3655990	True		IMG reference gene	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18755	QCY26511.1	hypothetical protein	3644334	3644573	-	NBRC_B27_CP035094:3629888-3655990	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18760	QCY28266.1	hypothetical protein	3644914	3645213	+	NBRC_B27_CP035094:3629888-3655990	True		peptidyl-tyrosine sulfation	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18780	QCY26515.1	hypothetical protein	3648147	3648359	-	NBRC_B27_CP035094:3629888-3655990	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18785	QCY26516.1	alpha/beta hydrolase	3648499	3649239	+	NBRC_B27_CP035094:3629888-3655990	True	yqjL	hydrolases or acyltransferases (alpha beta hydrolase superfamily)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18805	QCY26519.1	hypothetical protein	3652231	3652539	-	NBRC_B27_CP035094:3629888-3655990	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18810	QCY26520.1	DinB family protein	3652594	3653085	-	NBRC_B27_CP035094:3629888-3655990	True		Protein of unknown function (DUF664)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18815	QCY26521.1	isochorismatase family protein	3653371	3653928	+	NBRC_B27_CP035094:3629888-3655990	True		Isochorismatase family	Q						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18825	QCY26523.1	hypothetical protein	3655733	3655990	-	NBRC_B27_CP035094:3629888-3655990	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18900	QCY26536.1	transcriptional regulator	3671958	3672236	-	NBRC_B28_CP035094:3670410-3681205	True	cadC3	transcriptional	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18910	QCY26538.1	MarR family transcriptional regulator	3673597	3674016	-	NBRC_B28_CP035094:3670410-3681205	True		Winged helix DNA-binding domain	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18920	QCY26540.1	hypothetical protein	3675644	3675844	+	NBRC_B28_CP035094:3670410-3681205	True	yvbU	Transcriptional regulator	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18930	QCY26542.1	hypothetical protein	3676330	3676620	+	NBRC_B28_CP035094:3670410-3681205	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_18940	QCY26543.1	hypothetical protein	3677500	3677667	-	NBRC_B28_CP035094:3670410-3681205	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19070	QCY26565.1	hypothetical protein	3702580	3703266	-	NBRC_B29_CP035094:3702580-3732171	True		PFAM TrkA-C domain protein	P						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19100	QCY26570.1	mechanosensitive ion channel	3707748	3708809	+	NBRC_B29_CP035094:3702580-3732171	True		Mechanosensitive ion channel	M		ko:K05802,ko:K22051				False	no
+NBRC	CP035094.1	cromosoma	EQG57_19105	QCY26571.1	hypothetical protein	3708962	3709264	-	NBRC_B29_CP035094:3702580-3732171	True		gas vesicle protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19140	QCY28269.1	hypothetical protein	3714521	3714904	-	NBRC_B29_CP035094:3702580-3732171	True	ywlA	Uncharacterised protein family (UPF0715)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19145	QCY26578.1	hypothetical protein	3715103	3715423	+	NBRC_B29_CP035094:3702580-3732171	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19155	QCY26580.1	galactonate dehydratase	3717182	3718330	-	NBRC_B29_CP035094:3702580-3732171	True	dgoD	Belongs to the mandelate racemase muconate lactonizing enzyme family	M	4.2.1.6	ko:K01684	00052 Galactose metabolism	M00552		True	no
+NBRC	CP035094.1	cromosoma	EQG57_19180	QCY26584.1	ABC transporter permease	3721640	3722389	-	NBRC_B29_CP035094:3702580-3732171	True	drrB	Transport permease protein	V		ko:K01992		M00254		False	sí
+NBRC	CP035094.1	cromosoma	EQG57_19190	QCY26586.1	DUF1048 domain-containing protein	3723341	3723694	-	NBRC_B29_CP035094:3702580-3732171	True		Protein of unknown function (DUF1048)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19200	QCY26587.1	hypothetical protein	3724267	3724566	-	NBRC_B29_CP035094:3702580-3732171	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19205	QCY26588.1	hypothetical protein	3724628	3724927	-	NBRC_B29_CP035094:3702580-3732171	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19210	QCY26589.1	hypothetical protein	3724945	3725616	-	NBRC_B29_CP035094:3702580-3732171	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19215	QCY26590.1	hypothetical protein	3726001	3726213	-	NBRC_B29_CP035094:3702580-3732171	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19235	QCY26594.1	lysine transporter LysE	3729863	3730447	+	NBRC_B29_CP035094:3702580-3732171	True	lysE1	Amino acid transporter LysE	E						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19310	QCY28272.1	hypothetical protein	3742540	3742614	-	NBRC_B30_CP035094:3742540-3749288	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19430	QCY26630.1	alpha/beta hydrolase	3767445	3768218	+		True	yvaM	Serine aminopeptidase, S33	S	1.11.1.10	ko:K00433				True	sí
+NBRC	CP035094.1	cromosoma	EQG57_19565	QCY26655.1	hypothetical protein	3792965	3793303	-		True	cotD	Inner spore coat protein D	S		ko:K06327				False	sí
+NBRC	CP035094.1	cromosoma	EQG57_19655	QCY26673.1	hypothetical protein	3810713	3810946	-	NBRC_B31_CP035094:3805535-3820141	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19710	QCY26683.1	hypothetical protein	3819944	3820141	-	NBRC_B31_CP035094:3805535-3820141	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19745	QCY26688.1	DUF3973 domain-containing protein	3824352	3824624	-		True		Domain of unknown function (DUF3973)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19760	QCY26691.1	helix-turn-helix domain-containing protein	3825997	3826293	+		True		leucine-zipper of insertion element IS481	S		ko:K07483				False	no
+NBRC	CP035094.1	cromosoma	EQG57_19765	QCY26692.1	IS3 family transposase	3826302	3827189	+		True		DDE domain	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_19890	QCY26716.1	histidine phosphatase family protein	3847426	3847986	-		True	gpmA1	Phosphoglycerate mutase	G	5.4.2.11	ko:K01834	00010 Glycolysis / Gluconeogenesis; 00260 Glycine, serine and threonine metabolism; 00680 Methane metabolism	M00001,M00002,M00003		True	sí
+NBRC	CP035094.1	cromosoma	EQG57_19970	QCY26731.1	hypothetical protein	3864578	3864778	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_20285	QCY28277.1	YjcZ family sporulation protein	3920845	3920949	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_20425	QCY26816.1	ABC transporter substrate-binding protein	3947804	3949045	-	NBRC_B32_CP035094:3941923-3952305	True		Bacterial extracellular solute-binding protein	G		ko:K02027		M00207		True	no
+NBRC	CP035094.1	cromosoma	EQG57_20430	QCY26817.1	amylo-alpha-1,6-glucosidase	3949112	3951232	-	NBRC_B32_CP035094:3941923-3952305	True		N-terminal domain of (some) glycogen debranching enzymes	G						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_20465	QCY26824.1	catalase	3957986	3960028	+		True	katE	serves to protect cells from the toxic effects of hydrogen peroxide	P	1.11.1.6	ko:K03781	00380 Tryptophan metabolism; 00630 Glyoxylate and dicarboxylate metabolism; 04011 MAPK signaling pathway - yeast; 04016 MAPK signaling pathway - plant; 04068 FoxO signaling pathway; 04146 Peroxisome	M00532		True	sí
+NBRC	CP035094.1	cromosoma	EQG57_20510	QCY26833.1	DUF1416 domain-containing protein	3968516	3989989	+		True		cell wall anchor domain	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_20910	QCY26911.1	hypothetical protein	4063627	4063881	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_20935	QCY28280.1	hypothetical protein	4066835	4067053	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_21000	QCY26928.1	YjcZ family sporulation protein	4081256	4081441	-		True		Protein of unknown function (Tiny_TM_bacill)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_21050	QCY26936.1	hypothetical protein	4090114	4090332	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_21075	QCY26941.1	IS110 family transposase	4095719	4096948	+		True		PFAM transposase IS116 IS110 IS902	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_21135	QCY26953.1	hypothetical protein	4110626	4110868	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_21910	QCY28285.1	stage V sporulation protein SpoVM	4274293	4274373	-		True		Stage V sporulation protein family	S		ko:K06414				False	no
+NBRC	CP035094.1	cromosoma	EQG57_22275	QCY27174.1	hypothetical protein	4351679	4351993	+		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23145	QCY27346.1	vitamin B12-dependent ribonucleotide reductase	4513433	4515238	-		True	nrdA	Catalyzes the reduction of ribonucleotides to deoxyribonucleotides. May function to provide a pool of deoxyribonucleotide precursors for DNA repair during oxygen limitation and or for immediate growth after restoration of oxygen	F	1.17.4.1	ko:K00525	00230 Purine metabolism; 00240 Pyrimidine metabolism	M00053		True	sí
+NBRC	CP035094.1	cromosoma	EQG57_23150	QCY27347.1	ribonucleotide reductase	4515581	4516372	-		True	nrdA	Catalyzes the reduction of ribonucleotides to deoxyribonucleotides. May function to provide a pool of deoxyribonucleotide precursors for DNA repair during oxygen limitation and or for immediate growth after restoration of oxygen	F	1.17.4.1	ko:K00525	00230 Purine metabolism; 00240 Pyrimidine metabolism	M00053		True	sí
+NBRC	CP035094.1	cromosoma	EQG57_23230	QCY27362.1	hypothetical protein	4528650	4529003	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23235	QCY27363.1	hypothetical protein	4529016	4529441	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23240	QCY27364.1	hypothetical protein	4529453	4530043	-	NBRC_B33_CP035094:4528650-4576063	True		Replication-relaxation	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23245	QCY27365.1	hypothetical protein	4529970	4531337	-	NBRC_B33_CP035094:4528650-4576063	True		FtsK/SpoIIIE family	D		ko:K03466				False	sí
+NBRC	CP035094.1	cromosoma	EQG57_23250	QCY27366.1	XRE family transcriptional regulator	4531665	4531889	+	NBRC_B33_CP035094:4528650-4576063	True		sequence-specific DNA binding	K		ko:K07729				False	sí
+NBRC	CP035094.1	cromosoma	EQG57_23255	QCY27367.1	TIGR04255 family protein	4532077	4532796	+	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23260	QCY27368.1	hypothetical protein	4532800	4533309	+	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23265	QCY27369.1	hypothetical protein	4533313	4533675	+	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23270	QCY28290.1	LysM peptidoglycan-binding domain-containing protein	4533753	4534355	-	NBRC_B33_CP035094:4528650-4576063	True		N-acetylmuramoyl-L-alanine amidase	MV						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23275	QCY27370.1	PTS mannose transporter subunit IID	4534823	4535062	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23280	QCY27371.1	protein xhlA	4535075	4535353	-	NBRC_B33_CP035094:4528650-4576063	True	xhlA	Haemolysin XhlA	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23285	QCY27372.1	hypothetical protein	4535416	4535613	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23290	QCY27373.1	hypothetical protein	4535615	4536595	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23295	QCY27374.1	SGNH/GDSL hydrolase family protein	4536748	4538943	-	NBRC_B33_CP035094:4528650-4576063	True		lipolytic protein G-D-S-L family	E	3.1.1.5	ko:K10804	01040 Biosynthesis of unsaturated fatty acids			True	sí
+NBRC	CP035094.1	cromosoma	EQG57_23300	QCY27375.1	hypothetical protein	4538965	4539582	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23305	QCY27376.1	baseplate J/gp47 family protein	4539579	4540721	-	NBRC_B33_CP035094:4528650-4576063	True		homolog of phage Mu protein gp47	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23310	QCY27377.1	DUF2634 domain-containing protein	4540714	4541067	-	NBRC_B33_CP035094:4528650-4576063	True		Protein of unknown function (DUF2634)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23315	QCY27378.1	hypothetical protein	4541064	4541396	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23320	QCY27379.1	hypothetical protein	4541399	4542226	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23325	QCY27380.1	hypothetical protein	4542223	4542570	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23330	QCY27381.1	LysM domain-containing protein	4542585	4543127	-	NBRC_B33_CP035094:4528650-4576063	True		LysM domain	M						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23335	QCY27382.1	hypothetical protein	4543138	4547652	-	NBRC_B33_CP035094:4528650-4576063	True		peptidoglycan catabolic process	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23340	QCY27383.1	hypothetical protein	4547868	4548152	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23345	QCY27384.1	DUF3277 domain-containing protein	4548263	4548661	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23350	QCY27385.1	DUF3383 family protein	4548677	4549690	-	NBRC_B33_CP035094:4528650-4576063	True		Protein of unknown function (DUF3383)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23355	QCY27386.1	hypothetical protein	4549692	4550177	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23360	QCY27387.1	hypothetical protein	4550158	4550523	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23365	QCY28291.1	hypothetical protein	4550516	4551109	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23370	QCY27388.1	DUF4054 domain-containing protein	4551138	4551473	-	NBRC_B33_CP035094:4528650-4576063	True		Protein of unknown function (DUF4054)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23375	QCY27389.1	hypothetical protein	4551488	4551820	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23380	QCY27390.1	DUF2184 domain-containing protein	4551820	4552719	-	NBRC_B33_CP035094:4528650-4576063	True		Uncharacterized protein conserved in bacteria (DUF2184)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23385	QCY27391.1	hypothetical protein	4552749	4553210	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23390	QCY27392.1	DUF2213 domain-containing protein	4553244	4554326	-	NBRC_B33_CP035094:4528650-4576063	True		Uncharacterized protein conserved in bacteria (DUF2213)	S		ko:K09960				False	no
+NBRC	CP035094.1	cromosoma	EQG57_23395	QCY27393.1	phage head morphogenesis protein	4554528	4555391	-	NBRC_B33_CP035094:4528650-4576063	True		Phage Mu protein F like protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23400	QCY27394.1	DUF1073 domain-containing protein	4555309	4556643	-	NBRC_B33_CP035094:4528650-4576063	True		Protein of unknown function (DUF1073)	S		ko:K09961				False	no
+NBRC	CP035094.1	cromosoma	EQG57_23405	QCY27395.1	hypothetical protein	4556648	4558108	-	NBRC_B33_CP035094:4528650-4576063	True		Terminase-like family	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23410	QCY27396.1	terminase small subunit	4558092	4558781	-	NBRC_B33_CP035094:4528650-4576063	True		Terminase small subunit	L		ko:K07474				False	no
+NBRC	CP035094.1	cromosoma	EQG57_23415	QCY27397.1	DUF2642 domain-containing protein	4558865	4559041	+	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23420	QCY27398.1	hypothetical protein	4559271	4559516	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23425	QCY27399.1	hypothetical protein	4559609	4559932	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23430	QCY27400.1	ArpU family transcriptional regulator	4560349	4560729	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23435	QCY27401.1	HNH endonuclease	4560946	4561656	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23440	QCY27402.1	DUF3954 domain-containing protein	4561659	4561853	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23445	QCY27403.1	hypothetical protein	4562278	4562487	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23450	QCY27404.1	hypothetical protein	4562462	4562842	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23455	QCY27405.1	hypothetical protein	4562839	4563276	-	NBRC_B33_CP035094:4528650-4576063	True		YopX protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23460	QCY27406.1	Rha family transcriptional regulator	4563301	4564071	-	NBRC_B33_CP035094:4528650-4576063	True		Phage regulatory protein Rha (Phage_pRha)	S		ko:K07741				False	no
+NBRC	CP035094.1	cromosoma	EQG57_23465	QCY27407.1	hypothetical protein	4564112	4564744	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23470	QCY27408.1	hypothetical protein	4564761	4565366	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23475	QCY27409.1	Fur-regulated basic protein FbpA	4565382	4565525	-	NBRC_B33_CP035094:4528650-4576063	True		Fur-regulated basic protein A	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23480	QCY27410.1	hypothetical protein	4565543	4565737	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23485	QCY27411.1	ATP-binding protein IstB	4565752	4566699	-	NBRC_B33_CP035094:4528650-4576063	True		Bacterial dnaA  protein	L		ko:K02315				False	no
+NBRC	CP035094.1	cromosoma	EQG57_23490	QCY27412.1	DnaD domain protein	4566521	4567276	-	NBRC_B33_CP035094:4528650-4576063	True	yqaL	DnaD domain protein	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23495	QCY28292.1	hypothetical protein	4567461	4568198	-	NBRC_B33_CP035094:4528650-4576063	True	pi112	PDDEXK-like domain of unknown function (DUF3799)	L						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23500	QCY27413.1	hypothetical protein	4568221	4569156	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23505	QCY27414.1	hypothetical protein	4569260	4569478	-	NBRC_B33_CP035094:4528650-4576063	True		Hypothetical protein Yqai	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23510	QCY27415.1	hypothetical protein	4569775	4570038	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23515	QCY27416.1	XRE family transcriptional regulator	4570039	4570581	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23520	QCY27417.1	hypothetical protein	4570804	4570986	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23525	QCY27418.1	hypothetical protein	4571234	4571701	+	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23530	QCY27419.1	hypothetical protein	4571664	4571882	-	NBRC_B33_CP035094:4528650-4576063	False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23535	QCY27420.1	XRE family transcriptional regulator	4571895	4572125	-	NBRC_B33_CP035094:4528650-4576063	True	ydcN	sequence-specific DNA binding	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23545	QCY27422.1	ImmA/IrrE family metallo-endopeptidase	4573005	4573496	+	NBRC_B33_CP035094:4528650-4576063	True	xkdA	IrrE N-terminal-like domain	E						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23550	QCY27423.1	DUF4352 domain-containing protein	4573561	4574130	+	NBRC_B33_CP035094:4528650-4576063	True		Domain of unknown function (DUF4352)	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23555	QCY27424.1	XRE family transcriptional regulator	4574218	4574571	+	NBRC_B33_CP035094:4528650-4576063	True		sequence-specific DNA binding	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_23560	QCY27425.1	recombinase family protein	4574603	4576063	+	NBRC_B33_CP035094:4528650-4576063	True		Recombinase	L		ko:K06400				False	no
+NBRC	CP035094.1	cromosoma	EQG57_23815	QCY27470.1	YqzL family protein	4620659	4620802	-		True		YqzL-like protein	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_24725	QCY27646.1	hypothetical protein	4798714	4798956	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_25765	QCY27827.1	hypothetical protein	4995175	4995423	-		False									False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_26015	QCY27875.1	methionine/alanine import family NSS transporter small subunit	5036292	5036408	-		True		Putative methionine and alanine importer, small subunit	S						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_26185	QCY27908.1	hypothetical protein	5068899	5069153	+		True		Enoyl-(Acyl carrier protein) reductase	IQ						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_26785	QCY28022.1	XRE family transcriptional regulator	5190369	5190791	+		True		Helix-turn-helix XRE-family like proteins	K						False	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_27205	QCY28308.1	glycosyltransferase family 2 protein	5273923	5274615	+		True	ycbB	Glycosyl transferase family 2	S		ko:K00786				False	no
+NBRC	CP035094.1	cromosoma	EQG57_27210	QCY28104.1	DUF2304 domain-containing protein	5274624	5274974	+		True		EamA-like transporter family	P						True	sin KO/EC
+NBRC	CP035094.1	cromosoma	EQG57_27215	QCY28105.1	hypothetical protein	5274982	5275350	+		True		EamA-like transporter family	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27520	QCY28309.1	hypothetical protein	295	891	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27525	QCY28310.1	stress protein	1537	2010	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27535	QCY28312.1	recombinase family protein	3908	4453	+	NBRC_B34_CP035095:295-293084	True	binR	Helix-turn-helix domain of resolvase	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27540	QCY28313.1	DNA-binding anti-repressor SinI	4665	4778	+	NBRC_B34_CP035095:295-293084	True	sinR	transcriptional	K		ko:K19449				False	sí
+NBRC	CP035095.1	plasmido	EQG57_27545	QCY28595.1	DNA-binding anti-repressor SinI	4837	4965	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27550	QCY28314.1	pirin	5508	6269	+	NBRC_B34_CP035095:295-293084	True		Belongs to the pirin family	S		ko:K06911				False	no
+NBRC	CP035095.1	plasmido	EQG57_27565	QCY28317.1	Hsp20/alpha crystallin family protein	7487	7924	+	NBRC_B34_CP035095:295-293084	True	hsp	Hsp20/alpha crystallin family	O		ko:K13993	04141 Protein processing in endoplasmic reticulum			False	sí
+NBRC	CP035095.1	plasmido	EQG57_27570	QCY28318.1	ISL3 family transposase	8077	9609	+	NBRC_B34_CP035095:295-293084	True		IMG reference gene	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27575	QCY28319.1	hypothetical protein	9760	9966	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27580	QCY28320.1	hypothetical protein	10182	10424	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27585	QCY28321.1	hypothetical protein	11200	13002	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27590	QCY28322.1	hypothetical protein	13081	13392	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27605	QCY28325.1	hypothetical protein	15401	15796	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27610	QCY28326.1	hypothetical protein	15823	16254	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27615	QCY28327.1	hypothetical protein	16382	16579	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27630	QCY28330.1	hypothetical protein	17833	18156	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27635	QCY28596.1	hypothetical protein	18209	18430	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27645	QCY28332.1	transposase	19062	19457	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27650	QCY28333.1	transposase	19450	21585	-	NBRC_B34_CP035095:295-293084	True	tnpB	Belongs to the 'phage' integrase family	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27655	QCY28334.1	transposase	21616	22785	-	NBRC_B34_CP035095:295-293084	True		Phage integrase, N-terminal SAM-like domain	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27665	QCY28335.1	restriction endonuclease	23416	24054	-	NBRC_B34_CP035095:295-293084	True		Restriction endonuclease	V		ko:K07448				False	no
+NBRC	CP035095.1	plasmido	EQG57_27670	QCY28336.1	DUF3991 domain-containing protein	24047	25042	-	NBRC_B34_CP035095:295-293084	True		Protein of unknown function (DUF3991)	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27675	QCY28337.1	hypothetical protein	25122	26156	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27680	QCY28338.1	ImmA/IrrE family metallo-endopeptidase	26213	27556	-	NBRC_B34_CP035095:295-293084	True		Pfam:DUF955	E						True	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27685	QCY28339.1	hypothetical protein	27549	27824	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27690	QCY28340.1	hypothetical protein	27858	28298	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27695	QCY28341.1	hypothetical protein	28298	29494	-	NBRC_B34_CP035095:295-293084	True		COG0790 FOG TPR repeat, SEL1 subfamily	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27700	QCY28342.1	hypothetical protein	29491	29868	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27705	QCY28343.1	hypothetical protein	29868	30125	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27710	QCY28344.1	hypothetical protein	30373	31260	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27715	QCY28345.1	MerR family transcriptional regulator	31271	31855	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27720	QCY28346.1	IS110 family transposase	32237	33466	+	NBRC_B34_CP035095:295-293084	True		PFAM transposase IS116 IS110 IS902	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27725	QCY28347.1	hypothetical protein	33614	34729	-	NBRC_B34_CP035095:295-293084	True		lytic transglycosylase activity	M		ko:K21471				False	sí
+NBRC	CP035095.1	plasmido	EQG57_27730	QCY28597.1	type IV secretion system protein VirB4	34733	36664	-	NBRC_B34_CP035095:295-293084	True		COG0433 Predicted ATPase	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27735	QCY28348.1	hypothetical protein	36839	37483	-	NBRC_B34_CP035095:295-293084	True		nucleotidyltransferase activity	JM						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27740	QCY28349.1	hypothetical protein	37498	37788	-	NBRC_B34_CP035095:295-293084	True		Uncharacterized protein pXO2-11	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27745	QCY28350.1	hypothetical protein	37829	40690	-	NBRC_B34_CP035095:295-293084	True		mechanosensitive ion channel activity	I						True	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27750	QCY28351.1	hypothetical protein	40714	40920	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27755	QCY28352.1	hypothetical protein	40946	41854	-	NBRC_B34_CP035095:295-293084	True		TraM recognition site of TraD and TraG	U		ko:K03205	03070 Bacterial secretion system	M00333		False	no
+NBRC	CP035095.1	plasmido	EQG57_27760	QCY28353.1	group II intron reverse transcriptase/maturase	41962	43785	-	NBRC_B34_CP035095:295-293084	True		DNA polymerase	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27765	QCY28354.1	hypothetical protein	44326	46092	-	NBRC_B34_CP035095:295-293084	True		TraM recognition site of TraD and TraG	U		ko:K03205	03070 Bacterial secretion system	M00333		False	no
+NBRC	CP035095.1	plasmido	EQG57_27770	QCY28355.1	hypothetical protein	46082	46588	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27775	QCY28356.1	DEAD/DEAH box helicase	46648	47520	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27780	QCY28357.1	hypothetical protein	47687	48802	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27785	QCY28358.1	hypothetical protein	48862	49167	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27790	QCY28359.1	hypothetical protein	49189	49437	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27795	QCY28360.1	hypothetical protein	49466	49930	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27800	QCY28361.1	IS110 family transposase	50312	51541	+	NBRC_B34_CP035095:295-293084	True		PFAM transposase IS116 IS110 IS902	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27805	QCY28362.1	hypothetical protein	52164	52412	-	NBRC_B34_CP035095:295-293084	True		Family of unknown function	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27810	QCY28598.1	XRE family transcriptional regulator	52454	52660	-	NBRC_B34_CP035095:295-293084	True		sequence-specific DNA binding	K						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27815	QCY28363.1	XRE family transcriptional regulator	52815	53225	+	NBRC_B34_CP035095:295-293084	True		Transcriptional	K						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27820	QCY28599.1	response regulator transcription factor	53398	53958	-	NBRC_B34_CP035095:295-293084	True		cheY-homologous receiver domain	T						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27825	QCY28600.1	HAMP domain-containing histidine kinase	53958	55355	-	NBRC_B34_CP035095:295-293084	True		Histidine kinase-like ATPases	T						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27830	QCY28364.1	abhydrolase domain-containing 18	55369	56349	-	NBRC_B34_CP035095:295-293084	True	ydjC	Abhydrolase domain containing 18	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27835	QCY28365.1	hypothetical protein	56589	56822	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27840	QCY28366.1	DUF3967 domain-containing protein	57094	57639	+	NBRC_B34_CP035095:295-293084	True		MerR HTH family regulatory protein	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27845	QCY28367.1	replication protein	58109	59410	+	NBRC_B34_CP035095:295-293084	True		ATPase (AAA superfamily	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27850	QCY28368.1	plasmid stabilization protein	59520	60308	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27860	QCY28370.1	XRE family transcriptional regulator	62024	62251	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27865	QCY28371.1	hypothetical protein	62547	63242	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27870	QCY28372.1	chromosome partitioning protein ParA	63239	64372	-	NBRC_B34_CP035095:295-293084	True		FtsK/SpoIIIE family	D		ko:K03466				False	sí
+NBRC	CP035095.1	plasmido	EQG57_27875	QCY28373.1	hypothetical protein	64385	64684	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27885	QCY28375.1	DNA helicase	65792	68848	+	NBRC_B34_CP035095:295-293084	True		AAA domain	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27890	QCY28376.1	YolD-like family protein	69201	69536	-	NBRC_B34_CP035095:295-293084	True		YolD-like protein	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27895	QCY28377.1	damage repair protein	69556	70821	-	NBRC_B34_CP035095:295-293084	True	polYB	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged DNA at stalled replication forks, which arise in vivo from mismatched or misaligned primer ends. These misaligned primers can be extended by PolIV. Exhibits no 3'-5' exonuclease (proofreading) activity. May be involved in translesional synthesis, in conjunction with the beta clamp from PolIII	L	2.7.7.7	ko:K02346,ko:K03502				True	sí
+NBRC	CP035095.1	plasmido	EQG57_27900	QCY28378.1	RES domain-containing protein	71072	72319	+	NBRC_B34_CP035095:295-293084	True		RES domain	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27905	QCY28379.1	3'-5' exonuclease	72480	73649	-	NBRC_B34_CP035095:295-293084	True	polC	Required for replicative DNA synthesis. This DNA polymerase also exhibits 3' to 5' exonuclease activity	L	2.7.7.7	ko:K03763	00230 Purine metabolism; 00240 Pyrimidine metabolism; 03030 DNA replication; 03430 Mismatch repair; 03440 Homologous recombination	M00260		True	sí
+NBRC	CP035095.1	plasmido	EQG57_27910	QCY28380.1	DUF4263 domain-containing protein	73790	74665	-	NBRC_B34_CP035095:295-293084	True		Domain of unknown function (DUF4263)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27915	QCY28381.1	ATP-dependent helicase	74672	76471	-	NBRC_B34_CP035095:295-293084	True		UvrD-like helicase C-terminal domain	L	3.6.4.12	ko:K03657	03420 Nucleotide excision repair; 03430 Mismatch repair			True	sí
+NBRC	CP035095.1	plasmido	EQG57_27920	QCY28382.1	DUF2813 domain-containing protein	76461	78587	-	NBRC_B34_CP035095:295-293084	True		AAA ATPase domain	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27925	QCY28383.1	hypothetical protein	78721	79539	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27930	QCY28384.1	restriction endonuclease	79744	80280	+	NBRC_B34_CP035095:295-293084	True		Restriction endonuclease	V		ko:K07448				False	no
+NBRC	CP035095.1	plasmido	EQG57_27950	QCY28388.1	hypothetical protein	82913	83614	+	NBRC_B34_CP035095:295-293084	True	coaB	DNA / pantothenate metabolism flavoprotein	H	6.3.2.5	ko:K21977	00770 Pantothenate and CoA biosynthesis	M00120		True	sí
+NBRC	CP035095.1	plasmido	EQG57_27970	QCY28391.1	AraC family transcriptional regulator	87079	87963	+	NBRC_B34_CP035095:295-293084	True	ybfP	Transcriptional regulator	K		ko:K13653				False	sí
+NBRC	CP035095.1	plasmido	EQG57_27975	QCY28392.1	ABC transporter permease	88206	88913	-	NBRC_B34_CP035095:295-293084	True		ABC-2 type transporter	V		ko:K01992		M00254		False	sí
+NBRC	CP035095.1	plasmido	EQG57_27985	QCY28394.1	ATP-binding cassette domain-containing protein	89954	91060	-	NBRC_B34_CP035095:295-293084	True		LytTr DNA-binding domain	KTV		ko:K01990		M00254		False	sí
+NBRC	CP035095.1	plasmido	EQG57_27990	QCY28395.1	hypothetical protein	91298	92398	-	NBRC_B34_CP035095:295-293084	True		Peptidase M50	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_27995	QCY28396.1	hypothetical protein	92581	92871	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28005	QCY28398.1	type 2 lantibiotic	93722	93928	+	NBRC_B34_CP035095:295-293084	True		Two-component Enterococcus faecalis cytolysin (EFC)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28010	QCY28399.1	type 2 lantibiotic	93941	94126	+	NBRC_B34_CP035095:295-293084	True		Two-component Enterococcus faecalis cytolysin (EFC)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28015	QCY28400.1	flavodoxin family protein	94200	94910	+	NBRC_B34_CP035095:295-293084	True		NADPH-dependent FMN reductase	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28020	QCY28401.1	type 2 lantipeptide synthetase LanM	94925	97975	+	NBRC_B34_CP035095:295-293084	True	salB	Domain of unknown function (DUF4135)	V		ko:K20385	02024 Quorum sensing			False	no
+NBRC	CP035095.1	plasmido	EQG57_28025	QCY28402.1	peptidase domain-containing ABC transporter	97998	100127	+	NBRC_B34_CP035095:295-293084	True		ABC transporter transmembrane region	V		ko:K11004	02010 ABC transporters; 03070 Bacterial secretion system	M00325,M00575		False	no
+NBRC	CP035095.1	plasmido	EQG57_28030	QCY28403.1	peptidase S8	100159	101514	+	NBRC_B34_CP035095:295-293084	True		Belongs to the peptidase S8 family	M						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28035	QCY28404.1	hypothetical protein	101708	101941	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28045	QCY28406.1	SMI1/KNR4 family protein	102926	103543	+	NBRC_B34_CP035095:295-293084	True		SMI1-KNR4 cell-wall	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28050	QCY28407.1	DUF2711 family protein	103672	104337	+	NBRC_B34_CP035095:295-293084	True	ywbB	Protein of unknown function (DUF2711)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28055	QCY28408.1	IS110 family transposase	104562	105791	-	NBRC_B34_CP035095:295-293084	True		PFAM transposase IS116 IS110 IS902	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28060	QCY28409.1	hypothetical protein	106173	106655	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28065	QCY28410.1	DUF2812 domain-containing protein	106964	107503	-	NBRC_B34_CP035095:295-293084	True		Protein of unknown function (DUF2812)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28070	QCY28411.1	PadR family transcriptional regulator	107505	107840	-	NBRC_B34_CP035095:295-293084	True		Transcriptional regulator PadR-like family	K						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28075	QCY28412.1	group II intron reverse transcriptase/maturase	108599	110248	+	NBRC_B34_CP035095:295-293084	True		N-terminal domain of reverse transcriptase	L	2.7.7.49	ko:K00986				True	no
+NBRC	CP035095.1	plasmido	EQG57_28080	QCY28413.1	hypothetical protein	110956	111174	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28090	QCY28602.1	esterase-like activity of phytase family protein	112472	113647	-	NBRC_B34_CP035095:295-293084	True		Esterase-like activity of phytase	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28095	QCY28415.1	hypothetical protein	113832	114338	+	NBRC_B34_CP035095:295-293084	True	ppx	Ppx/GppA phosphatase family	FP	3.6.1.11,3.6.1.40	ko:K01524	00230 Purine metabolism			True	sí
+NBRC	CP035095.1	plasmido	EQG57_28100	QCY28416.1	hypothetical protein	114326	114544	+	NBRC_B34_CP035095:295-293084	True	ppx	Ppx/GppA phosphatase family	FP	3.6.1.11,3.6.1.40	ko:K01524	00230 Purine metabolism			True	sí
+NBRC	CP035095.1	plasmido	EQG57_28115	QCY28603.1	DUF1697 domain-containing protein	117224	117763	-	NBRC_B34_CP035095:295-293084	True		Protein of unknown function (DUF1697)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28120	QCY28419.1	DinB family protein	117804	118322	-	NBRC_B34_CP035095:295-293084	True		Protein of unknown function (DUF664)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28125	QCY28420.1	helix-turn-helix domain-containing protein	118950	119246	+	NBRC_B34_CP035095:295-293084	True		leucine-zipper of insertion element IS481	S		ko:K07483				False	no
+NBRC	CP035095.1	plasmido	EQG57_28130	QCY28421.1	IS3 family transposase	119255	120136	+	NBRC_B34_CP035095:295-293084	True		DDE domain	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28135	QCY28604.1	hypothetical protein	120564	120767	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28140	QCY28422.1	GNAT family N-acetyltransferase	120972	121406	+	NBRC_B34_CP035095:295-293084	True	yqjY	acetyltransferase	K		ko:K06977				False	no
+NBRC	CP035095.1	plasmido	EQG57_28155	QCY28424.1	serine hydrolase	123102	124568	-	NBRC_B34_CP035095:295-293084	True		Domain of unknown function (DUF3471)	V						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28160	QCY28425.1	cytidine deaminase	124830	125234	-	NBRC_B34_CP035095:295-293084	True		Reclaims exogenous and endogenous cytidine and 2'-deoxycytidine molecules for UMP synthesis	F	3.5.4.5	ko:K01489	00240 Pyrimidine metabolism; 00983 Drug metabolism - other enzymes			True	sí
+NBRC	CP035095.1	plasmido	EQG57_28165	QCY28426.1	alpha/beta hydrolase	125316	126185	-	NBRC_B34_CP035095:295-293084	True		Alpha/beta hydrolase family	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28180	QCY28429.1	carboxymuconolactone decarboxylase family protein	128593	129009	-	NBRC_B34_CP035095:295-293084	True		Antioxidant protein with alkyl hydroperoxidase activity. Required for the reduction of the AhpC active site cysteine residues and for the regeneration of the AhpC enzyme activity	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28185	QCY28430.1	hypothetical protein	129804	129986	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28190	QCY28431.1	formamidase	130467	131465	-	NBRC_B34_CP035095:295-293084	True	amiF	Is an aliphatic amidase with a restricted substrate specificity, as it only hydrolyzes formamide	S	3.5.1.49	ko:K01455	00460 Cyanoamino acid metabolism; 00630 Glyoxylate and dicarboxylate metabolism; 00910 Nitrogen metabolism			True	no
+NBRC	CP035095.1	plasmido	EQG57_28200	QCY28432.1	hypothetical protein	132000	132416	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28205	QCY28433.1	ArsR family transcriptional regulator	132684	133727	+	NBRC_B34_CP035095:295-293084	True		ArsR family transcriptional regulator	K						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28210	QCY28434.1	MFS transporter	133732	134964	+	NBRC_B34_CP035095:295-293084	True		Transmembrane secretion effector	EGP						True	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28220	QCY28436.1	IS3 family transposase	135795	136945	+	NBRC_B34_CP035095:295-293084	True		Molecular Function DNA binding, Biological Process DNA recombination	L		ko:K07497				False	no
+NBRC	CP035095.1	plasmido	EQG57_28225	QCY28437.1	hypothetical protein	137020	137940	-	NBRC_B34_CP035095:295-293084	True		Stage II sporulation protein P (SpoIIP)	M		ko:K06385				False	sí
+NBRC	CP035095.1	plasmido	EQG57_28230	QCY28438.1	sigma-70 family RNA polymerase sigma factor	137924	138466	-	NBRC_B34_CP035095:295-293084	True		Sigma-70 region 2	K		ko:K03088				False	sí
+NBRC	CP035095.1	plasmido	EQG57_28240	QCY28440.1	GNAT family N-acetyltransferase	139321	139752	+	NBRC_B34_CP035095:295-293084	True		Acetyltransferase (GNAT) domain	K						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28245	QCY28441.1	class I SAM-dependent methyltransferase	139872	140618	+	NBRC_B34_CP035095:295-293084	True		Methyltransferase domain	Q						True	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28250	QCY28442.1	hypothetical protein	140707	141159	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28265	QCY28445.1	hypothetical protein	142802	143065	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28280	QCY28448.1	stress protein	145283	145756	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28290	QCY28450.1	recombinase family protein	147653	148198	+	NBRC_B34_CP035095:295-293084	True	binR	Helix-turn-helix domain of resolvase	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28295	QCY28451.1	DNA-binding anti-repressor SinI	148410	148523	+	NBRC_B34_CP035095:295-293084	True	sinR	transcriptional	K		ko:K19449				False	sí
+NBRC	CP035095.1	plasmido	EQG57_28300	QCY28606.1	DNA-binding anti-repressor SinI	148582	148710	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28305	QCY28452.1	pirin	149253	150014	+	NBRC_B34_CP035095:295-293084	True		Belongs to the pirin family	S		ko:K06911				False	no
+NBRC	CP035095.1	plasmido	EQG57_28320	QCY28455.1	Hsp20/alpha crystallin family protein	151232	151669	+	NBRC_B34_CP035095:295-293084	True	hsp	Hsp20/alpha crystallin family	O		ko:K13993	04141 Protein processing in endoplasmic reticulum			False	sí
+NBRC	CP035095.1	plasmido	EQG57_28325	QCY28456.1	ISL3 family transposase	151832	153364	-	NBRC_B34_CP035095:295-293084	True		IMG reference gene	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28330	QCY28457.1	ISL3 family transposase	153748	155055	-	NBRC_B34_CP035095:295-293084	True		PFAM transposase IS204 IS1001 IS1096 IS1165 family protein	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28350	QCY28458.1	hypothetical protein	158480	158692	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28360	QCY28460.1	DUF1657 domain-containing protein	159860	160063	+	NBRC_B34_CP035095:295-293084	True		Protein of unknown function (DUF1657)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28365	QCY28461.1	hypothetical protein	160142	160615	+	NBRC_B34_CP035095:295-293084	True		Sporulation lipoprotein YhcN/YlaJ (Spore_YhcN_YlaJ)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28385	QCY28465.1	DUF1657 domain-containing protein	162490	162696	+	NBRC_B34_CP035095:295-293084	True		Protein of unknown function (DUF1657)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28400	QCY28467.1	recombinase family protein	166152	166718	-	NBRC_B34_CP035095:295-293084	True	tnpR2	Resolvase, N terminal domain	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28405	QCY28468.1	hypothetical protein	167206	167670	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28420	QCY28470.1	IS6 family transposase	169966	170673	+	NBRC_B34_CP035095:295-293084	True		DDE domain	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28445	QCY28474.1	IS3 family transposase	174685	175841	+	NBRC_B34_CP035095:295-293084	True		Molecular Function DNA binding, Biological Process DNA recombination	L		ko:K07497				False	no
+NBRC	CP035095.1	plasmido	EQG57_28480	QCY28479.1	DJ-1 family protein	179697	180215	-	NBRC_B34_CP035095:295-293084	True		DJ-1/PfpI family	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28490	QCY28481.1	IS3 family transposase	180920	181873	-	NBRC_B34_CP035095:295-293084	True		COG2801 Transposase and inactivated derivatives	L		ko:K07497				False	no
+NBRC	CP035095.1	plasmido	EQG57_28495	QCY28482.1	DNA-binding protein	182016	182987	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28500	QCY28483.1	site-specific integrase	183467	184615	+	NBRC_B34_CP035095:295-293084	True		Belongs to the 'phage' integrase family	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28510	QCY28485.1	AraC family transcriptional regulator	186200	187102	+	NBRC_B34_CP035095:295-293084	True		AraC-type transcriptional regulator N-terminus	K						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28520	QCY28486.1	GreA/GreB family elongation factor	187707	188144	+	NBRC_B34_CP035095:295-293084	True		Transcription elongation factor, GreA/GreB, C-term	K		ko:K03624				False	sí
+NBRC	CP035095.1	plasmido	EQG57_28545	QCY28489.1	dihydrodipicolinate synthase family protein	190662	191609	+	NBRC_B34_CP035095:295-293084	True		Dihydrodipicolinate synthetase family	EM	4.3.3.7	ko:K01714	00261 Monobactam biosynthesis; 00300 Lysine biosynthesis	M00016,M00525,M00526,M00527		True	sí
+NBRC	CP035095.1	plasmido	EQG57_28555	QCY28607.1	MFS transporter	192946	194304	+	NBRC_B34_CP035095:295-293084	True	yceI	Uncharacterised MFS-type transporter YbfB	P		ko:K08369				True	sí
+NBRC	CP035095.1	plasmido	EQG57_28565	QCY28492.1	hypothetical protein	195016	195258	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28570	QCY28493.1	DUF3888 domain-containing protein	195506	195871	+	NBRC_B34_CP035095:295-293084	True		Protein of unknown function (DUF3888)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28575	QCY28494.1	aspartyl-phosphate phosphatase Spo0E family protein	196278	196454	-	NBRC_B34_CP035095:295-293084	True		Spo0E like sporulation regulatory protein	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28580	QCY28495.1	hypothetical protein	196769	197464	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28585	QCY28496.1	chromosome partitioning protein ParA	197461	198594	-	NBRC_B34_CP035095:295-293084	True		FtsK/SpoIIIE family	D		ko:K03466				False	sí
+NBRC	CP035095.1	plasmido	EQG57_28590	QCY28497.1	hypothetical protein	198607	198906	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28605	QCY28500.1	methyl-accepting chemotaxis protein	202817	204904	+	NBRC_B34_CP035095:295-293084	True		chemotaxis protein	NT		ko:K03406	02020 Two-component system; 02030 Bacterial chemotaxis			False	sí
+NBRC	CP035095.1	plasmido	EQG57_28610	QCY28501.1	DNA-binding anti-repressor SinI	205212	205355	+	NBRC_B34_CP035095:295-293084	True	sinR	Anti-repressor SinI	K		ko:K19449				False	sí
+NBRC	CP035095.1	plasmido	EQG57_28620	QCY28503.1	MarR family transcriptional regulator	206679	207107	-	NBRC_B34_CP035095:295-293084	True		helix_turn_helix multiple antibiotic resistance protein	K						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28625	QCY28504.1	MarR family transcriptional regulator	207376	207819	-	NBRC_B34_CP035095:295-293084	True	hpr	Negative regulator of protease production and sporulation	K		ko:K09682				False	sí
+NBRC	CP035095.1	plasmido	EQG57_28630	QCY28505.1	ISL3 family transposase	207908	209440	-	NBRC_B34_CP035095:295-293084	True		IMG reference gene	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28635	QCY28506.1	hypothetical protein	210096	210338	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28640	QCY28507.1	hypothetical protein	210554	210760	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28650	QCY28509.1	BCCT family transporter	211964	213478	-	NBRC_B34_CP035095:295-293084	True		Belongs to the BCCT transporter (TC 2.A.15) family	M		ko:K05020				False	sí
+NBRC	CP035095.1	plasmido	EQG57_28660	QCY28608.1	hypothetical protein	214813	214950	-	NBRC_B34_CP035095:295-293084	True	yozG	Cro/C1-type HTH DNA-binding domain	K		ko:K07727				False	sí
+NBRC	CP035095.1	plasmido	EQG57_28665	QCY28511.1	alcohol dehydrogenase	215035	216009	-	NBRC_B34_CP035095:295-293084	True	qor	COG0604 NADPH quinone reductase and related Zn-dependent oxidoreductases	C						True	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28670	QCY28512.1	hypothetical protein	216316	216579	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28685	QCY28514.1	lysine transporter LysE	218267	218851	-	NBRC_B34_CP035095:295-293084	True	lysE1	transporter LysE	E						True	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28705	QCY28610.1	hypothetical protein	221306	221728	+	NBRC_B34_CP035095:295-293084	True	gerKB	Spore germination protein	E		ko:K06296				True	sí
+NBRC	CP035095.1	plasmido	EQG57_28710	QCY28517.1	MBL fold metallo-hydrolase	221992	222831	+	NBRC_B34_CP035095:295-293084	True		Metallo-beta-lactamase superfamily	S	2.5.1.105	ko:K06897	00790 Folate biosynthesis			True	no
+NBRC	CP035095.1	plasmido	EQG57_28715	QCY28518.1	chaperone CsaA	223026	223355	+	NBRC_B34_CP035095:295-293084	True	csaA	tRNA-binding protein	J		ko:K06878				False	sí
+NBRC	CP035095.1	plasmido	EQG57_28720	QCY28519.1	hypothetical protein	224266	224862	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28725	QCY28520.1	hypothetical protein	224953	228297	-	NBRC_B34_CP035095:295-293084	True	lytB	Stage II sporulation protein	D						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28735	QCY28521.1	hypothetical protein	228976	229392	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28740	QCY28522.1	hypothetical protein	229500	229766	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28745	QCY28523.1	hypothetical protein	229796	230227	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28750	QCY28524.1	hypothetical protein	230297	230689	-	NBRC_B34_CP035095:295-293084	True	ywlA	Uncharacterised protein family (UPF0715)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28755	QCY28525.1	hypothetical protein	230747	230935	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28760	QCY28526.1	hypothetical protein	231092	231361	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28765	QCY28527.1	hypothetical protein	231399	231902	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28770	QCY28528.1	hypothetical protein	232054	232506	+	NBRC_B34_CP035095:295-293084	True	yoqH	LysM domain	M						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28775	QCY28529.1	hypothetical protein	232567	233325	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28780	QCY28530.1	DUF3888 domain-containing protein	233351	233779	+	NBRC_B34_CP035095:295-293084	True		Protein of unknown function (DUF3888)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28785	QCY28531.1	hypothetical protein	233914	234450	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28790	QCY28532.1	hypothetical protein	234478	234951	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28800	QCY28534.1	HAD-IIIA family hydrolase	236102	236614	-	NBRC_B34_CP035095:295-293084	True		Polynucleotide kinase 3 phosphatase	E						True	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28805	QCY28535.1	hypothetical protein	236896	237147	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28815	QCY28537.1	hypothetical protein	238767	239141	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28820	QCY28538.1	hypothetical protein	239590	240234	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28830	QCY28540.1	hypothetical protein	240648	240860	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28835	QCY28541.1	DUF3006 domain-containing protein	241242	241463	-	NBRC_B34_CP035095:295-293084	True		Protein of unknown function (DUF3006)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28840	QCY28542.1	MBL fold metallo-hydrolase	241466	242314	-	NBRC_B34_CP035095:295-293084	True		Metallo-beta-lactamase superfamily	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28845	QCY28543.1	hypothetical protein	242776	243120	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28855	QCY28545.1	hypothetical protein	244346	244582	-	NBRC_B34_CP035095:295-293084	True		Protein of unknown function (DUF421)	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28870	QCY28548.1	XRE family transcriptional regulator	246856	247080	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28875	QCY28549.1	hypothetical protein	247547	247813	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28880	QCY28550.1	RDD family protein	248693	249139	-	NBRC_B34_CP035095:295-293084	True	yckC	membrane	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28885	QCY28551.1	hypothetical protein	249325	249672	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28890	QCY28552.1	hypothetical protein	249932	250351	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28895	QCY28553.1	SMI1/KNR4 family protein	250423	250809	-	NBRC_B34_CP035095:295-293084	True		SMI1 / KNR4 family	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28900	QCY28554.1	plasmid stabilization protein	250857	251636	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28910	QCY28555.1	replication protein	251948	253249	-	NBRC_B34_CP035095:295-293084	True		ATPase (AAA superfamily	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28915	QCY28556.1	MerR family transcriptional regulator	253732	254307	-	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28920	QCY28557.1	hypothetical protein	256299	256556	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28925	QCY28558.1	hypothetical protein	256605	257825	+	NBRC_B34_CP035095:295-293084	True		COG0790 FOG TPR repeat, SEL1 subfamily	S						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28930	QCY28559.1	hypothetical protein	257829	258308	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28935	QCY28560.1	hypothetical protein	258359	258634	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28940	QCY28561.1	ImmA/IrrE family metallo-endopeptidase	258627	259979	+	NBRC_B34_CP035095:295-293084	True		Pfam:DUF955	E						True	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28945	QCY28562.1	hypothetical protein	260039	261070	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28950	QCY28611.1	DUF3991 domain-containing protein	261185	262138	+	NBRC_B34_CP035095:295-293084	True		Protein of unknown function (DUF3991)	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28955	QCY28563.1	restriction endonuclease	262131	262796	+	NBRC_B34_CP035095:295-293084	True		Restriction endonuclease	V		ko:K07448				False	no
+NBRC	CP035095.1	plasmido	EQG57_28960	QCY28564.1	transposase	263611	264780	+	NBRC_B34_CP035095:295-293084	True		Phage integrase, N-terminal SAM-like domain	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28965	QCY28565.1	transposase	264811	266946	+	NBRC_B34_CP035095:295-293084	True	tnpB	Belongs to the 'phage' integrase family	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28970	QCY28566.1	transposase	266939	267334	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28980	QCY28568.1	hypothetical protein	267956	268174	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_28985	QCY28569.1	hypothetical protein	268231	268542	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_29000	QCY28572.1	isoprenylcysteine carboxylmethyltransferase family protein	270318	270881	-	NBRC_B34_CP035095:295-293084	True		Phospholipid methyltransferase	O						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_29025	QCY28576.1	hypothetical protein	276042	276239	+	NBRC_B34_CP035095:295-293084	True		Resolvase, N terminal domain	L						False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_29035	QCY28578.1	proline racemase	279162	280118	-	NBRC_B34_CP035095:295-293084	True		Proline racemase	E						True	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_29040	QCY28579.1	proline racemase	280118	281152	-	NBRC_B34_CP035095:295-293084	True		Belongs to the proline racemase family	E	5.1.1.4	ko:K01777	00330 Arginine and proline metabolism			True	no
+NBRC	CP035095.1	plasmido	EQG57_29045	QCY28580.1	FAD-binding oxidoreductase	281149	282324	-	NBRC_B34_CP035095:295-293084	True		FAD dependent oxidoreductase	E						True	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_29055	QCY28582.1	(2Fe-2S)-binding protein	284268	284540	+	NBRC_B34_CP035095:295-293084	True		BFD-like [2Fe-2S] binding domain	C						True	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_29060	QCY28583.1	(2Fe-2S)-binding protein	284537	284869	+	NBRC_B34_CP035095:295-293084	True		2Fe-2S iron-sulfur cluster binding domain	C	1.5.3.1	ko:K00302	00260 Glycine, serine and threonine metabolism			True	sí
+NBRC	CP035095.1	plasmido	EQG57_29065	QCY28584.1	FAD-dependent oxidoreductase	284866	286110	+	NBRC_B34_CP035095:295-293084	True		HI0933-like protein	C	1.5.3.1	ko:K00302	00260 Glycine, serine and threonine metabolism			True	sí
+NBRC	CP035095.1	plasmido	EQG57_29080	QCY28586.1	hypothetical protein	289727	289999	+	NBRC_B34_CP035095:295-293084	False									False	sin KO/EC
+NBRC	CP035095.1	plasmido	EQG57_29085	QCY28587.1	FMN-binding glutamate synthase family protein	290751	292157	-	NBRC_B34_CP035095:295-293084	True		Conserved region in glutamate synthase	C						True	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29130	QCY28673.1	transcriptional regulator	1	74777	-	NBRC_B35_CP035096:1-74777	False									False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29135	QCY28613.1	MerR family transcriptional regulator	413	886	-	NBRC_B35_CP035096:1-74777	True		Transcriptional regulator	K						False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29140	QCY28614.1	MerR family transcriptional regulator	1672	2406	-	NBRC_B35_CP035096:1-74777	False									False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29145	QCY28615.1	plasmid stabilization protein	3109	3864	-	NBRC_B35_CP035096:1-74777	False									False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29150	QCY28616.1	replication protein	3972	5255	-	NBRC_B35_CP035096:1-74777	True		ATPase (AAA superfamily	S						False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29155	QCY28617.1	TetR/AcrR family transcriptional regulator	8916	9500	-	NBRC_B35_CP035096:1-74777	True		Bacterial regulatory proteins, tetR family	K						False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29165	QCY28619.1	ABC transporter permease	10570	12180	+	NBRC_B35_CP035096:1-74777	True		Exporter of polyketide antibiotics	M		ko:K01992		M00254		False	sí
+NBRC	CP035096.1	plasmido	EQG57_29170	QCY28620.1	DNA-binding anti-repressor SinI	12725	12853	+	NBRC_B35_CP035096:1-74777	True	sinR	transcriptional regulator	K		ko:K19449				False	sí
+NBRC	CP035096.1	plasmido	EQG57_29175	QCY28621.1	DNA-binding anti-repressor SinI	12882	13025	-	NBRC_B35_CP035096:1-74777	True	sinR	transcriptional	K		ko:K19449				False	sí
+NBRC	CP035096.1	plasmido	EQG57_29195	QCY28625.1	ABC transporter substrate-binding protein	17278	18216	+	NBRC_B35_CP035096:1-74777	True	fhuD9	Periplasmic binding protein	P		ko:K02016	02010 ABC transporters	M00240		True	sí
+NBRC	CP035096.1	plasmido	EQG57_29205	QCY28627.1	class I SAM-dependent methyltransferase	20316	21140	-	NBRC_B35_CP035096:1-74777	True		Methyltransferase	Q						True	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29210	QCY28628.1	PucR family transcriptional regulator	21765	23474	+	NBRC_B35_CP035096:1-74777	True	pucR	COG2508 Regulator of polyketide synthase expression	QT		ko:K09684				True	sí
+NBRC	CP035096.1	plasmido	EQG57_29215	QCY28629.1	hydroxyectoine utilization dehydratase EutB	23752	24750	+	NBRC_B35_CP035096:1-74777	True	eutB	Pyridoxal-phosphate dependent enzyme	E	4.3.1.19	ko:K01754	00260 Glycine, serine and threonine metabolism; 00290 Valine, leucine and isoleucine biosynthesis	M00570		True	sí
+NBRC	CP035096.1	plasmido	EQG57_29225	QCY28631.1	M24 family metallopeptidase	26019	27203	+	NBRC_B35_CP035096:1-74777	True		Creatinase/Prolidase N-terminal domain	E	3.4.13.9	ko:K01271				True	sí
+NBRC	CP035096.1	plasmido	EQG57_29230	QCY28632.1	cyclodeaminase	27233	28237	+	NBRC_B35_CP035096:1-74777	True		Ornithine cyclodeaminase/mu-crystallin family	E	4.3.1.12	ko:K01750	00330 Arginine and proline metabolism			True	no
+NBRC	CP035096.1	plasmido	EQG57_29245	QCY28635.1	homoserine dehydrogenase	30720	31775	+	NBRC_B35_CP035096:1-74777	True		Homoserine dehydrogenase	E	1.1.1.3	ko:K00003	00260 Glycine, serine and threonine metabolism; 00270 Cysteine and methionine metabolism; 00300 Lysine biosynthesis	M00017,M00018		True	sí
+NBRC	CP035096.1	plasmido	EQG57_29265	QCY28639.1	hypothetical protein	35960	36142	-	NBRC_B35_CP035096:1-74777	False									False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29270	QCY28674.1	hypothetical protein	37184	37228	+	NBRC_B35_CP035096:1-74777	False									False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29275	QCY28640.1	methyltransferase domain-containing protein	37520	38392	+	NBRC_B35_CP035096:1-74777	True	rrmA	Methyltransferase domain	H	2.1.1.187	ko:K00563,ko:K10947				True	sí
+NBRC	CP035096.1	plasmido	EQG57_29290	QCY28642.1	hypothetical protein	42019	42471	+	NBRC_B35_CP035096:1-74777	False									False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29300	QCY28644.1	IS3 family transposase	43724	44874	-	NBRC_B35_CP035096:1-74777	True		Molecular Function DNA binding, Biological Process DNA recombination	L		ko:K07497				False	no
+NBRC	CP035096.1	plasmido	EQG57_29305	QCY28645.1	hypothetical protein	45004	45321	-	NBRC_B35_CP035096:1-74777	True		Rubrerythrin	C						True	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29310	QCY28676.1	hypothetical protein	45339	45554	-	NBRC_B35_CP035096:1-74777	False									False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29320	QCY28646.1	hypothetical protein	47347	47562	-	NBRC_B35_CP035096:1-74777	True		ATPase (AAA superfamily	S						False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29340	QCY28650.1	ISL3 family transposase	50624	52156	+	NBRC_B35_CP035096:1-74777	True		IMG reference gene	L						False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29345	QCY28651.1	IS21 family transposase	52347	53933	+	NBRC_B35_CP035096:1-74777	True		Helix-turn-helix domain of resolvase	L						False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29350	QCY28652.1	ATP-binding protein	53924	54691	+	NBRC_B35_CP035096:1-74777	True		IstB-like ATP binding protein	L						False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29355	QCY28653.1	ISL3 family transposase	54786	56318	+	NBRC_B35_CP035096:1-74777	True		IMG reference gene	L						False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29360	QCY28654.1	aspartyl-phosphate phosphatase Spo0E family protein	56664	56828	+	NBRC_B35_CP035096:1-74777	True		Spo0E like sporulation regulatory protein	S						False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29365	QCY28655.1	GHKL domain-containing protein	56952	58580	+	NBRC_B35_CP035096:1-74777	True		Histidine kinase	T						False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29370	QCY28656.1	thiamine pyrophosphate-binding protein	58586	60238	+	NBRC_B35_CP035096:1-74777	True		Belongs to the TPP enzyme family	EH	2.2.1.6	ko:K01652	00290 Valine, leucine and isoleucine biosynthesis; 00650 Butanoate metabolism; 00660 C5-Branched dibasic acid metabolism; 00770 Pantothenate and CoA biosynthesis	M00019,M00570		True	sí
+NBRC	CP035096.1	plasmido	EQG57_29395	QCY28661.1	hypothetical protein	63828	64091	+	NBRC_B35_CP035096:1-74777	False									False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29400	QCY28662.1	alcohol dehydrogenase	64417	65391	+	NBRC_B35_CP035096:1-74777	True	qor	COG0604 NADPH quinone reductase and related Zn-dependent oxidoreductases	C						True	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29420	QCY28666.1	hypothetical protein	67830	68129	+	NBRC_B35_CP035096:1-74777	False									False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29425	QCY28667.1	chromosome partitioning protein ParA	68142	69275	+	NBRC_B35_CP035096:1-74777	True		FtsK/SpoIIIE family	D		ko:K03466				False	sí
+NBRC	CP035096.1	plasmido	EQG57_29430	QCY28668.1	hypothetical protein	69272	69967	+	NBRC_B35_CP035096:1-74777	False									False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29435	QCY28669.1	IS3 family transposase	70061	70948	-	NBRC_B35_CP035096:1-74777	True		DDE domain	L						False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29440	QCY28670.1	helix-turn-helix domain-containing protein	70957	71253	-	NBRC_B35_CP035096:1-74777	True		leucine-zipper of insertion element IS481	S		ko:K07483				False	no
+NBRC	CP035096.1	plasmido	EQG57_29445	QCY28671.1	hypothetical protein	72286	72501	-	NBRC_B35_CP035096:1-74777	False									False	sin KO/EC
+NBRC	CP035096.1	plasmido	EQG57_29450	QCY28672.1	DUF4365 domain-containing protein	72980	74533	+	NBRC_B35_CP035096:1-74777	False									False	sin KO/EC
+NBRC	CP035097.1	plasmido	EQG57_29460	QCY28679.1	hypothetical protein	1181	1633	-	NBRC_B36_CP035097:543-10674	False									False	sin KO/EC
+NBRC	CP035097.1	plasmido	EQG57_29465	QCY28680.1	molybdopterin-guanine dinucleotide biosynthesis protein MobA	2783	4765	-	NBRC_B36_CP035097:543-10674	True	traA	MobA/MobL family	L						False	sin KO/EC
+NBRC	CP035097.1	plasmido	EQG57_29470	QCY28681.1	hypothetical protein	5142	5453	+	NBRC_B36_CP035097:543-10674	False									False	sin KO/EC
+NBRC	CP035097.1	plasmido	EQG57_29475	QCY28682.1	replication protein	6089	7375	+	NBRC_B36_CP035097:543-10674	True		ATPase (AAA superfamily	S						False	sin KO/EC
+NBRC	CP035097.1	plasmido	EQG57_29480	QCY28683.1	hypothetical protein	7581	8120	+	NBRC_B36_CP035097:543-10674	False									False	sin KO/EC
+NBRC	CP035097.1	plasmido	EQG57_29485	QCY28684.1	MerR family transcriptional regulator	8669	9259	-	NBRC_B36_CP035097:543-10674	True		Transcriptional regulator	K						False	sin KO/EC
+NBRC	CP035097.1	plasmido	EQG57_29490	QCY28685.1	GNAT family N-acetyltransferase	9882	10460	-	NBRC_B36_CP035097:543-10674	True		Acetyltransferase (GNAT) domain	K						False	sin KO/EC
+NBRC	CP035097.1	plasmido	EQG57_29495	QCY28686.1	hypothetical protein	10468	10674	-	NBRC_B36_CP035097:543-10674	False									False	sin KO/EC
+NBRC	CP035098.1	plasmido	EQG57_29500	QCY28695.1	DNA-binding protein	463	1011	-	NBRC_B37_CP035098:463-10509	True		Transcriptional regulator	K						False	sin KO/EC
+NBRC	CP035098.1	plasmido	EQG57_29505	QCY28687.1	hypothetical protein	1472	2062	-	NBRC_B37_CP035098:463-10509	False									False	sin KO/EC
+NBRC	CP035098.1	plasmido	EQG57_29510	QCY28688.1	MarR family transcriptional regulator	3017	3676	-	NBRC_B37_CP035098:463-10509	True		Replication protein	S						False	sin KO/EC
+NBRC	CP035098.1	plasmido	EQG57_29515	QCY28689.1	relaxase/mobilization nuclease domain-containing protein	4027	5244	-	NBRC_B37_CP035098:463-10509	True		Relaxase/Mobilisation nuclease domain	U						False	sin KO/EC
+NBRC	CP035098.1	plasmido	EQG57_29520	QCY28690.1	plasmid mobilization relaxosome protein MobC	5226	5579	-	NBRC_B37_CP035098:463-10509	True		Bacterial mobilisation protein (MobC)	S						False	sin KO/EC
+NBRC	CP035098.1	plasmido	EQG57_29525	QCY28691.1	hypothetical protein	6310	6495	-	NBRC_B37_CP035098:463-10509	False									False	sin KO/EC
+NBRC	CP035098.1	plasmido	EQG57_29530	QCY28696.1	HTH domain-containing protein	6593	7090	-	NBRC_B37_CP035098:463-10509	False									False	sin KO/EC
+NBRC	CP035098.1	plasmido	EQG57_29545	QCY28694.1	hypothetical protein	9967	10509	+	NBRC_B37_CP035098:463-10509	False									False	sin KO/EC
+NBRC	CP035099.1	plasmido	EQG57_29550	QCY28699.1	MerR family transcriptional regulator	1	3767	+		False									False	sin KO/EC
+NBRC	CP035099.1	plasmido	EQG57_29555	QCY28697.1	replication initiation protein	1841	2698	-		True		Replication initiation factor	L						False	sin KO/EC
+NBRC	CP035099.1	plasmido	EQG57_29560	QCY28698.1	hypothetical protein	2906	3091	-		False									False	sin KO/EC
+NBRC	CP035100.1	plasmido	EQG57_29565	QCY28700.1	replication protein	582	1526	+		True		RePlication protein	L						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0060	ADF37006.1	hypothetical protein	54089	54202	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0482	ADF37368.1	hypothetical protein	452432	452605	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0499	ADF37385.1	hypothetical protein	470800	470919	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0509	ADF37395.1	hypothetical protein	479029	479187	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0539	ADF37425.1	hypothetical protein	511398	511562	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0572	ADF37458.1	hypothetical protein	538006	538164	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0674	ADF37538.1	conserved hypothetical protein	637923	638072	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0677	ADF37541.1	transcriptional regulator Fnr (anaerobic regulatory protein)	639582	640280	-		True		COG0664 cAMP-binding proteins - catabolite gene activator and regulatory subunit of cAMP-dependent protein kinases	K						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0875	ADF37737.1	hypothetical protein	859205	859498	-		True		Protein of unknown function (DUF3231)	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0876	ADF37738.1	hypothetical protein	859518	859718	-		True		Protein of unknown function (DUF3231)	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0914	ADF37775.1	hypothetical protein	895487	895624	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0929	ADF37790.1	hypothetical protein	908612	908737	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0950	ADF37811.1	hypothetical protein	933811	933969	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0965	ADF37826.1	hypothetical protein	949375	949527	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0966	ADF37827.1	hypothetical protein	949524	949637	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_0995	ADF37856.1	hypothetical protein	981650	982423	+		True		diguanylate cyclase	T						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1010	ADF37871.1	hypothetical protein	993236	993403	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1036	ADF37897.1	hypothetical protein	1016196	1016321	-		True		ErfK YbiS YcfS YnhG family protein	O						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1040	ADF37901.1	hypothetical protein	1018789	1019151	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1059	ADF37920.1	hypothetical protein	1035725	1035880	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1063	ADF37924.1	hypothetical protein	1040024	1040206	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1079	ADF37940.1	hypothetical protein	1058650	1058763	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1085	ADF37946.1	hypothetical protein	1064281	1064562	-		True		Protein of unknown function (DUF3231)	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1096	ADF37957.1	putative peptidoglycan binding domain protein	1075638	1076057	+	DSM_B01_CP001982:1070529-1077291	True		Putative peptidoglycan binding domain	M						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1097	ADF37958.1	conserved hypothetical protein	1076105	1076239	-	DSM_B01_CP001982:1070529-1077291	True		Bacterial flagellin C-terminal helical region	N						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1098	ADF37959.1	flagellin	1076563	1077291	-	DSM_B01_CP001982:1070529-1077291	True	flaA	Flagellin is the subunit protein which polymerizes to form the filaments of bacterial flagella	N		ko:K02406	02020 Two-component system; 02040 Flagellar assembly			False	sí
+DSM	CP001982.1	cromosoma	BMD_1102	ADF37963.1	conserved hypothetical protein	1080222	1081133	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1109	ADF37970.1	putative asparagine synthetase	1088167	1088913	+	DSM_B02_CP001982:1084850-1108808	True	asnB	Asparagine synthase	E	6.3.5.4	ko:K01953	00250 Alanine, aspartate and glutamate metabolism			True	sí
+DSM	CP001982.1	cromosoma	BMD_1110	ADF37971.1	hypothetical protein	1090032	1090325	+	DSM_B02_CP001982:1084850-1108808	True	hetA	ABC-type multidrug transport system, ATPase and permease	V		ko:K06148				False	sí
+DSM	CP001982.1	cromosoma	BMD_1111	ADF37972.1	serine acetyltransferase (SAT)	1091895	1092449	-	DSM_B02_CP001982:1084850-1108808	True		serine acetyltransferase	E						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1112	ADF37973.1	hypothetical protein	1094122	1094511	-	DSM_B02_CP001982:1084850-1108808	True	is18	COG2801 Transposase and inactivated derivatives	L						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1113	ADF37974.1	glycosyl hydrolase, family 5	1095069	1096355	+	DSM_B02_CP001982:1084850-1108808	True		Hydrolyzes cAMP to 5'-AMP. Plays an important regulatory role in modulating the intracellular concentration of cAMP, thereby influencing cAMP-dependent processes	G						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1116	ADF37977.1	putative membrane protein	1101105	1102229	+	DSM_B02_CP001982:1084850-1108808	True		Psort location CytoplasmicMembrane, score	S		ko:K16708,ko:K19419				False	no
+DSM	CP001982.1	cromosoma	BMD_1117	ADF37978.1	glycosyl transferase, family 2	1102254	1103255	+	DSM_B02_CP001982:1084850-1108808	True		Glycosyltransferase like family 2	M						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1118	ADF37979.1	glycosyl transferase, family 2	1103378	1104289	+	DSM_B02_CP001982:1084850-1108808	True		Glycosyltransferase like family 2	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1119	ADF37980.1	glycosyl transferase, group 1	1104890	1105732	+	DSM_B02_CP001982:1084850-1108808	True		Glycosyl transferase 4-like domain	M						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1120	ADF37981.1	glycosyl transferase, group 1	1106211	1107347	+	DSM_B02_CP001982:1084850-1108808	True		Glycosyl transferases group 1	M						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1121	ADF37982.1	polysaccharide biosynthesis protein	1107390	1108808	+	DSM_B02_CP001982:1084850-1108808	True		Polysaccharide biosynthesis protein	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1186	ADF38047.1	hypothetical protein	1175279	1175413	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1213	ADF38074.1	hypothetical protein	1203881	1204000	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1218	ADF38079.1	conserved hypothetical protein	1209018	1209179	+		True		Stage 0 Sporulation Regulatory protein	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1219	ADF38080.1	conserved hypothetical protein	1209182	1209355	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1229	ADF38090.1	hypothetical protein	1220842	1221006	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1252	ADF38113.1	conserved hypothetical protein	1247138	1247263	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1254	ADF38115.1	hypothetical protein	1248315	1248482	+		True		amino acid	E		ko:K06296				True	sí
+DSM	CP001982.1	cromosoma	BMD_1388	ADF38249.1	hypothetical protein	1375938	1376108	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1389	ADF38250.1	conserved hypothetical protein	1376235	1376429	-		True		YppF-like protein	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1391	ADF38252.1	conserved hypothetical protein	1377104	1377250	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1403	ADF38263.1	hypothetical protein	1387833	1388000	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1405	ADF38265.1	hypothetical protein	1388596	1388772	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1413	ADF38273.1	hypothetical protein	1396414	1396554	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1422	ADF38282.1	hypothetical protein	1404328	1404456	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1434	ADF38294.1	transcriptional regulator, LysR family	1415944	1416804	-		True		LysR substrate binding domain	K						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1436	ADF38296.1	hypothetical protein	1418413	1418562	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1455	ADF38315.1	hypothetical protein	1437417	1437545	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1469	ADF38328.1	conserved hypothetical protein	1451624	1452175	-		True	yqeD	SNARE associated Golgi protein	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1526	ADF38385.1	pyruvate kinase	1508219	1509271	+		True		Belongs to the pyruvate kinase family	G	2.7.1.40	ko:K00873	00010 Glycolysis / Gluconeogenesis; 00230 Purine metabolism; 00620 Pyruvate metabolism	M00001,M00002,M00049,M00050		True	sí
+DSM	CP001982.1	cromosoma	BMD_1535	ADF38394.1	hypothetical protein	1521012	1521149	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1548	ADF38406.1	hypothetical protein	1535795	1535929	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1552	ADF38410.1	hypothetical protein	1538540	1538680	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1555	ADF38413.1	hypothetical protein	1540998	1541138	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1581	ADF38439.1	amino acid permease	1569672	1571072	-	DSM_B03_CP001982:1564049-1582681	True		amino acid	E						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1587	ADF38445.1	hypothetical protein	1576839	1576955	-	DSM_B03_CP001982:1564049-1582681	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1592	ADF38450.1	hypothetical protein	1581449	1581598	+	DSM_B03_CP001982:1564049-1582681	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1605	ADF38463.1	sigma-54 dependent transcriptional regulator	1597545	1599590	+		True		Sigma-54 interaction domain	KT						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1607	ADF38465.1	hypothetical protein	1601464	1601673	+		True		helix_turn_helix, mercury resistance	K						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1610	ADF38467.1	acetyltransferase, GNAT family	1603421	1603870	+		True		Acetyltransferase (GNAT) domain	K						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1633	ADF38489.1	hypothetical protein	1620131	1620250	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1636	ADF38492.1	hypothetical protein	1622417	1622647	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1646	ADF38502.1	hypothetical protein	1634096	1634278	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1647	ADF38503.1	hypothetical protein	1634354	1634797	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1674	ADF38530.1	hypothetical protein	1666100	1666495	+	DSM_B04_CP001982:1664909-1669044	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1675	ADF38531.1	hypothetical protein	1666865	1667449	-	DSM_B04_CP001982:1664909-1669044	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1676	ADF38532.1	bacterial SH3 domain protein	1667778	1668419	+	DSM_B04_CP001982:1664909-1669044	True		N-acetylmuramoyl-L-alanine amidase	MT	3.5.1.28	ko:K01447				True	sí
+DSM	CP001982.1	cromosoma	BMD_1677	ADF38533.1	hypothetical protein	1668634	1669044	+	DSM_B04_CP001982:1664909-1669044	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1688	ADF38544.1	hypothetical protein	1678466	1678588	-	DSM_B05_CP001982:1678466-1685170	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1690	ADF38546.1	hypothetical protein	1679389	1679559	-	DSM_B05_CP001982:1678466-1685170	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1731	ADF38585.1	hypothetical protein	1721592	1721753	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1732	ADF38586.1	hypothetical protein	1722009	1722299	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1734	ADF38588.1	hypothetical protein	1723586	1723750	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1743	ADF38597.1	putative tetracycline resistance protein	1730862	1732061	-		True		COG0477 Permeases of the major facilitator superfamily	EGP		ko:K08151		M00668		True	no
+DSM	CP001982.1	cromosoma	BMD_1744	ADF38598.1	transcriptional regulator, MarR family	1732162	1732608	-		True		helix_turn_helix multiple antibiotic resistance protein	K						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1753	ADF38606.1	conserved hypothetical protein	1744227	1744556	+	DSM_B06_CP001982:1739434-1751723	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1755	ADF38608.1	transcriptional regulator, MerR family	1746065	1746850	-	DSM_B06_CP001982:1739434-1751723	True		helix_turn_helix, mercury resistance	K						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1757	ADF38610.1	trkA-N domain protein	1749337	1749789	+	DSM_B06_CP001982:1739434-1751723	True	yugO	COG1226 Kef-type K transport systems	P		ko:K10716				True	sí
+DSM	CP001982.1	cromosoma	BMD_1774	ADF38627.1	major facilitator family transporter	1772131	1773465	+	DSM_B07_CP001982:1755094-1836564	True		Major Facilitator Superfamily	G						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1784	ADF38637.1	conserved hypothetical protein	1783753	1784157	+	DSM_B07_CP001982:1755094-1836564	True	yoqW	Belongs to the SOS response-associated peptidase family	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1785	ADF38638.1	hypothetical protein	1784239	1784427	+	DSM_B07_CP001982:1755094-1836564	True	yoqW	Belongs to the SOS response-associated peptidase family	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1786	ADF38639.1	hypothetical protein	1784656	1784898	+	DSM_B07_CP001982:1755094-1836564	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1787	ADF38640.1	putative membrane protein	1785301	1785612	-	DSM_B07_CP001982:1755094-1836564	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1789	ADF38642.1	hypothetical protein	1788877	1789221	+	DSM_B07_CP001982:1755094-1836564	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1798	ADF38651.1	conserved hypothetical protein	1797100	1797729	+	DSM_B07_CP001982:1755094-1836564	True		NADPH-dependent FMN reductase	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1807	ADF38660.1	hypothetical protein	1805879	1806517	+	DSM_B07_CP001982:1755094-1836564	True	ycnJ	protein, homolog of Cu resistance protein CopC	P		ko:K14166				True	no
+DSM	CP001982.1	cromosoma	BMD_1808	ADF38661.1	conserved hypothetical protein	1806671	1807177	+	DSM_B07_CP001982:1755094-1836564	True	ycnI	protein conserved in bacteria	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1809	ADF38662.1	conserved hypothetical protein	1807257	1808108	-	DSM_B07_CP001982:1755094-1836564	True	ycgQ	membrane	S		ko:K08986				False	no
+DSM	CP001982.1	cromosoma	BMD_1810	ADF38663.1	permease family protein	1808124	1808993	-	DSM_B07_CP001982:1755094-1836564	True	ycgR	permeases	S		ko:K07089				False	no
+DSM	CP001982.1	cromosoma	BMD_1811	ADF38664.1	hypothetical protein	1809120	1809287	-	DSM_B07_CP001982:1755094-1836564	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1812	ADF38665.1	conserved hypothetical protein	1809510	1810475	-	DSM_B07_CP001982:1755094-1836564	True		membrane	S		ko:K08986				False	no
+DSM	CP001982.1	cromosoma	BMD_1813	ADF38666.1	permease family protein	1810486	1811421	-	DSM_B07_CP001982:1755094-1836564	True		permeases	S		ko:K07089				False	no
+DSM	CP001982.1	cromosoma	BMD_1814	ADF38667.1	putative membrane protein	1811750	1812085	+	DSM_B07_CP001982:1755094-1836564	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1815	ADF38668.1	hypothetical protein	1812413	1812721	+	DSM_B07_CP001982:1755094-1836564	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1816	ADF38669.1	hypothetical protein	1812740	1813273	+	DSM_B07_CP001982:1755094-1836564	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1817	ADF38670.1	putative cadmium-transporting ATPase (cadmium efflux ATPase)	1813270	1815387	+	DSM_B07_CP001982:1755094-1836564	True		heavy metal translocating P-type ATPase	P						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1818	ADF38671.1	hypothetical protein	1815359	1815949	+	DSM_B07_CP001982:1755094-1836564	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1819	ADF38672.1	conserved hypothetical protein	1816519	1816842	-	DSM_B07_CP001982:1755094-1836564	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1821	ADF38674.1	hypothetical protein	1818380	1819051	+	DSM_B07_CP001982:1755094-1836564	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1822	ADF38675.1	hypothetical protein	1819074	1819433	+	DSM_B07_CP001982:1755094-1836564	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1823	ADF38676.1	hypothetical protein	1819618	1820178	-	DSM_B07_CP001982:1755094-1836564	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1827	ADF38680.1	conserved hypothetical protein	1823707	1824222	+	DSM_B07_CP001982:1755094-1836564	True		SMI1 / KNR4 family	G						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1828	ADF38681.1	conserved hypothetical protein	1824236	1824613	+	DSM_B07_CP001982:1755094-1836564	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1829	ADF38682.1	hypothetical protein	1824746	1825078	+	DSM_B07_CP001982:1755094-1836564	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1831	ADF38684.1	putative glutamine amidotransferase	1828842	1829588	-	DSM_B07_CP001982:1755094-1836564	True	puuD	Peptidase C26	S		ko:K07010				False	no
+DSM	CP001982.1	cromosoma	BMD_1832	ADF38685.1	oligopeptide ABC transporter, oligopeptide-binding protein	1829879	1831417	+	DSM_B07_CP001982:1755094-1836564	True		Bacterial extracellular solute-binding proteins, family 5 Middle	E		ko:K02035	02024 Quorum sensing	M00239		True	sí
+DSM	CP001982.1	cromosoma	BMD_1837	ADF38690.1	hypothetical protein	1835557	1836564	+	DSM_B07_CP001982:1755094-1836564	True		4-amino-4-deoxy-alpha-L-arabinopyranosyl undecaprenyl phosphate biosynthetic process	G						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1843	ADF38696.1	hypothetical protein	1842200	1842340	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1851	ADF38704.1	hypothetical protein	1849525	1849650	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1921	ADF38774.1	hypothetical protein	1929279	1929398	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1922	ADF38775.1	conserved hypothetical protein	1929432	1929578	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1931	ADF38784.1	hypothetical protein	1935075	1935239	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1960	ADF38813.1	hypothetical protein	1959705	1959863	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_1986	ADF38839.1	hypothetical protein	1981961	1982104	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2044	ADF38897.1	hypothetical protein	2045807	2045983	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2046	ADF38899.1	hypothetical protein	2046799	2046936	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2085	ADF38938.1	hypothetical protein	2084590	2084730	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2118	ADF38971.1	conserved hypothetical protein	2115743	2116363	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2129	ADF38982.1	hypothetical protein	2128109	2128252	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2181	ADF39033.1	hypothetical protein	2177041	2177169	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2200	ADF39048.1	hypothetical protein	2194250	2194396	-		True	gerKA	Spore germination protein	EG		ko:K06295				True	sí
+DSM	CP001982.1	cromosoma	BMD_2209	ADF39057.1	hypothetical protein	2202262	2202651	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2234	ADF39082.1	hypothetical protein	2230895	2231023	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2257	ADF39105.1	hypothetical protein	2254770	2256047	+		True		Phage integrase family	L						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2258	ADF39106.1	hypothetical protein	2257442	2257933	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2259	ADF39107.1	hypothetical protein	2257923	2258213	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2260	ADF39108.1	hypothetical protein	2258584	2258829	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2274	ADF39122.1	hypothetical protein	2270882	2271157	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2276	ADF39124.1	hypothetical protein	2271803	2271961	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2306	ADF39154.1	conserved hypothetical protein	2302191	2302325	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2310	ADF39158.1	conserved hypothetical protein	2305690	2306016	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2357	ADF39205.1	hypothetical protein	2350706	2350870	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2366	ADF39214.1	hypothetical protein	2362018	2362182	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2389	ADF39236.1	conserved hypothetical protein	2385674	2386600	-		True		Protein of unknown function (DUF1524)	L						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2390	ADF39237.1	hypothetical protein	2386643	2386888	-		True		Bacterial PH domain	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2399	ADF39246.1	hypothetical protein	2394150	2394278	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2400	ADF39247.1	hypothetical protein	2394454	2394603	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2407	ADF39253.1	hypothetical protein	2400115	2400228	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2412	ADF39258.1	hypothetical protein	2404734	2404889	-	DSM_B08_CP001982:2404734-2413517	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2415	ADF39261.1	hypothetical protein	2407555	2408739	+	DSM_B08_CP001982:2404734-2413517	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2418	ADF39264.1	hypothetical protein	2410601	2410753	+	DSM_B08_CP001982:2404734-2413517	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2419	ADF39265.1	hypothetical protein	2410765	2411055	+	DSM_B08_CP001982:2404734-2413517	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2421	ADF39267.1	hypothetical protein	2412566	2412979	+	DSM_B08_CP001982:2404734-2413517	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2422	ADF39268.1	hypothetical protein	2413326	2413517	+	DSM_B08_CP001982:2404734-2413517	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2439	ADF39285.1	conserved hypothetical protein	2426830	2426946	-	DSM_B09_CP001982:2426830-2436477	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2440	ADF39286.1	hypothetical protein	2427874	2428005	+	DSM_B09_CP001982:2426830-2436477	True		Phage integrase family	L		ko:K04763				False	sí
+DSM	CP001982.1	cromosoma	BMD_2447	ADF39293.1	Translation elongation factor G	2434516	2436477	-	DSM_B09_CP001982:2426830-2436477	True	tet3	Elongation factor G, domain IV	J		ko:K18220				False	no
+DSM	CP001982.1	cromosoma	BMD_2473	ADF39319.1	acetyltransferase, GNAT family	2461629	2462105	-	DSM_B10_CP001982:2461629-2469474	True		Acetyltransferase (GNAT) domain	K		ko:K03828				False	no
+DSM	CP001982.1	cromosoma	BMD_2474	ADF39320.1	isochorismatase family protein	2462299	2462790	-	DSM_B10_CP001982:2461629-2469474	True	entB	Isochorismatase family	Q						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2477	ADF39323.1	3-demethylubiquinone-9 3-methyltransferase	2466263	2466661	-	DSM_B10_CP001982:2461629-2469474	True	phnB3	3-demethylubiquinone-9 3-methyltransferase	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2478	ADF39324.1	flavodoxin-like fold family protein	2467137	2467721	-	DSM_B10_CP001982:2461629-2469474	True		Flavodoxin-like fold	S	1.6.5.2	ko:K00355	00130 Ubiquinone and other terpenoid-quinone biosynthesis			True	sí
+DSM	CP001982.1	cromosoma	BMD_2480	ADF39326.1	putative membrane protein	2468863	2469474	-	DSM_B10_CP001982:2461629-2469474	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2524	ADF39369.1	hypothetical protein	2513233	2513484	-		True	thiT	Proton-coupled thiamine transporter YuaJ	S		ko:K16789				False	sí
+DSM	CP001982.1	cromosoma	BMD_2537	ADF39382.1	hypothetical protein	2526161	2526277	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2554	ADF39399.1	hypothetical protein	2540441	2540560	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2566	ADF39411.1	hypothetical protein	2549103	2549234	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2608	ADF39453.1	hypothetical protein	2587165	2587323	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2621	ADF39466.1	amidohydrolase	2600689	2602140	-		True		amidohydrolase	S		ko:K12941,ko:K21613				False	sí
+DSM	CP001982.1	cromosoma	BMD_2622	ADF39467.1	Putative Transport Protein (Major Facilitator Superfamily)	2602163	2603386	-		True		Major Facilitator Superfamily	G						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2647	ADF39491.1	hypothetical protein	2629079	2629201	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2668	ADF39512.1	hypothetical protein	2646113	2646979	-		True		Rhs element vgr protein	T						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2670	ADF39514.1	bacillus transposase family protein	2647906	2649840	-		True		LXG domain of WXG superfamily	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2673	ADF39517.1	hypothetical protein	2650640	2650792	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2722	ADF39565.1	conserved hypothetical protein	2701953	2702939	-		True		Domain of unknown function (DUF4357)	L						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2723	ADF39566.1	conserved hypothetical protein	2703042	2703923	-		True		HNH endonuclease	V		ko:K07454				False	no
+DSM	CP001982.1	cromosoma	BMD_2728	ADF39570.1	hypothetical protein	2710724	2711242	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2730	ADF39572.1	conserved hypothetical protein	2712502	2712951	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2732	ADF39574.1	hypothetical protein	2716105	2716809	-		True		The  BURPS668_1122 family of deaminases	U						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2755	ADF39596.1	penicillin-binding protein 1F	2741215	2741955	-	DSM_B11_CP001982:2741215-2753463	True	pbpF	penicillin-binding protein	M	2.4.1.129,3.4.16.4	ko:K12555	00550 Peptidoglycan biosynthesis			True	sí
+DSM	CP001982.1	cromosoma	BMD_2756	ADF39597.1	conserved hypothetical protein	2742001	2742555	-	DSM_B11_CP001982:2741215-2753463	True		Chromate resistance exported protein	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2759	ADF39600.1	hypothetical protein	2744462	2744647	-	DSM_B11_CP001982:2741215-2753463	True	yeaB	Dimerisation domain of Zinc Transporter	P						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2761	ADF39602.1	hypothetical protein	2745780	2746202	-	DSM_B11_CP001982:2741215-2753463	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2762	ADF39603.1	iron permease, FTR1 family	2746192	2747658	-	DSM_B11_CP001982:2741215-2753463	True		Iron permease FTR1 family	P		ko:K07243				True	no
+DSM	CP001982.1	cromosoma	BMD_2763	ADF39604.1	conserved hypothetical protein	2748017	2748526	-	DSM_B11_CP001982:2741215-2753463	True		TQO small subunit DoxD	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2764	ADF39605.1	conserved hypothetical protein	2748928	2749722	-	DSM_B11_CP001982:2741215-2753463	True	M1-671	Domain of unknown function (DUF2935)	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2766	ADF39607.1	flavodoxin-like fold family protein	2751204	2751569	+	DSM_B11_CP001982:2741215-2753463	True		Flavodoxin-like fold	S	1.6.5.2	ko:K00355	00130 Ubiquinone and other terpenoid-quinone biosynthesis			True	sí
+DSM	CP001982.1	cromosoma	BMD_2780	ADF39621.1	hypothetical protein	2764097	2764300	-		True		Zinc uptake transporter	P		ko:K07238				True	sí
+DSM	CP001982.1	cromosoma	BMD_2788	ADF39629.1	putative membrane protein	2774667	2774963	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2789	ADF39630.1	methyltransferase	2775262	2775894	-		True		Methyltransferase domain	Q						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2794	ADF39635.1	cold shock protein	2781162	2781380	-		True		Cold shock	K		ko:K03704				False	sí
+DSM	CP001982.1	cromosoma	BMD_2795	ADF39636.1	hypothetical protein	2781522	2782091	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2843	ADF39684.1	hypothetical protein	2824773	2824919	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2861	ADF39702.1	hypothetical protein	2839810	2840016	+		True		Predicted membrane protein (DUF2254)	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2862	ADF39703.1	conserved hypothetical protein	2840266	2840451	-		True		COG0563 Adenylate kinase and related kinases	F						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2880	ADF39721.1	hypothetical protein	2857938	2858081	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2886	ADF39727.1	hypothetical protein	2864015	2864149	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2897	ADF39738.1	conserved hypothetical protein	2877763	2877897	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2905	ADF39746.1	hypothetical protein	2881744	2881857	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2940	ADF39781.1	putative branched-chain amino acid ABC transporter, permease protein	2915727	2916923	-	DSM_B12_CP001982:2914213-2921630	True	livM	COG4177 ABC-type branched-chain amino acid transport system, permease component	E		ko:K01998	02010 ABC transporters; 02024 Quorum sensing	M00237		True	no
+DSM	CP001982.1	cromosoma	BMD_2941	ADF39782.1	putative branched-chain amino acid ABC transporter, permease protein	2917023	2918009	-	DSM_B12_CP001982:2914213-2921630	True		Belongs to the binding-protein-dependent transport system permease family	E		ko:K01997	02010 ABC transporters; 02024 Quorum sensing	M00237		True	no
+DSM	CP001982.1	cromosoma	BMD_2942	ADF39783.1	putative branched-chain amino acid ABC transporter, branched-chain amino acid-binding protein	2918091	2919266	-	DSM_B12_CP001982:2914213-2921630	True		COG0683 ABC-type branched-chain amino acid transport systems, periplasmic component	E		ko:K01999	02010 ABC transporters; 02024 Quorum sensing	M00237		True	no
+DSM	CP001982.1	cromosoma	BMD_2945	ADF39786.1	hypothetical protein	2921469	2921630	-	DSM_B12_CP001982:2914213-2921630	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2953	ADF39793.1	hypothetical protein	2928870	2928986	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2977	ADF39817.1	hypothetical protein	2951488	2952216	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_2984	ADF39824.1	hypothetical protein	2958124	2958243	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3013	ADF39853.1	hypothetical protein	2985402	2985521	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3014	ADF39854.1	hypothetical protein	2985753	2985926	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3023	ADF39863.1	hypothetical protein	2992652	2992795	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3053	ADF39893.1	hypothetical protein	3023515	3023673	-		True		Domain in cystathionine beta-synthase and other proteins.	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3062	ADF39902.1	N-acetylmuramoyl-L-alanine amidase cwlB (Cell wall hydrolase) (Autolysin)	3029383	3030672	+		True	lytC_3	COG3103 SH3 domain protein	M	3.5.1.28	ko:K01448		M00727		True	sí
+DSM	CP001982.1	cromosoma	BMD_3068	ADF39908.1	hypothetical protein	3034217	3034351	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3078	ADF39918.1	hypothetical protein	3042848	3043009	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3095	ADF39935.1	hypothetical protein	3056010	3056174	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3097	ADF39937.1	hypothetical protein	3057196	3057618	-		True		MerR family transcriptional regulator	K						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3098	ADF39938.1	HIT domain protein	3057870	3058313	+		True		Scavenger mRNA decapping enzyme C-term binding	FG						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3103	ADF39943.1	conserved hypothetical protein	3061968	3062138	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3114	ADF39954.1	hypothetical protein	3070278	3070400	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3124	ADF39964.1	hypothetical protein	3080519	3080671	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3133	ADF39973.1	spore germination protein	3085893	3086135	+		True		Spore germination protein	E		ko:K06296				True	sí
+DSM	CP001982.1	cromosoma	BMD_3134	ADF39974.1	spore germination protein KB	3086196	3086789	+		True		Spore germination protein	E		ko:K06296				True	sí
+DSM	CP001982.1	cromosoma	BMD_3160	ADF40000.1	hypothetical protein	3109268	3109420	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3171	ADF40011.1	hypothetical protein	3119394	3119510	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3173	ADF40013.1	hypothetical protein	3120423	3120554	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3184	ADF40024.1	hypothetical protein	3129423	3129548	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3188	ADF40028.1	hypothetical protein	3132192	3132308	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3197	ADF40037.1	hypothetical protein	3136833	3136979	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3206	ADF40046.1	hypothetical protein	3143989	3144237	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3211	ADF40051.1	hypothetical protein	3148971	3149111	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3222	ADF40062.1	hypothetical protein	3157819	3157983	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3226	ADF40066.1	putative membrane protein	3160482	3160811	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3229	ADF40069.1	transcriptional regulator, DeoR family	3162439	3163209	-		True		DeoR C terminal sensor domain	K						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3230	ADF40070.1	2-aminoethylphosphonate--pyruvate transaminase	3163354	3164463	-		True	phnW	Belongs to the class-V pyridoxal-phosphate-dependent aminotransferase family. PhnW subfamily	E	2.6.1.37	ko:K03430	00440 Phosphonate and phosphinate metabolism			True	no
+DSM	CP001982.1	cromosoma	BMD_3231	ADF40071.1	phosphonoacetaldehyde hydrolase	3164478	3165260	-		True	phnX	Belongs to the HAD-like hydrolase superfamily. PhnX family	S	3.11.1.1	ko:K05306	00440 Phosphonate and phosphinate metabolism			True	no
+DSM	CP001982.1	cromosoma	BMD_3242	ADF40082.1	hypothetical protein	3175019	3175138	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3243	ADF40083.1	hypothetical protein	3175373	3175501	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3259	ADF40099.1	putative membrane protein	3188168	3189550	+	DSM_B13_CP001982:3188168-3191749	True		PepSY-associated TM region	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3260	ADF40100.1	conserved hypothetical protein	3189754	3190044	+	DSM_B13_CP001982:3188168-3191749	True		YtkA-like	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3262	ADF40102.1	hypothetical protein	3190771	3191115	+	DSM_B13_CP001982:3188168-3191749	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3263	ADF40103.1	putative lipoprotein	3191156	3191749	-	DSM_B13_CP001982:3188168-3191749	True	yhcN	Sporulation lipoprotein YhcN/YlaJ (Spore_YhcN_YlaJ)	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3271	ADF40111.1	hypothetical protein	3199444	3199758	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3287	ADF40127.1	hypothetical protein	3212641	3212754	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3289	ADF40129.1	hypothetical protein	3213963	3214076	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3294	ADF40134.1	gas vesicle protein GvpT	3216697	3217587	-		False	gvpT								False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3323	ADF40163.1	putative taurine ABC transporter, taurine-binding protein	3237924	3238925	+		True		NMT1-like family	P		ko:K15551	00920 Sulfur metabolism; 02010 ABC transporters	M00435		True	no
+DSM	CP001982.1	cromosoma	BMD_3325	ADF40165.1	Alpha-ketoglutarate-dependent taurine dioxygenase	3239815	3240750	+		True		Taurine catabolism dioxygenase TauD, TfdA family	Q	1.14.11.17	ko:K03119	00430 Taurine and hypotaurine metabolism; 00920 Sulfur metabolism			True	no
+DSM	CP001982.1	cromosoma	BMD_3341	ADF40181.1	hypothetical protein	3257796	3257972	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3360	ADF40200.1	conserved hypothetical protein	3270869	3271018	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3403	ADF40243.1	hypothetical protein	3309732	3309902	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3412	ADF40252.1	hypothetical protein	3319055	3319222	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3417	ADF40257.1	glycosyl hydrolase, family 31	3323524	3325929	-	DSM_B14_CP001982:3323524-3338373	True		Belongs to the glycosyl hydrolase 31 family	G	3.2.1.20	ko:K01187	00052 Galactose metabolism; 00500 Starch and sucrose metabolism			True	sí
+DSM	CP001982.1	cromosoma	BMD_3419	ADF40259.1	hypothetical protein	3327539	3328018	-	DSM_B14_CP001982:3323524-3338373	True		Protein of unknown function DUF111	S	4.99.1.12	ko:K09121				True	no
+DSM	CP001982.1	cromosoma	BMD_3420	ADF40260.1	hypothetical protein	3328076	3328936	-	DSM_B14_CP001982:3323524-3338373	True	larC	Protein of unknown function DUF111	S	4.99.1.12	ko:K09121				True	no
+DSM	CP001982.1	cromosoma	BMD_3421	ADF40261.1	putative phosphoribosylaminoimidazole carboxylase	3328917	3329687	-	DSM_B14_CP001982:3323524-3338373	True	larB	AIR carboxylase	S		ko:K06898				False	no
+DSM	CP001982.1	cromosoma	BMD_3422	ADF40262.1	conserved hypothetical protein	3329735	3330544	-	DSM_B14_CP001982:3323524-3338373	True		NAD synthase	S		ko:K06864				False	no
+DSM	CP001982.1	cromosoma	BMD_3424	ADF40264.1	conserved hypothetical protein	3331335	3332633	-	DSM_B14_CP001982:3323524-3338373	True		Domain of unknown function (DUF2088)	C						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3425	ADF40265.1	glucuronate isomerase	3332704	3334107	-	DSM_B14_CP001982:3323524-3338373	True	uxaC	glucuronate isomerase	G	5.3.1.12	ko:K01812	00040 Pentose and glucuronate interconversions	M00061,M00631		True	no
+DSM	CP001982.1	cromosoma	BMD_3427	ADF40267.1	hypothetical protein	3336007	3336216	-	DSM_B14_CP001982:3323524-3338373	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3429	ADF40269.1	putative membrane protein	3337213	3337854	-	DSM_B14_CP001982:3323524-3338373	True		ABC-2 family transporter protein	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3430	ADF40270.1	ABC transporter, ATP-binding protein, C-terminal end	3337867	3338373	-	DSM_B14_CP001982:3323524-3338373	True		ATPases associated with a variety of cellular activities	V		ko:K01990		M00254		False	sí
+DSM	CP001982.1	cromosoma	BMD_3435	ADF40275.1	hypothetical protein	3341388	3341558	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3457	ADF40297.1	transcriptional regulator, AraC family	3358376	3359278	-	DSM_B15_CP001982:3357189-3375686	True		AraC-like ligand binding domain	K		ko:K02099				False	no
+DSM	CP001982.1	cromosoma	BMD_3458	ADF40298.1	hypothetical protein	3359398	3359703	-	DSM_B15_CP001982:3357189-3375686	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3460	ADF40300.1	myo-inositol catabolism protein IolH	3361128	3362009	-	DSM_B15_CP001982:3357189-3375686	True	iolH	Xylose isomerase-like TIM barrel	G		ko:K06605				True	no
+DSM	CP001982.1	cromosoma	BMD_3461	ADF40301.1	myo-inositol 2-dehydrogenase	3362093	3363136	-	DSM_B15_CP001982:3357189-3375686	True	iolG	Involved in the oxidation of myo-inositol (MI) and D- chiro-inositol (DCI) to 2-keto-myo-inositol (2KMI or 2-inosose) and 1-keto-D-chiro-inositol (1KDCI), respectively	S	1.1.1.18,1.1.1.369	ko:K00010	00521 Streptomycin biosynthesis; 00562 Inositol phosphate metabolism			True	sí
+DSM	CP001982.1	cromosoma	BMD_3462	ADF40302.1	putative transporter, major facilitator family	3363214	3364401	-	DSM_B15_CP001982:3357189-3375686	True	yxlH	Major Facilitator Superfamily	EGP						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3465	ADF40305.1	5-deoxy-glucuronate isomerase	3367019	3367837	-	DSM_B15_CP001982:3357189-3375686	True	iolB	Involved in the isomerization of 5-deoxy-glucuronate (5DG) to 5-dehydro-2-deoxy-D-gluconate (DKG or 2-deoxy-5-keto-D- gluconate)	G	5.3.1.30	ko:K03337	00562 Inositol phosphate metabolism			True	sí
+DSM	CP001982.1	cromosoma	BMD_3469	ADF40309.1	myo-inositol catabolism protein IolI	3372474	3373331	-	DSM_B15_CP001982:3357189-3375686	True	iolI	Involved in the reversible interconverion of 2-keto-myo- inositol (2KMI, inosose or 2,4,6 3,5-pentahydroxycyclohexanone) to 1-keto-D-chiro-inositol (1KDCI or 2,3,5 4,6- pentahydroxycyclohexanone)	G	5.3.99.11	ko:K06606	00562 Inositol phosphate metabolism			True	no
+DSM	CP001982.1	cromosoma	BMD_3483	ADF40323.1	conserved hypothetical protein	3384629	3385120	-		True		Protein of unknown function (DUF2690)	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3486	ADF40326.1	hypothetical protein	3387779	3387922	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3496	ADF40336.1	hypothetical protein	3393908	3394078	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3503	ADF40343.1	spore germination protein, putative	3400083	3400352	+	DSM_B16_CP001982:3399680-3407712	True	gerKB	Spore germination protein	E		ko:K06296				True	sí
+DSM	CP001982.1	cromosoma	BMD_3505	ADF40345.1	transporter, major facilitator family	3401036	3402340	-	DSM_B16_CP001982:3399680-3407712	True	ywoD	Major Facilitator Superfamily	EGP						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3506	ADF40346.1	PEP-utilizing enzyme, mobile domain protein	3402348	3403982	-	DSM_B16_CP001982:3399680-3407712	True	yvkC	Phosphotransferase	GT	2.7.9.2	ko:K01007	00620 Pyruvate metabolism; 00680 Methane metabolism; 00720 Other carbon fixation pathways	M00173,M00374		True	sí
+DSM	CP001982.1	cromosoma	BMD_3507	ADF40347.1	PEP/pyruvate binding domain protein	3404005	3404898	-	DSM_B16_CP001982:3399680-3407712	True		phosphoenolpyruvate synthase	GT	2.7.9.2	ko:K01007	00620 Pyruvate metabolism; 00680 Methane metabolism; 00720 Other carbon fixation pathways	M00173,M00374		True	sí
+DSM	CP001982.1	cromosoma	BMD_3521	ADF40361.1	hypothetical protein	3414894	3415034	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3523	ADF40363.1	hypothetical protein	3415564	3415728	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3540	ADF40380.1	conserved hypothetical protein	3434044	3434211	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3541	ADF40381.1	hypothetical protein	3434344	3434517	+		True		COG0346 Lactoylglutathione lyase and related lyases	E						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3547	ADF40387.1	LD-carboxypeptidase family protein	3437972	3438985	+		True		proteins, homologs of microcin C7 resistance protein MccF	V						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3562	ADF40395.1	hypothetical protein	3446789	3446944	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3599	ADF40432.1	conserved hypothetical protein	3481513	3481890	-		True		Immunity protein 22	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3600	ADF40433.1	MepB family protein	3482145	3482648	-		True		MepB protein	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3604	ADF40437.1	neutral protease B	3487154	3487273	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3610	ADF40443.1	shikimate 5-dehydrogenase	3492228	3492893	-		True	aroE	Involved in the biosynthesis of the chorismate, which leads to the biosynthesis of aromatic amino acids. Catalyzes the reversible NADPH linked reduction of 3-dehydroshikimate (DHSA) to yield shikimate (SA)	E	1.1.1.25	ko:K00014	00400 Phenylalanine, tyrosine and tryptophan biosynthesis	M00022		True	sí
+DSM	CP001982.1	cromosoma	BMD_3618	ADF40451.1	hypothetical protein	3502299	3502430	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3627	ADF40460.1	arsenate reductase	3515491	3515688	-		True	arsC	Catalyzes the reduction of arsenate As(V) to arsenite As(III)	T	1.20.4.1	ko:K03741				True	sí
+DSM	CP001982.1	cromosoma	BMD_3634	ADF40467.1	modulator protein RsbR	3519361	3519582	-		True		STAS domain	T		ko:K17763				False	sí
+DSM	CP001982.1	cromosoma	BMD_3635	ADF40468.1	hypothetical protein	3519604	3520020	-		True		STAS domain	T		ko:K17763				False	sí
+DSM	CP001982.1	cromosoma	BMD_3639	ADF40472.1	carboxymuconolactone decarboxylase family protein	3523344	3523655	-	DSM_B17_CP001982:3523344-3527102	True		Carboxymuconolactone decarboxylase family	S	4.1.1.44	ko:K01607	00362 Benzoate degradation			True	sí
+DSM	CP001982.1	cromosoma	BMD_3641	ADF40474.1	transcription regulatory protein, putative	3524175	3525050	+	DSM_B17_CP001982:3523344-3527102	True		LysR substrate binding domain	K		ko:K21960				False	sí
+DSM	CP001982.1	cromosoma	BMD_3642	ADF40475.1	hypothetical protein	3525163	3525789	-	DSM_B17_CP001982:3523344-3527102	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3643	ADF40476.1	hypothetical protein	3525810	3526346	-	DSM_B17_CP001982:3523344-3527102	True	M1-1036	Psort location Cytoplasmic, score	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3645	ADF40478.1	conserved hypothetical protein	3526935	3527102	-	DSM_B17_CP001982:3523344-3527102	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3655	ADF40488.1	hypothetical protein	3536106	3536477	-	DSM_B18_CP001982:3536106-3551341	True		Fusaric acid resistance protein-like	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3657	ADF40490.1	ethanolamine utilization protein	3537788	3538201	-	DSM_B18_CP001982:3536106-3551341	True		BMC	CQ		ko:K04027				True	no
+DSM	CP001982.1	cromosoma	BMD_3658	ADF40491.1	ethanolamine utilization protein EutN	3538194	3538478	-	DSM_B18_CP001982:3536106-3551341	True	eutN	Ethanolamine utilisation protein EutN/carboxysome	CQ		ko:K04028				True	no
+DSM	CP001982.1	cromosoma	BMD_3659	ADF40492.1	hypothetical protein	3538475	3539140	-	DSM_B18_CP001982:3536106-3551341	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3660	ADF40493.1	ethanolamine utilization protein	3539137	3539790	-	DSM_B18_CP001982:3536106-3551341	True		Involved in 1,2-propanediol (1,2-PD) degradation by catalyzing the conversion of propanoyl-CoA to propanoyl-phosphate	Q	2.3.1.8	ko:K15024	00430 Taurine and hypotaurine metabolism; 00620 Pyruvate metabolism; 00640 Propanoate metabolism; 00720 Other carbon fixation pathways	M00579		True	sí
+DSM	CP001982.1	cromosoma	BMD_3661	ADF40494.1	ethanolamine utilization protein EutM	3539816	3540109	-	DSM_B18_CP001982:3536106-3551341	True		BMC domain	CQ		ko:K04027				True	no
+DSM	CP001982.1	cromosoma	BMD_3662	ADF40495.1	acetaldehyde dehydrogenase (acetylating)	3540126	3541655	-	DSM_B18_CP001982:3536106-3551341	True		Aldehyde dehydrogenase family	C						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3663	ADF40496.1	ethanolamine utilization protein EutL	3541690	3542343	-	DSM_B18_CP001982:3536106-3551341	True	eutL	BMC	E		ko:K04026				True	no
+DSM	CP001982.1	cromosoma	BMD_3664	ADF40497.1	ethanolamine ammonia-lyase, small subunit	3542356	3543381	-	DSM_B18_CP001982:3536106-3551341	True	eutC	Ethanolamine ammonia-lyase light chain (EutC)	E	4.3.1.7	ko:K03736	00564 Glycerophospholipid metabolism			True	sí
+DSM	CP001982.1	cromosoma	BMD_3667	ADF40500.1	ethanolamine utilization protein EutP	3546420	3546917	-	DSM_B18_CP001982:3536106-3551341	True		Ethanolamine utilisation - propanediol utilisation	E		ko:K04029				True	no
+DSM	CP001982.1	cromosoma	BMD_3668	ADF40501.1	ethanolamine utilization protein EutS	3546942	3547283	-	DSM_B18_CP001982:3536106-3551341	True		BMC	E		ko:K04031				True	no
+DSM	CP001982.1	cromosoma	BMD_3669	ADF40502.1	ethanolamine utilization protein EutH	3547325	3548614	-	DSM_B18_CP001982:3536106-3551341	True	eutH	Ethanolamine utilisation protein, EutH	E		ko:K04023			iYO844.BSU39450	True	no
+DSM	CP001982.1	cromosoma	BMD_3670	ADF40503.1	ethanolamine two-component response regulator	3548829	3549401	-	DSM_B18_CP001982:3536106-3551341	True		ANTAR	T		ko:K22010		M00839		False	no
+DSM	CP001982.1	cromosoma	BMD_3671	ADF40504.1	ethanolamine two-component sensor histidine kinase	3549394	3550827	-	DSM_B18_CP001982:3536106-3551341	True	pdtaS	Histidine kinase	T	2.7.13.3	ko:K00936		M00839		True	sí
+DSM	CP001982.1	cromosoma	BMD_3672	ADF40505.1	hypothetical protein	3551216	3551341	+	DSM_B18_CP001982:3536106-3551341	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3676	ADF40509.1	transcriptional regulator, TetR family	3552756	3553313	+	DSM_B19_CP001982:3552756-3560100	True		Bacterial regulatory proteins, tetR family	K						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3680	ADF40513.1	conserved hypothetical protein	3555199	3556089	-	DSM_B19_CP001982:3552756-3560100	True		Domain of unknown function (DUF1932)	I						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3681	ADF40514.1	S-adenosylmethionine:2-demethylmenaquinone methyltransferase	3556110	3556790	-	DSM_B19_CP001982:3552756-3560100	True		Methyltransferase	H	4.1.3.17	ko:K10218	00362 Benzoate degradation; 00660 C5-Branched dibasic acid metabolism			True	sí
+DSM	CP001982.1	cromosoma	BMD_3682	ADF40515.1	transcriptional regulator family protein (rpiR)	3557227	3558078	+	DSM_B19_CP001982:3552756-3560100	True		Helix-turn-helix domain, rpiR family	K						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3692	ADF40525.1	conserved hypothetical protein	3569013	3569150	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3724	ADF40557.1	hypothetical protein	3605060	3605227	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3729	ADF40562.1	hypothetical protein	3608832	3608990	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3731	ADF40564.1	conserved hypothetical protein	3609886	3610446	-		True		SMI1 / KNR4 family	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3732	ADF40565.1	conserved hypothetical protein	3610466	3610729	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3738	ADF40571.1	hypothetical protein	3614899	3615123	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3740	ADF40573.1	putative lipoprotein	3616497	3617015	+		True		sulfurtransferase activity	I						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3753	ADF40586.1	conserved hypothetical protein	3628093	3628257	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3756	ADF40589.1	conserved hypothetical protein	3629142	3629300	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3770	ADF40603.1	conserved hypothetical protein	3642712	3643032	+	DSM_B21_CP001982:3636660-3645299	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3774	ADF40607.1	hypothetical protein	3645018	3645299	-	DSM_B21_CP001982:3636660-3645299	False	yoaF								False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3793	ADF40626.1	hypothetical protein	3663500	3663619	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3795	ADF40628.1	hypothetical protein	3664553	3665005	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3810	ADF40643.1	hypothetical protein	3674887	3675021	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3818	ADF40651.1	hypothetical protein	3683422	3683574	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3820	ADF40653.1	hypothetical protein	3684974	3685123	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3824	ADF40657.1	glycosyl transferase, family 2	3688582	3689838	-	DSM_B22_CP001982:3688582-3698002	True	icaA	Glycosyl transferase family 2	M		ko:K11936	02026 Biofilm formation - Escherichia coli			False	sí
+DSM	CP001982.1	cromosoma	BMD_3826	ADF40659.1	conserved hypothetical protein	3691007	3691162	+	DSM_B22_CP001982:3688582-3698002	False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3828	ADF40661.1	hypothetical protein	3692452	3693801	-	DSM_B22_CP001982:3688582-3698002	True		4-amino-4-deoxy-alpha-L-arabinopyranosyl undecaprenyl phosphate biosynthetic process	G						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3830	ADF40663.1	extracellular solute-binding protein, family 5	3694749	3696320	-	DSM_B22_CP001982:3688582-3698002	True		Bacterial extracellular solute-binding proteins, family 5 Middle	E		ko:K02035	02024 Quorum sensing	M00239		True	sí
+DSM	CP001982.1	cromosoma	BMD_3837	ADF40670.1	hypothetical protein	3701706	3701873	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3842	ADF40675.1	hypothetical protein	3704110	3704280	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3887	ADF40720.1	spore germination protein KB	3743138	3743440	-		True	gerKB	Spore germination protein	E		ko:K06296				True	sí
+DSM	CP001982.1	cromosoma	BMD_3913	ADF40746.1	hypothetical protein	3769695	3769865	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3959	ADF40790.1	hypothetical protein	3815482	3815619	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3976	ADF40807.1	hypothetical protein	3832443	3832586	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3980	ADF40811.1	conserved hypothetical protein	3835432	3835557	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_3981	ADF40812.1	hypothetical protein	3835561	3835674	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4011	ADF40842.1	conserved hypothetical protein	3862882	3863034	+		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4014	ADF40845.1	hypothetical protein	3864336	3864455	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4017	ADF40848.1	hypothetical protein	3866108	3866272	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4035	ADF40866.1	hypothetical protein	3883674	3883835	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4040	ADF40871.1	two-component sensor histidine kinase	3887150	3888766	-		True		His Kinase A (phosphoacceptor) domain	T						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4047	ADF40878.1	hypothetical protein	3894934	3895092	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4060	ADF40890.1	hypothetical protein	3910336	3910503	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4079	ADF40909.1	putative membrane protein	3929077	3930582	+		True		Dolichyl-phosphate-mannose-protein mannosyltransferase	M						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4085	ADF40915.1	hypothetical protein	3936738	3936860	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4190	ADF41020.1	DNA protecting protein DprA	4048084	4048965	-		True	dprA	Rossmann fold nucleotide-binding protein involved in DNA uptake	LU		ko:K04096				False	no
+DSM	CP001982.1	cromosoma	BMD_4333	ADF41163.1	conserved hypothetical protein	4191450	4191626	-		True		Family of unknown function (DUF5359)	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4435	ADF41265.1	hypothetical protein	4289398	4289517	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4481	ADF41310.1	ComG operon protein	4330203	4331255	-		True	comGA	COG2804 Type II secretory pathway, ATPase PulE Tfp pilus assembly pathway, ATPase PilB	NU		ko:K02243		M00429		False	no
+DSM	CP001982.1	cromosoma	BMD_4490	ADF41319.1	hypothetical protein	4337527	4337703	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4499	ADF41328.1	hypothetical protein	4346665	4346799	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4509	ADF41333.1	hypothetical protein	4352587	4352721	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4598	ADF41422.1	hypothetical protein	4432675	4432812	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4774	ADF41597.1	hypothetical protein	4615444	4615611	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_4795	ADF41618.1	hypothetical protein	4636058	4636234	-		False									False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_5207	ADF42006.1	glycosyl transferase, family 2	5025315	5026253	+		True		Glycosyltransferase like family 2	M						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_5209	ADF42008.1	putative membrane protein	5027974	5028309	+		True		EamA-like transporter family	P						True	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_5210	ADF42009.1	putative membrane protein	5028302	5028634	+		True		EamA-like transporter family	S		ko:K12962		M00721		False	no
+DSM	CP001982.1	cromosoma	BMD_5232	ADF42031.1	conserved hypothetical protein	5058902	5059939	-		True		Peptidase propeptide and YPEB domain	S						False	sin KO/EC
+DSM	CP001982.1	cromosoma	BMD_5234	ADF42033.1	two-component sensor histidine kinase	5060852	5062297	+		True		COG0642 Signal transduction histidine kinase	T	2.7.13.3	ko:K02484				True	sí
+DSM	CP001982.1	cromosoma	BMD_5235	ADF42034.1	putative peptidase	5062338	5063180	-		True		Peptidase propeptide and YPEB domain	S						False	sin KO/EC

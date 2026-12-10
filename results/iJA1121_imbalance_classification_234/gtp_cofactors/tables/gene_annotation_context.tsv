@@ -1,0 +1,9 @@
+reaction_id	locus_tag	in_gff	gff_gene	gff_product	gpr
+bm01240	BMD_3782	True	moaC	molybdenum cofactor biosynthesis protein C	BMD_3782
+bm01224	BMD_3783	True	moaB	molybdenum cofactor biosynthesis protein B	BMD_3783
+bm01206	BMD_3781	True		molybdopterin biosynthesis MoeA protein	BMD_3781
+bm01142	BMD_2559	True	pucB	xanthine dehydrogenase accessory protein pucB	BMD_2559
+bm01225	BMD_5022	True	mobA	molybdopterin-guanine dinucleotide biosynthesis protein A	BMD_5022
+bm01239	BMD_1257	True	queE	7-cyano-7-deazaguanosine (preQ0) biosynthesis protein QueE	BMD_1257
+bm01252	BMD_1255	True	queC	queuosine biosynthesis protein QueC	BMD_1255
+bm01175	BMD_0096	True	folB	dihydroneopterin aldolase	BMD_0096

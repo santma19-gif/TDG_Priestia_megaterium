@@ -1,0 +1,6 @@
+subgroup	name	reactions	transformation
+SG1	β-D-glucosa 6-fosfato (C01172)	bm00258;bm00260;bm00296;bm01243	Anomerización, isomerización, deshidrogenación y fosforilación con el anómero β
+SG2	Fosfoazúcares y oligosacáridos	bm00268;bm01141;bm01148	Hidrólisis de celobiosa 6-fosfato; PTS de sacarosa; oligo-1,6-glucosidasa
+SG3	Ácidos desoxiazúcar (inositol y KDG)	bm00411;bm01166	Isomerasa de 5-desoxiglucuronato; deshidrogenasa de KDG
+SG4	Isocitrato vía oxalosuccinato	bm00286;bm00285	Isocitrato → oxalosuccinato → 2-oxoglutarato + CO2
+SG5	D-malato	bm01169	Descarboxilación oxidativa de D-malato

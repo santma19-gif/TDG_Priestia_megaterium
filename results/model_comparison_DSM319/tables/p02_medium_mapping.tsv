@@ -1,0 +1,16 @@
+intercambio_iJA1121	met_iJA1121	nombre_iJA1121	formula_iJA1121	kegg_iJA1121	toma_max_iJA1121	met_gapseq	nombre_gapseq	formula_gapseq	kegg_gapseq	intercambio_gapseq	formula_igual	estado	evidencia
+Re_bm01273	GLC[e]	D-Glucose_e	C6H12O6	C00031	5.0	cpd00027_e0	D-Glucose-e0	C6H12O6	C00031	EX_cpd00027_e0	si	mapeado	D-glucosa; KEGG C00031 en ambos
+Re_bm01276	SLF[e]	Sulfate_e	O4S	C00059	1000.0	cpd00048_e0	Sulfate-e0	O4S	C00059	EX_cpd00048_e0	si	mapeado	sulfato; KEGG C00059 en ambos
+Re_bm01286	NA[e]	Sodium_e	Na	C01330	1000.0	cpd00971_e0	Na+-e0	Na	C01330	EX_cpd00971_e0	si	mapeado	Na+; KEGG C01330 en ambos
+Re_bm01294	CA[e]	Calcium_e	Ca	C00076	1000.0	cpd00063_e0	Ca2+-e0	Ca	C00076	EX_cpd00063_e0	si	mapeado	Ca2+; KEGG C00076 en ambos
+Re_bm01301	H2O[e]	H2O_e	H2O	C00001	1000.0	cpd00001_e0	H2O-e0	H2O	C00001;C01328	EX_cpd00001_e0	si	mapeado	H2O; KEGG C00001 en ambos
+Re_bm01302	O2[e]	O2_e	O2	C00007	1000.0	cpd00007_e0	O2-e0	O2	C00007	EX_cpd00007_e0	si	mapeado	O2; KEGG C00007 en ambos
+Re_bm01304	NH3[e]	Ammonia	H4N	C00014	1000.0	cpd00013_e0	NH3-e0	H4N	C01342	EX_cpd00013_e0	si	mapeado	amonio: iJA1121 anota KEGG C00014 (amoníaco) pero su fórmula es H4N con carga +1, igual que cpd00013 (KEGG C01342, NH4+); mismo compuesto, distinta anotación
+Re_bm01306	K[e]	Potassium_e	K	C00238	1000.0	cpd00205_e0	K+-e0	K	C00238	EX_cpd00205_e0	si	mapeado	K+; KEGG C00238 en ambos
+Re_bm01307	MG[e]	Magnesium_e	Mg	C00305	1000.0	cpd00254_e0	Mg-e0	Mg	C00305	EX_cpd00254_e0	si	mapeado	Mg2+; KEGG C00305 en ambos
+Re_bm01308	FE2[e]	Fe2+_e	Fe	C14818	1000.0	cpd10515_e0	Fe2+-e0	Fe	C14818	EX_cpd10515_e0	si	mapeado	Fe2+; KEGG C14818 en ambos
+Re_bm01309	H[e]	H+_e	H	C00080	1000.0	cpd00067_e0	H+-e0	H	C00080	EX_cpd00067_e0	si	mapeado	H+; KEGG C00080 en ambos
+Re_bm01313	PI[e]	Orthophosphate_e	HO4P	C00009	1000.0	cpd00009_e0	Phosphate-e0	HO4P	C00009	EX_cpd00009_e0	si	mapeado	fosfato; KEGG C00009 en ambos
+Re_bm01675	METHOL[e]	methanol_e	CH4O		1000.0	cpd00116_e0	Methanol-e0	CH4O	C00132	EX_cpd00116_e0	si	mapeado	metanol: iJA1121 no anota KEGG; nombre 'methanol' y fórmula CH4O iguales a cpd00116 (KEGG C00132)
+Re_bm01683	FORMIE[e]	Formamide_e	CH3NO	C00488	1000.0							sin_equivalente	formamida (KEGG C00488): gapseq solo la tiene en el citosol (cpd00378_c0), sin intercambio ni transporte
+Re_bm01686	SME3P[e]	Shikimate3-phosphate_e	C7H8O8P		1000.0							sin_equivalente	shikimato-3-fosfato (sin KEGG en iJA1121): gapseq solo tiene 3-fosfoshikimato citosólico (cpd02030_c0), sin intercambio ni transporte

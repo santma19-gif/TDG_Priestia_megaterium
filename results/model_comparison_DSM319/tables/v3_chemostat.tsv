@@ -1,0 +1,11 @@
+modelo	cepa	condicion	glucosa	mu_exp	mu_pred	cociente_pred_exp	error_relativo_pct	rendimiento_exp_gDW_mmol	rendimiento_pred_gDW_mmol	estado_solver
+iJA1121	DSM319	1	1.52	0.106	0.07053	0.665	-33.5	0.0697	0.0464	optimal
+iJA1121	MS941	1	1.62	0.11	0.07517	0.683	-31.7	0.0679	0.0464	optimal
+iJA1121	MS941	2	5.17	0.426	0.239894	0.563	-43.7	0.0824	0.0464	optimal
+iJA1121	WH320	1	1.31	0.096	0.060786	0.633	-36.7	0.0733	0.0464	optimal
+iJA1121	WH323	1	1.53	0.107	0.070994	0.663	-33.7	0.0699	0.0464	optimal
+gapseq_DSM319	DSM319	1	1.52	0.106	0.151486	1.429	42.9	0.0697	0.0997	optimal
+gapseq_DSM319	MS941	1	1.62	0.11	0.161452	1.468	46.8	0.0679	0.0997	optimal
+gapseq_DSM319	MS941	2	5.17	0.426	0.51525	1.21	21.0	0.0824	0.0997	optimal
+gapseq_DSM319	WH320	1	1.31	0.096	0.130557	1.36	36.0	0.0733	0.0997	optimal
+gapseq_DSM319	WH323	1	1.53	0.107	0.152482	1.425	42.5	0.0699	0.0997	optimal

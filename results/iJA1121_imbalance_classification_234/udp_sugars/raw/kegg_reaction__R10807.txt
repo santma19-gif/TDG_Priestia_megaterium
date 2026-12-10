@@ -1,0 +1,18 @@
+ENTRY       R10807                      Reaction
+NAME        UDP-alpha-D-glucose:diglucosyldiacylglycerol 6-glucosyltransferase
+DEFINITION  Diglucosyldiacylglycerol + UDP-glucose <=> Triglucosyldiacylglycerol + UDP
+EQUATION    C06040 + C00029 <=> C20860 + C00015
+RCLASS      RC00005  C00015_C00029
+            RC00059  C06040_C20860
+ENZYME      2.4.1.315
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.315
+                 R10807  Diglucosyldiacylglycerol + UDP-glucose <=> Triglucosyldiacylglycerol + UDP
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R10807
+DBLINKS     RHEA: 39030
+///

@@ -1,0 +1,15 @@
+grupo	clase_pa	n_proteinas	n_secuencias_unicas	en_cola_revision	esperado_informe
+cand_NBRC_cromosoma	1a	8	8	2	8
+cand_NBRC_cromosoma	1b	66	66	11	66
+cand_NBRC_cromosoma	1c	24	24	24	24
+cand_NBRC_cromosoma	2	257	254	29	257
+cand_NBRC_cromosoma	3	9	9	0	9
+cand_NBRC_cromosoma	4	91	91	91	91
+cand_NBRC_plasmido	0	278	260	0	278
+cand_DSM	1a	10	10	6	10
+cand_DSM	1b	131	131	7	131
+cand_DSM	1c	58	58	58	58
+cand_DSM	1_indeterminado	5	5	5	5
+cand_DSM	2	121	121	26	121
+cand_DSM	3	6	6	0	6
+cand_DSM	4	31	31	31	31

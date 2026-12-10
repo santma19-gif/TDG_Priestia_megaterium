@@ -1,0 +1,62 @@
+grupo	clase_pa	nivel_A	nivel_B	n_proteinas
+cand_DSM	1a	Cellular Processes	Cell motility	1
+cand_DSM	1a	Environmental Information Processing	Signal transduction	1
+cand_DSM	1c	Cellular Processes	Cellular community - prokaryotes	1
+cand_DSM	1c	Metabolism	Amino acid metabolism	1
+cand_DSM	2	Cellular Processes	Cellular community - prokaryotes	4
+cand_DSM	2	Environmental Information Processing	Membrane transport	4
+cand_DSM	2	Metabolism	Amino acid metabolism	1
+cand_DSM	2	Metabolism	Biosynthesis of other secondary metabolites	1
+cand_DSM	2	Metabolism	Carbohydrate metabolism	10
+cand_DSM	2	Metabolism	Energy metabolism	5
+cand_DSM	2	Metabolism	Lipid metabolism	1
+cand_DSM	2	Metabolism	Metabolism of cofactors and vitamins	1
+cand_DSM	2	Metabolism	Metabolism of other amino acids	4
+cand_DSM	2	Metabolism	Nucleotide metabolism	1
+cand_DSM	2	Metabolism	Xenobiotics biodegradation and metabolism	2
+cand_DSM	3	Cellular Processes	Cellular community - prokaryotes	1
+cand_DSM	3	Metabolism	Glycan biosynthesis and metabolism	1
+cand_DSM	3	Metabolism	Metabolism of cofactors and vitamins	1
+cand_NBRC_cromosoma	1a	Cellular Processes	Cell motility	1
+cand_NBRC_cromosoma	1a	Environmental Information Processing	Signal transduction	1
+cand_NBRC_cromosoma	1a	Metabolism	Glycan biosynthesis and metabolism	1
+cand_NBRC_cromosoma	1b	Environmental Information Processing	Membrane transport	1
+cand_NBRC_cromosoma	1b	Genetic Information Processing	Translation	1
+cand_NBRC_cromosoma	1c	Cellular Processes	Transport and catabolism	1
+cand_NBRC_cromosoma	1c	Environmental Information Processing	Signal transduction	1
+cand_NBRC_cromosoma	1c	Metabolism	Amino acid metabolism	1
+cand_NBRC_cromosoma	1c	Metabolism	Carbohydrate metabolism	1
+cand_NBRC_cromosoma	1c	Metabolism	Nucleotide metabolism	2
+cand_NBRC_cromosoma	2	Cellular Processes	Cell motility	2
+cand_NBRC_cromosoma	2	Cellular Processes	Cellular community - prokaryotes	2
+cand_NBRC_cromosoma	2	Environmental Information Processing	Membrane transport	8
+cand_NBRC_cromosoma	2	Environmental Information Processing	Signal transduction	2
+cand_NBRC_cromosoma	2	Metabolism	Amino acid metabolism	3
+cand_NBRC_cromosoma	2	Metabolism	Carbohydrate metabolism	12
+cand_NBRC_cromosoma	2	Metabolism	Energy metabolism	1
+cand_NBRC_cromosoma	2	Metabolism	Glycan biosynthesis and metabolism	5
+cand_NBRC_cromosoma	2	Metabolism	Lipid metabolism	2
+cand_NBRC_cromosoma	2	Metabolism	Metabolism of terpenoids and polyketides	1
+cand_NBRC_cromosoma	3	Metabolism	Amino acid metabolism	1
+cand_NBRC_cromosoma	3	Metabolism	Carbohydrate metabolism	1
+cand_NBRC_cromosoma	3	Metabolism	Energy metabolism	1
+cand_NBRC_cromosoma	3	Metabolism	Metabolism of other amino acids	1
+cand_NBRC_cromosoma	3	Metabolism	Xenobiotics biodegradation and metabolism	1
+cand_NBRC_cromosoma	4	Cellular Processes	Cell growth and death	1
+cand_NBRC_cromosoma	4	Metabolism	Metabolism of cofactors and vitamins	1
+cand_NBRC_cromosoma	4	Metabolism	Nucleotide metabolism	1
+cand_NBRC_cromosoma	4	Metabolism	Xenobiotics biodegradation and metabolism	1
+cand_NBRC_plasmido	0	Cellular Processes	Cell motility	1
+cand_NBRC_plasmido	0	Cellular Processes	Cellular community - prokaryotes	1
+cand_NBRC_plasmido	0	Environmental Information Processing	Membrane transport	4
+cand_NBRC_plasmido	0	Environmental Information Processing	Signal transduction	1
+cand_NBRC_plasmido	0	Genetic Information Processing	Folding, sorting and degradation	2
+cand_NBRC_plasmido	0	Genetic Information Processing	Replication and repair	2
+cand_NBRC_plasmido	0	Metabolism	Amino acid metabolism	8
+cand_NBRC_plasmido	0	Metabolism	Biosynthesis of other secondary metabolites	1
+cand_NBRC_plasmido	0	Metabolism	Carbohydrate metabolism	2
+cand_NBRC_plasmido	0	Metabolism	Energy metabolism	1
+cand_NBRC_plasmido	0	Metabolism	Metabolism of cofactors and vitamins	3
+cand_NBRC_plasmido	0	Metabolism	Metabolism of other amino acids	1
+cand_NBRC_plasmido	0	Metabolism	Nucleotide metabolism	4
+cand_NBRC_plasmido	0	Metabolism	Xenobiotics biodegradation and metabolism	1

@@ -1,0 +1,113 @@
+inicio: 2026-12-02T04:02:56+00:00 | cobra 0.32.1
+gapseq DSM 319 desbalanceadas: ['rxn06302_c0', 'rxn06596_c0', 'rxn11975_c0', 'rxn12029_c0']
+iJA1121 desbalanceadas (masa ∪ carga): 399 (masa 245, carga 266)
+claves de anotación de reacciones en iJA1121: ['ec-code', 'pubmed']
+
+### rxn06302_c0 | D-Alanine:2-oxoglutarate aminotransferase | EC ['2.6.1.21'] | KEGG rxn [] | compuestos KEGG específicos ['C00133', 'C05896']
+     D-Alanine-c0 + Crosslinked peptideglycan-c0 <=> Murein-c0
+   candidata bm00154 | EC compartido ['2.6.1.21'] | KEGG compartido [] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       L-erythro-4-Hydroxyglutamate + Oxaloacetate --> D-Aspartate + D-4-Hydroxy-2-oxoglutarate
+   candidata bm00191 | EC compartido ['2.6.1.21'] | KEGG compartido [] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       D-Glutamate + Phenylpyruvate <=> 2-Oxoglutarate + D-Phenylalanine
+   candidata bm00220 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       D-Alanine + H2O + O2 --> H2O2 + Ammonia + Pyruvate
+   candidata bm00224 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       L-Alanine <=> D-Alanine
+   candidata bm00469 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       ATP + 2.0 D-Alanine --> ADP + D-Alanyl-D-alanine + H+ + Orthophosphate
+   candidata Rt_bm01058 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       D-Alanine_e + H+_e <=> D-Alanine + H+
+   candidata Re_bm01353 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa False carga False | Δ C=-3;H=-7;N=-1;O=-2 Δcarga 0
+       D-Alanine_e --> 
+   candidata bm01562 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa True carga True | Δ H=-45 Δcarga -45
+       45.0 ATP + 45.0 D-Alanine + 45(Phosphoglyceryl)-N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol|Prenol-45nteichoicacid --> 45.0 AMP + 45.0 Diphosphate + 45(Alanyl-phosphoglyceryl)-N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol|Prenol-45nteichoicacid-alaninesubstituted
+   candidata bm01607 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa True carga True | Δ H=-24 Δcarga -24
+       24.0 ATP + 24.0 D-Alanine + Palmitoyllipoteichoicacid(n=24),linked,unsubstituted --> 24.0 AMP + 24.0 Diphosphate + Palmitoyllipoteichoicacid(n=24),linked,D-alaninesubstituted
+   candidata bm01608 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa True carga True | Δ H=-24 Δcarga -24
+       24.0 ATP + 24.0 D-Alanine + Myristoyllipoteichoicacid(n=24),linked,unsubstituted --> 24.0 AMP + 2.0 H+ + 24.0 Diphosphate + Myristoyllipoteichoicacid(n=24),linked,D-alaninesubstituted
+   candidata bm01609 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa True carga True | Δ H=-24 Δcarga -24
+       24.0 ATP + 24.0 D-Alanine + Stearoyllipoteichoicacid(n=24),linked,unsubstituted --> 24.0 AMP + 24.0 Diphosphate + Stearoyllipoteichoicacid(n=24),linked,D-alaninesubstituted
+   candidata bm01610 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa True carga True | Δ H=-24 Δcarga -24
+       24.0 ATP + 24.0 D-Alanine + Isoheptadecanoyllipoteichoicacid(n=24),linked,unsubstituted --> 24.0 AMP + 24.0 Diphosphate + Isoheptadecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted
+   candidata bm01611 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa True carga True | Δ H=-24 Δcarga -24
+       24.0 ATP + 24.0 D-Alanine + Anteisoheptadecanoyllipoteichoicacid(n=24),linked,unsubstituted --> 24.0 AMP + 24.0 Diphosphate + Anteisoheptadecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted
+   candidata bm01612 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa True carga True | Δ H=-24 Δcarga -24
+       24.0 ATP + 24.0 D-Alanine + Isotetradecanoyllipoteichoicacid(n=24),linked,unsubstituted --> 24.0 AMP + 24.0 Diphosphate + Isotetradecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted
+   candidata bm01613 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa True carga True | Δ H=-24 Δcarga -24
+       24.0 ATP + 24.0 D-Alanine + Isopentadecanoyllipoteichoicacid(n=24),linked,unsubstituted --> 24.0 AMP + 24.0 Diphosphate + Isopentadecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted
+   candidata bm01614 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa True carga True | Δ H=-24 Δcarga -24
+       24.0 ATP + 24.0 D-Alanine + H+ + Anteisopentadecanoyllipoteichoicacid(n=24),linked,unsubstituted --> 24.0 AMP + 24.0 Diphosphate + Anteisopentadecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted
+   candidata bm01615 | EC compartido [] | KEGG compartido ['C00133'] | equivalente: False | desb. masa True carga True | Δ H=-24 Δcarga -24
+       24.0 ATP + 24.0 D-Alanine + Isohexadecanoyllipoteichoicacid(n=24),linked,unsubstituted --> 24.0 AMP + 24.0 Diphosphate + Isohexadecanoyllipoteichoicacid(n=24),linked,D-alaninesubstituted
+
+### rxn06596_c0 | Fatty acid,reduced-flaboprotein:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing) | EC ['1.14.14.1'] | KEGG rxn ['R04121'] | compuestos KEGG específicos ['C00060', 'C00162', 'C02403', 'C05102']
+     O2-c0 + Carboxylic acid-c0 + Reduced flavoprotein-c0 --> H2O-c0 + Oxidized flavoprotein-c0 + alpha-Hydroxy fatty acid-c0
+   candidata bm01178 | EC compartido ['1.14.14.1'] | KEGG compartido [] | equivalente: False | desb. masa True carga False | Δ P=1 Δcarga 0
+       Reduced flavoprotein + Parathion  + O2 --> Oxidized flavoprotein + Paraoxon  + H2O + Sulfur
+   candidata bm01179 | EC compartido ['1.14.14.1'] | KEGG compartido [] | equivalente: False | desb. masa True carga False | Δ P=1 Δcarga 0
+       Melatonin  + Reduced flavoprotein + O2 --> Oxidized flavoprotein + 6-Hydroxymelatonin  + H2O
+   candidata bm01180 | EC compartido ['1.14.14.1'] | KEGG compartido ['C00162', 'C05102'] | equivalente: True | desb. masa True carga False | Δ C=1;H=2;P=1 Δcarga 0
+       Fattyacid  + Reduced flavoprotein + O2 <=> Oxidized flavoprotein + alpha-Hydroxyfattyacid  + H2O
+   candidata bm01228 | EC compartido [] | KEGG compartido ['C00162'] | equivalente: False | desb. masa True carga False | Δ H=-1 Δcarga 0
+       1-Acyl-sn-glycero-3-phosphocholine  + H2O --> Fattyacid  + sn-glycero-3-Phosphocholine
+   candidata bm01229 | EC compartido [] | KEGG compartido ['C00162'] | equivalente: False | desb. masa True carga False | Δ H=-1 Δcarga 0
+       2-Acyl-sn-glycero-3-phosphocholine  + H2O --> Fattyacid  + sn-glycero-3-Phosphocholine
+   candidata bm01230 | EC compartido [] | KEGG compartido ['C00162'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       2-Acyl-sn-glycero-3-phosphoethanolamine  + H2O --> Fattyacid  + sn-Glycero-3-phosphoethanolamine
+   candidata bm01231 | EC compartido [] | KEGG compartido ['C00162'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       1-Acyl-sn-glycero-3-phosphoethanolamine  + H2O --> Fattyacid  + sn-Glycero-3-phosphoethanolamine
+
+### rxn11975_c0 | 19-oxotestosterone,reduced-flavoprotein:oxygen oxidoreductase (aromatizing, formate-forming) | EC ['1.14.14.1'] | KEGG rxn ['R03087'] | compuestos KEGG específicos ['C00058', 'C00951', 'C05295']
+     H2O-c0 + Formate-c0 + Estradiol-c0 + Oxidized flavoprotein-c0 <-- O2-c0 + Reduced flavoprotein-c0 + 19-Oxotestosterone-c0
+   candidata bm00071 | EC compartido [] | KEGG compartido ['C00058'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       1,2-Dihydroxy-5-(methylthio)pent-1-en-3-one + O2 --> Formate + 2.0 H+ + 4-Methylthio-2-oxobutanoicacid
+   candidata bm00203 | EC compartido [] | KEGG compartido ['C00058'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       Formaldehyde + H2O + NAD+ <=> Formate + 2.0 H+ + NADH
+   candidata bm00386 | EC compartido [] | KEGG compartido ['C00058'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       Formate + NAD+ --> CO2 + NADH
+   candidata bm00646 | EC compartido [] | KEGG compartido ['C00058'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       GTP + 3.0 H2O --> 2,5-Diamino-6-(5-phospho-D-ribosylamino)pyrimidin-4(3H)-one + Formate + 2.0 H+ + Diphosphate
+   candidata bm00650 | EC compartido [] | KEGG compartido ['C00058'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       D-Ribulose5-phosphate --> 3,4-Dihydroxy-2-butanone4-phosphate + Formate + H+
+   candidata bm00698 | EC compartido [] | KEGG compartido ['C00058'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       Formamidopyrimidinenucleosidetriphosphate + H2O --> 2,5-Diaminopyrimidinenucleosidetriphosphate + Formate + 2.0 H+
+   candidata bm00720 | EC compartido [] | KEGG compartido ['C00058'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       ATP + Formate + Tetrahydrofolate --> ADP + 10-Formyltetrahydrofolate + Orthophosphate
+   candidata Rt_bm01019 | EC compartido [] | KEGG compartido ['C00058'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       Formate_e + H+_e <=> Formate + H+
+   candidata bm01153 | EC compartido [] | KEGG compartido ['C00058'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       L-Formylkynurenine + H2O --> Formate + H+ + L-Kynurenine
+   candidata bm01154 | EC compartido [] | KEGG compartido ['C00058'] | equivalente: False | desb. masa True carga True | Δ H=-1 Δcarga -1
+       5-Hydroxy-N-formyl-L-kynurenine  + H2O --> 5-Hydroxykynurenine  + Formate
+   candidata bm01155 | EC compartido [] | KEGG compartido ['C00058'] | equivalente: False | desb. masa False carga False | Δ - Δcarga 0
+       10-Formyltetrahydrofolate + H2O --> Formate + H+ + Tetrahydrofolate
+   candidata bm01174 | EC compartido [] | KEGG compartido ['C00058'] | equivalente: False | desb. masa True carga True | Δ H=-1 Δcarga -1
+       1,2-Dihydroxy-5-(methylthio)pent-1-en-3-one + O2 --> Carbonmonoxide  + 3-(Methylthio)propanoate  + Formate
+   candidata bm01175 | EC compartido [] | KEGG compartido ['C00058'] | equivalente: False | desb. masa True carga True | Δ H=-1 Δcarga -1
+       7,8-Dihydroneopterin + O2 --> 7,8-Dihydroxanthopterin  + Formate + Glycolaldehyde
+   candidata bm01178 | EC compartido ['1.14.14.1'] | KEGG compartido [] | equivalente: False | desb. masa True carga False | Δ P=1 Δcarga 0
+       Reduced flavoprotein + Parathion  + O2 --> Oxidized flavoprotein + Paraoxon  + H2O + Sulfur
+   candidata bm01179 | EC compartido ['1.14.14.1'] | KEGG compartido [] | equivalente: False | desb. masa True carga False | Δ P=1 Δcarga 0
+       Melatonin  + Reduced flavoprotein + O2 --> Oxidized flavoprotein + 6-Hydroxymelatonin  + H2O
+   candidata bm01180 | EC compartido ['1.14.14.1'] | KEGG compartido [] | equivalente: False | desb. masa True carga False | Δ C=1;H=2;P=1 Δcarga 0
+       Fattyacid  + Reduced flavoprotein + O2 <=> Oxidized flavoprotein + alpha-Hydroxyfattyacid  + H2O
+   candidata Re_bm01316 | EC compartido [] | KEGG compartido ['C00058'] | equivalente: False | desb. masa False carga False | Δ C=-1;H=-1;O=-2 Δcarga 1
+       Formate_e --> 
+
+### rxn12029_c0 | R08257 | EC ['1.14.14.1'] | KEGG rxn ['R08257'] | compuestos KEGG específicos ['C12518', 'C16543', 'C16641']
+     2.0 O2-c0 + 2.0 Reduced flavoprotein-c0 + Irinotecan-c0 --> 2.0 H2O-c0 + 2.0 Oxidized flavoprotein-c0 + NPC-c0 + Glutaral-c0
+   candidata bm01178 | EC compartido ['1.14.14.1'] | KEGG compartido [] | equivalente: False | desb. masa True carga False | Δ P=1 Δcarga 0
+       Reduced flavoprotein + Parathion  + O2 --> Oxidized flavoprotein + Paraoxon  + H2O + Sulfur
+   candidata bm01179 | EC compartido ['1.14.14.1'] | KEGG compartido [] | equivalente: False | desb. masa True carga False | Δ P=1 Δcarga 0
+       Melatonin  + Reduced flavoprotein + O2 --> Oxidized flavoprotein + 6-Hydroxymelatonin  + H2O
+   candidata bm01180 | EC compartido ['1.14.14.1'] | KEGG compartido [] | equivalente: False | desb. masa True carga False | Δ C=1;H=2;P=1 Δcarga 0
+       Fattyacid  + Reduced flavoprotein + O2 <=> Oxidized flavoprotein + alpha-Hydroxyfattyacid  + H2O
+
+### contexto: reacciones de iJA1121 con metabolitos de peptidoglicano
+   bm01565 | desb. masa True carga False | Δ H=1 Δcarga 0
+   bm01566 | desb. masa True carga False | Δ H=1 Δcarga 0
+   bm01567 | desb. masa True carga False | Δ H=1 Δcarga 0
+   bm01569 | desb. masa True carga True | Δ C=-33.2309;H=-54.7189;N=-4.63356;O=-25.9011;P=-2.05788 Δcarga 2.96388
+   bm01570 | desb. masa True carga False | Δ H=-1 Δcarga 0
+
+fin: 2026-12-02T04:02:58+00:00

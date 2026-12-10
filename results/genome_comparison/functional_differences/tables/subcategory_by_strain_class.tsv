@@ -1,0 +1,78 @@
+categoria_principal	subcategoria	DSM_clase1	DSM_clase2	DSM_clase3	DSM_clase4	NBRC_clase0	NBRC_clase1	NBRC_clase2	NBRC_clase3	NBRC_clase4	NBRC_total	DSM_total	representacion
+CARB	Asignada por ruta KEGG del KO	0	1	0	0	0	0	1	0	0	1	1	ambas
+CARB	Asignada solo por COG	0	0	0	0	0	0	2	0	0	2	0	solo_NBRC
+CARB	Azúcares y polioles	0	6	0	0	0	0	4	1	0	5	6	ambas
+CARB	Metabolismo central de carbono (piruvato, lactato, acetato)	0	2	0	0	0	0	0	0	0	0	2	solo_DSM
+CARB	Polisacárido liasas (genérico)	0	0	0	0	0	0	2	0	0	2	0	solo_NBRC
+AA	Aminoácidos	2	3	0	1	7	1	3	1	0	12	6	ambas
+AA	Asignada solo por COG	0	1	0	0	0	0	2	0	0	2	1	ambas
+NUC	Asignada solo por COG	0	1	0	0	0	0	0	0	0	0	1	solo_DSM
+NUC	Nucleótidos	1	0	0	0	3	2	0	0	0	5	1	ambas
+NUC	Nucleótidos (genérico)	0	0	0	0	0	0	0	0	1	1	0	solo_NBRC
+LIP	Asignada solo por COG	0	0	0	0	0	0	1	0	0	1	0	solo_NBRC
+LIP	Lípidos	0	0	0	0	1	2	1	0	1	5	0	solo_NBRC
+LIP	Lípidos (genérico)	0	0	0	0	0	0	1	0	1	2	0	solo_NBRC
+COF	Cofactores y vitaminas	0	5	0	0	1	0	1	0	0	2	5	ambas
+OMET	Asignada por ruta KEGG del KO	0	1	0	0	0	0	0	0	0	0	1	solo_DSM
+OMET	Asignada solo por COG	0	1	0	0	0	0	1	0	0	1	1	ambas
+OMET	Compuestos aromáticos y xenobióticos	0	0	0	0	0	0	3	0	0	3	0	solo_NBRC
+OMET	Compuestos azufrados (taurina, sulfonatos, tiosulfato)	0	1	0	1	0	0	0	0	0	0	2	solo_DSM
+OMET	Compuestos nitrogenados (nitrilos, amidas)	0	0	0	0	1	0	0	1	0	2	0	solo_NBRC
+OMET	Etanolamina / propanodiol / microcompartimentos BMC	0	9	0	0	1	0	0	0	0	1	9	ambas
+OMET	Fosfonatos	0	2	0	0	0	0	0	0	0	0	2	solo_DSM
+OMET	Transferencia de electrones y redox (genérico)	0	1	1	1	7	0	0	0	0	7	3	ambas
+PARED	Glicosiltransferasa (sustrato no definido)	2	3	0	0	0	3	9	0	0	12	5	ambas
+PARED	Peptidoglicano y autolisinas	2	2	1	0	2	1	5	1	0	9	5	ambas
+PARED	Polisacáridos de superficie y azúcares-nucleótido	1	2	0	2	0	0	11	0	0	11	5	ambas
+PARED	Ácidos teicoicos / teicurónicos	0	0	0	0	0	0	1	0	0	1	0	solo_NBRC
+TRANS	Asignada por ruta KEGG del KO	0	1	0	0	0	0	1	0	0	1	1	ambas
+TRANS	Asignada solo por COG	0	0	0	0	0	0	1	0	0	1	0	solo_NBRC
+TRANS	Bomba de eflujo FUSC (genérico)	0	1	0	0	0	0	0	0	0	0	1	solo_DSM
+TRANS	Canal	0	0	0	0	1	1	0	0	1	3	0	solo_NBRC
+TRANS	Proteína de unión a soluto	0	2	1	0	1	0	1	0	0	2	3	ambas
+TRANS	Sistema PTS	0	0	0	0	0	1	4	0	0	5	0	solo_NBRC
+TRANS	Transportador ABC	1	4	0	0	2	0	1	0	0	3	5	ambas
+TRANS	Transportador secundario / permeasa	2	8	2	3	4	3	10	0	0	17	15	ambas
+REG	Asignada solo por COG	2	0	0	0	0	0	0	0	0	0	2	solo_DSM
+REG	Factor sigma / anti-sigma	1	0	0	0	1	0	0	0	0	1	1	ambas
+REG	Regulador transcripcional	4	6	0	1	30	4	13	2	5	54	11	ambas
+REG	Segundos mensajeros y dominios sensores	0	3	0	0	0	1	1	0	0	2	3	ambas
+REG	Sistema de dos componentes	1	2	0	0	3	0	4	0	0	7	3	ambas
+REG	Unión a ADN (genérica)	0	0	0	0	1	0	0	0	0	1	0	solo_NBRC
+ESTRES	Choque térmico, frío y chaperonas	1	0	0	0	4	0	1	0	0	5	1	ambas
+ESTRES	Daño en el ADN (respuesta SOS)	0	0	0	2	0	0	0	0	0	0	2	solo_DSM
+ESTRES	Estrés (dominio genérico)	0	0	0	0	1	0	2	0	0	3	0	solo_NBRC
+ESTRES	Estrés oxidativo	0	0	0	0	2	1	0	0	1	4	0	solo_NBRC
+ESTRES	Resistencia a metales	1	1	0	1	0	0	0	0	0	0	3	solo_DSM
+ESPOR	Cubierta de espora	0	0	0	0	0	3	2	0	0	5	0	solo_NBRC
+ESPOR	Esporulación (regulación y desarrollo)	1	1	0	0	6	5	0	0	3	14	2	ambas
+ESPOR	Germinación	5	0	0	0	1	2	0	0	0	3	5	ambas
+MOTIL	Flagelo	2	0	0	0	0	1	0	0	0	1	2	ambas
+MOTIL	Motilidad (genérico)	0	0	0	0	0	0	1	0	0	1	0	solo_NBRC
+MOTIL	Quimiotaxis	0	0	0	0	1	0	0	0	0	1	0	solo_NBRC
+MOTIL	Vesículas de gas	1	0	0	0	0	0	0	0	1	1	1	ambas
+COMP	Competencia	2	0	0	0	0	0	0	0	0	0	2	solo_DSM
+COMP	Pilina / peptidasa de prepilina (competencia o secreción)	0	0	0	0	0	1	0	0	0	1	0	solo_NBRC
+DEFENSA	Hemolisinas	0	0	0	0	0	0	1	0	0	1	0	solo_NBRC
+DEFENSA	Inhibidor de lisozima	0	0	0	0	0	1	0	0	0	1	0	solo_NBRC
+DEFENSA	Proteínas de inmunidad (SMI1/KNR4, Imm, SUKH)	0	3	0	0	2	0	12	0	0	14	3	ambas
+DEFENSA	Resistencia a antimicrobianos	2	1	0	0	1	0	2	0	1	4	3	ambas
+DEFENSA	Restricción-modificación	0	0	0	0	3	0	0	0	0	3	0	solo_NBRC
+DEFENSA	Toxinas, bacteriocinas y sistemas polimórficos	3	0	0	0	2	1	0	0	0	3	3	ambas
+INFO	Asignada solo por COG	0	0	0	0	1	0	1	0	0	2	0	solo_NBRC
+INFO	División y segregación cromosómica	0	0	0	0	3	0	1	0	0	4	0	solo_NBRC
+INFO	Replicación, recombinación y reparación del ADN	0	0	0	0	6	0	3	0	0	9	0	solo_NBRC
+INFO	Traducción y ARN	0	0	0	0	2	2	0	0	0	4	0	solo_NBRC
+INFO	Transcripción (maquinaria)	0	0	0	0	1	0	0	0	0	1	0	solo_NBRC
+MOVIL	Conjugación / movilización de plásmidos	0	0	0	0	5	0	1	0	0	6	0	solo_NBRC
+MOVIL	Integrasa / resolvasa / recombinasa específica de sitio	1	0	0	1	10	0	3	1	2	16	2	ambas
+MOVIL	Proteínas de fago	0	0	0	0	0	0	6	1	14	21	0	solo_NBRC
+MOVIL	Proteínas de profago SPβ (genérico)	0	0	0	0	0	0	1	0	0	1	0	solo_NBRC
+MOVIL	Replicación y mantenimiento de plásmidos	0	0	0	0	12	0	1	0	0	13	0	solo_NBRC
+MOVIL	Retroelemento / transcriptasa inversa	0	0	0	0	1	0	0	0	0	1	0	solo_NBRC
+MOVIL	Transposasa / secuencia de inserción	0	1	0	0	21	1	9	0	2	33	1	ambas
+OTRAS	Hidrolasas (sustrato no definido)	1	0	0	0	6	1	6	0	0	13	1	ambas
+OTRAS	Nucleasas (función no definida)	0	1	0	0	0	0	2	0	2	4	1	ambas
+OTRAS	Otras enzimas o dominios con actividad general	0	1	0	0	5	0	2	0	2	9	1	ambas
+OTRAS	Proteólisis	1	2	0	0	4	2	5	1	2	14	3	ambas
+OTRAS	Transferasas (sustrato no definido)	1	1	0	1	6	1	6	0	2	15	3	ambas

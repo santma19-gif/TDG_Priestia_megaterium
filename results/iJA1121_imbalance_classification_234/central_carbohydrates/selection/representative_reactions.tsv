@@ -1,0 +1,8 @@
+priority	reaction_id	reason	questions
+1	bm00258	Anomerización: aísla la diferencia entre C01172 y G6P (H1)	Q01
+1	bm00286	Representa el paso con oxalosuccinato (H6)	Q06
+2	bm00268	Variante de H1 con un disacárido fosfato (H2)	Q02
+2	bm01141	Fosfohistidina proteica (H3)	Q03
+2	bm01148	Polímero con estequiometría de otra longitud (H4)	Q04
+2	bm00411	Isomerización que no conserva la fórmula (H5)	Q05
+2	bm01169	Descomposición exacta frente a una gemela (H7)	Q07

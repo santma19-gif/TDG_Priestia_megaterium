@@ -1,0 +1,7 @@
+Reproducción de la fase 1 de G1, desde la raíz del repositorio:
+python3 -I -B results/iJA1121_imbalance_classification_234/acp_fatty_acid/code/characterize_acp_fatty_acid.py [--outdir <carpeta_vacia>]
+python3 -I -B results/iJA1121_imbalance_classification_234/acp_fatty_acid/code/selection_tables.py [--tables <carpeta>]
+python3 -I -B results/iJA1121_imbalance_classification_234/acp_fatty_acid/code/verify_preliminary.py <rerun1> <rerun2>
+Parámetros: límite de recorridos 14 pasos; desfases de nombres -4 a +4; fragmento = ACP[c] - H - S - R.
+Entorno: Python 3.11.14 (/Users/mattew/miniconda3/envs/bioprocesos/bin/python3); sin consultas de red.
+Entradas: ver hashes en tables/characterization_log.txt.

@@ -1,0 +1,27 @@
+metabolite	name	formula	charge	compartment	electron_parity	generic_formula	kegg_compound	id_style	currency	n_reactions_in_group	reactions_in_group	same_formula_and_charge	n_internal_reactions_model	n_internal_balanced_model	h_offset_exercise
+C00162[c]	Fattyacid	CHO2R	0	c	no_evaluable	True	C00162	KEGG_C	False	2	bm01228;bm01229		5	2	+1:cierra 2, abre 2
+C04230[c]	1-Acyl-sn-glycero-3-phosphocholine	C9H20NO7PR	0	c	no_evaluable	True	C04230	KEGG_C	False	1	bm01228	C04233[c]	1	0	
+C04233[c]	2-Acyl-sn-glycero-3-phosphocholine	C9H20NO7PR	0	c	no_evaluable	True	C04233	KEGG_C	False	1	bm01229	C04230[c]	1	0	
+CDPGL[c]	CDP-glycerol	C12H19N3O13P2	-2	c	par	False	C00513	otro	False	1	bm01551		11	0	-1:cierra 10, abre 0
+CTP[c]	CTP	C9H12N3O14P3	-3	c	impar	False	C00063	otro	True	1	bm01551		17	10	+1:cierra 2, abre 15
+GL3P[c]	sn-Glycerol3-phosphate	C3H7O6P	-1	c	impar	False	C00093	otro	False	1	bm01551		25	17	+1:cierra 2, abre 21;-3:cierra 2, abre 21
+GLYCEROCHO[c]	sn-glycero-3-Phosphocholine	C8H20NO6P	0	c	par	False	C00670	otro	False	2	bm01228;bm01229		3	0	+1:cierra 2, abre 1
+H2O[c]	H2O	H2O	0	c	par	False	C00001	otro	True	2	bm01228;bm01229	H2O[e]	445	379	-1:cierra 8, abre 414;+2:cierra 5, abre 414;-2:cierra 3, abre 414;+1:cierra 2, abre 414
+H2SO3[c]	Sulfite	HO3S	-1	c	par	False	C00094	otro	False	8	bm00597;bm00598;bm00599;bm00600;bm00601;bm00602;bm00603;bm00604		17	6	
+PPI[c]	Diphosphate	HO7P2	-2	c	impar	False	C00013	otro	True	1	bm01551		110	34	+1:cierra 22, abre 75;-1:cierra 4, abre 75;-2:cierra 3, abre 75;-3:cierra 3, abre 75
+cpd15536[c]	Phosphatidylglycerolditetradecanoyl	C34H66O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm00598	cpd15724[c]	5	2	
+cpd15538[c]	Phosphatidylglyceroldihexadecanoyl|Phosphatidylglycerol(dihexadecanoyl,n-C16:0)	C38H74O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm00597	cpd15727[c]	5	2	
+cpd15540[c]	Phosphatidylglyceroldioctadecanoyl	C42H82O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm00599		5	2	
+cpd15722[c]	Diisoheptadecanoylphosphatidylglycerol	C40H78O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm00600	cpd15723[c]	5	2	
+cpd15723[c]	Dianteisoheptadecanoylphosphatidylglycerol	C40H78O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm00601	cpd15722[c]	5	2	
+cpd15725[c]	Diisopentadecanoylphosphatidylglycerol	C36H70O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm00602	cpd15726[c]	5	2	
+cpd15726[c]	Dianteisopentadecanoylphosphatidylglycerol	C36H70O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm00603	cpd15725[c]	5	2	
+cpd15727[c]	Diisohexadecanoylphosphatidylglycerol	C38H74O10P	-1	c	par	False		ModelSEED_cpd	False	1	bm00604	cpd15538[c]	5	2	
+cpd15791[c]	Palmitoylcardiolipin(B.megaterium)	C73H140O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm00597	cpd15799[c]	3	1	
+cpd15792[c]	Myristoylcardiolipin(B.megaterium)	C65H124O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm00598		3	1	
+cpd15793[c]	Stearoylcardiolipin(B.megaterium)	C81H156O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm00599		3	1	
+cpd15794[c]	Isoheptadecanoylcardiolipin(B.megaterium)	C77H148O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm00600	cpd15795[c]	3	1	
+cpd15795[c]	Anteisoheptadecanoylcardiolipin(B.megaterium)	C77H148O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm00601	cpd15794[c]	3	1	
+cpd15797[c]	Isopentadecanoylcardiolipin(B.megaterium)	C69H132O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm00602	cpd15798[c]	3	1	
+cpd15798[c]	Anteisopentadecanoylcardiolipin(B.megaterium)	C69H132O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm00603	cpd15797[c]	3	1	
+cpd15799[c]	Isohexadecanoylcardiolipin(B.megaterium)	C73H140O17P2	-2	c	par	False		ModelSEED_cpd	False	1	bm00604	cpd15791[c]	3	1	

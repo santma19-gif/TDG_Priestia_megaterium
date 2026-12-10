@@ -1,0 +1,47 @@
+script: p2_pfba_comparison
+inicio (UTC): 2026-12-10T21:23:18+00:00
+python 3.10.22 | cobra 0.32.1 | optlang 1.9.1
+entrada: models/gapseq/DSM_319_gapseq.xml | sha256 c2116f24f682e04e9c1d3b634eb5185746bbdea33f3e0b6d9350d6f6860fbb89
+entrada: models/iJA1121/41598_2019_55041_MOESM2_ESM.xml | sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+entrada: results/model_comparison_DSM319/tables/p1_media.tsv | sha256 f58d96684e5ca6f33fbc847ac7da5d33c4cda099d650683ba892998b2d040276
+entrada: results/model_comparison_DSM319/tables/p6_reaction_pairs.tsv | sha256 00c50221b1a1bb245fa6df53873e8f3e2dd46aa3c01d750ac6beb6c9172e0f58
+entrada: results/model_comparison_DSM319/tables/p6_metabolite_mapping.tsv | sha256 80c00303871e93c9a36ea20b40fa73a62a2d01aa73733e20a7a8822e8c17bbe4
+
+iJA1121: crecimiento 0.232006 | consumo de glucosa 5.000 | flujo total pFBA 378.5 | reacciones activas 561
+gapseq_DSM319: crecimiento 0.498308 | consumo de glucosa 5.000 | flujo total pFBA 248.5 | reacciones activas 451
+crecimiento_iJA1121: 0.232006
+crecimiento_gapseq_DSM319: 0.498308
+reacciones_iJA1121_comparadas: 1082
+sin_orientacion: 0
+activa_ambos: 246
+activa_ninguno: 567
+activa_solo_gapseq: 128
+activa_solo_iJA1121: 141
+signo_opuesto_en_activas_ambos: 12
+pearson_activas_algun_modelo: 0.824
+spearman_activas_algun_modelo: 0.421
+centrales_comparadas: 67
+centrales_activa_ambos: 26
+centrales_activa_ninguno: 31
+centrales_activa_solo_gapseq: 6
+centrales_activa_solo_iJA1121: 4
+centrales_diferencia_forzada: 10
+centrales_mediana_abs_dif_pct: 17.47
+iJA1121 secreta: H2O_e 506.56; CO2_e 431.82; H+_e 168.89
+gapseq_DSM319 secreta: H2O-e0 418.71; CO2-e0 200.36; H+-e0 63.67; Biomass 9.97
+atp_producido_por_glucosa_iJA1121: 4.068
+atp_fosforilacion_oxidativa_por_glucosa_iJA1121: 0.0
+coef_atp_biomasa_iJA1121: 56.891
+atp_producido_por_glucosa_gapseq_DSM319: 5.633
+atp_fosforilacion_oxidativa_por_glucosa_gapseq_DSM319: 3.277
+coef_atp_biomasa_gapseq_DSM319: 41.31
+iJA1121_reacciones_atp_sintasa: ninguna
+crecimiento_iJA1121_con_ATPS_3H_con_entrada_H: 9.5836
+  iJA1121_con_ATPS_3H_con_entrada_H: ATPS 1000.0; principales fuentes de H+[e]: Rt_bm01076 (homoserine/threonine resistance tra) 1000.0; Rt_bm01075 (L-threonine transport in via proton) 1000.0; Rt_bm01010 (potassium ion uptake (ktr)) 916.4; Re_bm01309 (Exrxn66) 93.0
+crecimiento_iJA1121_con_ATPS_3H_sin_entrada_H: 9.578
+  iJA1121_con_ATPS_3H_sin_entrada_H: ATPS 1000.0; principales fuentes de H+[e]: Rt_bm01076 (homoserine/threonine resistance tra) 1000.0; Rt_bm01075 (L-threonine transport in via proton) 1000.0; Rt_bm01010 (potassium ion uptake (ktr)) 996.3; bm00452 (cytochrome-c oxidase (H+/e- = 2)) 8.8
+crecimiento_iJA1121_con_ATPS_4H_con_entrada_H: 9.578
+  iJA1121_con_ATPS_4H_con_entrada_H: ATPS 1000.0; principales fuentes de H+[e]: Rt_bm01076 (homoserine/threonine resistance tra) 1000.0; Rt_bm01075 (L-threonine transport in via proton) 1000.0; Re_bm01309 (Exrxn66) 1000.0; Rt_bm01010 (potassium ion uptake (ktr)) 996.3
+crecimiento_iJA1121_con_ATPS_4H_sin_entrada_H: 9.1503
+  iJA1121_con_ATPS_4H_sin_entrada_H: ATPS 1000.0; principales fuentes de H+[e]: Rt_bm01076 (homoserine/threonine resistance tra) 1000.0; Rt_bm01075 (L-threonine transport in via proton) 1000.0; Rt_bm01010 (potassium ion uptake (ktr)) 996.4; bm00452 (cytochrome-c oxidase (H+/e- = 2)) 675.0
+fin (UTC): 2026-12-10T21:23:25+00:00

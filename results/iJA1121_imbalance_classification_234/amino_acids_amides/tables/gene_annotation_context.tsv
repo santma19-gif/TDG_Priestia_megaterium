@@ -1,0 +1,13 @@
+reaction_id	locus_tag	in_gff	gff_gene	gff_product	gpr
+bm01158	BMD_1694	True	dapA	dihydrodipicolinate synthase	BMD_1694
+bm00014	BMD_1365	True	dapB	dihydrodipicolinate reductase	BMD_1365
+bm00015	BMD_1365	True	dapB	dihydrodipicolinate reductase	BMD_1365
+bm01221	BMD_0681	True	argD	acetylornithine aminotransferase	BMD_0681
+bm01177	BMD_0367	True		lysine/ornithine N-monooxygenase	(BMD_0367 or BMD_4050)
+bm01177	BMD_4050	True		putative L-lysine 6-monooxygenase (NADPH)	(BMD_0367 or BMD_4050)
+bm01237	BMD_4053	True		L-2,4-diaminobutyrate decarboxylase	BMD_4053
+bm01151	BMD_1232	True	mtnU	putative hydrolase	(BMD_1722 or BMD_1232)
+bm01151	BMD_1722	True		hydrolase, carbon-nitrogen family	(BMD_1722 or BMD_1232)
+bm01150	BMD_1232	True	mtnU	putative hydrolase	(BMD_1722 or BMD_1232)
+bm01150	BMD_1722	True		hydrolase, carbon-nitrogen family	(BMD_1722 or BMD_1232)
+bm01680	BMD_2469	True		conserved hypothetical protein	BMD_2469

@@ -1,0 +1,17 @@
+item	kind	n_tables	blocks	tables
+ALA[c]	metabolito	2	G1;G2	acp_fatty_acid/tables/acp_form_survey.tsv;oxoacid_dehydrogenase/tables/related_reactions.tsv
+C00348[c]	metabolito	1	UDP	udp_sugars/tables/udp_control_reactions.tsv
+C01289[c]	metabolito	1	UDP	udp_sugars/tables/udp_control_reactions.tsv
+C04256[c]	metabolito	6	Acil;UDP	acyl_coa_acp/external/tables/metabolite_evidence.tsv;acyl_coa_acp/external/tables/reaction_evidence.tsv;acyl_coa_acp/external/tables/reference_form_impact.tsv;acyl_coa_acp/tables/reaction_table_24.tsv;acyl_coa_acp/tables/representative_reactions.tsv;udp_sugars/tables/udp_control_reactions.tsv
+C04881[c]	metabolito	4	CDP;UDP	cdp/tables_final/exceptions.tsv;cdp/tables_final/metabolite_contrast.tsv;cdp/tables_final/reaction_table_19.tsv;udp_sugars/tables/udp_control_reactions.tsv
+C05897[c]	metabolito	2	UDP	udp_sugars/tables/metabolite_contrast.tsv;udp_sugars/tables/reaction_generalization_48.tsv
+DTTP[c]	metabolito	1	CDP	cdp/tables_final/control_reactions.tsv
+G1P[c]	metabolito	1	UDP	udp_sugars/tables/udp_control_reactions.tsv
+UAAGMDA[c]	metabolito	2	UDP	udp_sugars/tables/metabolite_contrast.tsv;udp_sugars/tables/reaction_generalization_48.tsv
+UACMAM[c]	metabolito	1	UDP	udp_sugars/tables/udp_control_reactions.tsv
+UDPNAG[c]	metabolito	3	UDP	udp_sugars/tables/metabolite_contrast.tsv;udp_sugars/tables/reaction_generalization_48.tsv;udp_sugars/tables/udp_control_reactions.tsv
+cpd15661[c]	metabolito	5	ATP;CDP;UDP	atp_amp_ppi/tables/metabolites.tsv;atp_amp_ppi/tables/reaction_table_19.tsv;cdp/tables_final/exceptions.tsv;cdp/tables_final/reaction_table_19.tsv;udp_sugars/tables/reaction_generalization_48.tsv
+cpd15662[c]	metabolito	1	UDP	udp_sugars/tables/reaction_generalization_48.tsv
+cpd15663[c]	metabolito	2	ATP	atp_amp_ppi/tables/metabolites.tsv;atp_amp_ppi/tables/reaction_table_19.tsv
+bm01556	reaccion	1	UDP	udp_sugars/tables/udp_control_reactions.tsv
+bm01550	reaccion	1	UDP	udp_sugars/tables/udp_control_reactions.tsv

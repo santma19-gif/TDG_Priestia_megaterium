@@ -1,0 +1,10 @@
+reaction_id	name	equation	delta_elements	delta_charge	pgp	pgp_sbml	pgp_charge_sbml	pgp_expected_from_CHEBI_60110	pgp_expected_charge	delta_H_sbml_minus_expected
+bm00567	isoheptadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	GL3P[c] + cpd15683[c] <=> CMP[c] + cpd15716[c]	0	0	cpd15716[c]	C40H78O13P2	-2	C40H77O13P2	-3	1
+bm00568	anteisoheptadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	GL3P[c] + cpd15684[c] <=> CMP[c] + cpd15717[c]	0	0	cpd15717[c]	C40H78O13P2	-2	C40H77O13P2	-3	1
+bm00569	isotetradecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	GL3P[c] + cpd15685[c] <=> CMP[c] + cpd15718[c]	0	0	cpd15718[c]	C34H66O13P2	-2	C34H65O13P2	-3	1
+bm00570	isopentadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	GL3P[c] + cpd15686[c] <=> CMP[c] + cpd15719[c]	0	0	cpd15719[c]	C36H70O13P2	-2	C36H69O13P2	-3	1
+bm00571	anteisopentadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	GL3P[c] + cpd15687[c] <=> CMP[c] + cpd15720[c]	0	0	cpd15720[c]	C36H70O13P2	-2	C36H69O13P2	-3	1
+bm00572	isohexadecanoyl-CDPdiacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase	GL3P[c] + cpd15688[c] <=> CMP[c] + cpd15721[c]	0	0	cpd15721[c]	C38H74O13P2	-2	C38H73O13P2	-3	1
+bm00617	phosphatidylglycerol synthase (n-C16:0)	GL3P[c] + cpd15423[c] <=> CMP[c] + cpd15543[c]	0	0	cpd15543[c]	C34H66O13P2	-2	C34H65O13P2	-3	1
+bm00618	phosphatidylglycerol synthase (n-C18:0)	GL3P[c] + cpd15419[c] <=> CMP[c] + cpd15545[c]	0	0	cpd15545[c]	C38H74O13P2	-2	C38H73O13P2	-3	1
+bm00619	phosphatidylserine decarboxylase (n-C14:0)	GL3P[c] + cpd15421[c] <=> CMP[c] + cpd15547[c]	0	0	cpd15547[c]	C42H82O13P2	-2	C42H81O13P2	-3	1

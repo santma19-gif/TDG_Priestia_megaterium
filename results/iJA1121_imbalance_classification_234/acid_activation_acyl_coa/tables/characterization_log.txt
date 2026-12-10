@@ -1,0 +1,19 @@
+grupo G3 (Activación de ácidos y acil-CoA fuera de las firmas); carpeta acid_activation_acyl_coa
+reacciones 11 (declaradas 11); únicas 11
+metabolitos 29; frecuentes excluidos de relaciones ['AMP[c]', 'ATP[c]', 'COA[c]', 'FAD[c]', 'H2O[c]', 'H[c]', 'NADH[c]', 'NAD[c]', 'O2[c]', 'PPI[c]']
+evaluabilidad {'completa': 10, 'parcial_generica': 1}
+vectores distintos 9; relación H-carga {'carga_0': 2, 'otros_elementos': 3, 'otra_relacion': 2, 'H_igual_carga': 2}
+especies con paridad impar ['ACCOA[c]', 'ATP[c]', 'C05921[c]', 'COA[c]', 'HPCOA[c]', 'MCRCOA[c]', 'PMTCOA[c]', 'PPI[c]', 'PROPCOA[c]', 'PRPECO[c]']
+relaciones internas 6 (consecutivas 6)
+recorridos de 3 o más reacciones 0
+comparadores del modelo 0 (balanceados 0)
+genes del GPR 18 (en el GFF 18)
+antecedentes 24 elementos mencionados en tablas previas
+entradas (sha256):
+  results/iJA1121_imbalance_classification_234/tables/reaction_classification_234.tsv f1842019cc904f3278548b9eb7a5b314a3b1c348bad2b24b9df4bf111d8f0afc
+  results/iJA1121_imbalance_classification_234/internal_G3_G11/group_assignment.tsv f0a16a09e0d6a4047094e692234db799034f66921bfdb924b9061067cc9f49a3
+  results/iJA1121_imbalance_classification_234/tables/h_offset_candidates.tsv cb778a71508e170936899c542a9be82ceec1923fa66ae3763d07ce5a581af207
+  data/genomes/DSM_319/download/ncbi_dataset/data/GCA_000025805.1/genomic.gff 9b960253d276136fd9c61d8bae826dc3d1035ea14e3a568a1da7a639b71f06d5
+  models/iJA1121/41598_2019_55041_MOESM2_ESM.xml 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+tablas no generadas por no tener filas: ['pathway_sums.tsv', 'model_comparators.tsv']
+entorno: Python 3.11.14; sin consultas de red

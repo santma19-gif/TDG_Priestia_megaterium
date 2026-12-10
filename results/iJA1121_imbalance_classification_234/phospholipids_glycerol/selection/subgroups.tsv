@@ -1,0 +1,4 @@
+subgroup	name	reactions	transformation
+SG1	Cardiolipina sintasas con sulfito	bm00597;bm00598;bm00599;bm00600;bm00601;bm00602;bm00603;bm00604	2 fosfatidilglicerol ⇌ cardiolipina + H2SO3 (ocho cadenas)
+SG2	Citidililtransferasa de glicerol 3-fosfato	bm01551	GL3P + CTP ⇌ CDP-glicerol + PPI
+SG3	Lisofosfolipasas	bm01228;bm01229	Acil-glicerofosfocolina + H2O → glicerofosfocolina + ácido graso (1-acil y 2-acil)

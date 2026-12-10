@@ -1,0 +1,3 @@
+antecedent	result_consulted	comparable_observation	similarity	difference_preventing_transfer
+Evaluación MEMOTE (Índice de preguntas)	Pregunta abierta sobre por qué CAIR[c] no se reconstruyó como creación neta	CAIR[c] es producto de bm00803	Misma especie	La pregunta de MEMOTE trata de la reconstrucción de metabolitos, no del balance de estas reacciones; no se investiga aquí
+UDP y CDP	URI[c] y CYTD[c] figuran en tablas de control de esos bloques	URI y CYTD son productos de bm00857 y bm00858	Mismas especies	Allí eran controles; no aportan explicación

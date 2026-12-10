@@ -1,0 +1,16 @@
+source	identifier	url	retrieved_utc	http_status	sha256	file
+bigg_universal_rxn	PSSA140	http://bigg.ucsd.edu/api/v2/universal/reactions/PSSA140	2026-11-10T01:56:33+00:00	200	fc24d5679add0ec77b3443e5ca00af63dad18c75c645882299cb5cb78acea59d	bigg_universal_rxn__PSSA140.json
+bigg_universal_rxn	PSSA160	http://bigg.ucsd.edu/api/v2/universal/reactions/PSSA160	2026-11-10T01:56:36+00:00	200	eb6b04fd26d3d846ac3b70e96a0083877332bc5d80fff7912f75b1eea0d297cf	bigg_universal_rxn__PSSA160.json
+bigg_universal_rxn	PSSA180	http://bigg.ucsd.edu/api/v2/universal/reactions/PSSA180	2026-11-10T01:56:37+00:00	200	318c5d33843b5eca097b31876cf3887b60f0a619bacb6a54f2228dd7a5e4aa43	bigg_universal_rxn__PSSA180.json
+bigg_universal_rxn	PSSA_SA	http://bigg.ucsd.edu/api/v2/universal/reactions/PSSA_SA	2026-11-10T01:56:38+00:00	200	ee279e2b3dcca954a0f17e2fbaba658fec1aa7e7b5d31b2769063621987fd75a	bigg_universal_rxn__PSSA_SA.json
+bigg_universal_met	cdpdag_SA	http://bigg.ucsd.edu/api/v2/universal/metabolites/cdpdag_SA	2026-11-10T01:56:40+00:00	200	b6a3e6371ec218c8b3c2019a8aafcb07c691f8c67ae38839a4323a0321edaccd	bigg_universal_met__cdpdag_SA.json
+bigg_universal_met	cdpdhdecg	http://bigg.ucsd.edu/api/v2/universal/metabolites/cdpdhdecg	2026-11-10T01:56:41+00:00	200	a5c01e03e789655f67c57ca6e5f44218b138a90565a06173ea86b8b338d4fcb9	bigg_universal_met__cdpdhdecg.json
+bigg_universal_met	cdpdodecg	http://bigg.ucsd.edu/api/v2/universal/metabolites/cdpdodecg	2026-11-10T01:56:42+00:00	200	cac4cafbee0194529db2c19022b6d70810fde4c3da3f219d57048a02b86bc45f	bigg_universal_met__cdpdodecg.json
+bigg_universal_met	cdpdtdecg	http://bigg.ucsd.edu/api/v2/universal/metabolites/cdpdtdecg	2026-11-10T01:56:43+00:00	200	1716b7d68717ba312d5b6fee2773e6cf9a57fac348224fe7a2a4a4d71c58fd0e	bigg_universal_met__cdpdtdecg.json
+bigg_universal_met	cmp	http://bigg.ucsd.edu/api/v2/universal/metabolites/cmp	2026-11-10T01:56:44+00:00	200	b632e45c5947ceba103644700634d1d1c4477f2d4e6eea43a87d5d928f2966bb	bigg_universal_met__cmp.json
+bigg_universal_met	h	http://bigg.ucsd.edu/api/v2/universal/metabolites/h	2026-11-10T01:56:46+00:00	200	80324a2eff608d41a42be01380ceb5c1154cce77c6bc58d6bc840d4e085b2657	bigg_universal_met__h.json
+bigg_universal_met	ps140	http://bigg.ucsd.edu/api/v2/universal/metabolites/ps140	2026-11-10T01:56:47+00:00	200	9bee1eda0e057f1b1776d8eddbbbf40c8c444b291668d7a4baa3c21c22d86db6	bigg_universal_met__ps140.json
+bigg_universal_met	ps160	http://bigg.ucsd.edu/api/v2/universal/metabolites/ps160	2026-11-10T01:56:49+00:00	200	2c1fc03a5af5b4b2788cc01405fc3a0e563e0f0ad571d89175595fb49e1491c8	bigg_universal_met__ps160.json
+bigg_universal_met	ps180	http://bigg.ucsd.edu/api/v2/universal/metabolites/ps180	2026-11-10T01:56:50+00:00	200	66e9bae768d9d702bde8da379a4edb24a8b78f88b8ee233b49409243c5fa01b2	bigg_universal_met__ps180.json
+bigg_universal_met	ps_SA	http://bigg.ucsd.edu/api/v2/universal/metabolites/ps_SA	2026-11-10T01:56:51+00:00	200	fbb1799e432c9c8f39722f298b6cca7d887c13d60af90c902975f331f5c3a0ca	bigg_universal_met__ps_SA.json
+bigg_universal_met	ser__L	http://bigg.ucsd.edu/api/v2/universal/metabolites/ser__L	2026-11-10T01:56:53+00:00	200	119a241ff68807529fe74e090f8276c12bbe7b158407d81df97b52da77871e85	bigg_universal_met__ser__L.json

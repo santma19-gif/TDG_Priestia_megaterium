@@ -1,0 +1,20 @@
+categoria_principal	nombre	1a	1b	1c	1_indeterminado	2	3	4	total
+CARB	Metabolismo de carbohidratos	0	0	0	0	9	0	0	9
+AA	Metabolismo de aminoácidos	0	0	2	0	4	0	1	7
+NUC	Metabolismo de nucleótidos	0	0	1	0	1	0	0	2
+LIP	Metabolismo de lípidos	0	0	0	0	0	0	0	0
+COF	Metabolismo de cofactores y vitaminas	0	0	0	0	5	0	0	5
+OMET	Metabolismo energético, redox y de otros compuestos (C, N, P, S)	0	0	0	0	15	1	2	18
+PARED	Pared celular y envoltura	3	0	2	0	7	1	2	15
+TRANS	Transporte de nutrientes, metabolitos e iones	1	0	2	0	16	3	3	25
+REG	Regulación y señalización	0	0	8	0	11	0	1	20
+ESTRES	Estrés y respuesta ambiental	1	0	1	0	1	0	3	6
+ESPOR	Esporulación y germinación	0	1	5	0	1	0	0	7
+MOTIL	Motilidad, quimiotaxis y estructuras celulares	1	1	1	0	0	0	0	3
+COMP	Competencia y comunicación celular	0	0	2	0	0	0	0	2
+DEFENSA	Defensa, antagonismo y resistencia	1	0	4	0	4	0	0	9
+INFO	Replicación, reparación, expresión génica y división	0	0	0	0	0	0	0	0
+MOVIL	Elementos móviles, fagos y transferencia genética	0	1	0	0	1	0	1	3
+OTRAS	Otras funciones (actividad general sin sustrato o proceso definido)	0	0	3	0	5	0	1	9
+DESC	Función desconocida o insuficientemente caracterizada	3	128	27	5	41	1	17	222
+TOTAL		10	131	58	5	121	6	31	362

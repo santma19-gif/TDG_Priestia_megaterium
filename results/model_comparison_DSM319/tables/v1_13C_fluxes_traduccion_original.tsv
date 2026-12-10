@@ -1,0 +1,33 @@
+modelo	n_tabla3	reaccion	exp_13C_pct	fva100_min	fva100_max	fva90_min	fva90_max	ancho_fva90	dentro_fva100	dentro_fva90	pfba_pct	error_pfba_pct	articulo_FVA_pct	articulo_FVA90_pct	n_reacciones_modelo
+iJA1121	1	G6P <-> F6P	31.0	-1.24	98.0	-61.12	98.88	160.0	si	si	98.0	67.0	-1.3 a inf	-11.4 a inf	2
+iJA1121	2	Glucosa -> G6P	100.0	0.0	99.24	0.0	100.0	100.0	no	si	99.24	-0.76	0 a 99.2	0 a 100	3
+iJA1121	3	2PG <-> PEP	159.0	180.75	185.22	142.67	226.7	84.03	no	si	180.75	21.75	182 a 187	143 a 229	1
+iJA1121	4	PEP -> piruvato	155.0	177.1	871.35	139.39	1072.21	932.83	no	si	177.1	22.1	0 a 902	0 a 1083	15
+iJA1121	5	E4P + X5P <-> GAP + F6P (transcetolasa)	21.0	-1.68	-1.68	-41.51	18.49	60.0	no	no	-1.68	-22.68	0.69	-19 a 41	1
+iJA1121	6	GAP + S7P <-> E4P + F6P (transaldolasa)	21.0	-0.14	-0.14	-40.13	19.87	60.0	no	no	-0.14	-21.14	0.69	-19 a 41	1
+iJA1121	7	GAP -> 2PG (tramo glucolítico; 3PG<->2PG en tabla 3)	157.0	180.75	185.22	142.67	226.7	84.03	no	si	180.75	23.75	181 a 186	142 a 228	1
+iJA1121	8	F6P -> GAP (FBP aldolasa en la figura)	75.0	-0.0	94.39	-16.24	134.95	151.19	si	si	94.39	19.39	0 a 94	-16 a 136	1
+iJA1121	9	X5P + R5P <-> GAP + S7P (transcetolasa)	22.0	-0.14	-0.14	-40.13	19.87	60.0	no	no	-0.14	-22.14	0.69	-19 a 41	1
+iJA1121	10	piruvato -> acetil-CoA	114.0	0.0	inf	0.0	inf	inf	si	si	0.0	-114.0	0 a inf	0 a inf	2
+iJA1121	11	acetil-CoA <-> acetato	10.0	0.0	0.0	0.0	40.0	40.0	no	si	0.0	-10.0	0	0 a 20	1
+iJA1121	12	piruvato -> OAA (piruvato carboxilasa)	57.0	0.0	0.0	0.0	40.0	40.0	no	no	0.0	-57.0	0 a 0.001	0 a 41	1
+iJA1121	13	OAA + acetil-CoA <-> citrato	90.0	-562.62	136.11	-698.35	182.5	880.85	si	si	131.64	41.64	-585 a 146	-723 a 193	1
+iJA1121	14	fumarato <-> malato	82.0	140.67	inf	66.6	inf	inf	no	si	140.67	58.67	151 a inf	75 a inf	1
+iJA1121	15	malato -> piruvato (enzima málica)	38.0	0.0	694.25	0.0	852.83	852.83	si	si	0.0	-38.0	0 a 727	0 a 888	1
+iJA1121	16	OAA -> PEP (PEPCK)	0.0	0.0	694.25	0.0	852.83	852.83	si	si	0.0	0.0	0 a 727	0 a 888	1
+gapseq_DSM319	1	G6P <-> F6P	31.0	-3.23	96.78	-237.8	179.71	417.51	si	si	90.67	59.67			3
+gapseq_DSM319	2	Glucosa -> G6P	100.0	0.0	100.0	0.0	182.62	182.62	si	si	93.89	-6.11			12
+gapseq_DSM319	3	2PG <-> PEP	159.0	153.58	161.05	20.24	275.07	254.83	si	si	153.68	-5.32			1
+gapseq_DSM319	4	PEP -> piruvato	155.0	99.99	117.52	-140.0	293.49	433.49	no	si	110.15	-44.85			24
+gapseq_DSM319	5	E4P + X5P <-> GAP + F6P (transcetolasa)	21.0	-4.52	-0.79	-60.66	79.93	140.59	no	si	-4.47	-25.47			2
+gapseq_DSM319	6	GAP + S7P <-> E4P + F6P (transaldolasa)	21.0	-52.13	3.39	-221.97	83.69	305.66	no	si	-0.3	-21.3			1
+gapseq_DSM319	7	GAP -> 2PG (tramo glucolítico; 3PG<->2PG en tabla 3)	157.0	153.58	161.05	18.27	183.25	164.98	si	si	153.68	-3.32			1
+gapseq_DSM319	8	F6P -> GAP (FBP aldolasa en la figura)	75.0	38.05	90.09	-130.75	256.14	386.89	si	si	83.68	8.68			2
+gapseq_DSM319	9	X5P + R5P <-> GAP + S7P (transcetolasa)	22.0	-inf	inf	-inf	inf	inf	si	si	-0.3	-22.3			1
+gapseq_DSM319	10	piruvato -> acetil-CoA	114.0	-45.79	99.6	-163.49	247.94	411.44	no	si	79.47	-34.53			3
+gapseq_DSM319	11	acetil-CoA <-> acetato	10.0	0.0	0.0	0.0	41.25	41.25	no	si	0.0	-10.0			1
+gapseq_DSM319	12	piruvato -> OAA (piruvato carboxilasa)	57.0	0.0	0.0	0.0	165.0	165.0	no	si	0.0	-57.0			1
+gapseq_DSM319	13	OAA + acetil-CoA <-> citrato	90.0	0.0	67.26	0.0	190.53	190.53	no	si	59.05	-30.95			1
+gapseq_DSM319	14	fumarato <-> malato	82.0	50.28	inf	-56.33	inf	inf	si	si	50.38	-31.62			1
+gapseq_DSM319	15	malato -> piruvato (enzima málica)	38.0	0.0	17.52	0.0	268.49	268.49	no	si	0.0	-38.0			2
+gapseq_DSM319	16	OAA -> PEP (PEPCK)	0.0	-52.69	-35.16	-297.48	136.01	433.49	no	si	-35.17	-35.17			1

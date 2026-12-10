@@ -1,0 +1,291 @@
+protein_id	cepa_origen	replicon	grupo	longitud_aa	clase	motivo_revision	marcas	motivo_clase	product
+QCY23311.1	NBRC	CP035094.1	cand_NBRC_cromosoma	595	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	sigma-54-dependent transcriptional regulator
+QCY23355.1	NBRC	CP035094.1	cand_NBRC_cromosoma	912	1c	subtipo_1c		cadena sobre el ruido en el locus correspondiente	hypothetical protein
+QCY24069.1	NBRC	CP035094.1	cand_NBRC_cromosoma	500	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	glycosyltransferase family 2 protein
+QCY24071.1	NBRC	CP035094.1	cand_NBRC_cromosoma	546	1a	varias_cadenas_en_locus,cobertura_parcial	homólogos_en_otros_loci,varias_cadenas_en_locus,cobertura_parcial	cadena sobre el ruido en el locus correspondiente	flagellin
+QCY24077.1	NBRC	CP035094.1	cand_NBRC_cromosoma	733	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	DUF2974 domain-containing protein
+QCY24094.1	NBRC	CP035094.1	cand_NBRC_cromosoma	261	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	glycosyltransferase family 2 protein
+QCY24095.1	NBRC	CP035094.1	cand_NBRC_cromosoma	355	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	glycosyltransferase family 1 protein
+QCY24105.1	NBRC	CP035094.1	cand_NBRC_cromosoma	319	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	teichoic acids export ABC transporter ATP-binding subunit TagH
+QCY24117.1	NBRC	CP035094.1	cand_NBRC_cromosoma	195	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	acyltransferase
+QCY24119.1	NBRC	CP035094.1	cand_NBRC_cromosoma	387	1a	mejor_cadena_global_fuera_del_locus	homólogos_en_otros_loci,mejor_cadena_global_fuera_del_locus	cadena sobre el ruido en el locus correspondiente	glycosyltransferase family 1 protein
+QCY24391.1	NBRC	CP035094.1	cand_NBRC_cromosoma	492	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	sodium/proline symporter PutP
+QCY24565.1	NBRC	CP035094.1	cand_NBRC_cromosoma	358	1c	subtipo_1c,cobertura_parcial	homólogos_en_otros_loci,cobertura_parcial	cadena sobre el ruido en el locus correspondiente	peptidase
+QCY24579.1	NBRC	CP035094.1	cand_NBRC_cromosoma	174	1b	cobertura_parcial	cobertura_parcial	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+QCY24582.1	NBRC	CP035094.1	cand_NBRC_cromosoma	78	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+QCY24603.1	NBRC	CP035094.1	cand_NBRC_cromosoma	153	1b	cobertura_parcial	cobertura_parcial	cadena sobre el ruido en el locus correspondiente	GNAT family N-acetyltransferase
+QCY24604.1	NBRC	CP035094.1	cand_NBRC_cromosoma	77	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+QCY24610.1	NBRC	CP035094.1	cand_NBRC_cromosoma	297	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	AraC family transcriptional regulator
+QCY24642.1	NBRC	CP035094.1	cand_NBRC_cromosoma	158	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	hypothetical protein
+QCY24644.1	NBRC	CP035094.1	cand_NBRC_cromosoma	100	1b	varias_cadenas_en_locus	varias_cadenas_en_locus	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+QCY24676.1	NBRC	CP035094.1	cand_NBRC_cromosoma	462	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	PLP-dependent aminotransferase family protein
+QCY24716.1	NBRC	CP035094.1	cand_NBRC_cromosoma	280	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	PLDc_N domain-containing protein
+QCY24717.1	NBRC	CP035094.1	cand_NBRC_cromosoma	132	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY28202.1	NBRC	CP035094.1	cand_NBRC_cromosoma	144	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	aspartyl-phosphate phosphatase Spo0E family protein
+QCY24720.1	NBRC	CP035094.1	cand_NBRC_cromosoma	561	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY24721.1	NBRC	CP035094.1	cand_NBRC_cromosoma	47	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	DNA-binding anti-repressor SinI
+QCY24725.1	NBRC	CP035094.1	cand_NBRC_cromosoma	61	4	clase_4	homólogos_en_otros_loci,proteína_corta	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	hypothetical protein
+QCY24732.1	NBRC	CP035094.1	cand_NBRC_cromosoma	74	4	clase_4	homólogos_en_otros_loci,proteína_corta	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	hypothetical protein
+QCY24737.1	NBRC	CP035094.1	cand_NBRC_cromosoma	79	4	clase_4	homólogos_en_otros_loci,duplicado_en_origen,proteína_corta	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	hypothetical protein
+QCY24739.1	NBRC	CP035094.1	cand_NBRC_cromosoma	146	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	aspartyl-phosphate phosphatase Spo0E family protein
+QCY24740.1	NBRC	CP035094.1	cand_NBRC_cromosoma	60	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY24753.1	NBRC	CP035094.1	cand_NBRC_cromosoma	383	4	clase_4	homólogos_en_otros_loci	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	IS3 family transposase
+QCY24755.1	NBRC	CP035094.1	cand_NBRC_cromosoma	87	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY24756.1	NBRC	CP035094.1	cand_NBRC_cromosoma	237	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	DUF4386 domain-containing protein
+QCY24757.1	NBRC	CP035094.1	cand_NBRC_cromosoma	389	4	clase_4	homólogos_en_otros_loci,patrón_multicopia,duplicado_en_origen	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	transposase
+QCY24759.1	NBRC	CP035094.1	cand_NBRC_cromosoma	131	4	clase_4	duplicado_en_origen	sin intervalo, sin proyección y sin homólogos significativos	transposase
+QCY24771.1	NBRC	CP035094.1	cand_NBRC_cromosoma	139	4	clase_4	homólogos_en_otros_loci	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	hypothetical protein
+QCY24773.1	NBRC	CP035094.1	cand_NBRC_cromosoma	74	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	DUF1450 domain-containing protein
+QCY24774.1	NBRC	CP035094.1	cand_NBRC_cromosoma	320	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	cupin
+QCY24781.1	NBRC	CP035094.1	cand_NBRC_cromosoma	370	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	DUF1311 domain-containing protein
+QCY24786.1	NBRC	CP035094.1	cand_NBRC_cromosoma	58	4	clase_4	homólogos_en_otros_loci,proteína_corta	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	aspartyl-phosphate phosphatase Spo0E family protein
+QCY28204.1	NBRC	CP035094.1	cand_NBRC_cromosoma	185	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY24790.1	NBRC	CP035094.1	cand_NBRC_cromosoma	421	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	Y-family DNA polymerase
+QCY24791.1	NBRC	CP035094.1	cand_NBRC_cromosoma	110	1b	cobertura_parcial,mejor_cadena_global_fuera_del_locus	homólogos_en_otros_loci,mejor_cadena_global_fuera_del_locus,cobertura_parcial	cadena sobre el ruido en el locus correspondiente	YolD-like family protein
+QCY24819.1	NBRC	CP035094.1	cand_NBRC_cromosoma	368	1c	subtipo_1c,cobertura_parcial,mejor_cadena_global_fuera_del_locus	homólogos_en_otros_loci,mejor_cadena_global_fuera_del_locus,cobertura_parcial	cadena sobre el ruido en el locus correspondiente	peptidase
+QCY24849.1	NBRC	CP035094.1	cand_NBRC_cromosoma	1119	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	glycosyltransferase
+QCY24863.1	NBRC	CP035094.1	cand_NBRC_cromosoma	233	4	clase_4		solo señal cercana al ruido en el locus correspondiente	hypothetical protein
+QCY25036.1	NBRC	CP035094.1	cand_NBRC_cromosoma	454	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	HAMP domain-containing histidine kinase
+QCY25121.1	NBRC	CP035094.1	cand_NBRC_cromosoma	371	4	clase_4	homólogos_en_otros_loci	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	site-specific integrase
+QCY25122.1	NBRC	CP035094.1	cand_NBRC_cromosoma	96	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	DUF1827 family protein
+QCY28218.1	NBRC	CP035094.1	cand_NBRC_cromosoma	141	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25123.1	NBRC	CP035094.1	cand_NBRC_cromosoma	116	4	clase_4	homólogos_en_otros_loci	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	XRE family transcriptional regulator
+QCY25124.1	NBRC	CP035094.1	cand_NBRC_cromosoma	89	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	XRE family transcriptional regulator
+QCY25125.1	NBRC	CP035094.1	cand_NBRC_cromosoma	89	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	group-specific protein
+QCY25126.1	NBRC	CP035094.1	cand_NBRC_cromosoma	239	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	phage regulatory protein
+QCY25128.1	NBRC	CP035094.1	cand_NBRC_cromosoma	62	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	DUF4177 domain-containing protein
+QCY28220.1	NBRC	CP035094.1	cand_NBRC_cromosoma	145	1b	cobertura_parcial	cobertura_parcial	cadena sobre el ruido en el locus correspondiente	transcriptional regulator
+QCY25132.1	NBRC	CP035094.1	cand_NBRC_cromosoma	121	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25134.1	NBRC	CP035094.1	cand_NBRC_cromosoma	176	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY28221.1	NBRC	CP035094.1	cand_NBRC_cromosoma	144	4	clase_4	homólogos_en_otros_loci	proyección BLASTn sin cadena por encima del ruido	hypothetical protein
+QCY25136.1	NBRC	CP035094.1	cand_NBRC_cromosoma	75	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25137.1	NBRC	CP035094.1	cand_NBRC_cromosoma	106	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	HNH endonuclease
+QCY25138.1	NBRC	CP035094.1	cand_NBRC_cromosoma	111	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25139.1	NBRC	CP035094.1	cand_NBRC_cromosoma	552	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	terminase large subunit
+QCY28222.1	NBRC	CP035094.1	cand_NBRC_cromosoma	368	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	phage portal protein
+QCY25140.1	NBRC	CP035094.1	cand_NBRC_cromosoma	260	4	clase_4	homólogos_en_otros_loci,patrón_multicopia	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	Clp protease ClpP
+QCY25141.1	NBRC	CP035094.1	cand_NBRC_cromosoma	383	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	phage major capsid protein
+QCY25142.1	NBRC	CP035094.1	cand_NBRC_cromosoma	99	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	phage gp6-like head-tail connector protein
+QCY25143.1	NBRC	CP035094.1	cand_NBRC_cromosoma	122	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	phage head-tail adapter protein
+QCY25144.1	NBRC	CP035094.1	cand_NBRC_cromosoma	130	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25145.1	NBRC	CP035094.1	cand_NBRC_cromosoma	124	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25146.1	NBRC	CP035094.1	cand_NBRC_cromosoma	202	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	phage tail protein
+QCY25147.1	NBRC	CP035094.1	cand_NBRC_cromosoma	63	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25148.1	NBRC	CP035094.1	cand_NBRC_cromosoma	118	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25149.1	NBRC	CP035094.1	cand_NBRC_cromosoma	62	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25150.1	NBRC	CP035094.1	cand_NBRC_cromosoma	1243	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25151.1	NBRC	CP035094.1	cand_NBRC_cromosoma	157	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25152.1	NBRC	CP035094.1	cand_NBRC_cromosoma	485	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25153.1	NBRC	CP035094.1	cand_NBRC_cromosoma	498	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25154.1	NBRC	CP035094.1	cand_NBRC_cromosoma	358	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25155.1	NBRC	CP035094.1	cand_NBRC_cromosoma	898	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25156.1	NBRC	CP035094.1	cand_NBRC_cromosoma	193	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25159.1	NBRC	CP035094.1	cand_NBRC_cromosoma	272	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	toll/interleukin-1 receptor domain-containing protein
+QCY25161.1	NBRC	CP035094.1	cand_NBRC_cromosoma	267	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25162.1	NBRC	CP035094.1	cand_NBRC_cromosoma	311	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25164.1	NBRC	CP035094.1	cand_NBRC_cromosoma	293	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	GNAT family N-acetyltransferase
+QCY25184.1	NBRC	CP035094.1	cand_NBRC_cromosoma	369	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	spore gernimation protein
+QCY25187.1	NBRC	CP035094.1	cand_NBRC_cromosoma	94	1c	subtipo_1c	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+QCY25200.1	NBRC	CP035094.1	cand_NBRC_cromosoma	184	4	clase_4		solo señal cercana al ruido en el locus correspondiente	hypothetical protein
+QCY25204.1	NBRC	CP035094.1	cand_NBRC_cromosoma	234	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	glycosyltransferase family 2 protein
+QCY25205.1	NBRC	CP035094.1	cand_NBRC_cromosoma	379	1b	cobertura_parcial	homólogos_en_otros_loci,cobertura_parcial	cadena sobre el ruido en el locus correspondiente	glycosyltransferase family 1 protein
+QCY25378.1	NBRC	CP035094.1	cand_NBRC_cromosoma	133	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	hypothetical protein
+QCY25432.1	NBRC	CP035094.1	cand_NBRC_cromosoma	167	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	peroxiredoxin family protein
+QCY25437.1	NBRC	CP035094.1	cand_NBRC_cromosoma	246	4	clase_4	homólogos_en_otros_loci	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	SDR family oxidoreductase
+QCY25438.1	NBRC	CP035094.1	cand_NBRC_cromosoma	287	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	SDR family oxidoreductase
+QCY25442.1	NBRC	CP035094.1	cand_NBRC_cromosoma	259	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25448.1	NBRC	CP035094.1	cand_NBRC_cromosoma	64	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25449.1	NBRC	CP035094.1	cand_NBRC_cromosoma	218	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	PRK06696 family protein
+QCY25450.1	NBRC	CP035094.1	cand_NBRC_cromosoma	72	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25452.1	NBRC	CP035094.1	cand_NBRC_cromosoma	84	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25460.1	NBRC	CP035094.1	cand_NBRC_cromosoma	132	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	MerR family transcriptional regulator
+QCY28233.1	NBRC	CP035094.1	cand_NBRC_cromosoma	95	4	clase_4	proteína_corta	proyección BLASTn sin cadena por encima del ruido	hypothetical protein
+QCY25466.1	NBRC	CP035094.1	cand_NBRC_cromosoma	79	4	clase_4	homólogos_en_otros_loci,proteína_corta	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	hypothetical protein
+QCY25467.1	NBRC	CP035094.1	cand_NBRC_cromosoma	43	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	DNA-binding anti-repressor SinI
+QCY25468.1	NBRC	CP035094.1	cand_NBRC_cromosoma	237	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25472.1	NBRC	CP035094.1	cand_NBRC_cromosoma	78	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25474.1	NBRC	CP035094.1	cand_NBRC_cromosoma	221	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25517.1	NBRC	CP035094.1	cand_NBRC_cromosoma	449	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	ethanolamine permease
+QCY25546.1	NBRC	CP035094.1	cand_NBRC_cromosoma	383	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado,duplicado_en_origen	intervalo entre anclas sin cadena por encima del ruido	IS3 family transposase
+QCY25662.1	NBRC	CP035094.1	cand_NBRC_cromosoma	125	1c	subtipo_1c		cadena sobre el ruido en el locus correspondiente	hypothetical protein
+QCY25710.1	NBRC	CP035094.1	cand_NBRC_cromosoma	235	1c	subtipo_1c		cadena sobre el ruido en el locus correspondiente	peptidase E
+QCY25722.1	NBRC	CP035094.1	cand_NBRC_cromosoma	708	1c	subtipo_1c		cadena sobre el ruido en el locus correspondiente	hypothetical protein
+QCY28242.1	NBRC	CP035094.1	cand_NBRC_cromosoma	68	4	clase_4	proteína_corta	solo señal cercana al ruido en el locus correspondiente	hypothetical protein
+QCY25790.1	NBRC	CP035094.1	cand_NBRC_cromosoma	70	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25791.1	NBRC	CP035094.1	cand_NBRC_cromosoma	130	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	DUF3888 domain-containing protein
+QCY25792.1	NBRC	CP035094.1	cand_NBRC_cromosoma	156	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY25798.1	NBRC	CP035094.1	cand_NBRC_cromosoma	115	1c	subtipo_1c,mejor_cadena_global_fuera_del_locus	homólogos_en_otros_loci,mejor_cadena_global_fuera_del_locus	cadena sobre el ruido en el locus correspondiente	DUF805 domain-containing protein
+QCY28250.1	NBRC	CP035094.1	cand_NBRC_cromosoma	97	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	DUF4183 domain-containing protein
+QCY25871.1	NBRC	CP035094.1	cand_NBRC_cromosoma	84	1b	cobertura_parcial	cobertura_parcial,proteína_corta	cadena sobre el ruido en el locus correspondiente	DUF4183 domain-containing protein
+QCY28252.1	NBRC	CP035094.1	cand_NBRC_cromosoma	507	1c	subtipo_1c		cadena sobre el ruido en el locus correspondiente	AbgT family transporter
+QCY25991.1	NBRC	CP035094.1	cand_NBRC_cromosoma	174	1b	cobertura_parcial	cobertura_parcial	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+QCY26225.1	NBRC	CP035094.1	cand_NBRC_cromosoma	151	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	hypothetical protein
+QCY28257.1	NBRC	CP035094.1	cand_NBRC_cromosoma	72	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+QCY26305.1	NBRC	CP035094.1	cand_NBRC_cromosoma	627	1b	cobertura_parcial,mejor_cadena_global_fuera_del_locus	homólogos_en_otros_loci,mejor_cadena_global_fuera_del_locus,cobertura_parcial	cadena sobre el ruido en el locus correspondiente	PTS beta-glucoside transporter subunit EIIBCA
+QCY26317.1	NBRC	CP035094.1	cand_NBRC_cromosoma	526	1b	patrón_multicopia,cobertura_parcial	homólogos_en_otros_loci,patrón_multicopia,cobertura_parcial	cadena sobre el ruido en el locus correspondiente	diguanylate cyclase
+QCY26424.1	NBRC	CP035094.1	cand_NBRC_cromosoma	162	1c	subtipo_1c		cadena sobre el ruido en el locus correspondiente	DUF2500 domain-containing protein
+QCY26460.1	NBRC	CP035094.1	cand_NBRC_cromosoma	283	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	recombinase XerC
+QCY26498.1	NBRC	CP035094.1	cand_NBRC_cromosoma	66	4	clase_4	homólogos_en_otros_loci,proteína_corta	solo señal cercana al ruido en el locus correspondiente	hypothetical protein
+QCY26499.1	NBRC	CP035094.1	cand_NBRC_cromosoma	302	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	DMT family transporter
+QCY26500.1	NBRC	CP035094.1	cand_NBRC_cromosoma	263	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	amidohydrolase
+QCY26505.1	NBRC	CP035094.1	cand_NBRC_cromosoma	347	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	PAS domain S-box protein
+QCY26511.1	NBRC	CP035094.1	cand_NBRC_cromosoma	79	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado,duplicado_en_origen,proteína_corta	intervalo entre anclas sin cadena por encima del ruido	hypothetical protein
+QCY26515.1	NBRC	CP035094.1	cand_NBRC_cromosoma	70	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado,proteína_corta	intervalo entre anclas sin cadena por encima del ruido	hypothetical protein
+QCY26520.1	NBRC	CP035094.1	cand_NBRC_cromosoma	163	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	DinB family protein
+QCY26521.1	NBRC	CP035094.1	cand_NBRC_cromosoma	185	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	isochorismatase family protein
+QCY26536.1	NBRC	CP035094.1	cand_NBRC_cromosoma	92	4	clase_4	homólogos_en_otros_loci,proteína_corta	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	transcriptional regulator
+QCY26542.1	NBRC	CP035094.1	cand_NBRC_cromosoma	96	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY26543.1	NBRC	CP035094.1	cand_NBRC_cromosoma	55	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY26570.1	NBRC	CP035094.1	cand_NBRC_cromosoma	353	4	clase_4	homólogos_en_otros_loci	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	mechanosensitive ion channel
+QCY26571.1	NBRC	CP035094.1	cand_NBRC_cromosoma	100	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY28269.1	NBRC	CP035094.1	cand_NBRC_cromosoma	127	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY26578.1	NBRC	CP035094.1	cand_NBRC_cromosoma	106	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY26584.1	NBRC	CP035094.1	cand_NBRC_cromosoma	249	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	ABC transporter permease
+QCY26586.1	NBRC	CP035094.1	cand_NBRC_cromosoma	117	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	DUF1048 domain-containing protein
+QCY26587.1	NBRC	CP035094.1	cand_NBRC_cromosoma	99	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY26588.1	NBRC	CP035094.1	cand_NBRC_cromosoma	99	4	clase_4	homólogos_en_otros_loci,proteína_corta	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	hypothetical protein
+QCY26589.1	NBRC	CP035094.1	cand_NBRC_cromosoma	223	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY26590.1	NBRC	CP035094.1	cand_NBRC_cromosoma	70	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+QCY26688.1	NBRC	CP035094.1	cand_NBRC_cromosoma	90	1c	subtipo_1c	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente	DUF3973 domain-containing protein
+QCY26692.1	NBRC	CP035094.1	cand_NBRC_cromosoma	295	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado,duplicado_en_origen	intervalo entre anclas sin cadena por encima del ruido	IS3 family transposase
+QCY26824.1	NBRC	CP035094.1	cand_NBRC_cromosoma	680	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	catalase
+QCY27346.1	NBRC	CP035094.1	cand_NBRC_cromosoma	601	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	vitamin B12-dependent ribonucleotide reductase
+QCY27347.1	NBRC	CP035094.1	cand_NBRC_cromosoma	263	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	ribonucleotide reductase
+QCY27362.1	NBRC	CP035094.1	cand_NBRC_cromosoma	117	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	hypothetical protein
+QCY27646.1	NBRC	CP035094.1	cand_NBRC_cromosoma	80	1c	subtipo_1c,patrón_multicopia,señal_1c_en_HSP_débil	homólogos_en_otros_loci,patrón_multicopia,señal_1c_en_HSP_débil,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+QCY28022.1	NBRC	CP035094.1	cand_NBRC_cromosoma	140	1b	varias_cadenas_en_locus	homólogos_en_otros_loci,varias_cadenas_en_locus	cadena sobre el ruido en el locus correspondiente	XRE family transcriptional regulator
+QCY28308.1	NBRC	CP035094.1	cand_NBRC_cromosoma	230	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	glycosyltransferase family 2 protein
+QCY28105.1	NBRC	CP035094.1	cand_NBRC_cromosoma	122	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	hypothetical protein
+ADF37541.1	DSM	CP001982.1	cand_DSM	232	1c	subtipo_1c		cadena sobre el ruido en el locus correspondiente	transcriptional regulator Fnr (anaerobic regulatory protein)
+ADF37737.1	DSM	CP001982.1	cand_DSM	97	1c	subtipo_1c	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF37738.1	DSM	CP001982.1	cand_DSM	66	1c	subtipo_1c	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF37775.1	DSM	CP001982.1	cand_DSM	45	1b	varias_cadenas_en_locus	varias_cadenas_en_locus,solo_CDS_hebra_opuesta,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF37827.1	DSM	CP001982.1	cand_DSM	37	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF37897.1	DSM	CP001982.1	cand_DSM	41	1a	varias_cadenas_en_locus	varias_cadenas_en_locus,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF37946.1	DSM	CP001982.1	cand_DSM	93	1a	varias_cadenas_en_locus	homólogos_en_otros_loci,varias_cadenas_en_locus,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF37957.1	DSM	CP001982.1	cand_DSM	139	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	putative peptidoglycan binding domain protein
+ADF37958.1	DSM	CP001982.1	cand_DSM	44	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	conserved hypothetical protein
+ADF37971.1	DSM	CP001982.1	cand_DSM	97	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado,proteína_corta	intervalo entre anclas sin cadena por encima del ruido	hypothetical protein
+ADF37972.1	DSM	CP001982.1	cand_DSM	184	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	serine acetyltransferase (SAT)
+ADF37973.1	DSM	CP001982.1	cand_DSM	129	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	hypothetical protein
+ADF37978.1	DSM	CP001982.1	cand_DSM	333	1a	patrón_multicopia,cobertura_parcial,mejor_cadena_global_fuera_del_locus	homólogos_en_otros_loci,patrón_multicopia,mejor_cadena_global_fuera_del_locus,cobertura_parcial	cadena sobre el ruido en el locus correspondiente	glycosyl transferase, family 2
+ADF37979.1	DSM	CP001982.1	cand_DSM	303	1a	mejor_cadena_global_fuera_del_locus	homólogos_en_otros_loci,mejor_cadena_global_fuera_del_locus	cadena sobre el ruido en el locus correspondiente	glycosyl transferase, family 2
+ADF37981.1	DSM	CP001982.1	cand_DSM	378	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	glycosyl transferase, group 1
+ADF37982.1	DSM	CP001982.1	cand_DSM	472	4	clase_4	homólogos_en_otros_loci	solo señal cercana al ruido en el locus correspondiente	polysaccharide biosynthesis protein
+ADF38115.1	DSM	CP001982.1	cand_DSM	55	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF38250.1	DSM	CP001982.1	cand_DSM	64	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	conserved hypothetical protein
+ADF38273.1	DSM	CP001982.1	cand_DSM	46	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF38294.1	DSM	CP001982.1	cand_DSM	286	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	transcriptional regulator, LysR family
+ADF38296.1	DSM	CP001982.1	cand_DSM	49	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF38328.1	DSM	CP001982.1	cand_DSM	183	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	conserved hypothetical protein
+ADF38406.1	DSM	CP001982.1	cand_DSM	44	1_indeterminado	subtipo_indeterminado	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF38439.1	DSM	CP001982.1	cand_DSM	466	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	amino acid permease
+ADF38463.1	DSM	CP001982.1	cand_DSM	681	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	sigma-54 dependent transcriptional regulator
+ADF38465.1	DSM	CP001982.1	cand_DSM	69	1c	subtipo_1c	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF38467.1	DSM	CP001982.1	cand_DSM	149	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	acetyltransferase, GNAT family
+ADF38533.1	DSM	CP001982.1	cand_DSM	136	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	hypothetical protein
+ADF38586.1	DSM	CP001982.1	cand_DSM	96	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF38588.1	DSM	CP001982.1	cand_DSM	54	1b	patrón_multicopia	homólogos_en_otros_loci,patrón_multicopia,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF38597.1	DSM	CP001982.1	cand_DSM	399	4	clase_4	homólogos_en_otros_loci,patrón_multicopia	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	putative tetracycline resistance protein
+ADF38598.1	DSM	CP001982.1	cand_DSM	148	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	transcriptional regulator, MarR family
+ADF38606.1	DSM	CP001982.1	cand_DSM	109	4	clase_4	homólogos_en_otros_loci	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	conserved hypothetical protein
+ADF38608.1	DSM	CP001982.1	cand_DSM	261	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	transcriptional regulator, MerR family
+ADF38627.1	DSM	CP001982.1	cand_DSM	444	4	clase_4	homólogos_en_otros_loci,patrón_multicopia	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	major facilitator family transporter
+ADF38637.1	DSM	CP001982.1	cand_DSM	134	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	conserved hypothetical protein
+ADF38638.1	DSM	CP001982.1	cand_DSM	62	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+ADF38639.1	DSM	CP001982.1	cand_DSM	80	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+ADF38640.1	DSM	CP001982.1	cand_DSM	103	4	clase_4	homólogos_en_otros_loci	locus no evaluable; alguna fundadora significativa fuera del locus no está en CDS de socio RBH de otra proteína	putative membrane protein
+ADF38642.1	DSM	CP001982.1	cand_DSM	114	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+ADF38651.1	DSM	CP001982.1	cand_DSM	209	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	conserved hypothetical protein
+ADF38662.1	DSM	CP001982.1	cand_DSM	283	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	conserved hypothetical protein
+ADF38674.1	DSM	CP001982.1	cand_DSM	223	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+ADF38675.1	DSM	CP001982.1	cand_DSM	119	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+ADF38676.1	DSM	CP001982.1	cand_DSM	186	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+ADF38684.1	DSM	CP001982.1	cand_DSM	248	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	putative glutamine amidotransferase
+ADF38690.1	DSM	CP001982.1	cand_DSM	335	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+ADF38971.1	DSM	CP001982.1	cand_DSM	206	1c	subtipo_1c		cadena sobre el ruido en el locus correspondiente	conserved hypothetical protein
+ADF38982.1	DSM	CP001982.1	cand_DSM	47	1_indeterminado	subtipo_indeterminado	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39048.1	DSM	CP001982.1	cand_DSM	48	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39057.1	DSM	CP001982.1	cand_DSM	129	1c	subtipo_1c	solo_CDS_hebra_opuesta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39105.1	DSM	CP001982.1	cand_DSM	425	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+ADF39106.1	DSM	CP001982.1	cand_DSM	163	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+ADF39107.1	DSM	CP001982.1	cand_DSM	96	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+ADF39108.1	DSM	CP001982.1	cand_DSM	81	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+ADF39158.1	DSM	CP001982.1	cand_DSM	108	1c	subtipo_1c		cadena sobre el ruido en el locus correspondiente	conserved hypothetical protein
+ADF39236.1	DSM	CP001982.1	cand_DSM	308	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	conserved hypothetical protein
+ADF39237.1	DSM	CP001982.1	cand_DSM	81	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+ADF39267.1	DSM	CP001982.1	cand_DSM	137	1c	subtipo_1c		cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39293.1	DSM	CP001982.1	cand_DSM	653	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	Translation elongation factor G
+ADF39319.1	DSM	CP001982.1	cand_DSM	158	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	acetyltransferase, GNAT family
+ADF39320.1	DSM	CP001982.1	cand_DSM	163	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	isochorismatase family protein
+ADF39466.1	DSM	CP001982.1	cand_DSM	483	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	amidohydrolase
+ADF39467.1	DSM	CP001982.1	cand_DSM	407	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	Putative Transport Protein (Major Facilitator Superfamily)
+ADF39512.1	DSM	CP001982.1	cand_DSM	288	1c	subtipo_1c,cobertura_parcial	homólogos_en_otros_loci,cobertura_parcial	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39514.1	DSM	CP001982.1	cand_DSM	644	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	bacillus transposase family protein
+ADF39572.1	DSM	CP001982.1	cand_DSM	149	1c	subtipo_1c,varias_cadenas_en_locus	varias_cadenas_en_locus	cadena sobre el ruido en el locus correspondiente	conserved hypothetical protein
+ADF39574.1	DSM	CP001982.1	cand_DSM	234	1a	cobertura_parcial	cobertura_parcial	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39597.1	DSM	CP001982.1	cand_DSM	184	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	conserved hypothetical protein
+ADF39602.1	DSM	CP001982.1	cand_DSM	140	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+ADF39603.1	DSM	CP001982.1	cand_DSM	488	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	iron permease, FTR1 family
+ADF39604.1	DSM	CP001982.1	cand_DSM	169	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	conserved hypothetical protein
+ADF39621.1	DSM	CP001982.1	cand_DSM	67	1c	subtipo_1c,mejor_cadena_global_fuera_del_locus	homólogos_en_otros_loci,mejor_cadena_global_fuera_del_locus,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39629.1	DSM	CP001982.1	cand_DSM	98	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	putative membrane protein
+ADF39630.1	DSM	CP001982.1	cand_DSM	210	4	clase_4		sin intervalo, sin proyección y sin homólogos significativos	methyltransferase
+ADF39635.1	DSM	CP001982.1	cand_DSM	72	1a	patrón_multicopia	homólogos_en_otros_loci,patrón_multicopia,proteína_corta	cadena sobre el ruido en el locus correspondiente	cold shock protein
+ADF39636.1	DSM	CP001982.1	cand_DSM	189	1c	subtipo_1c,varias_cadenas_en_locus,cobertura_parcial,señal_1c_en_HSP_débil	homólogos_en_otros_loci,varias_cadenas_en_locus,cobertura_parcial,señal_1c_en_HSP_débil	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39702.1	DSM	CP001982.1	cand_DSM	68	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39703.1	DSM	CP001982.1	cand_DSM	61	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	conserved hypothetical protein
+ADF39793.1	DSM	CP001982.1	cand_DSM	38	1_indeterminado	subtipo_indeterminado	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39817.1	DSM	CP001982.1	cand_DSM	242	1c	subtipo_1c		cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39863.1	DSM	CP001982.1	cand_DSM	47	1_indeterminado	subtipo_indeterminado	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39893.1	DSM	CP001982.1	cand_DSM	52	1c	subtipo_1c	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39902.1	DSM	CP001982.1	cand_DSM	429	1c	subtipo_1c,varias_cadenas_en_locus	homólogos_en_otros_loci,varias_cadenas_en_locus	cadena sobre el ruido en el locus correspondiente	N-acetylmuramoyl-L-alanine amidase cwlB (Cell wall hydrolase) (Autolysin)
+ADF39918.1	DSM	CP001982.1	cand_DSM	53	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39935.1	DSM	CP001982.1	cand_DSM	54	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF39937.1	DSM	CP001982.1	cand_DSM	140	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	hypothetical protein
+ADF39973.1	DSM	CP001982.1	cand_DSM	80	1c	subtipo_1c	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente	spore germination protein
+ADF39974.1	DSM	CP001982.1	cand_DSM	197	1c	subtipo_1c,varias_cadenas_en_locus	homólogos_en_otros_loci,varias_cadenas_en_locus	cadena sobre el ruido en el locus correspondiente	spore germination protein KB
+ADF40011.1	DSM	CP001982.1	cand_DSM	38	1b	varias_cadenas_en_locus	varias_cadenas_en_locus,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF40028.1	DSM	CP001982.1	cand_DSM	38	1b	patrón_multicopia	patrón_multicopia,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF40046.1	DSM	CP001982.1	cand_DSM	82	1c	subtipo_1c,patrón_multicopia	homólogos_en_otros_loci,patrón_multicopia,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF40066.1	DSM	CP001982.1	cand_DSM	109	4	clase_4	homólogos_en_otros_loci	solo señal cercana al ruido en el locus correspondiente	putative membrane protein
+ADF40099.1	DSM	CP001982.1	cand_DSM	460	1c	subtipo_1c,cobertura_parcial	cobertura_parcial	cadena sobre el ruido en el locus correspondiente	putative membrane protein
+ADF40103.1	DSM	CP001982.1	cand_DSM	197	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	putative lipoprotein
+ADF40111.1	DSM	CP001982.1	cand_DSM	104	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	hypothetical protein
+ADF40129.1	DSM	CP001982.1	cand_DSM	37	1_indeterminado	subtipo_indeterminado	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF40243.1	DSM	CP001982.1	cand_DSM	56	1b	patrón_multicopia	homólogos_en_otros_loci,patrón_multicopia,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF40252.1	DSM	CP001982.1	cand_DSM	55	4	clase_4	proteína_corta	sin intervalo, sin proyección y sin homólogos significativos	hypothetical protein
+ADF40269.1	DSM	CP001982.1	cand_DSM	213	1c	subtipo_1c,cobertura_parcial	cobertura_parcial	cadena sobre el ruido en el locus correspondiente	putative membrane protein
+ADF40270.1	DSM	CP001982.1	cand_DSM	168	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	ABC transporter, ATP-binding protein, C-terminal end
+ADF40297.1	DSM	CP001982.1	cand_DSM	300	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	transcriptional regulator, AraC family
+ADF40301.1	DSM	CP001982.1	cand_DSM	347	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	myo-inositol 2-dehydrogenase
+ADF40336.1	DSM	CP001982.1	cand_DSM	56	1b	cobertura_parcial	cobertura_parcial,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF40343.1	DSM	CP001982.1	cand_DSM	89	1c	subtipo_1c	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente	spore germination protein, putative
+ADF40345.1	DSM	CP001982.1	cand_DSM	434	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	transporter, major facilitator family
+ADF40387.1	DSM	CP001982.1	cand_DSM	337	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	LD-carboxypeptidase family protein
+ADF40437.1	DSM	CP001982.1	cand_DSM	39	1c	subtipo_1c	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente	neutral protease B
+ADF40443.1	DSM	CP001982.1	cand_DSM	221	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	shikimate 5-dehydrogenase
+ADF40460.1	DSM	CP001982.1	cand_DSM	65	1c	subtipo_1c	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente	arsenate reductase
+ADF40467.1	DSM	CP001982.1	cand_DSM	73	1c	subtipo_1c	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente	modulator protein RsbR
+ADF40468.1	DSM	CP001982.1	cand_DSM	138	1c	subtipo_1c,patrón_multicopia	homólogos_en_otros_loci,patrón_multicopia	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF40472.1	DSM	CP001982.1	cand_DSM	103	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	carboxymuconolactone decarboxylase family protein
+ADF40474.1	DSM	CP001982.1	cand_DSM	291	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	transcription regulatory protein, putative
+ADF40478.1	DSM	CP001982.1	cand_DSM	55	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	conserved hypothetical protein
+ADF40495.1	DSM	CP001982.1	cand_DSM	509	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	acetaldehyde dehydrogenase (acetylating)
+ADF40504.1	DSM	CP001982.1	cand_DSM	477	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	ethanolamine two-component sensor histidine kinase
+ADF40571.1	DSM	CP001982.1	cand_DSM	74	1b	varias_cadenas_en_locus	varias_cadenas_en_locus,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF40573.1	DSM	CP001982.1	cand_DSM	172	1c	subtipo_1c		cadena sobre el ruido en el locus correspondiente	putative lipoprotein
+ADF40603.1	DSM	CP001982.1	cand_DSM	106	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	conserved hypothetical protein
+ADF40607.1	DSM	CP001982.1	cand_DSM	93	1c	subtipo_1c,cobertura_parcial	cobertura_parcial,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF40643.1	DSM	CP001982.1	cand_DSM	44	4	clase_4	proteína_corta	solo señal cercana al ruido en el locus correspondiente	hypothetical protein
+ADF40657.1	DSM	CP001982.1	cand_DSM	418	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	glycosyl transferase, family 2
+ADF40661.1	DSM	CP001982.1	cand_DSM	449	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	hypothetical protein
+ADF40720.1	DSM	CP001982.1	cand_DSM	100	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	spore germination protein KB
+ADF40871.1	DSM	CP001982.1	cand_DSM	538	1c	subtipo_1c	homólogos_en_otros_loci	cadena sobre el ruido en el locus correspondiente	two-component sensor histidine kinase
+ADF41020.1	DSM	CP001982.1	cand_DSM	293	1c	subtipo_1c,varias_cadenas_en_locus	varias_cadenas_en_locus	cadena sobre el ruido en el locus correspondiente	DNA protecting protein DprA
+ADF41310.1	DSM	CP001982.1	cand_DSM	350	1c	subtipo_1c		cadena sobre el ruido en el locus correspondiente	ComG operon protein
+ADF41328.1	DSM	CP001982.1	cand_DSM	44	1c	subtipo_1c	homólogos_en_otros_loci,proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF41333.1	DSM	CP001982.1	cand_DSM	44	1c	subtipo_1c	proteína_corta	cadena sobre el ruido en el locus correspondiente	hypothetical protein
+ADF42006.1	DSM	CP001982.1	cand_DSM	312	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	glycosyl transferase, family 2
+ADF42008.1	DSM	CP001982.1	cand_DSM	111	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	putative membrane protein
+ADF42033.1	DSM	CP001982.1	cand_DSM	481	2	homólogo_fuera_no_ocupado	homólogos_en_otros_loci,patrón_multicopia,homólogo_fuera_no_ocupado	intervalo entre anclas sin cadena por encima del ruido	two-component sensor histidine kinase

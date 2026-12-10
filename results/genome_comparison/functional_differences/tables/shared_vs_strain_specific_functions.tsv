@@ -1,0 +1,847 @@
+tipo	id	categorias	nombres	descripcion	n_NBRC	clases_NBRC	en_proteoma_NBRC	n_DSM	clases_DSM	en_proteoma_DSM	en_candidatas	en_proteoma_de_la_otra_cepa
+KO	K00003	AA		Homoserine dehydrogenase	1	0:1	True	0		True	solo_NBRC	True
+KO	K00010	CARB	iolG	Involved in the oxidation of myo-inositol (MI) and D- chiro-inositol (DCI) to 2-keto-myo-inositol (2	0		True	1	2:1	True	solo_DSM	True
+KO	K00014	AA	aroE	Involved in the biosynthesis of the chorismate, which leads to the biosynthesis of aromatic amino ac	0		True	1	1c:1	True	solo_DSM	True
+KO	K00302	OMET		2Fe-2S iron-sulfur cluster binding domain	2	0:2	True	0		False	solo_NBRC	False
+KO	K00355	OMET		Flavodoxin-like fold	0		False	2	2:1; 3:1	True	solo_DSM	False
+KO	K00433	OTRAS	yvaM	Serine aminopeptidase, S33	1	3:1	True	0		True	solo_NBRC	True
+KO	K00525	NUC	nrdA	Catalyzes the reduction of ribonucleotides to deoxyribonucleotides. May function to provide a pool o	2	1c:2	True	0		True	solo_NBRC	True
+KO	K00563	INFO	rrmA	Methyltransferase domain	1	0:1	True	0		False	solo_NBRC	False
+KO	K00786	PARED	ycbB	Glycosyl transferase family 2	1	2:1	True	0		False	solo_NBRC	False
+KO	K00873	CARB		Belongs to the pyruvate kinase family	0		True	1	2:1	True	solo_DSM	True
+KO	K00876	NUC		Phosphoribulokinase / Uridine kinase family	1	4:1	True	0		True	solo_NBRC	True
+KO	K00936	REG	pdtaS	Histidine kinase	0		False	1	2:1	True	solo_DSM	False
+KO	K00971	PARED		mannose-1-phosphate guanylyltransferase	1	2:1	True	0		False	solo_NBRC	False
+KO	K00986	MOVIL		N-terminal domain of reverse transcriptase	1	0:1	True	0		False	solo_NBRC	False
+KO	K01007	CARB	yvkC	Phosphotransferase	0		True	2	2:2	True	solo_DSM	True
+KO	K01126	LIP		Glycerophosphoryl diester phosphodiesterase family	1	2:1	True	0		True	solo_NBRC	True
+KO	K01187	CARB		Belongs to the glycosyl hydrolase 31 family	0		True	1	2:1	True	solo_DSM	True
+KO	K01271	AA		Creatinase/Prolidase N-terminal domain	1	0:1	True	0		True	solo_NBRC	True
+KO	K01358	OTRAS	clpP	Serine dehydrogenase proteinase	1	4:1	True	0		True	solo_NBRC	True
+KO	K01447	PARED		N-acetylmuramoyl-L-alanine amidase	0		False	1	2:1	True	solo_DSM	False
+KO	K01448	PARED	lytC_3	COG3103 SH3 domain protein	0		True	1	1c:1	True	solo_DSM	True
+KO	K01455	OMET	amiF	Is an aliphatic amidase with a restricted substrate specificity, as it only hydrolyzes formamide	1	0:1	True	0		False	solo_NBRC	False
+KO	K01489	NUC		Reclaims exogenous and endogenous cytidine and 2'-deoxycytidine molecules for UMP synthesis	1	0:1	True	0		True	solo_NBRC	True
+KO	K01501	OMET		Carbon-nitrogen hydrolase	1	3:1	True	0		False	solo_NBRC	False
+KO	K01524	NUC	ppx	Ppx/GppA phosphatase family	2	0:2	True	0		True	solo_NBRC	True
+KO	K01607	OMET		Carboxymuconolactone decarboxylase family	0		True	1	2:1	True	solo_DSM	True
+KO	K01652	OTRAS		Belongs to the TPP enzyme family	1	0:1	True	0		True	solo_NBRC	True
+KO	K01684	CARB	dgoD	Belongs to the mandelate racemase muconate lactonizing enzyme family	1	3:1	True	0		False	solo_NBRC	False
+KO	K01711	PARED	gmd	Catalyzes the conversion of GDP-D-mannose to GDP-4- dehydro-6-deoxy-D-mannose	1	2:1	True	0		False	solo_NBRC	False
+KO	K01714	AA		Dihydrodipicolinate synthetase family	1	0:1	True	0		True	solo_NBRC	True
+KO	K01750	AA		Ornithine cyclodeaminase/mu-crystallin family	1	0:1	True	0		False	solo_NBRC	False
+KO	K01754	OMET	eutB	Pyridoxal-phosphate dependent enzyme	1	0:1	True	0		True	solo_NBRC	True
+KO	K01777	AA		Belongs to the proline racemase family	1	0:1	True	0		False	solo_NBRC	False
+KO	K01779	AA	racD	Belongs to the aspartate glutamate racemases family	1	2:1	True	0		False	solo_NBRC	False
+KO	K01784	PARED		GDP-mannose 4,6 dehydratase	1	2:1	True	0		True	solo_NBRC	True
+KO	K01809	CARB	manA	mannose-6-phosphate isomerase	1	2:1	True	0		False	solo_NBRC	False
+KO	K01812	CARB	uxaC	glucuronate isomerase	0		False	1	2:1	True	solo_DSM	False
+KO	K01834	CARB	gpmA1	Phosphoglycerate mutase	1	2:1	True	0		True	solo_NBRC	True
+KO	K01953	AA	asnB	Asparagine synthase	0		True	1	2:1	True	solo_DSM	True
+KO	K01990	REG;TRANS		ATPases associated with a variety of cellular activities	1	0:1	True	1	2:1	True	ambas	
+KO	K01992	DEFENSA;TRANS	drrB	Transport permease protein	3	0:2; 4:1	True	0		True	solo_NBRC	True
+KO	K01997	TRANS		Belongs to the binding-protein-dependent transport system permease family	0		False	1	2:1	True	solo_DSM	False
+KO	K01998	TRANS	livM	COG4177 ABC-type branched-chain amino acid transport system, permease component	0		False	1	2:1	True	solo_DSM	False
+KO	K01999	TRANS		COG0683 ABC-type branched-chain amino acid transport systems, periplasmic component	0		False	1	2:1	True	solo_DSM	False
+KO	K02004	TRANS		FtsX-like permease family	1	2:1	True	0		True	solo_NBRC	True
+KO	K02016	TRANS	fhuD9	Periplasmic binding protein	1	0:1	True	0		True	solo_NBRC	True
+KO	K02027	TRANS		Bacterial extracellular solute-binding protein	1	2:1	True	0		False	solo_NBRC	False
+KO	K02035	TRANS		Bacterial extracellular solute-binding proteins, family 5 Middle	0		True	2	3:1; 2:1	True	solo_DSM	True
+KO	K02099	REG		AraC-like ligand binding domain	0		False	1	2:1	True	solo_DSM	False
+KO	K02243	COMP	comGA	COG2804 Type II secretory pathway, ATPase PulE Tfp pilus assembly pathway, ATPase PilB	0		False	1	1c:1	True	solo_DSM	False
+KO	K02315	INFO		Bacterial dnaA  protein	1	2:1	True	0		False	solo_NBRC	False
+KO	K02346	INFO	polYB	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged D	2	2:1; 0:1	True	0		True	solo_NBRC	True
+KO	K02377	PARED	fcl	Catalyzes the two-step NADP-dependent conversion of GDP- 4-dehydro-6-deoxy-D-mannose to GDP-fucose, 	1	2:1	True	0		False	solo_NBRC	False
+KO	K02406	MOTIL	flaA; fliC	Flagellin is the subunit protein which polymerizes to form the filaments of bacterial flagella	1	1a:1	True	1	1a:1	True	ambas	
+KO	K02484	REG		COG0642 Signal transduction histidine kinase	0		False	1	2:1	True	solo_DSM	False
+KO	K02755	TRANS	bglP	phosphotransferase system	1	1b:1	True	0		False	solo_NBRC	False
+KO	K02756	TRANS	bglP	phosphotransferase system	1	1b:1	True	0		False	solo_NBRC	False
+KO	K02757	TRANS	bglP	phosphotransferase system	1	1b:1	True	0		False	solo_NBRC	False
+KO	K02773	TRANS		Phosphoenolpyruvate-dependent sugar phosphotransferase system, EIIA 2	1	2:1	True	0		False	solo_NBRC	False
+KO	K02774	TRANS		COG3414 Phosphotransferase system, galactitol-specific IIB component	2	2:2	True	0		False	solo_NBRC	False
+KO	K02775	TRANS	gatC	COG3775 Phosphotransferase system, galactitol-specific IIC component	1	2:1	True	0		False	solo_NBRC	False
+KO	K02844	PARED		transferase activity, transferring glycosyl groups	1	1a:1	True	0		False	solo_NBRC	False
+KO	K02919	INFO	rpmJ	Belongs to the bacterial ribosomal protein bL36 family	1	1b:1	True	0		False	solo_NBRC	False
+KO	K03088	REG		Sigma-70 region 2	1	0:1	True	0		True	solo_NBRC	True
+KO	K03119	OMET		Taurine catabolism dioxygenase TauD, TfdA family	0		False	1	2:1	True	solo_DSM	False
+KO	K03205	MOVIL		TraM recognition site of TraD and TraG	2	0:2	True	0		False	solo_NBRC	False
+KO	K03307	TRANS	putP	Belongs to the sodium solute symporter (SSF) (TC 2.A.21) family	1	1c:1	True	0		True	solo_NBRC	True
+KO	K03337	CARB	iolB	Involved in the isomerization of 5-deoxy-glucuronate (5DG) to 5-dehydro-2-deoxy-D-gluconate (DKG or 	0		True	1	2:1	True	solo_DSM	True
+KO	K03406	MOTIL;REG		histidine kinase HAMP region domain protein	3	2:2; 0:1	True	0		True	solo_NBRC	True
+KO	K03430	OMET	phnW	Belongs to the class-V pyridoxal-phosphate-dependent aminotransferase family. PhnW subfamily	0		False	1	2:1	True	solo_DSM	False
+KO	K03466	INFO		FtsK/SpoIIIE family	4	0:3; 2:1	True	0		True	solo_NBRC	True
+KO	K03502	INFO	polYB	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged D	2	2:1; 0:1	True	0		False	solo_NBRC	False
+KO	K03624	INFO		Transcription elongation factor, GreA/GreB, C-term	1	0:1	True	0		True	solo_NBRC	True
+KO	K03657	INFO		UvrD-like helicase C-terminal domain	1	0:1	True	0		True	solo_NBRC	True
+KO	K03704	ESTRES		Cold shock	0		True	1	1a:1	True	solo_DSM	True
+KO	K03733	MOVIL		Belongs to the 'phage' integrase family	1	2:1	True	0		True	solo_NBRC	True
+KO	K03736	OMET	eutC	Ethanolamine ammonia-lyase light chain (EutC)	0		True	1	2:1	True	solo_DSM	True
+KO	K03741	ESTRES	arsC	Catalyzes the reduction of arsenate As(V) to arsenite As(III)	0		True	1	1c:1	True	solo_DSM	True
+KO	K03763	INFO	polC	Required for replicative DNA synthesis. This DNA polymerase also exhibits 3' to 5' exonuclease activ	1	0:1	True	0		True	solo_NBRC	True
+KO	K03781	ESTRES	katE	serves to protect cells from the toxic effects of hydrogen peroxide	1	1c:1	True	0		True	solo_NBRC	True
+KO	K03828	OTRAS		Acetyltransferase (GNAT) domain	0		False	1	2:1	True	solo_DSM	False
+KO	K04023	OMET	eutH	Ethanolamine utilisation protein, EutH	0		False	1	2:1	True	solo_DSM	False
+KO	K04026	OMET	eutL	BMC	0		False	1	2:1	True	solo_DSM	False
+KO	K04027	OMET		BMC	0		False	2	2:2	True	solo_DSM	False
+KO	K04028	OMET	eutN	Ethanolamine utilisation protein EutN/carboxysome	0		False	1	2:1	True	solo_DSM	False
+KO	K04029	OMET		Ethanolamine utilisation - propanediol utilisation	0		False	1	2:1	True	solo_DSM	False
+KO	K04031	OMET		BMC	0		False	1	2:1	True	solo_DSM	False
+KO	K04096	COMP	dprA	Rossmann fold nucleotide-binding protein involved in DNA uptake	0		False	1	1c:1	True	solo_DSM	False
+KO	K04763	MOVIL		Phage integrase family	1	2:1	True	1	1b:1	True	ambas	
+KO	K05020	TRANS		Belongs to the BCCT transporter (TC 2.A.15) family	1	0:1	True	0		True	solo_NBRC	True
+KO	K05306	OMET	phnX	Belongs to the HAD-like hydrolase superfamily. PhnX family	0		False	1	2:1	True	solo_DSM	False
+KO	K05595	TRANS	yvbG	UPF0056 membrane protein	1	2:1	True	0		False	solo_NBRC	False
+KO	K05802	TRANS		Mechanosensitive ion channel	1	4:1	True	0		False	solo_NBRC	False
+KO	K05995	OTRAS	ygaJ	Belongs to the peptidase S51 family	1	1c:1	True	0		False	solo_NBRC	False
+KO	K06148	DEFENSA	hetA	ABC-type multidrug transport system, ATPase and permease	0		True	1	2:1	True	solo_DSM	True
+KO	K06295	ESPOR	gerKA	Spore germination protein	0		True	1	1c:1	True	solo_DSM	True
+KO	K06296	AA;ESPOR	gerKB	amino acid	2	1c:1; 0:1	True	5	1c:5	True	ambas	
+KO	K06327	ESPOR	cotD	Inner spore coat protein D	1	1b:1	True	0		True	solo_NBRC	True
+KO	K06342	ESPOR	cotX	Spore Coat Protein X and V domain	1	2:1	True	0		False	solo_NBRC	False
+KO	K06376	ESPOR		Spo0E like sporulation regulatory protein	2	4:1; 1b:1	True	0		False	solo_NBRC	False
+KO	K06385	ESPOR		Stage II sporulation protein P (SpoIIP)	1	0:1	True	0		True	solo_NBRC	True
+KO	K06400	MOVIL		Recombinase	1	2:1	True	0		False	solo_NBRC	False
+KO	K06414	ESPOR		Stage V sporulation protein family	1	1b:1	True	0		False	solo_NBRC	False
+KO	K06605	CARB	iolH	Xylose isomerase-like TIM barrel	0		False	1	2:1	True	solo_DSM	False
+KO	K06606	CARB	iolI	Involved in the reversible interconverion of 2-keto-myo- inositol (2KMI, inosose or 2,4,6 3,5-pentah	0		False	1	2:1	True	solo_DSM	False
+KO	K06864	COF		NAD synthase	0		False	1	2:1	True	solo_DSM	False
+KO	K06878	INFO	csaA	tRNA-binding protein	1	0:1	True	0		True	solo_NBRC	True
+KO	K06897	OTRAS		Metallo-beta-lactamase superfamily	1	0:1	True	0		False	solo_NBRC	False
+KO	K06898	COF	larB	AIR carboxylase	0		False	1	2:1	True	solo_DSM	False
+KO	K06911	OTRAS		Belongs to the pirin family	2	0:2	True	0		False	solo_NBRC	False
+KO	K06977	OTRAS	yqjY	acetyltransferase	1	0:1	True	0		False	solo_NBRC	False
+KO	K07002	OTRAS		Serine hydrolase	1	2:1	True	0		False	solo_NBRC	False
+KO	K07010	AA	puuD	Peptidase C26	0		False	1	4:1	True	solo_DSM	False
+KO	K07045	OTRAS		Amidohydrolase	1	2:1	True	0		False	solo_NBRC	False
+KO	K07052	OTRAS		CAAX protease self-immunity	2	2:2	True	0		True	solo_NBRC	True
+KO	K07089	TRANS	ycgR	permeases	0		False	2	2:2	True	solo_DSM	False
+KO	K07238	TRANS		Zinc uptake transporter	0		True	1	1c:1	True	solo_DSM	True
+KO	K07243	TRANS		Iron permease FTR1 family	0		False	1	4:1	True	solo_DSM	False
+KO	K07448	DEFENSA		Restriction endonuclease	3	0:3	True	0		False	solo_NBRC	False
+KO	K07454	OTRAS		HNH endonuclease	0		False	1	2:1	True	solo_DSM	False
+KO	K07474	MOVIL		Terminase small subunit	1	2:1	True	0		False	solo_NBRC	False
+KO	K07483	MOVIL		leucine-zipper of insertion element IS481	3	0:2; 2:1	True	0		False	solo_NBRC	False
+KO	K07497	MOVIL		PFAM Integrase catalytic region	7	0:4; 1b:1; 4:1; 2:1	True	0		False	solo_NBRC	False
+KO	K07727	REG	yozG	Cro/C1-type HTH DNA-binding domain	1	0:1	True	0		True	solo_NBRC	True
+KO	K07729	REG		sequence-specific DNA binding	1	2:1	True	0		True	solo_NBRC	True
+KO	K07741	MOVIL		Phage regulatory protein Rha (Phage_pRha)	1	2:1	True	0		False	solo_NBRC	False
+KO	K08151	TRANS		COG0477 Permeases of the major facilitator superfamily	0		False	1	4:1	True	solo_DSM	False
+KO	K08369	TRANS	yceI	Uncharacterised MFS-type transporter YbfB	1	0:1	True	0		True	solo_NBRC	True
+KO	K08986	DESC	ycgQ	membrane	0		False	2	2:2	True	solo_DSM	False
+KO	K09121	COF;DESC	larC	Protein of unknown function DUF111	0		False	2	2:2	True	solo_DSM	False
+KO	K09682	ESPOR	hpr	Negative regulator of protease production and sporulation	1	0:1	True	0		True	solo_NBRC	True
+KO	K09684	REG	pucR	COG2508 Regulator of polyketide synthase expression	1	0:1	True	0		True	solo_NBRC	True
+KO	K09692	TRANS	tagG	Transport permease protein	1	2:1	True	0		False	solo_NBRC	False
+KO	K09693	TRANS	tagH	Part of the ABC transporter complex TagGH involved in teichoic acids export. Responsible for energy 	1	2:1	True	0		False	solo_NBRC	False
+KO	K09960	DESC		Uncharacterized protein conserved in bacteria (DUF2213)	1	2:1	True	0		False	solo_NBRC	False
+KO	K09961	DESC		Protein of unknown function (DUF1073)	1	2:1	True	0		False	solo_NBRC	False
+KO	K10218	COF		Methyltransferase	0		True	1	2:1	True	solo_DSM	True
+KO	K10716	TRANS	yugO	COG1226 Kef-type K transport systems	0		True	1	3:1	True	solo_DSM	True
+KO	K10804	LIP		lipolytic protein G-D-S-L family	1	2:1	True	0		False	solo_NBRC	False
+KO	K10947	INFO	rrmA	Methyltransferase domain	1	0:1	True	0		True	solo_NBRC	True
+KO	K11004	TRANS		ABC transporter transmembrane region	1	0:1	True	0		False	solo_NBRC	False
+KO	K11928	TRANS	putP	Belongs to the sodium solute symporter (SSF) (TC 2.A.21) family	1	1c:1	True	0		False	solo_NBRC	False
+KO	K11936	PARED	icaA	Glycosyl transferase family 2	0		True	1	1c:1	True	solo_DSM	True
+KO	K12555	PARED	pbpF	penicillin-binding protein	0		True	1	3:1	True	solo_DSM	True
+KO	K12941	OTRAS		amidohydrolase	0		True	1	1c:1	True	solo_DSM	True
+KO	K12942	TRANS		AbgT putative transporter family	1	1c:1	True	0		False	solo_NBRC	False
+KO	K12962	TRANS		EamA-like transporter family	0		False	1	2:1	True	solo_DSM	False
+KO	K13002	PARED		Glycosyl transferase family 2	1	1a:1	True	0		False	solo_NBRC	False
+KO	K13075	OTRAS		Metallo-beta-lactamase superfamily	1	2:1	True	0		False	solo_NBRC	False
+KO	K13274	OTRAS	wprA	Belongs to the peptidase S8 family	1	2:1	True	0		True	solo_NBRC	True
+KO	K13653	REG	ybfP	Bacterial transcription activator, effector binding domain	2	2:1; 0:1	True	0		True	solo_NBRC	True
+KO	K13993	ESTRES	hsp	Hsp20/alpha crystallin family	2	0:2	True	0		True	solo_NBRC	True
+KO	K14166	ESTRES	ycnJ	protein, homolog of Cu resistance protein CopC	0		False	1	2:1	True	solo_DSM	False
+KO	K14259	OMET		Fumarylacetoacetate (FAA) hydrolase family	1	2:1	True	0		False	solo_NBRC	False
+KO	K15024	OMET		Involved in 1,2-propanediol (1,2-PD) degradation by catalyzing the conversion of propanoyl-CoA to pr	0		False	1	2:1	True	solo_DSM	False
+KO	K15551	TRANS		NMT1-like family	0		False	1	2:1	True	solo_DSM	False
+KO	K16238	TRANS		Amino acid permease	1	1c:1	True	0		False	solo_NBRC	False
+KO	K16698	PARED	tuaG	Glycosyltransferase like family 2	1	2:1	True	0		False	solo_NBRC	False
+KO	K16708	TRANS		Psort location CytoplasmicMembrane, score	0		False	1	2:1	True	solo_DSM	False
+KO	K16789	TRANS	thiT	Proton-coupled thiamine transporter YuaJ	0		True	1	1a:1	True	solo_DSM	True
+KO	K17763	REG		STAS domain	0		True	2	1c:2	True	solo_DSM	True
+KO	K18013	OMET		beta-keto acid cleavage enzyme	1	2:1	True	0		False	solo_NBRC	False
+KO	K18220	DEFENSA	tet3	Elongation factor G, domain IV	0		False	1	1c:1	True	solo_DSM	False
+KO	K19267	OTRAS		NmrA-like family	1	4:1	True	0		False	solo_NBRC	False
+KO	K19419	TRANS		Psort location CytoplasmicMembrane, score	0		False	1	2:1	True	solo_DSM	False
+KO	K19423	PARED		COG0463, glycosyltransferases involved in cell wall biogenesis	1	2:1	True	0		False	solo_NBRC	False
+KO	K19449	REG	sinR	transcriptional	5	0:5	True	0		True	solo_NBRC	True
+KO	K20276	OTRAS		self proteolysis	1	2:1	True	0		False	solo_NBRC	False
+KO	K20385	OTRAS	salB	Domain of unknown function (DUF4135)	1	0:1	True	0		False	solo_NBRC	False
+KO	K20460	DEFENSA	bcrB1	Permease	1	2:1	True	0		False	solo_NBRC	False
+KO	K20461	TRANS	mrsE1	Protein conserved in bacteria	1	2:1	True	0		False	solo_NBRC	False
+KO	K20989	TRANS		Sodium:solute symporter family	1	2:1	True	0		False	solo_NBRC	False
+KO	K21471	PARED		lytic transglycosylase activity	1	0:1	True	0		True	solo_NBRC	True
+KO	K21488	DEFENSA		SMI1-KNR4 cell-wall	1	2:1	True	0		False	solo_NBRC	False
+KO	K21613	OTRAS		amidohydrolase	0		True	1	1c:1	True	solo_DSM	True
+KO	K21960	REG		LysR substrate binding domain	0		True	1	2:1	True	solo_DSM	True
+KO	K21977	COF	coaB	DNA / pantothenate metabolism flavoprotein	1	0:1	True	0		False	solo_NBRC	False
+KO	K22010	REG		ANTAR	0		False	1	2:1	True	solo_DSM	False
+KO	K22024	COF	pdxA	Belongs to the PdxA family	1	2:1	True	0		False	solo_NBRC	False
+KO	K22044	TRANS	XK27_10220	Mechanosensitive ion channel	1	1b:1	True	0		True	solo_NBRC	True
+KO	K22051	TRANS		Mechanosensitive ion channel	1	4:1	True	0		False	solo_NBRC	False
+KO	K22278	PARED		Polysaccharide deacetylase	1	2:1	True	0		True	solo_NBRC	True
+KO	K22396	OTRAS		Dehydratase family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4H9KC	REG	pucR	COG2508 Regulator of polyketide synthase expression	1	0:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4H9KW	TRANS	putP	Belongs to the sodium solute symporter (SSF) (TC 2.A.21) family	1	1c:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4H9N3	OTRAS		Metallo-beta-lactamase superfamily	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4H9N4	REG		COG3711 Transcriptional antiterminator	1	2:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4H9NW	INFO		DNA polymerase	2	2:1; 0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4H9PI	TRANS		COG0683 ABC-type branched-chain amino acid transport systems, periplasmic component	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4H9QJ	MOVIL		Helix-turn-helix domain of resolvase	2	2:1; 0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4H9RG	TRANS		Bacterial extracellular solute-binding proteins, family 5 Middle	0		False	2	3:1; 2:1	True	solo_DSM	False
+OG_Bacilli	4H9RZ	MOTIL;REG		histidine kinase HAMP region domain protein	2	2:1; 0:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4H9SA	PARED	pbpF	penicillin-binding protein	0		True	1	3:1	True	solo_DSM	True
+OG_Bacilli	4H9SK	DEFENSA		Exporter of polyketide antibiotics	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4H9UA	MOTIL	flaA	Flagellin is the subunit protein which polymerizes to form the filaments of bacterial flagella	0		False	1	1a:1	True	solo_DSM	False
+OG_Bacilli	4H9VY	CARB		Belongs to the pyruvate kinase family	0		True	1	2:1	True	solo_DSM	True
+OG_Bacilli	4H9W7	MOVIL		homolog of phage Mu protein gp47	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4H9WP	TRANS	yeaB	Dimerisation domain of Zinc Transporter	0		True	1	3:1	True	solo_DSM	True
+OG_Bacilli	4H9XQ	ESTRES	katE	serves to protect cells from the toxic effects of hydrogen peroxide	1	1c:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4H9Z9	LIP		Glycerophosphoryl diester phosphodiesterase family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4H9ZN	MOVIL		TraM recognition site of TraD and TraG	2	0:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HA07	NUC	nrdA	Catalyzes the reduction of ribonucleotides to deoxyribonucleotides. May function to provide a pool o	2	1c:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HA0I	TRANS	bglP	phosphotransferase system	1	1b:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HA1P	INFO	polYB	Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis. Copies undamaged D	2	2:1; 0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HA1Q	TRANS	gatC	COG3775 Phosphotransferase system, galactitol-specific IIC component	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HA36	DEFENSA	drrB	Transport permease protein	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HA3G	REG		Diguanylate cyclase	1	2:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HA4M	REG		Histidine kinase	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HA4T	DESC		COG0433 Predicted ATPase	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HA5E	AA		Aminotransferase class I and II	1	3:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HA6R	CARB	iolG	Involved in the oxidation of myo-inositol (MI) and D- chiro-inositol (DCI) to 2-keto-myo-inositol (2	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HA7N	COF	pdxA	Belongs to the PdxA family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HA7U	TRANS		Belongs to the BCCT transporter (TC 2.A.15) family	1	0:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HAA2	REG	ybfP	Transcriptional regulator	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HAAE	PARED		Glycosyltransferase like family 2	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HAAR	TRANS	fhuD9	Periplasmic binding protein	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HADT	REG		Sigma-54 interaction domain	0		True	1	1c:1	True	solo_DSM	True
+OG_Bacilli	4HAF8	MOVIL		Phage capsid family	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HAFE	MOVIL		Phage tail tape measure protein	2	4:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HAG3	OMET		Involved in 1,2-propanediol (1,2-PD) degradation by catalyzing the conversion of propanoyl-CoA to pr	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HAGQ	CARB		Protein conserved in bacteria	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HAH1	ESPOR	gerKA	Spore germination protein	0		True	1	1c:1	True	solo_DSM	True
+OG_Bacilli	4HAHS	TRANS		Major Facilitator Superfamily	0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4HAIK	OTRAS		amidohydrolase	0		True	1	1c:1	True	solo_DSM	True
+OG_Bacilli	4HAJE	OTRAS		Methyltransferase domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HAMH	MOVIL		Molecular Function DNA binding, Biological Process DNA recombination	4	0:3; 2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HAMI	REG	pdtaS	Histidine kinase	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HAN5	MOVIL		Phage minor structural protein	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HAN6	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HANY	AA		Conserved region in glutamate synthase	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HAQ8	OMET	eutH	Ethanolamine utilisation protein, EutH	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HAQN	PARED	icaA	Glycosyl transferase family 2	0		True	1	1c:1	True	solo_DSM	True
+OG_Bacilli	4HAQS	NUC	ppx	Ppx/GppA phosphatase family	2	0:2	True	0		True	solo_NBRC	True
+OG_Bacilli	4HAS9	DEFENSA	tet3	Elongation factor G, domain IV	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HASC	OMET		beta-keto acid cleavage enzyme	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HAUW	OMET		NADPH-dependent FMN reductase	0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4HAWR	TRANS		AbgT putative transporter family	1	1c:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HAXI	MOVIL		Terminase	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HAXV	PARED		Glycosyl transferases group 1	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HAZC	TRANS	ywoD	Major Facilitator Superfamily	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HAZT	COF		NAD synthase	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HB0C	COMP	comGA	COG2804 Type II secretory pathway, ATPase PulE Tfp pilus assembly pathway, ATPase PilB	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HB19	OTRAS	ygaJ	Belongs to the peptidase S51 family	1	1c:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HB1D	CARB		Belongs to the glycosyl hydrolase 31 family	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HB1V	TRANS		COG0477 Permeases of the major facilitator superfamily	0		True	1	4:1	True	solo_DSM	True
+OG_Bacilli	4HB25	TRANS	ycgR	permeases	0		False	2	2:2	True	solo_DSM	False
+OG_Bacilli	4HB2M	PARED	gmd	Catalyzes the conversion of GDP-D-mannose to GDP-4- dehydro-6-deoxy-D-mannose	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HB36	TRANS		ATPases associated with a variety of cellular activities	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HB3H	MOVIL		Recombinase	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HB4D	PARED		mannose-1-phosphate guanylyltransferase	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HB64	PARED		Dolichyl-phosphate-mannose-protein mannosyltransferase	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HB7D	OTRAS	wprA	Belongs to the peptidase S8 family	1	2:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HB9R	TRANS	tagG	Transport permease protein	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBAT	PARED		cell wall anchor domain	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBBK	OMET		FAD dependent oxidoreductase	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBC6	OMET	qor	COG0604 NADPH quinone reductase and related Zn-dependent oxidoreductases	2	0:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBDJ	INFO		AAA domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBES	DEFENSA	hetA	ABC-type multidrug transport system, ATPase and permease	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HBEY	INFO		UvrD-like helicase C-terminal domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBFH	MOVIL		Terminase-like family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBFN	OMET	phnW	Belongs to the class-V pyridoxal-phosphate-dependent aminotransferase family. PhnW subfamily	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HBFW	CARB	manA	mannose-6-phosphate isomerase	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBFZ	TRANS		Belongs to the binding-protein-dependent transport system permease family	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HBHX	OMET	eutB	Pyridoxal-phosphate dependent enzyme	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBHY	AA		Homoserine dehydrogenase	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBKR	MOVIL	tnpB	Belongs to the 'phage' integrase family	3	0:2; 3:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBMK	COF	larB	AIR carboxylase	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HBQS	ESPOR	hpr	Negative regulator of protease production and sporulation	1	0:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HBR6	MOVIL		Phage portal protein	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBRS	TRANS		Bacterial extracellular solute-binding protein	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBS4	ESPOR	gerKB	Spore germination protein	1	0:1	True	2	1c:2	True	ambas	
+OG_Bacilli	4HBTD	DESC		AAA ATPase domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBU0	TRANS		Major Facilitator Superfamily	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HBVT	PARED	lytC_3	COG3103 SH3 domain protein	0		True	1	1c:1	True	solo_DSM	True
+OG_Bacilli	4HBWI	AA		Ornithine cyclodeaminase/mu-crystallin family	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBXM	REG		ArsR family transcriptional regulator	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBXU	PARED	fcl	Catalyzes the two-step NADP-dependent conversion of GDP- 4-dehydro-6-deoxy-D-mannose to GDP-fucose, 	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBY7	DESC			0		False	2	1c:2	True	solo_DSM	False
+OG_Bacilli	4HBYI	PARED		Glycosyl transferase group 1 protein	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBZH	OTRAS	clpP	Serine dehydrogenase proteinase	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HBZP	AA		Belongs to the proline racemase family	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HC04	PARED		Glycosyl transferase family group 2	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HC1G	CARB	dgoD	Belongs to the mandelate racemase muconate lactonizing enzyme family	1	3:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HC1K	OTRAS		NmrA-like family	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HC2H	MOVIL		IstB-like ATP binding protein	2	2:1; 0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HC3Z	LIP		Enoyl-(Acyl carrier protein) reductase	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HC4R	REG	ybdK	Histidine kinase	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HC63	REG		Helix-turn-helix XRE-family like proteins	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HC6N	TRANS	tagH	Part of the ABC transporter complex TagGH involved in teichoic acids export. Responsible for energy 	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HC7I	COF	larC	Protein of unknown function DUF111	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HC8M	MOVIL		PFAM Integrase catalytic region	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HC8X	OMET	phnX	Belongs to the HAD-like hydrolase superfamily. PhnX family	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HCA3	AA		Creatinase/Prolidase N-terminal domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCAN	AA	racD	Belongs to the aspartate glutamate racemases family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCB4	MOVIL		DDE domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCB8	TRANS	XK27_10220	Mechanosensitive ion channel	1	1b:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HCD4	DEFENSA		proteins, homologs of microcin C7 resistance protein MccF	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HCD9	OTRAS		Belongs to the TPP enzyme family	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCDB	DEFENSA	bcrB1	Permease	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCDE	AA		Transglutaminase-like superfamily	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCDY	CARB	iolB	Involved in the isomerization of 5-deoxy-glucuronate (5DG) to 5-dehydro-2-deoxy-D-gluconate (DKG or 	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HCE1	TRANS		Mechanosensitive ion channel	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCEN	PARED	ywqD	COG0489 ATPases involved in chromosome partitioning	1	2:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HCFU	DESC		Protein of unknown function (DUF1073)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCGI	CARB	uxaC	glucuronate isomerase	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HCGJ	INFO		FtsK/SpoIIIE family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCIB	TRANS	yugO	COG1226 Kef-type K transport systems	0		True	1	3:1	True	solo_DSM	True
+OG_Bacilli	4HCJ3	REG		Helix-turn-helix XRE-family like proteins	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCJE	PARED		GDP-mannose 4,6 dehydratase	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCJW	PARED		Polysaccharide deacetylase	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCJZ	TRANS		Iron permease FTR1 family	0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4HCK5	DESC		Protein of unknown function (DUF4030)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCPR	PARED	tuaG	Glycosyltransferase like family 2	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCQ5	PARED		Glycosyl Transferase	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCQ8	TRANS		Transmembrane secretion effector	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCR8	MOVIL	binR	Helix-turn-helix domain of resolvase	2	0:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCRW	OTRAS	yvaM	Serine aminopeptidase, S33	1	3:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCU7	OTRAS	salB	Domain of unknown function (DUF4135)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HCWM	DESC			0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HD1E	INFO		FtsK/SpoIIIE family	3	0:3	True	0		False	solo_NBRC	False
+OG_Bacilli	4HD29	REG		LytTr DNA-binding domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HD31	OTRAS		Dehydratase family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HD4R	AA	aroE	Involved in the biosynthesis of the chorismate, which leads to the biosynthesis of aromatic amino ac	0		True	1	1c:1	True	solo_DSM	True
+OG_Bacilli	4HD4S	CARB		phosphoenolpyruvate synthase	0		True	1	2:1	True	solo_DSM	True
+OG_Bacilli	4HD4V	CARB	iolI	Involved in the reversible interconverion of 2-keto-myo- inositol (2KMI, inosose or 2,4,6 3,5-pentah	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HD50	DESC		DUF based on E. rectale Gene description (DUF3880)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HD5A	REG		COG1167 Transcriptional regulators containing a DNA-binding HTH domain and an aminotransferase domai	1	1c:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HD6B	MOVIL	traA	MobA/MobL family	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HD6K	PARED		Glycosyl transferases group 1	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HD6R	OMET	eutL	BMC	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HD77	AA	asnB	Asparagine synthase	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HD8Z	OMET		Isochorismatase family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HDAS	DESC		PepSY-associated TM region	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HDC4	PARED		Glycosyl transferase 4-like	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HDDM	OTRAS		Metallo-beta-lactamase superfamily	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HDDP	REG		COG0642 Signal transduction histidine kinase	0		True	1	2:1	True	solo_DSM	True
+OG_Bacilli	4HDEZ	OMET		Fumarylacetoacetate (FAA) hydrolase family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HDFG	OMET	eutC	Ethanolamine ammonia-lyase light chain (EutC)	0		True	1	2:1	True	solo_DSM	True
+OG_Bacilli	4HDHF	CARB	yvkC	Phosphotransferase	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HDHG	DESC		Uncharacterized protein conserved in bacteria (DUF2213)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HDIU	TRANS	livM	COG4177 ABC-type branched-chain amino acid transport system, permease component	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HDK4	MOVIL	is18	COG2801 Transposase and inactivated derivatives	2	4:1; 0:1	True	1	2:1	True	ambas	
+OG_Bacilli	4HDKY	PARED	ycbB	Glycosyl transferase family 2	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HDM1	DESC		Predicted membrane protein (DUF2254)	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HDNT	ESPOR	lytB	Stage II sporulation protein	1	0:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HDPK	MOVIL		PFAM transposase IS116 IS110 IS902	4	0:3; 2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HDPX	OTRAS		Arylsulfotransferase (ASST)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HDSN	DEFENSA		LXG domain of WXG superfamily	1	1c:1	True	1	1c:1	True	ambas	
+OG_Bacilli	4HDT7	DESC		Uncharacterized protein conserved in bacteria (DUF2184)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HDUI	OMET		Carbon-nitrogen hydrolase	1	3:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HDUN	ESTRES	yoqW	Belongs to the SOS response-associated peptidase family	0		False	2	4:2	True	solo_DSM	False
+OG_Bacilli	4HDVV	CARB		N-terminal domain of (some) glycogen debranching enzymes	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HDWT	MOVIL		Relaxase/Mobilisation nuclease domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HDZ9	MOVIL		N-terminal domain of reverse transcriptase	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HDZH	DESC	M1-671	Domain of unknown function (DUF2935)	0		False	1	3:1	True	solo_DSM	False
+OG_Bacilli	4HDZZ	ESTRES	ycnJ	protein, homolog of Cu resistance protein CopC	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HE1D	ESPOR		ATPase. Has a role at an early stage in the morphogenesis of the spore coat	1	1c:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HE2T	OTRAS		Pfam:DUF955	2	0:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HE68	OMET		HI0933-like protein	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HE6J	PARED		Glycosyl transferase 4-like domain	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HE76	DESC		Domain of unknown function (DUF2088)	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HEAC	DEFENSA		Immunity protein 47	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HEB2	DESC		Protein of unknown function (DUF421)	1	0:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HEG4	CARB	iolH	Xylose isomerase-like TIM barrel	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HEGY	MOVIL	tnpR2	Resolvase, N terminal domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HEI7	MOVIL		Belongs to the 'phage' integrase family	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HEIJ	DESC	yqeD	SNARE associated Golgi protein	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HEJR	PARED		transferase activity, transferring glycosyl groups	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HEKE	PARED		Polysaccharide biosynthesis protein	0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4HENN	DESC		Protein of unknown function (DUF3231)	0		True	3	1c:2; 1a:1	True	solo_DSM	True
+OG_Bacilli	4HEQ7	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HERB	DESC		Protein of unknown function (DUF3383)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HES6	REG		Helix-turn-helix domain, rpiR family	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HETF	TRANS		Sodium:solute symporter family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HEU7	MOVIL		Phage minor structural protein	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HEUX	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HEV3	TRANS	yxlH	Major Facilitator Superfamily	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HEYF	DESC		Domain of unknown function (DUF4386)	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HF27	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HF2K	ESPOR		Spore germination protein	1	1c:1	True	2	1c:2	True	ambas	
+OG_Bacilli	4HF3N	TRANS		Amino acid permease	1	1c:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HF4V	REG		COG0664 cAMP-binding proteins - catabolite gene activator and regulatory subunit of cAMP-dependent p	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HF6X	INFO		Bacterial dnaA  protein	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HFBU	TRANS	yoaV5	EamA-like transporter family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HFCZ	TRANS		NMT1-like family	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HFGC	MOVIL		Belongs to the 'phage' integrase family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HFHG	PARED		COG0463, glycosyltransferases involved in cell wall biogenesis	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HFUC	OTRAS	ydjC	Abhydrolase domain containing 18	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HFVJ	OTRAS		Acetyltransferase (GNAT) domain	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HFZW	TRANS		Fusaric acid resistance protein-like	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HG1C	OTRAS	ttr	GCN5 family acetyltransferase	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HG2S	TRANS	mrsE1	Protein conserved in bacteria	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HG47	PARED		Polysaccharide biosynthesis protein	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HG64	MOVIL		Phage integrase family	0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4HG7U	OTRAS		CAAX protease self-immunity	2	2:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HG9F	DESC	ycgQ	membrane	0		False	2	2:2	True	solo_DSM	False
+OG_Bacilli	4HGFM	OMET	entB	Isochorismatase family	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HGG3	TRANS		ABC-2 type transporter	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HGI2	NUC		COG0563 Adenylate kinase and related kinases	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HGKQ	OMET	amiF	Is an aliphatic amidase with a restricted substrate specificity, as it only hydrolyzes formamide	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HGM4	DESC		MepB protein	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HGQ9	INFO	rrmA	Methyltransferase domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HGQE	COF		Methyltransferase	0		True	1	2:1	True	solo_DSM	True
+OG_Bacilli	4HGSG	DESC	pi112	PDDEXK-like domain of unknown function (DUF3799)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HGSH	PARED		O-Antigen ligase	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HGTH	OTRAS		Belongs to the pirin family	2	0:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HGU9	TRANS	lysE1	Amino acid transporter LysE	2	2:1; 0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HGUH	REG		helix_turn_helix, mercury resistance	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HGV0	AA		Proline racemase	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HGW7	MOVIL		Phage tail tape measure protein, TP901 family	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HGWM	COMP	dprA	Rossmann fold nucleotide-binding protein involved in DNA uptake	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HGXX	DESC			0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HH2V	DESC	ycnI	protein conserved in bacteria	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HH49	ESTRES	arsC	Catalyzes the reduction of arsenate As(V) to arsenite As(III)	0		True	1	1c:1	True	solo_DSM	True
+OG_Bacilli	4HH53	REG		helix_turn_helix, mercury resistance	0		True	1	1c:1	True	solo_DSM	True
+OG_Bacilli	4HH60	OTRAS		Acetyltransferase (GNAT) domain	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HH63	OTRAS	yqjY	acetyltransferase	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HH8R	OMET		BMC	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HHCQ	DEFENSA		SMI1-KNR4 cell-wall	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HHCT	PARED		lytic transglycosylase activity	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HHED	REG		DeoR C terminal sensor domain	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HHH5	NUC		Reclaims exogenous and endogenous cytidine and 2'-deoxycytidine molecules for UMP synthesis	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HHNA	DESC		Domain of unknown function (DUF1932)	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HHP0	OTRAS		Putative esterase	1	1c:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HHP6	ESTRES		Redoxin	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HHRU	MOVIL		Replication-relaxation	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HHVX	DESC		Domain of unknown function (DUF4357)	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HHWM	OTRAS		Polynucleotide kinase 3 phosphatase	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HHX9	MOVIL		Phage regulatory protein Rha (Phage_pRha)	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HHZ5	DESC	yizA	DinB family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HI00	PARED	yoqH	LysM domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HI0K	MOVIL		RePlication protein	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HI2C	REG		ANTAR	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HI2U	OTRAS		Acetyltransferase (GNAT) domain	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HI3K	LIP		Acyltransferase family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HI59	AA	puuD	Peptidase C26	0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4HI8B	PARED		N-acetylmuramoyl-L-alanine amidase	2	3:1; 2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HICJ	DEFENSA	yokK	SMI1 / KNR4 family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIDN	MOVIL		Phage Mu protein F like protein	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIEH	DESC		Protein of unknown function DUF111	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HIEY	REG		Bacterial regulatory proteins, tetR family	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HIFM	OTRAS		nucleotidyltransferase activity	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIG6	DESC		Domain in cystathionine beta-synthase and other proteins.	0		True	1	1c:1	True	solo_DSM	True
+OG_Bacilli	4HIG9	REG		cheY-homologous receiver domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIGP	AA		COG0346 Lactoylglutathione lyase and related lyases	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HIGT	DESC		Protein of unknown function (DUF1697)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIH0	REG		Winged helix DNA-binding domain	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIJ1	COF	phnB3	3-demethylubiquinone-9 3-methyltransferase	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HIJE	TRANS	thiT	Proton-coupled thiamine transporter YuaJ	0		True	1	1a:1	True	solo_DSM	True
+OG_Bacilli	4HIKX	DESC		Protein of unknown function, DUF600	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HINY	INFO	csaA	tRNA-binding protein	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIR1	CARB	gpmA1	Phosphoglycerate mutase	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIT6	DESC		Domain of unknown function (DUF4183)	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIUV	TRANS	yvbG	UPF0056 membrane protein	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIUZ	ESTRES	hsp	Hsp20/alpha crystallin family	2	0:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIVH	DESC		Protein of unknown function (DUF1048)	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIWQ	DESC		DinB superfamily	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIXX	OTRAS		Methyltransferase	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIXY	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HIZ4	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HJ0R	MOVIL		Bacteriophage holin family	1	3:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HJ7C	NUC		Scavenger mRNA decapping enzyme C-term binding	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HJAC	TRANS		ABC-2 family transporter protein	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HJDM	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HJGU	REG		STAS domain	0		True	2	1c:2	True	solo_DSM	True
+OG_Bacilli	4HJIA	OTRAS		Acetyltransferase (GNAT) domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HJKJ	REG		LysR substrate binding domain	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HJRB	DESC	yckC	membrane	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HJTC	ESTRES		Antioxidant protein with alkyl hydroperoxidase activity. Required for the reduction of the AhpC acti	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HJTT	REG		diguanylate cyclase	0		True	1	2:1	True	solo_DSM	True
+OG_Bacilli	4HJZ3	MOVIL			3	0:3	True	0		False	solo_NBRC	False
+OG_Bacilli	4HJZH	PARED		ErfK YbiS YcfS YnhG family protein	0		True	1	1a:1	True	solo_DSM	True
+OG_Bacilli	4HK2N	OMET		Taurine catabolism dioxygenase TauD, TfdA family	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HK54	OTRAS	yqjL	hydrolases or acyltransferases (alpha beta hydrolase superfamily)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HK6E	DESC		Bacterial PH domain	0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4HK7I	REG	yvbU	Transcriptional regulator	1	3:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HK7N	OMET		Ethanolamine utilisation - propanediol utilisation	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HK7T	DESC	M1-1036	Psort location Cytoplasmic, score	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HKB9	MOVIL		Phage tail tube protein	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HKBV	DESC			0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HKEQ	ESPOR		Sporulation lipoprotein YhcN/YlaJ (Spore_YhcN_YlaJ)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HKEY	REG		Sigma-70 region 2	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HKGU	OMET		BMC	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HKHB	REG	sinR	transcriptional	5	0:5	True	0		True	solo_NBRC	True
+OG_Bacilli	4HKHM	OMET		Flavodoxin-like fold	0		False	2	2:1; 3:1	True	solo_DSM	False
+OG_Bacilli	4HKM8	DESC			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HKPE	OMET		2Fe-2S iron-sulfur cluster binding domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HKR7	REG	yozG	Cro/C1-type HTH DNA-binding domain	1	0:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HKRR	DESC		FMN_bind	1	1a:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HKSG	ESPOR	yhcN	Sporulation lipoprotein YhcN/YlaJ (Spore_YhcN_YlaJ)	0		True	1	2:1	True	solo_DSM	True
+OG_Bacilli	4HKW8	DESC		Protein of unknown function (DUF2812)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HKWA	DESC		Domain of unknown function (DUF4352)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HKY2	MOVIL		Phage integrase, N-terminal SAM-like domain	3	0:2; 4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HKZ3	DESC	yoaF		0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HM2I	DEFENSA		SMI1 / KNR4 family	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HM6M	DEFENSA		Restriction endonuclease	3	0:3	True	0		False	solo_NBRC	False
+OG_Bacilli	4HM6R	OMET		BMC domain	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HM7E	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMAD	OTRAS		Serine hydrolase	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMAX	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMD0	REG		AraC-like ligand binding domain	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HMD4	OMET	eutN	Ethanolamine utilisation protein EutN/carboxysome	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HMD7	ESPOR	cotX	Spore Coat Protein X and V domain	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMDK	REG		Transcriptional regulator	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMEY	OTRAS		Domain of unknown function (DUF3471)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMGE	TRANS		Phosphoenolpyruvate-dependent sugar phosphotransferase system, EIIA 2	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMHB	PARED		LysM domain	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMIF	COF	coaB	DNA / pantothenate metabolism flavoprotein	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMJE	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMMJ	DESC	yhaH	Protein of unknown function (DUF805)	1	1c:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HMP1	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMPA	DESC			0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HMPJ	DESC		Protein of unknown function (DUF664)	2	1a:1; 2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMRA	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMRY	LIP			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMSB	TRANS		COG3414 Phosphotransferase system, galactitol-specific IIB component	2	2:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMU0	REG			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMU2	DESC			3	0:3	True	0		False	solo_NBRC	False
+OG_Bacilli	4HMXZ	REG		helix_turn_helix multiple antibiotic resistance protein	0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4HN1U	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HN75	DESC			2	0:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HN7Q	DESC			2	2:1; 0:1	True	1	2:1	True	ambas	
+OG_Bacilli	4HN9C	PARED		Cell wall formation. Catalyzes the transfer of a GlcNAc subunit on undecaprenyl-pyrophosphoryl-MurNA	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HN9Y	REG		MerR family transcriptional regulator	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HNB4	OTRAS		Zn peptidase	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HNEJ	DESC			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HNGJ	CARB		Heparinase II/III N-terminus	2	2:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HNJC	ESTRES		Cold shock	0		True	1	1a:1	True	solo_DSM	True
+OG_Bacilli	4HNN6	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HNPH	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HNT1	DESC		Protein of unknown function (DUF1657)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HNTF	DESC		YolD-like protein	2	1b:1; 0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HNUK	DESC	XK27_09445	Domain of unknown function (DUF1827)	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HNYU	REG	cadC3	transcriptional	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HNYY	REG		Transcriptional regulator PadR-like family	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HNZB	DESC			1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HP2V	OTRAS	xkdA	IrrE N-terminal-like domain	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HP8P	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4HP8V	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4HPCJ	OMET		BFD-like [2Fe-2S] binding domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HPEC	DESC	yhhM	Protein of unknown function (DUF2500)	1	1c:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HPEH	MOVIL			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HPFN	REG		Transcriptional regulator	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HPHJ	DESC		YtkA-like	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HPI1	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HPI6	DESC			0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HPJZ	DESC			0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4HPKK	DESC		Domain of unknown function (DUF4183)	1	1c:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HPMU	REG		helix_turn_helix multiple antibiotic resistance protein	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HPRJ	OTRAS		Alpha/beta hydrolase family	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HPU9	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HPW9	DESC		sulfurtransferase activity	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HPWQ	DESC		Protein of unknown function (DUF1657)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HPWU	DESC			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HPX0	DEFENSA		SMI1 / KNR4 family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQ2R	REG		LysR substrate binding domain	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4HQ5M	OMET		Carboxymuconolactone decarboxylase family	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HQ93	TRANS		EamA-like transporter family	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HQB1	OTRAS		HNH nucleases	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQBS	MOVIL		Belongs to the 'phage' integrase family	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQC5	TRANS		PFAM TrkA-C domain protein	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQFR	OTRAS		Deoxyribonuclease NucA/NucB	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQG2	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQH3	DESC		Domain of unknown function (DUF4177)	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQH8	DESC			2	2:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQJ7	INFO		Transcription elongation factor, GreA/GreB, C-term	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQM1	MOVIL			3	0:2; 4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQMS	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQP9	DESC			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQPI	DESC		Protein of unknown function (DUF2634)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQR8	DESC		Family of unknown function (DUF5344)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQRB	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQS6	MOTIL	gvpT		0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4HQUW	INFO		Cell division protein FtsJ	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQXX	MOVIL		Terminase small subunit	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQXZ	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQZ3	REG			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HQZU	DESC			0		True	1	1c:1	True	solo_DSM	True
+OG_Bacilli	4HQZW	DEFENSA		COG4767 Glycopeptide antibiotics resistance protein	1	2:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HR2X	INFO	rpmJ	Belongs to the bacterial ribosomal protein bL36 family	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HR3R	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HR45	ESPOR		Spo0E like sporulation regulatory protein	2	4:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HR6A	DESC		Protein of unknown function (DUF3006)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HR6X	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4HRBB	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4HRCP	ESPOR		Stage 0 Sporulation Regulatory protein	0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4HRCV	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HRD3	COMP		COG1989 Type II secretory pathway, prepilin signal peptidase PulO and related peptidases	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HREE	DESC			1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HREU	REG		Transcriptional regulator	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HRF2	TRANS		EamA-like transporter family	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HRGF	DESC		Cysteine-rich CWC	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HRGU	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HRHK	DESC		Protein of unknown function (DUF3923)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HRJJ	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HRKG	ESPOR	cotD	Inner spore coat protein D	1	1b:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HRKJ	DESC			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HRPB	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4HRPU	DESC		Psort location CytoplasmicMembrane, score	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HRQ8	MOTIL		gas vesicle protein	1	4:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HRSX	DESC			2	2:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HRVZ	DESC			1	4:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HRYK	DESC			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HS03	DEFENSA	xhlA	Haemolysin XhlA	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HS05	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HS4K	DEFENSA		SMI1-KNR4 cell-wall	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HS55	DESC			0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HS84	ESPOR		Stage V sporulation protein family	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HS92	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HS99	DESC			1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HSDF	MOVIL			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HSEI	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4HSEQ	OTRAS		HNH endonuclease	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HSI9	DEFENSA		Immunity protein 22	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HSKM	DESC		Protein of unknown function (DUF4054)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HSMZ	ESPOR		Spo0E like sporulation regulatory protein	2	1b:1; 0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HSPN	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4HSQH	INFO		Replication initiation factor	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HSU3	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4HSUP	OTRAS		Peptidase M50	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HSVD	DEFENSA		The  BURPS668_1122 family of deaminases	0		False	1	1a:1	True	solo_DSM	False
+OG_Bacilli	4HSWM	DESC		Uncharacterized protein pXO2-11	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HSWQ	DESC		Protein of unknown function (DUF3888)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HSX3	NUC		Phosphoribulokinase / Uridine kinase family	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HT0Z	DESC			1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HT18	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4HTFD	OTRAS		Bacterial transferase hexapeptide (six repeats)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HTGW	AA		Dihydrodipicolinate synthetase family	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HTGX	TRANS		Major Facilitator Superfamily	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HTT2	OTRAS		Amidohydrolase	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HTVS	DESC		Right handed beta helix region	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HUBZ	REG		AraC-type transcriptional regulator N-terminus	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HUK0	MOVIL		Phage integrase family	0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4HUWQ	REG			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HUYF	ESPOR		Stage II sporulation protein P (SpoIIP)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HV8E	REG		Hydrolyzes cAMP to 5'-AMP. Plays an important regulatory role in modulating the intracellular concen	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HVBU	REG		Diguanylate cyclase	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HVQ0	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HW24	REG		MerR HTH family regulatory protein	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HW9G	DESC			0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4HWKF	CARB		Belongs to the glycosyl hydrolase 28 family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HWQF	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HWRW	DESC			1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HWRX	DESC			0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HWV2	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HWVV	DESC			0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HWZM	DESC			1	2:1	True	1	4:1	True	ambas	
+OG_Bacilli	4HX1A	DESC			1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HX6P	DEFENSA		SMI1-KNR4 cell-wall	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HX7Q	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HXIM	DESC			0		True	1	1c:1	True	solo_DSM	True
+OG_Bacilli	4HXR4	DESC		Protein of unknown function (DUF3888)	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HXZ2	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HY6X	DESC			0		False	2	2:2	True	solo_DSM	False
+OG_Bacilli	4HYCM	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HYF9	DESC		Protein of unknown function (DUF3888)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HYFT	DESC			0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4HYRU	DESC		Protein of unknown function (DUF2690)	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HYUT	REG			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HYVD	PARED		4-amino-4-deoxy-alpha-L-arabinopyranosyl undecaprenyl phosphate biosynthetic process	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HYWP	DESC			0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4HZ5S	DESC			0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4HZ6X	DESC		RES domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HZCA	OTRAS		nuclease activity	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HZF6	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HZFN	DESC			0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4HZMY	DESC			2	0:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4HZNN	DESC		Hypothetical protein Yqai	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HZRH	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4HZW7	ESPOR		Spo0E like sporulation regulatory protein	1	0:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HZY9	DESC		Domain of unknown function (DUF3973)	1	1c:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4HZYG	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I06F	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4I0GR	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I0IS	DESC			0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4I0JI	DESC		YesK-like protein	2	1b:2	True	0		True	solo_NBRC	True
+OG_Bacilli	4I0K7	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4I0MF	DESC		Family of unknown function	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I0MS	ESTRES		Rubrerythrin	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I0P1	DESC		Family of unknown function (DUF5359)	0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4I0UM	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I136	DESC			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I171	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I192	REG		sequence-specific DNA binding	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I1BE	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4I1CM	ESPOR		Spore germination protein gerPA/gerPF	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I1CZ	DESC			2	4:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4I1DM	DESC	ywbB	Protein of unknown function (DUF2711)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I1E0	ESPOR		Protein of unknown function (Tiny_TM_bacill)	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I1EB	DESC			2	0:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4I1EW	ESPOR			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I1PQ	DESC			0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4I1S6	DESC			1	1c:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I1SN	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4I1XN	MOTIL		Putative motility protein	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I24N	OTRAS			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I271	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I27J	TRANS		heavy metal translocating P-type ATPase	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4I280	PARED		Glycosyl transferases group 1	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I297	PARED		N-acetylmuramoyl-L-alanine amidase	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4I2J4	OTRAS		Belongs to the peptidase S8 family	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I4AV	MOVIL		Phage regulatory protein Rha (Phage_pRha)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I4YQ	DEFENSA		Two-component Enterococcus faecalis cytolysin (EFC)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I4Z6	DEFENSA		Two-component Enterococcus faecalis cytolysin (EFC)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I5IQ	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I5JY	DESC			3	0:3	True	0		False	solo_NBRC	False
+OG_Bacilli	4I5KG	DESC			2	0:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4I5M9	DESC			2	0:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4I5PC	ESPOR		Spo0E like sporulation regulatory protein	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I5S8	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I5SR	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I6GE	ESTRES		DJ-1/PfpI family	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I70P	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I84U	ESTRES		Chromate resistance exported protein	0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4I8D7	REG		helix_turn_helix multiple antibiotic resistance protein	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I8UC	OTRAS		Metallo-beta-lactamase superfamily	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I940	REG			3	0:3	True	0		False	solo_NBRC	False
+OG_Bacilli	4I96V	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4I9PZ	DESC			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IA3I	OMET		TQO small subunit DoxD	0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4IBE0	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IBQF	MOVIL			3	0:3	True	0		False	solo_NBRC	False
+OG_Bacilli	4IBQZ	DESC		Protein of unknown function (DUF664)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4ICFI	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4ICG8	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IDQ8	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IDWD	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IE6T	AA		cog cog0346	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IEMP	MOVIL		YopX protein	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IFAD	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IFAQ	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IFAR	DESC		YqzL-like protein	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IFBI	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IGY7	MOVIL		Bacterial mobilisation protein (MobC)	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IH8T	DEFENSA		Rhs element vgr protein	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4IIC7	MOVIL			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IIHS	DESC			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IIR1	DESC			0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4IJAR	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IJH6	DESC			1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IJQQ	OTRAS		Methyltransferase domain	0		False	1	4:1	True	solo_DSM	False
+OG_Bacilli	4IJW2	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IJZF	ESTRES			3	0:2; 2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IK11	DESC		ATPase (AAA superfamily	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IK29	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IKDR	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IKG9	DEFENSA		SMI1-KNR4 cell-wall	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IKUD	DESC			2	2:2	True	0		True	solo_NBRC	True
+OG_Bacilli	4IKW5	DESC			0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4IKWD	DESC			1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IKYZ	MOVIL		Replication protein	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IKZV	DESC			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IM00	DEFENSA		SMI1 / KNR4 family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IM0S	MOVIL		ATPase (AAA superfamily	4	0:4	True	0		False	solo_NBRC	False
+OG_Bacilli	4IM18	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IM4M	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IM5U	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IM6S	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IM7E	DESC			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IM80	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IM8K	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IMB1	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IMB8	LIP			1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IMC1	DESC			2	4:1; 2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IMEJ	DESC		Fur-regulated basic protein A	1	2:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4IMET	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IMF1	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IMF5	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IMFA	ESPOR		Spo0E like sporulation regulatory protein	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IMGR	AA			1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IMHP	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IMI4	MOTIL		Bacterial flagellin C-terminal helical region	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4IMIN	OTRAS		Belongs to the peptidase S51 family	1	1c:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IMJ1	DESC			0		False	3	1b:3	True	solo_DSM	False
+OG_Bacilli	4IMK9	DESC			0		False	2	1b:2	True	solo_DSM	False
+OG_Bacilli	4IMKA	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IMKI	DESC			1	1b:1	True	1	1b:1	True	ambas	
+OG_Bacilli	4IMSB	REG			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IMSC	DESC			1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IMST	INFO	yqaL	DnaD domain protein	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IMTI	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IMTV	DESC			0		False	2	1b:2	True	solo_DSM	False
+OG_Bacilli	4IMU2	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IMUK	AA		Putative methionine and alanine importer, small subunit	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IMV5	AA		Catalyzes the specific phosphorylation of the 3-hydroxyl group of shikimic acid using ATP as a cosub	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IMWC	DESC			0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4IMYP	DESC			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IN40	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IN4D	DESC			0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4IN5U	DEFENSA		Syd protein (SUKH-2)	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4INB8	OTRAS		Peptidase propeptide and YPEB domain	0		True	2	2:2	True	solo_DSM	True
+OG_Bacilli	4INDR	DESC			0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4INDY	DESC			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4INK3	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4INRD	DEFENSA			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4INRW	DESC			2	1b:1; 4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4INUM	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4INV4	DESC			0		False	1	1a:1	True	solo_DSM	False
+OG_Bacilli	4INV9	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4INW0	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4INWB	INFO			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4INX3	DESC			0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4INXF	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4INZQ	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4INZY	DESC			1	0:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4IP03	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IP05	DESC			1	1c:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IP1A	DESC			1	4:1	True	0		True	solo_NBRC	True
+OG_Bacilli	4IP2D	DESC			1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IP2S	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IP31	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IP36	DESC			1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IP3W	DESC			1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IP4J	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IP5N	LIP		Enoyl-(Acyl carrier protein) reductase	1	1a:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IP9E	DESC			1	1a:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IPC8	DESC	ywlA	Uncharacterised protein family (UPF0715)	2	4:1; 0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IPF2	DESC			0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4IPFA	OTRAS			0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4IPFC	DESC			0		False	1	1b:1	True	solo_DSM	False
+OG_Bacilli	4IPM1	MOVIL		DDE domain	3	0:2; 2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IPWB	REG		Bacterial regulatory proteins, tetR family	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IQ07	REG		Bacterial transcription activator, effector binding domain	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IQ2R	OTRAS		Carboxylesterase family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IQDC	MOVIL		Resolvase, N terminal domain	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IQRD	TRANS		Zinc uptake transporter	0		True	1	1c:1	True	solo_DSM	True
+OG_Bacilli	4IQS6	DESC		Protein of unknown function (DUF3991)	2	0:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4IR09	OMET		NADPH-dependent FMN reductase	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IR3B	REG		Winged helix DNA-binding domain	1	3:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IS6J	OTRAS		Aldehyde dehydrogenase family	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4IS8P	DESC		COG0790 FOG TPR repeat, SEL1 subfamily	2	0:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4IS98	MOVIL		leucine-zipper of insertion element IS481	3	0:2; 2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4ISBH	REG		Propionate catabolism activator	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4ISNK	TRANS		mechanosensitive ion channel activity	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4ISP0	OTRAS		Acetyltransferase (GNAT) domain	1	4:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4ISRM	TRANS		FtsX-like permease family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4ISVZ	REG		Helix-turn-helix XRE-family like proteins	1	1b:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4ISWR	TRANS	yceI	Uncharacterised MFS-type transporter YbfB	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IT1G	REG		Transcriptional regulator	2	0:2	True	0		False	solo_NBRC	False
+OG_Bacilli	4IT5X	REG			1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4ITFF	TRANS		ABC transporter transmembrane region	1	0:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4ITJJ	TRANS		EamA-like transporter family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4ITNZ	DEFENSA		SMI1 / KNR4 family	0		False	1	2:1	True	solo_DSM	False
+OG_Bacilli	4ITP0	REG		His Kinase A (phosphoacceptor) domain	0		False	1	1c:1	True	solo_DSM	False
+OG_Bacilli	4ITXS	TRANS		EamA-like transporter family	1	2:1	True	0		False	solo_NBRC	False
+OG_Bacilli	4IUVB	REG		Motif C-terminal to PAS motifs (likely to contribute to PAS structural domain)	1	2:1	True	0		False	solo_NBRC	False

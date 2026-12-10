@@ -1,0 +1,18 @@
+metabolite	name	formula	charge	compartment	electron_parity	generic_formula	kegg_compound	id_style	currency	n_reactions_in_group	reactions_in_group	same_formula_and_charge	n_internal_reactions_model	n_internal_balanced_model	h_offset_exercise
+ADP[c]	ADP	C10H12N5O10P2	-2	c	impar	False	C00008	otro	True	1	bm00804		171	141	+2:cierra 2, abre 165
+AIR[c]	Aminoimidazoleribotide	C8H13N3O7P	-1	c	par	False	C03373	otro	False	1	bm00804		3	2	
+ATP[c]	ATP	C10H12N5O13P3	-3	c	impar	False	C00002	otro	True	1	bm00804		229	162	-1:cierra 21, abre 197;+2:cierra 4, abre 197;+1:cierra 3, abre 197;-2:cierra 3, abre 197
+C00802[c]	Oxalureate	C3H4N2O4	0	c	par	False	C00802	KEGG_C	False	1	bm00868		1	0	
+C01368[c]	3'-UMP	C9H13N2O9P	0	c	par	False	C01368	KEGG_C	False	1	bm00857		2	1	
+C05822[c]	3'-CMP	C9H14N3O8P	0	c	par	False	C05822	KEGG_C	False	1	bm00858		2	1	
+C15667[c]	5-Carboxyamino-1-(5-phospho-D-ribosyl)imidazole	C9H14N3O9P	0	c	par	False	C15667	KEGG_C	False	2	bm00804;bm00803		2	0	
+CAIR[c]	1-(5-Phospho-D-ribosyl)-5-amino-4-imidazolecarboxylate	C9H11N3O9P	-3	c	par	False	C04751	otro	False	1	bm00803		2	1	
+CYTD[c]	Cytidine	C9H13N3O5	0	c	par	False	C00475	otro	False	1	bm00858	CYTD[e]	14	5	
+GLX[c]	Glyoxylate	C2HO3	-1	c	par	False	C00048	otro	False	1	bm00868		13	12	
+GLY[c]	Glycine	C2H5NO2	0	c	par	False	C00037	otro	False	1	bm00868	GLY[e]	22	19	
+H2O[c]	H2O	H2O	0	c	par	False	C00001	otro	True	2	bm00857;bm00858	H2O[e]	445	379	-1:cierra 8, abre 414;+2:cierra 5, abre 414;-2:cierra 3, abre 414;+1:cierra 2, abre 414
+HCO3[c]	HCO3-	CHO3	-1	c	par	False	C00288	otro	False	1	bm00804		9	8	
+H[c]	H+	H	1	c	par	False	C00080	otro	True	2	bm00804;bm00857	H[e]	758	626	
+PI[c]	Orthophosphate	HO4P	-2	c	par	False	C00009	otro	True	3	bm00804;bm00857;bm00858	PI[e]	180	149	+2:cierra 5, abre 168;-2:cierra 2, abre 168
+URI[c]	Uridine	C9H12N2O6	0	c	par	False	C00299	otro	False	1	bm00857	URI[e]	13	4	
+UR[c]	Ureidoglycine	C3H7N3O3	0	c	par	False	C02091	otro	False	1	bm00868		2	1	

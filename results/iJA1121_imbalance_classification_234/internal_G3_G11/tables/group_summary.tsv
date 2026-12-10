@@ -1,0 +1,10 @@
+group	group_name	folder	reactions	subgroups	hypotheses	without_hypothesis	representatives_p1	representatives_p2	questions_p1	questions_p2	partially_evaluable	verification_checks	verification_failures
+G3	Activación de ácidos y acil-CoA fuera de las firmas	acid_activation_acyl_coa	11	4	5	1	5	3	4	2	1	32	0
+G4	Fosfolípidos y glicerol	phospholipids_glycerol	11	3	3	0	2	1	2	1	2	32	0
+G5	Envoltura: undecaprenilo y azúcares-nucleótido	envelope_nucleotide_sugars	11	4	6	1	4	2	3	3	4	32	0
+G6	Cofactores derivados de GTP	gtp_cofactors	8	3	3	0	2	2	2	2	0	32	0
+G7	Carbohidratos centrales y ciclo de Krebs	central_carbohydrates	12	5	7	0	2	5	2	5	1	32	0
+G8	Aminoácidos y amidas	amino_acids_amides	10	4	3	0	3	2	2	1	0	32	0
+G9	Purinas y nucleótidos	purines_nucleotides	5	3	3	0	2	1	2	1	0	32	0
+G10	Isoprenoides	isoprenoids	3	2	2	0	2	0	1	1	0	32	0
+G11	Casos individuales y vías pequeñas	individual_cases	20	6	6	3	3	6	2	6	5	32	0

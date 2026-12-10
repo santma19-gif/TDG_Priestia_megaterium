@@ -1,0 +1,16 @@
+comando: python3 -I -B results/iJA1121_imbalance_classification_234/oxoacid_dehydrogenase/code/characterize_oxoacid_dehydrogenase.py
+python 3.11.14
+sbml models/iJA1121/41598_2019_55041_MOESM2_ESM.xml sha256 2d13f6d31b96b54fc2f220a2854305bdf0578f95adaf04b1522c169d2ab805d6
+clasificacion results/iJA1121_imbalance_classification_234/tables/reaction_classification_234.tsv sha256 f1842019cc904f3278548b9eb7a5b314a3b1c348bad2b24b9df4bf111d8f0afc
+gff data/genomes/DSM_319/download/ncbi_dataset/data/GCA_000025805.1/genomic.gff sha256 9b960253d276136fd9c61d8bae826dc3d1035ea14e3a568a1da7a639b71f06d5
+reacciones 13 unicas 13; todas pendientes tras bloques y G1: True
+subgrupos {'SG2_transferencia_reductora_E1': 6, 'SG1_descarboxilacion_E1': 6, 'SG3_reaccion_agregada': 1}
+vectores [(('H+4', '+3'), 6), (('H+5', '+2'), 1), (('H-3', '-2'), 5), (('H-3', '0'), 1)]
+direccion {'reversible': 4, 'irreversible': 9}
+gpr_logica [('bm00287', 'único'), ('bm00288', 'único'), ('bm01186', 'and'), ('bm01187', 'or'), ('bm01188', 'único'), ('bm01190', 'and'), ('bm01191', 'or'), ('bm01192', 'or'), ('bm01193', 'or'), ('bm01194', 'or'), ('bm01195', 'or'), ('bm01196', 'or'), ('bm01197', 'or')]
+aductos_paridad_impar 6 de 6
+exceso_aducto [(('H+4', '3'), 5), (('H+5', '2'), 1)]
+par_E1_residuo_igual_desprotonacion_acido 6 de 6
+recorridos 6; netos [(('3MOP[c]', 'H+1', '1'), 1), (('4MOP[c]', 'H+1', '1'), 1), (('AKG[c]', 'H+1', '1'), 1), (('OBUT[c]', 'H+1', '1'), 1), (('OMVAL[c]', 'H+1', '1'), 1), (('PYR[c]', 'H+1', '1'), 1)]
+relacionadas 39 (balanceadas 37)
+agregadas_con_CoA_NAD_CO2 [('C00322[c]', 'bm01188', 'H+4', '+3'), ('AKG[c]', 'bm01688', '0', '0'), ('PYR[c]', 'bm01693', '0', '0')]

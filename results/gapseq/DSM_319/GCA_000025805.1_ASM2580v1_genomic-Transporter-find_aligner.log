@@ -1,0 +1,12 @@
+blastp: 2.17.0+ Package: blast 2.17.0, build Aug 22 2026 11:50:41
+
+
+Building a new DB, current time: 10/17/2026 20:13:40
+New DB name:   /private/var/folders/k4/6241n4m11kl_7b7w3x1x6vpc0000gn/T/tmp.JFEEDbrpFl/orgdb
+New DB title:  GCA_000025805.1_ASM2580v1_genomic.faa
+Sequence type: Protein
+Keep MBits: T
+Maximum file size: 3000000000B
+Adding sequences from FASTA; added 5192 sequences in 0.0358012 seconds.
+
+

@@ -1,0 +1,5 @@
+fecha_ejecucion	2026-11-25T08:55:53
+python	3.11.17 (/Volumes/TDG_SSD/conda_envs/sintenia/bin/python)
+plataforma	macOS-27.2.1-arm64-arm-64bit
+comando	/Volumes/TDG_SSD/conda_envs/sintenia/bin/python -I results/genome_comparison/kegg_association/scripts/kegg_association.py
+controles	15 OK / 15

@@ -1,0 +1,19 @@
+fecha_ejecucion	2026-11-24T19:11:19
+python	3.11.17 (/Volumes/TDG_SSD/conda_envs/sintenia/bin/python)
+biopython	1.88 (solo control del lector GBFF)
+plataforma	macOS-27.2.1-arm64-arm-64bit
+comando	/Volumes/TDG_SSD/conda_envs/sintenia/bin/python -I results/genome_comparison/annotation_recovery/scripts/recover_annotations.py  (cwd=/Volumes/TDG_SSD/TDG_Priestia_megaterium)
+NBRC_GBFF	features=11879; CDS=5741; CDS_con_protein_id=5596; CDS_pseudo=145
+NBRC_GFF	filas=12057; protein_id_en_CDS=5596
+NBRC_FAA	secuencias=5596
+NBRC_eggNOG	filas=5315; duplicadas=0; cabecera=## Tue Oct 20 11:40:12 2026 || ## emapper-2.1.13 || ## /opt/venv/bin/emapper.py -i input.fasta -o query --output_dir output --temp_dir output --data_dir /data --cpu 10 --override --itype proteins -m diamond --dmnd_iterate no || ## || ## 5315 queries scanned || ## Total time (seconds): 5.3225319385528564 || ## Rate: 998.58 q/s
+DSM_GBFF	features=10545; CDS=5124; CDS_con_protein_id=5100; CDS_pseudo=24
+DSM_GFF	filas=10693; protein_id_en_CDS=5100
+DSM_FAA	secuencias=5100
+DSM_eggNOG	filas=4835; duplicadas=0; cabecera=## Tue Oct 20 11:52:24 2026 || ## emapper-2.1.13 || ## /opt/venv/bin/emapper.py -i input.fasta -o query --output_dir output --temp_dir output --data_dir /data --cpu 10 --override --itype proteins -m diamond --dmnd_iterate no || ## || ## 4835 queries scanned || ## Total time (seconds): 5.488776922225952 || ## Rate: 880.89 q/s
+otros_calificadores_GBFF	{'ribosomal_slippage': 5}
+otros_atributos_GFF	{}
+filas_master	1095; filas_records	53449; filas_inventario	786
+controles	45 OK / 48
+
+nota	Ejecución previa a las 19:09 descartada (regla FAA sin sufijo '(plasmid)'); su salida se movió fuera del repositorio. Resultados vigentes: ejecución de las 19:11.

@@ -1,0 +1,8 @@
+fecha_ejecucion	2026-11-24T19:36:11
+python	3.11.17 (/Volumes/TDG_SSD/conda_envs/sintenia/bin/python)
+matplotlib	3.11.2
+plataforma	macOS-27.2.1-arm64-arm-64bit
+comando	/Volumes/TDG_SSD/conda_envs/sintenia/bin/python -I results/genome_comparison/functional_classification/scripts/classify.py
+reglas	63; categorias	24
+figuras	figures/fig1_categorias_por_grupo_pct.png, figures/fig1_categorias_por_grupo_pct.svg, figures/fig2_tipo_asignacion_por_grupo.png, figures/fig2_tipo_asignacion_por_grupo.svg
+controles	17 OK / 17

@@ -1,0 +1,54 @@
+# Análisis completo presencia/ausencia: comandos y versiones
+# Fecha: 2026-11-07 14:26:31 -05
+# Equipo: arm64 macOS 27.0.1
+# Repositorio: /Volumes/TDG_SSD/TDG_Priestia_megaterium | rama docs/rbh-procedures | HEAD 9048801
+# /Volumes/TDG_SSD/conda_envs/sintenia/bin/makeblastdb: makeblastdb: 2.17.0+  Package: blast 2.17.0, build Aug 22 2026 11:50:41 
+# /Volumes/TDG_SSD/conda_envs/sintenia/bin/tblastn: tblastn: 2.17.0+  Package: blast 2.17.0, build Aug 22 2026 11:50:41 
+# /Volumes/TDG_SSD/conda_envs/sintenia/bin/blastdbcmd: blastdbcmd: 2.17.0+  Package: blast 2.17.0, build Aug 22 2026 11:50:41 
+# /Volumes/TDG_SSD/conda_envs/sintenia/bin/python3 3.11.17 Biopython 1.88
+# md5 entradas: 88e488817a479495a6f1d7a473b9a0b9 data/genomes/NBRC_15308/genomic.fna | 8cbb4333b15d0c3e7f822942e35bb5f2 data/genomes/DSM_319/download/ncbi_dataset/data/GCA_000025805.1/GCA_000025805.1_ASM2580v1_genomic.fna
+# -outfmt usado (entre comillas en la llamada real): 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen slen qcovhsp sframe qseq sseq
+$ /Volumes/TDG_SSD/conda_envs/sintenia/bin/makeblastdb -in data/genomes/NBRC_15308/genomic.fna -dbtype nucl -parse_seqids -out results/genome_comparison/presence_absence_full/databases/NBRC_15308_genome -title NBRC_15308_GCA_006094495.1_cromosoma_y_6_plasmidos
+
+
+Building a new DB, current time: 11/07/2026 14:26:33
+New DB name:   /Volumes/TDG_SSD/TDG_Priestia_megaterium/results/genome_comparison/presence_absence_full/databases/NBRC_15308_genome
+New DB title:  NBRC_15308_GCA_006094495.1_cromosoma_y_6_plasmidos
+Sequence type: Nucleotide
+Keep MBits: T
+Maximum file size: 3000000000B
+Adding sequences from FASTA; added 7 sequences in 0.0951841 seconds.
+
+
+$ /Volumes/TDG_SSD/conda_envs/sintenia/bin/makeblastdb -in data/genomes/DSM_319/download/ncbi_dataset/data/GCA_000025805.1/GCA_000025805.1_ASM2580v1_genomic.fna -dbtype nucl -parse_seqids -out results/genome_comparison/presence_absence_full/databases/DSM_319_genome -title DSM_319_GCA_000025805.1_cromosoma
+
+
+Building a new DB, current time: 11/07/2026 14:26:33
+New DB name:   /Volumes/TDG_SSD/TDG_Priestia_megaterium/results/genome_comparison/presence_absence_full/databases/DSM_319_genome
+New DB title:  DSM_319_GCA_000025805.1_cromosoma
+Sequence type: Nucleotide
+Keep MBits: T
+Maximum file size: 3000000000B
+Adding sequences from FASTA; added 1 sequences in 0.06725 seconds.
+
+
+$ /Volumes/TDG_SSD/conda_envs/sintenia/bin/blastdbcmd -db results/genome_comparison/presence_absence_full/databases/NBRC_15308_genome -entry all -outfmt %a %l
+CP035094.1 5343009
+CP035095.1 301273
+CP035096.1 74777
+CP035097.1 11064
+CP035098.1 10610
+CP035099.1 3767
+CP035100.1 2048
+$ /Volumes/TDG_SSD/conda_envs/sintenia/bin/blastdbcmd -db results/genome_comparison/presence_absence_full/databases/DSM_319_genome -entry all -outfmt %a %l
+CP001982.1 5097447
+$ /Volumes/TDG_SSD/conda_envs/sintenia/bin/tblastn -query results/genome_comparison/presence_absence_full/inputs/queries_NBRC_to_DSM.faa -db results/genome_comparison/presence_absence_full/databases/DSM_319_genome -db_gencode 11 -evalue 10 -seg no -soft_masking false -max_target_seqs 500 -num_threads 8 -outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen slen qcovhsp sframe qseq sseq -out results/genome_comparison/presence_absence_full/alignments/tblastn_NBRC_to_DSM.tsv
+$ /Volumes/TDG_SSD/conda_envs/sintenia/bin/tblastn -query results/genome_comparison/presence_absence_full/inputs/queries_DSM_to_NBRC.faa -db results/genome_comparison/presence_absence_full/databases/NBRC_15308_genome -db_gencode 11 -evalue 10 -seg no -soft_masking false -max_target_seqs 500 -num_threads 8 -outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen slen qcovhsp sframe qseq sseq -out results/genome_comparison/presence_absence_full/alignments/tblastn_DSM_to_NBRC.tsv
+$ /Volumes/TDG_SSD/conda_envs/sintenia/bin/tblastn -query results/genome_comparison/presence_absence_full/inputs/perm_NBRC_to_DSM.faa -db results/genome_comparison/presence_absence_full/databases/DSM_319_genome -db_gencode 11 -evalue 10 -seg no -soft_masking false -max_target_seqs 500 -num_threads 8 -outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen slen qcovhsp sframe qseq sseq -out results/genome_comparison/presence_absence_full/alignments/perm_NBRC_to_DSM.tsv
+$ /Volumes/TDG_SSD/conda_envs/sintenia/bin/tblastn -query results/genome_comparison/presence_absence_full/inputs/perm_DSM_to_NBRC.faa -db results/genome_comparison/presence_absence_full/databases/NBRC_15308_genome -db_gencode 11 -evalue 10 -seg no -soft_masking false -max_target_seqs 500 -num_threads 8 -outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen slen qcovhsp sframe qseq sseq -out results/genome_comparison/presence_absence_full/alignments/perm_DSM_to_NBRC.tsv
+# Fin: 2026-11-07 14:26:59 -05
+   12412 results/genome_comparison/presence_absence_full/alignments/perm_DSM_to_NBRC.tsv
+   21321 results/genome_comparison/presence_absence_full/alignments/perm_NBRC_to_DSM.tsv
+    3837 results/genome_comparison/presence_absence_full/alignments/tblastn_DSM_to_NBRC.tsv
+    5659 results/genome_comparison/presence_absence_full/alignments/tblastn_NBRC_to_DSM.tsv
+   43229 total

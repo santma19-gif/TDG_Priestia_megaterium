@@ -20,6 +20,9 @@ env/
 # Logs
 *.log
 !results/strain_selection/**/busco.log
+# Registros pequeños de comandos y versiones (citados en el README; añadido el 2026-12-13)
+!results/**/reports/commands_and_versions.log
+!results/gapseq/**/*-find_aligner.log
 
 # Archivos de sistema/editor
 .vscode/
@@ -49,7 +52,8 @@ results/**/*.gbk
 results/**/*.gbff
 results/**/*.fna
 results/**/*.zip
-results/memote/*.html
+# results/memote/*.html: se versionan desde el 2026-12-13 (decisión del usuario;
+# 5 informes de 3,6–4,3 MB citados como fuente de las puntuaciones MEMOTE).
 # bases de datos BLAST y MMseqs2
 results/**/*.phr
 results/**/*.pin

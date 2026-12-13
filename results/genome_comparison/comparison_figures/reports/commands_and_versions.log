@@ -1,0 +1,6 @@
+fecha_ejecucion	2026-11-25T09:04:44
+python	3.11.17
+matplotlib	3.11.2
+comando	/Volumes/TDG_SSD/conda_envs/sintenia/bin/python -I results/genome_comparison/comparison_figures/scripts/make_figures.py
+figuras	figures/A1_estado_asociacion_KEGG.png, figures/A1_estado_asociacion_KEGG.svg, figures/A2_subsistemas_metabolicos_KEGG.png, figures/A2_subsistemas_metabolicos_KEGG.svg, figures/A3_rutas_metabolicas_KEGG_mapa_calor.png, figures/A3_rutas_metabolicas_KEGG_mapa_calor.svg, figures/B1_categorias_por_clase_presencia_ausencia.png, figures/B1_categorias_por_clase_presencia_ausencia.svg, figures/B2_nivel_informacion.png, figures/B2_nivel_informacion.svg, figures/B3_funcion_asignada_por_clase.png, figures/B3_funcion_asignada_por_clase.svg
+entradas_sin_cambios	True

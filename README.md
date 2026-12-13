@@ -88,6 +88,23 @@ Las rutas de la columna «Documentación» de la sección de comparación genóm
 | Genoma y proteoma de NBRC 15308 | NCBI, GCA_006094495.1 |
 | Genoma y proteoma de DSM 319 | NCBI, GCA_000025805.1 |
 | Modelo iJA1121 | Aminian-Dehkordi J., Mousavi S. M., Jafari A., Mijakovic I., Marashi S.-A. (2019). Manually curated genome-scale reconstruction of the metabolic network of *Bacillus megaterium* DSM319. *Scientific Reports* **9**, 18762. https://doi.org/10.1038/s41598-019-55041-w. Material suplementario (archivo `41598_2019_55041_MOESM2_ESM.xml`), copiado sin cambios en `models/iJA1121/` |
+| Datos experimentales de validación (Biolog, quimiostato y flujos ¹³C de DSM 319) | Transcritos del artículo de iJA1121; ver la subsección siguiente |
+
+### Datos experimentales de validación
+
+Los scripts de validación de `results/model_comparison_DSM319/code/` leen cuatro tablas de `data/experimental/iJA1121_Aminian-Dehkordi_2019/`, carpeta que **no se versiona**. **Los valores se transcribieron a mano** de tablas y figuras del artículo de Aminian-Dehkordi et al. (2019), no de archivos de datos publicados. El `README.md` de esa carpeta explica cómo se transcribió y verificó cada tabla, y `SHA256SUMS` registra la huella de cada archivo.
+
+| Archivo | Contenido y origen | Lo leen |
+|---|---|---|
+| `fig3_biolog_69_carbon_sources.tsv` | Biolog GEN III, crecimiento en 69 fuentes de carbono (Fig. 3 del artículo). Transcrito de la imagen y verificado visualmente | `v0_map_biolog_compounds.py`, `v2_biolog.py` |
+| `tableS1_gapfilling_carbon_sources.tsv` | Fuentes de carbono corregidas en el *gap-filling* de iJA1121 (Table S1 del material suplementario). Transcrito del PDF; **sin verificación visual** | `v2_biolog.py` |
+| `table2_chemostat.tsv` | Quimiostato en M9 con glucosa (Tabla 2 del artículo) | `v3_chemostat.py` |
+| `fig10_13C_fluxes_fva.tsv` | 16 flujos ¹³C del metabolismo central con sus intervalos de FVA (Fig. 10 y Tabla 3 del artículo). Transcrito de la imagen y verificado visualmente | `v0_map_13C_reactions.py`, `v1_13C_fluxes.py` |
+
+Fuentes:
+
+- **Biolog GEN III y Table S1:** material suplementario de Aminian-Dehkordi et al. (2019), *Sci Rep* 9:18762, https://doi.org/10.1038/s41598-019-55041-w.
+- **Quimiostato y flujos ¹³C:** Fürch T., Hollmann R., Wittmann C., Wang W., Deckwer W.-D. (2007). *Bioprocess Biosyst Eng* 30:47–59, https://doi.org/10.1007/s00449-006-0095-7. Estos datos se transcribieron de la Tabla 2 y la Fig. 10 del artículo de iJA1121, que los toma de Fürch. Los 16 flujos de la Fig. 10 se cotejaron con la Tabla 4 de Fürch (`results/model_comparison_DSM319/README.md`, sección V1). Los valores del quimiostato de DSM 319 de Fürch y el flujo 17 (rama oxidativa de las pentosas fosfato) están escritos en `p2_pfba_comparison.py` y `v1_13C_fluxes.py`.
 
 La carpeta `data/` (genomas, anotaciones y otros datos crudos) **no se versiona**: los ensamblajes son públicos y se descargan de NCBI con las accesiones indicadas. Varios scripts esperan los genomas en `data/genomes/<cepa>/`.
 
@@ -113,6 +130,12 @@ Algunos registros y scripts contienen rutas absolutas de la máquina donde se ej
 ## Bactabolize
 
 `models/bactabolize/` y `results/bactabolize/` contienen una prueba exploratoria con Bactabolize. Está fuera del alcance de este informe de avance y no se usa en los análisis anteriores.
+
+## Licencia
+
+- El código del repositorio se distribuye bajo la licencia MIT (ver [`LICENSE`](LICENSE)).
+- El modelo iJA1121 (`models/iJA1121/`) no es obra propia. Proviene del material suplementario de Aminian-Dehkordi et al. (2019), publicado en acceso abierto en *Scientific Reports*, y debe citarse a sus autores.
+- Los genomas y los datos experimentales pertenecen a sus fuentes originales: NCBI y los artículos citados.
 
 ## Estado
 
